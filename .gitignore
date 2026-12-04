@@ -3,3 +3,13 @@ backup_old/
 *.bak
 *.bak3
 *.backup.*
+
+# Sigma test + backup - local only
+data/sigma_site_test_*.json
+data/sigma_site_backup*.json
+data/sigma_site_before*.json
+data/*.py
+data_backup_2026-12-04/
+*backup*.html
+fetch_upcoming*.py
+sigma_v51_en.py
