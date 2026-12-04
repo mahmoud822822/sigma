@@ -42,3 +42,18 @@ try:
     print(f"Bridge auto: {len(_out)}")
 except Exception as _e:
     print("Bridge skip:", _e)
+
+# --- Auto: اكتب sigma_site.json اللي index.html بيقراه ---
+import pathlib as _pl2, json as _js2
+try:
+    _d2 = _js2.loads(_pl2.Path("data/matches.json").read_text(encoding="utf-8"))
+    _out2 = []
+    _lgs = set()
+    for _m in _d2.get("matches", []):
+        _t1 = _m.get("team1",""); _t2 = _m.get("team2",""); _lg = _m.get("league","")
+        _lgs.add(_lg)
+        _out2.append({"date": _m.get("date"), "time": _m.get("time"), "team1": _t1, "team2": _t2, "home": _t1, "away": _t2, "home_team": _t1, "away_team": _t2, "league": _lg, "league_name": _lg, "competition": _lg, "elo_home": 1500, "elo_away": 1500, "elo_h": 1500, "elo_a": 1500, "status": "upcoming", "source": "OpenFootball"})
+    _pl2.Path("data/sigma_site.json").write_text(_js2.dumps({"updated_at": _d2.get("updated_at"), "source": "OpenFootball", "count": len(_out2), "matches": _out2, "recent_results": [], "top_leagues": sorted(list(_lgs)), "weights": {}}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"sigma_site auto: {len(_out2)}")
+except Exception as _e2:
+    print("sigma_site skip:", _e2)
