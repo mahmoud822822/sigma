@@ -28,3 +28,17 @@ if len(dec) == 0 and OUT.exists():
 else:
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Saved {len(dec)} December matches to {OUT}")
+
+# --- Bridge: اكتب نفس الداتا بصيغ home/away عشان index.html القديم يفهمها ---
+import pathlib as _pl, json as _js
+try:
+    _d = _js.loads(_pl.Path("data/matches.json").read_text(encoding="utf-8"))
+    _out = []
+    for _m in _d.get("matches", []):
+        _t1 = _m.get("team1",""); _t2 = _m.get("team2","")
+        _out.append({"date": _m.get("date"), "time": _m.get("time"), "team1": _t1, "team2": _t2, "home": _t1, "away": _t2, "home_team": _t1, "away_team": _t2, "league": _m.get("league",""), "competition": _m.get("league",""), "source": "OpenFootball", "status": "upcoming"})
+    for _p in ["data/sigma_matches.json", "data/all_matches.json", "matches.json"]:
+        _pl.Path(_p).write_text(_js.dumps({"updated_at": _d.get("updated_at"), "count": len(_out), "matches": _out}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Bridge auto: {len(_out)}")
+except Exception as _e:
+    print("Bridge skip:", _e)
