@@ -57,3 +57,10 @@ try:
     print(f"sigma_site auto: {len(_out2)}")
 except Exception as _e2:
     print("sigma_site skip:", _e2)
+
+# --- ensure stats ---
+import subprocess as _sp
+try:
+    _sp.run(["python3", "fix_site.py"], check=False)
+except Exception as _e:
+    print("fix_site skip:", _e)
