@@ -1,5 +1,7 @@
 name: Sigma Auto Update
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 */3 * * *"
   workflow_dispatch:
@@ -13,15 +15,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Check python
-        run: python3 --version && ls -l sigma_auto_update.py
       - name: Fetch real data
         run: python3 sigma_auto_update.py
       - name: Commit if changed
         run: |
           git config user.name "sigma-bot"
-          git config user.email "sigma-bot@users.noreply.github.com"
+          git config user.email "sigma-bot@example.com"
           git pull --rebase origin main || true
           git add data/matches.json data/sigma_site.json data/sigma_matches.json data/all_matches.json matches.json || true
           git diff --cached --quiet && echo "No changes" || git commit -m "auto: update December matches from OpenFootball"
-          git push || echo "Push done / nothing to push"
+          git push || echo "Push done"
