@@ -1,5 +1,17 @@
 <!DOCTYPE html><html translate="no" lang="ar" dir="rtl"><head>
-<meta name="google" content="notranslate"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SIGMA AI V800</title><style>body{margin:0;background:#071018;color:#fff;font-family:system-ui}header{padding:14px;background:#0a1a2e;border-bottom:2px solid #d4af37}h1{margin:0;color:#ffd700;font-size:20px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}.card{background:#12202e;border:1px solid #22384d;border-radius:12px;padding:10px;text-align:center}.card b{font-size:22px;color:#ffd700}input,select{width:100%;background:#0f1e2e;color:#fff;border:1px solid #2a4258;border-radius:10px;padding:10px;margin:0 0 8px}.wrap{padding:0 12px 80px}.match{background:#12202e;border:1px solid #22384d;border-radius:12px;padding:10px;margin:8px 0}.meta{color:#9fb3c8;font-size:12px}</style></head><body class="notranslate"><header><h1>SIGMA AI V800 - Real Data</h1><div>By Mahmoud Emad - data/matches.json</div></header><div class="cards"><div class="card"><b id="t">-</b><div>اجمالي</div></div><div class="card"><b id="u">-</b><div>قادمة</div></div><div class="card"><b id="p">-</b><div>عدت</div></div></div><div class="wrap"><input id="q" placeholder="ابحث بفريق او دوري..."><select id="lg"><option value="">كل الدوريات</option></select><div id="st">جاري التحميل...</div><div id="list"></div></div><script>let ALL=[];async function load(){let d=null;for(let u of ['data/matches.json','./data/matches.json']){try{let r=await fetch(u);if(r.ok){d=await r.json();break;}}catch(e){}}if(!d){document.getElementById('st').textContent='مش لاقي data/matches.json';return;}let ms=Array.isArray(d)?d:(d.matches||[]);ALL=ms.map(m=>({a:m.team1||m.home||'?',b:m.team2||m.away||'?',date:m.date||'',time:m.time||'',lg:m.league||''}));let s=document.getElementById('lg');[...new Set(ALL.map(x=>x.lg))].sort().forEach(l=>{let o=document.createElement('option');o.value=l;o.textContent=l;s.appendChild(o)});document.getElementById('st').textContent='عدد الماتشات: '+ALL.length;render();}function render(){let q=document.getElementById('q').value.toLowerCase();let lg=document.getElementById('lg').value;let today=new Date();today.setHours(0,0,0,0);let f=ALL.filter(m=>{if(q&&!(m.a+' '+m.b+' '+m.lg).toLowerCase().includes(q))return false;if(lg&&m.lg!==lg)return false;return true});let past=ALL.filter(m=>m.date&&new Date(m.date+'T00:00:00')<today).length;document.getElementById('t').textContent=ALL.length;document.getElementById('u').textContent=ALL.length-past;document.getElementById('p').textContent=past;document.getElementById('list').innerHTML=f.map(m=>'<div class="match"><b>'+m.a+' VS '+m.b+'</b><div class="meta">'+m.date+' - '+m.time+' - '+m.lg+'</div></div>').join('')||'مفيش ماتشات';}document.getElementById('q').addEventListener('input',render);document.getElementById('lg').addEventListener('change',render);load();</script>
+<meta name="google" content="notranslate"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SIGMA AI V800</title><style>body{margin:0;background:#071018;color:#fff;font-family:system-ui}header{padding:14px;background:#0a1a2e;border-bottom:2px solid #d4af37}h1{margin:0;color:#ffd700;font-size:20px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}.card{background:#12202e;border:1px solid #22384d;border-radius:12px;padding:10px;text-align:center}.card b{font-size:22px;color:#ffd700}input,select{width:100%;background:#0f1e2e;color:#fff;border:1px solid #2a4258;border-radius:10px;padding:10px;margin:0 0 8px}.wrap{padding:0 12px 80px}.match{background:#12202e;border:1px solid #22384d;border-radius:12px;padding:10px;margin:8px 0}.meta{color:#9fb3c8;font-size:12px}</style>
+<style>
+#gold-bar{position:sticky;top:0;z-index:20;display:flex;gap:8px;overflow-x:auto;padding:10px;background:#111}
+.chip{white-space:nowrap;padding:8px 14px;border-radius:20px;background:#222;color:#fff;border:1px solid #333;cursor:pointer}
+.chip.active{background:gold;color:#111;border-color:gold;font-weight:bold}
+.card{transition:opacity .25s ease,transform .25s ease}
+.card.hide{opacity:0;transform:scale(.98);display:none}
+.gold-badge{background:gold;color:#111;font-weight:bold;padding:4px 10px;border-radius:12px;display:inline-block}
+.card.gold{border:2px solid gold}
+.btn{padding:8px 12px;border-radius:10px;background:#222;color:#fff;border:1px solid #333;cursor:pointer}
+.btn-gold{background:gold;color:#111;font-weight:bold}
+</style>
+</head><body class="notranslate"><div id="gold-bar" class="notranslate"><button class="chip active" data-filter="all">الكل</button><button class="chip" data-filter="today">اليوم</button><button class="chip" data-filter="tomorrow">بكرة</button><button class="chip" data-filter="gold">⭐ الذهبي فقط</button><button class="chip" data-filter="goals">الأهداف</button><button class="chip" data-filter="corners">الركنيات</button><button class="btn" id="btn-more">عرض المزيد</button><button class="btn" id="btn-clear">مسح الفلاتر</button></div><div id="gold-section"></div><header><h1>SIGMA AI V800 - Real Data</h1><div>By Mahmoud Emad - data/matches.json</div></header><div class="cards"><div class="card"><b id="t">-</b><div>اجمالي</div></div><div class="card"><b id="u">-</b><div>قادمة</div></div><div class="card"><b id="p">-</b><div>عدت</div></div></div><div class="wrap"><input id="q" placeholder="ابحث بفريق او دوري..."><select id="lg"><option value="">كل الدوريات</option></select><div id="st">جاري التحميل...</div><div id="list"></div></div><script>let ALL=[];async function load(){let d=null;for(let u of ['data/matches.json','./data/matches.json']){try{let r=await fetch(u);if(r.ok){d=await r.json();break;}}catch(e){}}if(!d){document.getElementById('st').textContent='مش لاقي data/matches.json';return;}let ms=Array.isArray(d)?d:(d.matches||[]);ALL=ms.map(m=>({a:m.team1||m.home||'?',b:m.team2||m.away||'?',date:m.date||'',time:m.time||'',lg:m.league||''}));let s=document.getElementById('lg');[...new Set(ALL.map(x=>x.lg))].sort().forEach(l=>{let o=document.createElement('option');o.value=l;o.textContent=l;s.appendChild(o)});document.getElementById('st').textContent='عدد الماتشات: '+ALL.length;render();}function render(){let q=document.getElementById('q').value.toLowerCase();let lg=document.getElementById('lg').value;let today=new Date();today.setHours(0,0,0,0);let f=ALL.filter(m=>{if(q&&!(m.a+' '+m.b+' '+m.lg).toLowerCase().includes(q))return false;if(lg&&m.lg!==lg)return false;return true});let past=ALL.filter(m=>m.date&&new Date(m.date+'T00:00:00')<today).length;document.getElementById('t').textContent=ALL.length;document.getElementById('u').textContent=ALL.length-past;document.getElementById('p').textContent=past;document.getElementById('list').innerHTML=f.map(m=>'<div class="match"><b>'+m.a+' VS '+m.b+'</b><div class="meta">'+m.date+' - '+m.time+' - '+m.lg+'</div></div>').join('')||'مفيش ماتشات';}document.getElementById('q').addEventListener('input',render);document.getElementById('lg').addEventListener('change',render);load();</script>
 
 
 <!-- SIGMA-V3-TEAM-FORM -->
@@ -40,5 +52,30 @@ function addPredV3(){
   });
 }
 setTimeout(addPredV3,800); setTimeout(addPredV3,2000);
+</script>
+
+<script>
+function getGold(pr){
+ if(!pr || pr.status!=='OK') return null;
+ if(pr.p1>0.65) return {label:'فوز الأرض', p:pr.p1};
+ if(pr.p2>0.65) return {label:'فوز الضيف', p:pr.p2};
+ if(pr.over25>0.70) return {label:'Over 2.5', p:pr.over25};
+ if(pr.btts>0.68) return {label:'الفريقين يسجلوا', p:pr.btts};
+ if(pr.p1+pr.px>0.80) return {label:'1X', p:pr.p1+pr.px};
+ return null;
+}
+document.addEventListener('click', function(e){
+ var c = e.target.closest('.chip');
+ if(!c) return;
+ document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('active')});
+ c.classList.add('active');
+ window.__goldFilter = c.dataset.filter;
+ if(window.applyGoldFilter) window.applyGoldFilter(c.dataset.filter);
+});
+document.addEventListener('keydown', function(e){
+ if(e.key.toLowerCase()==='g'){ document.querySelector('[data-filter="gold"]').click(); }
+ if(e.key.toLowerCase()==='a'){ document.querySelector('[data-filter="all"]').click(); }
+ if(e.key.toLowerCase()==='t'){ document.querySelector('[data-filter="today"]').click(); }
+});
 </script>
 </body></html>
