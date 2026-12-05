@@ -103,7 +103,10 @@ total_ag = sum(h['away_goals'] for h in history) if history else 0
 n = len(history) if history else 1
 avg_home = total_hg / n if n else 1.35
 avg_away = total_ag / n if n else 1.15
-avg_total = (avg_home + avg_away) / 2 if avg_home+avg_away>0 else 2.5
+avg_total = (avg_home + avg_away) / 2
+if avg_total <= 0.1:
+    print('STOP: avg is 0, history is fake, not learning')
+    raise SystemExit(1)
 
 ratings = {}
 for team, hs in teams.items():
@@ -207,7 +210,7 @@ stats = {
     'gold_total': gold_total,
     'gold_win': gold_win,
     'gold_rate': round(gold_win/gold_total*100,1) if gold_total else 0,
-    'last_learned': datetime.datetime.now().isoformat()[:19],
+    'last_learned': datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
 }
 LJ.write_text(json.dumps(stats, ensure_ascii=False, indent=2), encoding='utf-8')
 print('HISTORY', len(history))
