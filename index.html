@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', ()=>{
       try{
         const m=JSON.parse(el.getAttribute('data-match')||'{}');
         if(m.draw!==undefined){ el.querySelectorAll('*').forEach(n=>{ if(n.textContent.includes('تعادل 0%')) n.textContent=n.textContent.replace('تعادل 0%','تعادل '+m.draw+'%'); }); }
-        if(m.btts!==undefined){ el.querySelectorAll('*').forEach(n=>{ if(n.textContent.includes('BTTS: 0%')) n.textContent=n.textContent.replace('BTTS: 0%','BTTS: '+m.btts+'%'); }); }
+        if(m.btts!==undefined){ el.querySelectorAll('*').forEach(n=>{ if(n.textContent.includes('BTTS: 'NEED_SOURCE'')) n.textContent=n.textContent.replace('BTTS: 'NEED_SOURCE'','BTTS: '+m.btts+'%'); }); }
       }catch(e){}
     });
   },500);
