@@ -1,0 +1,112 @@
+const $=s=>document.querySelector(s);
+let lang=localStorage.getItem('sigma-lang')||'ar';
+let matches=[],history=[];
+const T={
+ ar:{title:'سيجما',sub:'تحليل وتوقعات ذكية',golden:'الورقة الذهبية التلقائية',history:'سجل النتائج والتعلم الذاتي',search:'ابحث عن فريق...',allLeagues:'كل البطولات',allDates:'كل الأيام',matches:'ماتشات',strong:'اختيارات 65%+',goals:'متوسط فوق 2.5',accuracy:'دقة الفائز',noHistory:'لسه مفيش نتائج منتهية متسجلة للتعلم.',evidence:'الاستنتاج من الداتا والأخبار',cards:'بطاقات كل شيء',pick:'الاقتراح التلقائي',updated:'آخر تحديث',foot:'النسب تقديرية وليست ضماناً',correct:'صح',wrong:'غلط',yesterday:'أمس',today:'اليوم',tomorrow:'غداً',afterTomorrow:'بعد غداً',allTypes:'كل أنواع التوقع',typeWin:'فوز قوي',typeGoals:'أهداف',typeBtts:'BTTS',typeCorners:'ركنيات',typeStrong:'ثقة 65%+'},
+ en:{title:'Sigma',sub:'Smart analysis & predictions',golden:'Automatic Golden Sheet',history:'Results & Self-Learning',search:'Search a team...',allLeagues:'All leagues',allDates:'All dates',matches:'Matches',strong:'65%+ picks',goals:'Avg Over 2.5',accuracy:'Winner accuracy',noHistory:'No finished results recorded for learning yet.',evidence:'Inference from data & news',cards:'Cards for everything',pick:'Automatic pick',updated:'Last update',foot:'Probabilities are estimates, not guarantees',correct:'Correct',wrong:'Wrong',yesterday:'Yesterday',today:'Today',tomorrow:'Tomorrow',afterTomorrow:'Day after',allTypes:'All prediction types',typeWin:'Strong win',typeGoals:'Goals',typeBtts:'BTTS',typeCorners:'Corners',typeStrong:'65%+ confidence'}
+};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,Math.round(v)));
+const name=(m,side)=>lang==='ar'?(m[side+'Ar']||m[side]):m[side];
+const league=m=>lang==='ar'?(m.leagueAr||m.league):m.league;
+function poissonCards(m){
+ const [h,x,a]=m.probs,o=m.over25,b=m.btts;
+ const o15=clamp(o+24,5,92),o05=clamp(o15+7,10,97),o35=clamp(o-25,8,80);
+ const homeScore=clamp(b+h*.45,5,96),awayScore=clamp(b+a*.45,5,94);
+ const htDraw=clamp(38+x*.3,30,54),rest=100-htDraw;
+ const htHome=clamp(rest*h/Math.max(1,h+a),2,80),htAway=clamp(rest-htHome,2,80);
+ const cornerBase={'8-10':55,'8-11':58,'9-11':62,'9-12':65,'10-12':68,'10-13':72}[m.corners]||60;
+ const cardsBase=m.league.includes('CAF')?62:m.league.includes('Serie')?60:m.league.includes('La Liga')?58:m.league.includes('Ligue')?57:m.league.includes('Premier')?55:52;
+ const H=name(m,'home'),A=name(m,'away');
+ const L=lang==='ar';
+ return [
+  [L?'النتيجة':'Result',[[`${H} ${L?'يفوز':'win'}`,h],[L?'تعادل':'Draw',x],[`${A} ${L?'يفوز':'win'}`,a],['1X',h+x],['X2',x+a],[L?'بدون تعادل':'No draw',h+a]]],
+  [L?'الأهداف':'Goals',[[L?'فوق 0.5':'Over 0.5',o05],[L?'فوق 1.5':'Over 1.5',o15],[L?'فوق 2.5':'Over 2.5',o],[L?'فوق 3.5':'Over 3.5',o35],[L?'تحت 2.5':'Under 2.5',100-o],[L?'تحت 3.5':'Under 3.5',100-o35]]],
+  [L?'التسجيل':'Scoring',[['BTTS '+(L?'نعم':'Yes'),b],['BTTS '+(L?'لا':'No'),100-b],[`${H} ${L?'يسجل':'scores'}`,homeScore],[`${A} ${L?'يسجل':'scores'}`,awayScore],[`${L?'كلين شيت':'Clean sheet'} ${H}`,100-awayScore],[`${L?'كلين شيت':'Clean sheet'} ${A}`,100-homeScore]]],
+  [L?'الشوطين والتوقيت':'Halves & timing',[[`${L?'أول هدف':'First goal'} ${H}`,clamp(homeScore/(homeScore+awayScore)*o05,5,85)],[`${L?'أول هدف':'First goal'} ${A}`,clamp(awayScore/(homeScore+awayScore)*o05,5,85)],[L?'تعادل الشوط الأول':'HT draw',htDraw],[`${L?'تقدم':'HT lead'} ${H}`,htHome],[`${L?'تقدم':'HT lead'} ${A}`,htAway],[L?'هدف في الشوطين':'Goal both halves',clamp(o15-18,5,90)],[L?'هدف قبل 30':'Goal before 30',clamp(18+o*.55,5,90)],[L?'هدف بعد 75':'Goal after 75',clamp(22+o*.5,5,90)]]],
+  [L?'الركنيات':'Corners',[[L?'ركنيات فوق 8.5':'Corners O8.5',cornerBase],[L?'ركنيات فوق 9.5':'Corners O9.5',cornerBase-14],[L?'ركنيات فوق 10.5':'Corners O10.5',cornerBase-28],[L?'ركنيات تحت 9.5':'Corners U9.5',100-(cornerBase-14)],[`${H} ${L?'ركنيات أكثر':'more corners'}`,clamp(45+(h-a)*.35,22,78)]]],
+  [L?'الكروت والسيناريو':'Cards & scenario',[[L?'كروت صفراء فوق 3.5':'Yellow cards O3.5',cardsBase],[L?'طرد':'Red card',m.league.includes('CAF')?12:10],[L?'ضربة جزاء':'Penalty',clamp(24+o*.1,24,32)],[`${L?'النتيجة':'Score'} ${m.score}`,clamp(18-o*.08,11,16)],[L?'تعادل 1-1':'Draw 1-1',clamp(6+x*.25,8,15)],[`${H} ${L?'بفارق هدفين+':'by 2+'}`,clamp(h*.45,2,70)],[`${A} ${L?'بفارق هدفين+':'by 2+'}`,clamp(a*.4,2,70)],[L?'ماتش متقارب':'Close match',clamp(100-h*.45-a*.4,20,90)]]]
+ ];
+}
+function bestPick(m){
+ const opts=[
+  {label:`${name(m,'home')} ${lang==='ar'?'يفوز':'win'}`,p:m.probs[0]},
+  {label:`${name(m,'away')} ${lang==='ar'?'يفوز':'win'}`,p:m.probs[2]},
+  {label:lang==='ar'?'فوق 2.5 أهداف':'Over 2.5 goals',p:m.over25},
+  {label:lang==='ar'?'تحت 2.5 أهداف':'Under 2.5 goals',p:100-m.over25},
+  {label:'BTTS '+(lang==='ar'?'نعم':'Yes'),p:m.btts},
+  {label:'BTTS '+(lang==='ar'?'لا':'No'),p:100-m.btts}
+ ];
+ return opts.sort((a,b)=>b.p-a.p)[0];
+}
+function bar(label,p){
+ const cls=p>=65?'green':p>=50?'yellow':'red';
+ return `<div class="bar-row"><span>${label}</span><div class="track"><div class="fill ${cls}" style="width:${p}%"></div></div><b>${p}%</b></div>`;
+}
+function render(){
+ const t=T[lang];
+ document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ $('#appTitle').textContent=t.title;$('#appSub').textContent=t.sub;$('#goldenTitle').textContent=t.golden;
+ $('#historyTitle').textContent=t.history;$('#search').placeholder=t.search;$('#footNote').textContent=t.foot;
+ $('#langBtn').textContent=lang==='ar'?'EN':'عربي';
+ const strong=matches.filter(m=>bestPick(m).p>=65).length;
+ const avgGoals=matches.length?Math.round(matches.reduce((s,m)=>s+m.over25,0)/matches.length):0;
+ const done=history.filter(h=>h.correct!==undefined);
+ const acc=done.length?Math.round(done.filter(h=>h.correct).length/done.length*100)+'%':'—';
+ $('#stats').innerHTML=[[matches.length,t.matches],[strong,t.strong],[avgGoals+'%',t.goals],[acc,t.accuracy]]
+  .map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
+ const golden=[...matches].map(m=>({m,p:bestPick(m)})).filter(x=>x.p.p>=60).sort((a,b)=>b.p.p-a.p.p).slice(0,8);
+ $('#golden').innerHTML=golden.map(({m,p})=>`<div class="gold-card"><div>${name(m,'home')} × ${name(m,'away')}</div><div>${p.label}</div><b>${p.p}%</b></div>`).join('');
+ const q=$('#search').value.trim().toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
+ const dayStr=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toISOString().slice(0,10);};
+ const dateOk=m=>!df||(df==='yesterday'&&m.date===dayStr(-1))||(df==='today'&&m.date===dayStr(0))||(df==='tomorrow'&&m.date===dayStr(1))||(df==='after'&&m.date===dayStr(2))||m.date===df;
+ const cornerP=m=>({'8-10':55,'8-11':58,'9-11':62,'9-12':65,'10-12':68,'10-13':72}[m.corners]||60);
+ const typeOk=m=>!tf||(tf==='win'&&Math.max(m.probs[0],m.probs[2])>=55)||(tf==='goals'&&Math.max(m.over25,100-m.over25)>=60)||(tf==='btts'&&Math.max(m.btts,100-m.btts)>=60)||(tf==='corners'&&cornerP(m)>=60)||(tf==='strong'&&bestPick(m).p>=65);
+ let list=matches.filter(m=>(!lf||league(m)===lf)&&dateOk(m)&&typeOk(m)&&(!q||`${m.home} ${m.away} ${m.homeAr||''} ${m.awayAr||''}`.toLowerCase().includes(q)));
+ if(sf==='confidence')list.sort((a,b)=>bestPick(b).p-bestPick(a).p);
+ if(sf==='goals')list.sort((a,b)=>b.over25-a.over25);
+ if(sf==='time')list.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+ $('#matches').innerHTML=list.map(m=>{
+  const p=bestPick(m);
+  const groups=poissonCards(m).map(([g,cards])=>`<div class="group-title">${g}</div><div class="cards">${cards.map(([label,v])=>`<div class="mini ${v>=65?'hot':v>=50?'mid':''}"><span>${label}</span><b>${clamp(v,1,99)}%</b><div class="track"><div class="fill ${v>=65?'green':v>=50?'yellow':''}" style="width:${clamp(v,1,99)}%"></div></div></div>`).join('')}</div>`).join('');
+  return `<article class="match">
+   <div class="match-head"><span>${league(m)}</span><span>${m.date} ${m.time||''}</span></div>
+   <div class="teams"><b>${name(m,'home')}</b><span class="vs">×</span><b>${name(m,'away')}</b></div>
+   <div class="pick"><span>${t.pick}: ${p.label}</span><span>${p.p}%</span></div>
+   <div class="bars">${bar(name(m,'home'),m.probs[0])}${bar(lang==='ar'?'تعادل':'Draw',m.probs[1])}${bar(name(m,'away'),m.probs[2])}${bar(lang==='ar'?'فوق 2.5':'Over 2.5',m.over25)}${bar('BTTS',m.btts)}</div>
+   <div class="evidence"><b>${t.evidence}:</b> ${lang==='ar'?(m.evidenceAr||''): (m.evidenceEn||m.evidenceAr||'')}</div>
+   <details><summary>${t.cards}</summary>${groups}</details>
+  </article>`;
+ }).join('')||`<div class="empty">—</div>`;
+ $('#history').innerHTML=history.length?history.slice(-20).reverse().map(h=>`<div class="history-row"><span>${h.home} × ${h.away}</span><span>${h.actual||''}</span><b>${h.correct===undefined?'':h.correct?t.correct:t.wrong}</b></div>`).join(''):`<div class="empty">${t.noHistory}</div>`;
+}
+function fillFilters(){
+ const t=T[lang];
+ const leagues=[...new Set(matches.map(league))],dates=[...new Set(matches.map(m=>m.date))].sort();
+ $('#leagueFilter').innerHTML=`<option value="">${t.allLeagues}</option>`+leagues.map(x=>`<option>${x}</option>`).join('');
+ $('#dateFilter').innerHTML=`<option value="">${t.allDates}</option><option value="yesterday">${t.yesterday}</option><option value="today">${t.today}</option><option value="tomorrow">${t.tomorrow}</option><option value="after">${t.afterTomorrow}</option>`+dates.map(x=>`<option>${x}</option>`).join('');
+ $('#typeFilter').innerHTML=`<option value="">${t.allTypes}</option><option value="win">${t.typeWin}</option><option value="goals">${t.typeGoals}</option><option value="btts">${t.typeBtts}</option><option value="corners">${t.typeCorners}</option><option value="strong">${t.typeStrong}</option>`;
+}
+async function load(){
+ try{
+  const bust='?v='+Date.now();
+  matches=await(await fetch('predictions.json'+bust)).json()
+    .catch(async()=>await(await fetch('data/matches.json'+bust)).json());
+  history=await(await fetch('history.json'+bust)).json()
+    .catch(async()=>await(await fetch('data/history.json'+bust)).json().catch(()=>[]));
+ }catch(e){matches=[];history=[];}
+ $('#updatedAt').textContent=T[lang].updated+': '+new Date().toLocaleString(lang==='ar'?'ar-EG':'en-GB');
+ fillFilters();render();notifyNew();
+}
+function notifyNew(){
+ if(!('Notification'in window)||Notification.permission!=='granted')return;
+ const seen=JSON.parse(localStorage.getItem('sigma-seen')||'[]');
+ const fresh=matches.filter(m=>!seen.includes(m.id)&&bestPick(m).p>=65);
+ fresh.slice(0,3).forEach(m=>new Notification('Sigma',{body:`${name(m,'home')} × ${name(m,'away')}: ${bestPick(m).label} ${bestPick(m).p}%`}));
+ localStorage.setItem('sigma-seen',JSON.stringify(matches.map(m=>m.id)));
+}
+$('#langBtn').onclick=()=>{lang=lang==='ar'?'en':'ar';localStorage.setItem('sigma-lang',lang);fillFilters();render();};
+$('#themeBtn').onclick=()=>{document.body.classList.toggle('light');localStorage.setItem('sigma-theme',document.body.classList.contains('light')?'light':'dark');};
+if(localStorage.getItem('sigma-theme')==='light')document.body.classList.add('light');
+$('#notifyBtn').onclick=async()=>{if('Notification'in window){await Notification.requestPermission();notifyNew();}};
+['search','leagueFilter','dateFilter','typeFilter','sortFilter'].forEach(id=>$('#'+id).addEventListener('input',render));
+load();setInterval(load,5*60*1000);

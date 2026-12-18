@@ -1,11 +1,63 @@
-# Sigma V2 - Mahmoud Emad
+# Sigma | سيجما
 
-Self-Evolving Forecaster + Sigma Safety Standard V2
+نظام توقعات كرة قدم مستقل ومجاني بالكامل على GitHub: GitHub Pages للواجهة وGitHub Actions للتحديث كل 3 ساعات.
 
-Hit rate: 78.6% (11/14)
-Exact: 28.6% (4/14)
-MAE: 1.50
+## هيكل المستودع
+```text
+sigma/
+├── index.html
+├── style.css
+├── app.js
+├── engine.py
+├── updater.py
+├── publish.sh
+├── predictions.json
+├── history.json
+├── README.md
+├── data/
+│   ├── matches.json
+│   ├── history.json
+│   ├── weights.json
+│   └── elo.json
+└── .github/
+    └── workflows/
+        └── update.yml
+```
 
-cd sigma-final
-python sigma_forecaster.py
-Signature Prediction and Forecast: Sigma - Mahmoud Emad
+## المحرك
+- Dixon-Coles / Poisson لاحتمالات النتيجة والأهداف وBTTS.
+- Elo Rating ديناميكي لكل فريق مع أفضلية أرض.
+- Weighted Moving Average لآخر 5 مباريات، الأحدث وزنه أكبر.
+- تعديل بالغيابات والفورمة وقوة الهجوم والدفاع.
+- تعلم ذاتي: مقارنة التوقع بالنتيجة في `history.json`، حساب Brier Score، تعديل الأوزان وElo تلقائياً.
+- بطاقات لكل حدث في الواجهة: نتيجة، أهداف، BTTS، كلين شيت، شوطين، توقيت، ركنيات، كروت، سيناريو.
+
+## مصادر البيانات
+بالترتيب: Football-Data.org لو فيه سر `FOOTBALL_DATA_TOKEN`، ثم API-Football لو فيه سر `API_FOOTBALL_KEY`، ثم بديل مجاني بدون مفتاح، ثم بديل مجاني ثانٍ. لو كل المصادر وقعت، النظام يحتفظ بآخر داتا حقيقية ولا يولّد مباريات وهمية.
+
+إضافة الأسرار: GitHub repo → Settings → Secrets and variables → Actions → New repository secret.
+
+## التشغيل المحلي وTermux
+```bash
+python3 engine.py
+python3 -m http.server 8000
+```
+افتح http://localhost:8000
+
+تحديث يدوي من المصادر:
+```bash
+python3 updater.py
+```
+
+## النشر على GitHub Pages
+1. ارفع الملفات إلى ريبو `sigma` على فرع `main`.
+2. من الريبو: Settings → Pages → Build and deployment → Deploy from a branch.
+3. اختر Branch: `main` وFolder: `/ (root)` ثم Save.
+4. افتح https://mahmoud822822.github.io/sigma/
+
+## تفعيل GitHub Actions
+1. من الريبو افتح تبويب Actions ووافق على تفعيل الـWorkflows لو طلب.
+2. هتلاقي `Sigma Auto Update` بيشتغل كل 3 ساعات تلقائياً.
+3. للتشغيل الفوري: Actions → Sigma Auto Update → Run workflow.
+
+النسب تقديرات احتمالية من الداتا والأخبار، وليست ضماناً.

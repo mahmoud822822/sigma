@@ -1,0 +1,48 @@
+name: Sigma Auto Update
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sigma-auto-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch real data, predict with Dixon-Coles/Elo, and self-learn
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python engine.py --fetch --learn
+      - name: Validate data before publishing
+        run: |
+          python - <<'PY'
+          import json, sys
+          pred=json.load(open('predictions.json',encoding='utf-8'))
+          hist=json.load(open('history.json',encoding='utf-8'))
+          assert isinstance(pred,list) and len(pred)>0, 'predictions empty'
+          ids=set()
+          for m in pred:
+              assert m.get('home') and m.get('away') and m.get('date'), 'missing match fields'
+              assert sum(m['probs'])==100, f"probs sum {m['home']} {m['probs']}"
+              assert all(0<=p<=100 for p in m['probs']+[m['over25'],m['btts']])
+              k=(m['date'],m['home'].lower(),m['away'].lower())
+              assert k not in ids, f'duplicate {k}'
+              ids.add(k)
+          print(f'VALIDATION OK: {len(pred)} predictions, {len(hist)} history')
+          PY
+      - name: Commit updated predictions and history
+        run: |
+          git config user.name "Sigma Bot"
+          git config user.email "sigma-bot@users.noreply.github.com"
+          git add predictions.json history.json data/matches.json data/history.json data/weights.json data/elo.json
+          git diff --cached --quiet || git commit -m "Sigma auto update $(date -u +%F-%H)"
+          git push
