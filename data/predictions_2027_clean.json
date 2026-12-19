@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:53:47",
+  "generated_at": "2026-12-19T07:25:42",
   "count": 1945,
   "duplicate_count": 100,
   "by_league": {
@@ -16,18 +16,17 @@
     "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36
   },
   "by_source_tier": {
-    "NEED_SOURCE": 15,
+    "NEED_SOURCE": 11,
     "SOURCE_NAMED_OPENFOOTBALL": 1688,
     "SOURCE_NAMED_OPENLIGADB": 190,
-    "SOURCE_NAMED_OTHER": 52
+    "SOURCE_NAMED_OTHER": 56
   },
   "by_source_file": {
     "data/matches.json": 11,
     "data/all_matches_v3.json": 1631,
     "data/pending.json": 57,
-    "data/cards_simple.json": 221,
-    "data/sigma_bulk_predictions.json": 21,
-    "data/sigma_bulk_predictions_v43.json": 4
+    "data/cards_simple.json": 225,
+    "data/sigma_bulk_predictions.json": 21
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",
@@ -2896,7 +2895,7 @@
     {
       "date": "2026-12-19",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -2980,7 +2979,7 @@
     {
       "date": "2026-12-19",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -3316,7 +3315,7 @@
     {
       "date": "2026-12-19",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -3400,7 +3399,7 @@
     {
       "date": "2026-12-19",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -4156,7 +4155,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -4324,7 +4323,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -4408,7 +4407,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -5587,7 +5586,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "CD Santa Clara",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -9787,7 +9786,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "Rio Ave FC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -20623,7 +20622,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "FC Famalicão",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -22720,7 +22719,7 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -22804,7 +22803,7 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -25828,7 +25827,7 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -26164,7 +26163,7 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -26416,7 +26415,7 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -26500,7 +26499,7 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -27340,7 +27339,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -27424,7 +27423,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -27508,7 +27507,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -28855,7 +28854,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "FC Arouca",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30115,7 +30114,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Aston Villa FC",
       "away": "Borussia Dortmund",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30199,7 +30198,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "FC Internazionale Milano",
       "away": "Liverpool FC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30283,7 +30282,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "FC Porto",
       "away": "SK Slavia Praha",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30367,7 +30366,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "FK Bodø/Glimt",
       "away": "Club Atlético de Madrid",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30451,7 +30450,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Galatasaray SK",
       "away": "Feyenoord Rotterdam",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30535,7 +30534,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Lille OSC",
       "away": "ŠK Slovan Bratislava",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30619,7 +30618,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "PAE AEK",
       "away": "AS Roma",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30703,7 +30702,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Real Madrid CF",
       "away": "LASK Linz",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30787,7 +30786,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "VfB Stuttgart",
       "away": "Club Brugge KV",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30871,7 +30870,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Como 1907",
       "away": "Paris Saint-Germain FC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -30955,7 +30954,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Fenerbahçe SK",
       "away": "Villarreal CF",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -31035,12 +31034,12 @@
     },
     {
       "date": "2027-01-20",
-      "league": "Europe",
-      "league_raw": "Europe",
+      "league": "دوري أبطال أوروبا",
+      "league_raw": "دوري أبطال أوروبا",
       "home": "Man Utd",
       "away": "FC Bayern München",
-      "source": "",
-      "source_file": "data/sigma_bulk_predictions_v43.json",
+      "source": "NEED_SOURCE",
+      "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31089,7 +31088,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/sigma_bulk_predictions_v43.json، غير موثق NEED_SOURCE",
+          "text": "المصدر data/cards_simple.json، غير موثق NEED_SOURCE",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -31114,8 +31113,8 @@
         }
       ],
       "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 30
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
     },
     {
       "date": "2027-01-20",
@@ -31123,7 +31122,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "RB Leipzig",
       "away": "FK Shakhtar Donetsk",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -31203,12 +31202,12 @@
     },
     {
       "date": "2027-01-20",
-      "league": "Europe",
-      "league_raw": "Europe",
+      "league": "دوري أبطال أوروبا",
+      "league_raw": "دوري أبطال أوروبا",
       "home": "Racing Club de Lens",
       "away": "Man City",
-      "source": "",
-      "source_file": "data/sigma_bulk_predictions_v43.json",
+      "source": "NEED_SOURCE",
+      "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31257,7 +31256,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/sigma_bulk_predictions_v43.json، غير موثق NEED_SOURCE",
+          "text": "المصدر data/cards_simple.json، غير موثق NEED_SOURCE",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -31282,8 +31281,8 @@
         }
       ],
       "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 30
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
     },
     {
       "date": "2027-01-20",
@@ -31291,7 +31290,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Real Betis Balompié",
       "away": "Arsenal FC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -31375,7 +31374,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Sabah FK",
       "away": "SSC Napoli",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -31459,7 +31458,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Sporting Clube de Portugal",
       "away": "FC Barcelona",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -31543,7 +31542,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Viking FK",
       "away": "PSV",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -31708,7 +31707,7 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -31792,7 +31791,7 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -35236,7 +35235,7 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -35320,7 +35319,7 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -35740,7 +35739,7 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -36160,7 +36159,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -36244,7 +36243,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -36328,7 +36327,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -36412,7 +36411,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -38179,7 +38178,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "Sporting Clube de Portugal",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40111,7 +40110,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "AS Roma",
       "away": "Lille OSC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40195,7 +40194,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Arsenal FC",
       "away": "Sabah FK",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40279,7 +40278,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Borussia Dortmund",
       "away": "PAE AEK",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40363,7 +40362,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Club Atlético de Madrid",
       "away": "Fenerbahçe SK",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40447,7 +40446,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Club Brugge KV",
       "away": "FK Bodø/Glimt",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40531,7 +40530,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "FC Barcelona",
       "away": "Como 1907",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40615,7 +40614,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "FC Bayern München",
       "away": "Real Betis Balompié",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40699,7 +40698,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "FK Shakhtar Donetsk",
       "away": "Real Madrid CF",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40783,7 +40782,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Feyenoord Rotterdam",
       "away": "RB Leipzig",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40867,7 +40866,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "LASK Linz",
       "away": "FC Porto",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -40951,7 +40950,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Liverpool FC",
       "away": "Racing Club de Lens",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -41031,12 +41030,12 @@
     },
     {
       "date": "2027-01-27",
-      "league": "Europe",
-      "league_raw": "Europe",
+      "league": "دوري أبطال أوروبا",
+      "league_raw": "دوري أبطال أوروبا",
       "home": "Man City",
       "away": "Sporting Clube de Portugal",
-      "source": "",
-      "source_file": "data/sigma_bulk_predictions_v43.json",
+      "source": "NEED_SOURCE",
+      "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
       "lineup_confirmed": false,
@@ -41085,7 +41084,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/sigma_bulk_predictions_v43.json، غير موثق NEED_SOURCE",
+          "text": "المصدر data/cards_simple.json، غير موثق NEED_SOURCE",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -41110,8 +41109,8 @@
         }
       ],
       "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 30
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
     },
     {
       "date": "2027-01-27",
@@ -41119,7 +41118,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "PSV",
       "away": "VfB Stuttgart",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -41203,7 +41202,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "Paris Saint-Germain FC",
       "away": "Galatasaray SK",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -41287,7 +41286,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "SK Slavia Praha",
       "away": "Aston Villa FC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -41371,7 +41370,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "SSC Napoli",
       "away": "Viking FK",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -41451,12 +41450,12 @@
     },
     {
       "date": "2027-01-27",
-      "league": "Europe",
-      "league_raw": "Europe",
+      "league": "دوري أبطال أوروبا",
+      "league_raw": "دوري أبطال أوروبا",
       "home": "Villarreal CF",
       "away": "Man Utd",
-      "source": "",
-      "source_file": "data/sigma_bulk_predictions_v43.json",
+      "source": "NEED_SOURCE",
+      "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
       "lineup_confirmed": false,
@@ -41505,7 +41504,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/sigma_bulk_predictions_v43.json، غير موثق NEED_SOURCE",
+          "text": "المصدر data/cards_simple.json، غير موثق NEED_SOURCE",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -41530,8 +41529,8 @@
         }
       ],
       "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 30
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
     },
     {
       "date": "2027-01-27",
@@ -41539,7 +41538,7 @@
       "league_raw": "دوري أبطال أوروبا",
       "home": "ŠK Slovan Bratislava",
       "away": "FC Internazionale Milano",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -45820,7 +45819,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -45904,7 +45903,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -45988,7 +45987,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -46072,7 +46071,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -46156,7 +46155,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -46240,7 +46239,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -46324,7 +46323,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -46408,7 +46407,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -46492,7 +46491,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -47587,7 +47586,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "CD Nacional",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -52624,7 +52623,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -52708,7 +52707,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -52792,7 +52791,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -52876,7 +52875,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -52960,7 +52959,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -53044,7 +53043,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -53128,7 +53127,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -53212,7 +53211,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -53296,7 +53295,7 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -54979,7 +54978,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "Sporting Clube de Braga",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -60100,7 +60099,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60184,7 +60183,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60268,7 +60267,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60352,7 +60351,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60436,7 +60435,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60520,7 +60519,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60604,7 +60603,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60688,7 +60687,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -60772,7 +60771,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -61951,7 +61950,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Casa Pia AC",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -68584,7 +68583,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -68668,7 +68667,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -68752,7 +68751,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -68836,7 +68835,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -68920,7 +68919,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -69004,7 +69003,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -69088,7 +69087,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -69172,7 +69171,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -69256,7 +69255,7 @@
     {
       "date": "2027-02-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -70939,7 +70938,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "Académico de Viseu FC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -76060,7 +76059,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76144,7 +76143,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76228,7 +76227,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76312,7 +76311,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76396,7 +76395,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76480,7 +76479,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76564,7 +76563,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76648,7 +76647,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -76732,7 +76731,7 @@
     {
       "date": "2027-02-28",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -78163,7 +78162,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Moreirense FC",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -81268,7 +81267,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -81604,7 +81603,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -81688,7 +81687,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -81856,7 +81855,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -82192,7 +82191,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -82276,7 +82275,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -82360,7 +82359,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -82612,7 +82611,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -82696,7 +82695,7 @@
     {
       "date": "2027-03-03",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86140,7 +86139,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86224,7 +86223,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86308,7 +86307,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86392,7 +86391,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86476,7 +86475,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86560,7 +86559,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86644,7 +86643,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86728,7 +86727,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -86812,7 +86811,7 @@
     {
       "date": "2027-03-07",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -88495,7 +88494,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "Sport Lisboa e Benfica",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -93616,7 +93615,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -93700,7 +93699,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -93784,7 +93783,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -93868,7 +93867,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -93952,7 +93951,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -94036,7 +94035,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -94120,7 +94119,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -94204,7 +94203,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -94288,7 +94287,7 @@
     {
       "date": "2027-03-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -95383,7 +95382,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "CS Marítimo",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -102100,7 +102099,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102184,7 +102183,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102268,7 +102267,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102352,7 +102351,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102436,7 +102435,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102520,7 +102519,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102604,7 +102603,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102688,7 +102687,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -102772,7 +102771,7 @@
     {
       "date": "2027-03-21",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -104455,7 +104454,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "Gil Vicente FC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -108736,7 +108735,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -108820,7 +108819,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -108904,7 +108903,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -108988,7 +108987,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -109072,7 +109071,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -109156,7 +109155,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -109240,7 +109239,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -109324,7 +109323,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -109408,7 +109407,7 @@
     {
       "date": "2027-04-04",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -110755,7 +110754,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "FC Porto",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -117220,7 +117219,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117304,7 +117303,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117388,7 +117387,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117472,7 +117471,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117556,7 +117555,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117640,7 +117639,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117724,7 +117723,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117808,7 +117807,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -117892,7 +117891,7 @@
     {
       "date": "2027-04-11",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -119071,7 +119070,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "CF Estrela da Amadora",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -123940,7 +123939,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124024,7 +124023,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124108,7 +124107,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124192,7 +124191,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124276,7 +124275,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124360,7 +124359,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124444,7 +124443,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124528,7 +124527,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -124612,7 +124611,7 @@
     {
       "date": "2027-04-18",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -126295,7 +126294,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "GD Estoril Praia",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -133264,7 +133263,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133348,7 +133347,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133432,7 +133431,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133516,7 +133515,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133600,7 +133599,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133684,7 +133683,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133768,7 +133767,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133852,7 +133851,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -133936,7 +133935,7 @@
     {
       "date": "2027-04-25",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -135199,7 +135198,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "FC Alverca",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -140659,7 +140658,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "CD Santa Clara",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -144772,7 +144771,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -144856,7 +144855,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -144940,7 +144939,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -145024,7 +145023,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -145108,7 +145107,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -145192,7 +145191,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -145276,7 +145275,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -145360,7 +145359,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -145444,7 +145443,7 @@
     {
       "date": "2027-05-09",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -146959,7 +146958,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Rio Ave FC",
       "away": "Vitória SC",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -151240,7 +151239,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151324,7 +151323,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Magdeburg",
       "away": "VfL Bochum",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151408,7 +151407,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "DSC Arminia Bielefeld",
       "away": "VfL Wolfsburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151492,7 +151491,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Dynamo Dresden",
       "away": "Karlsruher SC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151576,7 +151575,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Heidenheim 1846",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151660,7 +151659,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hertha BSC",
       "away": "FC St. Pauli",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151744,7 +151743,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Holstein Kiel",
       "away": "Energie Cottbus",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151828,7 +151827,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SpVgg Greuther Fürth",
       "away": "SV Darmstadt 98",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -151912,7 +151911,7 @@
     {
       "date": "2027-05-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Osnabrück",
       "away": "1. FC Nürnberg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -153595,7 +153594,7 @@
       "league_raw": "الدوري البرتغالي",
       "home": "Vitória SC",
       "away": "FC Famalicão",
-      "source": "NEED_SOURCE",
+      "source": "SOURCE_NAMED_OTHER",
       "source_file": "data/cards_simple.json",
       "verified": false,
       "evidence": "",
@@ -157708,7 +157707,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "1. FC Magdeburg",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -157792,7 +157791,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Nürnberg",
       "away": "Hertha BSC",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -157876,7 +157875,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Energie Cottbus",
       "away": "1. FC Kaiserslautern",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -157960,7 +157959,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "FC St. Pauli",
       "away": "Eintracht Braunschweig",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -158044,7 +158043,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Hannover 96",
       "away": "DSC Arminia Bielefeld",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -158128,7 +158127,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -158212,7 +158211,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "SV Darmstadt 98",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -158296,7 +158295,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Bochum",
       "away": "Holstein Kiel",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -158380,7 +158379,7 @@
     {
       "date": "2027-05-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "Dynamo Dresden",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -164142,7 +164141,7 @@
     {
       "date": "2026-12-19",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "AC Milan",
       "away": "Como 1907",
       "source": "",
@@ -164232,7 +164231,7 @@
     {
       "date": "2026-12-19",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "AS Roma",
       "away": "Juventus FC",
       "source": "",
@@ -164412,7 +164411,7 @@
     {
       "date": "2026-12-19",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "US Sassuolo Calcio",
       "away": "Parma Calcio 1913",
       "source": "",
@@ -164502,7 +164501,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Union Berlin",
       "away": "TSG 1899 Hoffenheim",
       "source": "",
@@ -164592,7 +164591,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
       "source": "",
@@ -164682,7 +164681,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "source": "",
@@ -164862,7 +164861,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الإنجليزي",
-      "league_raw": "Premier League",
+      "league_raw": "الدوري الإنجليزي",
       "home": "Brighton & Hove Albion FC",
       "away": "Ipswich Town FC",
       "source": "",
@@ -164952,7 +164951,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الإنجليزي",
-      "league_raw": "Premier League",
+      "league_raw": "الدوري الإنجليزي",
       "home": "Nottingham Forest FC",
       "away": "Everton FC",
       "source": "",
@@ -165042,7 +165041,7 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الإنجليزي",
-      "league_raw": "Premier League",
+      "league_raw": "الدوري الإنجليزي",
       "home": "Sunderland AFC",
       "away": "Crystal Palace FC",
       "source": "",
@@ -165132,7 +165131,7 @@
     {
       "date": "2026-12-21",
       "league": "الدوري الإنجليزي",
-      "league_raw": "Premier League",
+      "league_raw": "الدوري الإنجليزي",
       "home": "Chelsea FC",
       "away": "Aston Villa FC",
       "source": "",
@@ -165222,7 +165221,7 @@
     {
       "date": "2027-01-02",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "AC Monza",
       "away": "AC Milan",
       "source": "",
@@ -165312,7 +165311,7 @@
     {
       "date": "2027-01-02",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "ACF Fiorentina",
       "away": "SS Lazio",
       "source": "",
@@ -165402,7 +165401,7 @@
     {
       "date": "2027-01-02",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "AS Roma",
       "away": "Frosinone Calcio",
       "source": "",
@@ -165492,7 +165491,7 @@
     {
       "date": "2027-01-02",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC",
       "source": "",
@@ -165582,7 +165581,7 @@
     {
       "date": "2027-01-02",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "Torino FC",
       "away": "Venezia FC",
       "source": "",
@@ -165672,7 +165671,7 @@
     {
       "date": "2027-01-03",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Le Mans FC",
       "away": "Olympique Lyonnais",
       "source": "",
@@ -165762,7 +165761,7 @@
     {
       "date": "2027-01-03",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Lille OSC",
       "away": "RC Strasbourg Alsace",
       "source": "",
@@ -165852,7 +165851,7 @@
     {
       "date": "2027-01-05",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "AC Milan",
       "away": "ACF Fiorentina",
       "source": "",
@@ -165942,7 +165941,7 @@
     {
       "date": "2027-01-05",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "Genoa CFC",
       "away": "AC Monza",
       "source": "",
@@ -166032,7 +166031,7 @@
     {
       "date": "2027-01-05",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "Venezia FC",
       "away": "AS Roma",
       "source": "",
@@ -166122,7 +166121,7 @@
     {
       "date": "2027-01-07",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "SSC Napoli",
       "away": "Cagliari Calcio",
       "source": "",
@@ -166212,7 +166211,7 @@
     {
       "date": "2027-01-07",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "US Sassuolo Calcio",
       "away": "Udinese Calcio",
       "source": "",
@@ -166302,7 +166301,7 @@
     {
       "date": "2027-01-08",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "Borussia Dortmund",
       "away": "1. FSV Mainz 05",
       "source": "",
@@ -166392,7 +166391,7 @@
     {
       "date": "2027-01-09",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "AC Monza",
       "away": "Frosinone Calcio",
       "source": "",
@@ -166482,7 +166481,7 @@
     {
       "date": "2027-01-09",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "AS Roma",
       "away": "AC Milan",
       "source": "",
@@ -166572,7 +166571,7 @@
     {
       "date": "2027-01-09",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "Bologna FC 1909",
       "away": "Genoa CFC",
       "source": "",
@@ -166662,7 +166661,7 @@
     {
       "date": "2027-01-10",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "Hamburger SV",
       "away": "Bayer 04 Leverkusen",
       "source": "",
@@ -166752,7 +166751,7 @@
     {
       "date": "2027-01-10",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "SV Werder Bremen",
       "away": "1. FC Union Berlin",
       "source": "",
@@ -166842,7 +166841,7 @@
     {
       "date": "2027-01-11",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "Cagliari Calcio",
       "away": "US Sassuolo Calcio",
       "source": "",
@@ -166932,7 +166931,7 @@
     {
       "date": "2027-01-11",
       "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
+      "league_raw": "الدوري الإيطالي",
       "home": "Udinese Calcio",
       "away": "SSC Napoli",
       "source": "",
@@ -167022,7 +167021,7 @@
     {
       "date": "2027-01-12",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Köln",
       "away": "Borussia Dortmund",
       "source": "",
@@ -167112,7 +167111,7 @@
     {
       "date": "2027-01-12",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "1. FSV Mainz 05",
       "away": "TSG 1899 Hoffenheim",
       "source": "",
@@ -167202,7 +167201,7 @@
     {
       "date": "2027-01-12",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "FC Augsburg",
       "away": "Borussia Mönchengladbach",
       "source": "",
@@ -167292,7 +167291,7 @@
     {
       "date": "2027-01-12",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "RB Leipzig",
       "away": "VfB Stuttgart",
       "source": "",
@@ -167382,7 +167381,7 @@
     {
       "date": "2027-01-14",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "FC Schalke 04",
       "away": "SV Werder Bremen",
       "source": "",
@@ -167562,7 +167561,7 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "VfB Stuttgart",
       "away": "1. FSV Mainz 05",
       "source": "",
@@ -167652,7 +167651,7 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Olympique de Marseille",
       "away": "Lille OSC",
       "source": "",
@@ -167832,7 +167831,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "Bayer 04 Leverkusen",
       "away": "FC Schalke 04",
       "source": "",
@@ -167922,7 +167921,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "SV Werder Bremen",
       "away": "SV 07 Elversberg",
       "source": "",
@@ -168012,7 +168011,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "AS Monaco FC",
       "away": "Stade Brestois 29",
       "source": "",
@@ -168102,7 +168101,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Olympique Lyonnais",
       "away": "FC Lorient",
       "source": "",
@@ -168192,7 +168191,7 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Paris FC",
       "away": "Toulouse FC",
       "source": "",
@@ -168372,7 +168371,7 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "SV Werder Bremen",
       "away": "SC Freiburg",
       "source": "",
@@ -168462,7 +168461,7 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "ES Troyes AC",
       "away": "AS Monaco FC",
       "source": "",
@@ -168642,7 +168641,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "Bayer 04 Leverkusen",
       "away": "SV 07 Elversberg",
       "source": "",
@@ -168732,7 +168731,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "Eintracht Frankfurt",
       "away": "1. FC Union Berlin",
       "source": "",
@@ -168822,7 +168821,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "Bundesliga",
+      "league_raw": "الدوري الألماني",
       "home": "TSG 1899 Hoffenheim",
       "away": "1. FC Köln",
       "source": "",
@@ -168912,7 +168911,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "FC Lorient",
       "away": "Olympique de Marseille",
       "source": "",
@@ -169002,7 +169001,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Le Havre AC",
       "away": "Stade Rennais FC 1901",
       "source": "",
@@ -169092,7 +169091,7 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "RC Strasbourg Alsace",
       "away": "Olympique Lyonnais",
       "source": "",
@@ -169272,7 +169271,7 @@
     {
       "date": "2027-01-29",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Stade Brestois 29",
       "away": "RC Strasbourg Alsace",
       "source": "",
@@ -169452,7 +169451,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Olympique Lyonnais",
       "away": "Lille OSC",
       "source": "",
@@ -169542,7 +169541,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Olympique de Marseille",
       "away": "ES Troyes AC",
       "source": "",
@@ -169632,7 +169631,7 @@
     {
       "date": "2027-01-31",
       "league": "الدوري الفرنسي",
-      "league_raw": "Ligue 1",
+      "league_raw": "الدوري الفرنسي",
       "home": "Stade Rennais FC 1901",
       "away": "FC Lorient",
       "source": "",
@@ -172144,7 +172143,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-01-20",
-        "source_file": "data/sigma_bulk_predictions_v43.json",
+        "source_file": "data/cards_simple.json",
         "home": "Man Utd",
         "away": "FC Bayern München"
       }
@@ -172234,7 +172233,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-01-20",
-        "source_file": "data/sigma_bulk_predictions_v43.json",
+        "source_file": "data/cards_simple.json",
         "home": "Racing Club de Lens",
         "away": "Man City"
       }
@@ -172324,7 +172323,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-01-27",
-        "source_file": "data/sigma_bulk_predictions_v43.json",
+        "source_file": "data/cards_simple.json",
         "home": "Man City",
         "away": "Sporting Clube de Portugal"
       }
@@ -172414,7 +172413,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-01-27",
-        "source_file": "data/sigma_bulk_predictions_v43.json",
+        "source_file": "data/cards_simple.json",
         "home": "Villarreal CF",
         "away": "Man Utd"
       }

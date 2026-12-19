@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:53:47",
+  "generated_at": "2026-12-19T07:25:42",
   "count": 1945,
   "duplicate_count": 100,
   "by_league": {
@@ -16,18 +16,17 @@
     "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36
   },
   "by_source_tier": {
-    "NEED_SOURCE": 15,
+    "NEED_SOURCE": 11,
     "SOURCE_NAMED_OPENFOOTBALL": 1688,
     "SOURCE_NAMED_OPENLIGADB": 190,
-    "SOURCE_NAMED_OTHER": 52
+    "SOURCE_NAMED_OTHER": 56
   },
   "by_source_file": {
     "data/matches.json": 11,
     "data/all_matches_v3.json": 1631,
     "data/pending.json": 57,
-    "data/cards_simple.json": 221,
-    "data/sigma_bulk_predictions.json": 21,
-    "data/sigma_bulk_predictions_v43.json": 4
+    "data/cards_simple.json": 225,
+    "data/sigma_bulk_predictions.json": 21
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",
