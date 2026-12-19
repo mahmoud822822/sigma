@@ -193,7 +193,7 @@ for item in results_updates:
     if not d or d > TODAY or not h or not a or not sp or is_fake_text(source):
         results_rejected += 1
         continue
-    if not (source.startswith("http") or any(t in source.lower() for t in ["api-football", "football-data", "openligadb", "openfootball"])):
+    if not (source.startswith("http") or any(t in source.lower() for t in ["api-football", "football-data", "openligadb", "openfootball", "espn"])):
         results_rejected += 1
         continue
     rec = {"date": d.isoformat(), "league": str(first(item, ["league", "competition", "tournament"]) or ""), "team1": h, "team2": a, "home_goals": sp[0], "away_goals": sp[1], "source": source}
@@ -335,7 +335,7 @@ for path in sorted(glob.glob("data/*.json")):
         league = league_canonical(league_raw)
         source = str(first(item, ["source", "source_url", "url"]) or "")
         source_file = str(item.get("source_file") or path)
-        verified = bool(item.get("verified")) or source.startswith("http") or any(t in source.lower() for t in ["api-football", "football-data", "openligadb", "openfootball"])
+        verified = bool(item.get("verified")) or source.startswith("http") or any(t in source.lower() for t in ["api-football", "football-data", "openligadb", "openfootball", "espn"])
         if is_fake_text(source) or is_fake_text(source_file):
             continue
         evidence = str(first(item, ["evidenceAr", "evidenceEn", "evidence"]) or "")

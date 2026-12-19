@@ -14,7 +14,7 @@ LEAGUE_AR = {
     "Portuguese Primeira Liga": "الدوري البرتغالي",
     "French Ligue 1": "الدوري الفرنسي",
     "Dutch Eredivisie": "الدوري الهولندي",
-    "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": "دوري أبطال أوروبا",
+    "UEFA Champions League": "دوري أبطال أوروبا",
     "CAF Champions League": "دوري أبطال أفريقيا",
     "CAF Confederation Cup": "الكونفدرالية الأفريقية",
 }

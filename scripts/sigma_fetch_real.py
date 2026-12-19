@@ -24,6 +24,13 @@ AF={
  3:'UEFA Europa League',
  848:'UEFA Conference League',
 }
+ESPN={
+ 'egy.1':'Egyptian Premier League',
+ 'ksa.1':'Saudi Pro League',
+ 'tur.1':'Turkish Super Lig',
+ 'uefa.europa':'UEFA Europa League',
+ 'uefa.europa.conf':'UEFA Conference League',
+}
 TODAY=(datetime.now(timezone.utc)
  +timedelta(hours=2)).date()
 START=TODAY-timedelta(days=14)
@@ -176,6 +183,71 @@ def fetch_af(key,results,fixtures,errors):
     up+=1
   print('AF',lid,'finished',fin,'upcoming',up)
  return ok
+def fetch_espn(results,fixtures,errors):
+ ok=False
+ dates=(START.strftime('%Y%m%d')+'-'
+  +END.strftime('%Y%m%d'))
+ for code,league in ESPN.items():
+  url=('https://site.api.espn.com/apis/site/v2'
+   +'/sports/soccer/'+code
+   +'/scoreboard?dates='+dates+'&limit=1000')
+  try:
+   data=http_json(url,{
+    'User-Agent':'Mozilla/5.0 SigmaFetch/1.0',
+    'Accept':'application/json'})
+  except Exception as e:
+   errors.append('espn '+code+' '+str(e)[:220])
+   continue
+  events=data.get('events') or []
+  fin=0
+  up=0
+  for ev in events:
+   comps=ev.get('competitions') or []
+   if not comps:
+    continue
+   comp=comps[0]
+   home=''
+   away=''
+   hg=None
+   ag=None
+   for c in comp.get('competitors') or []:
+    name=((c.get('team') or {})
+     .get('displayName') or '')
+    if c.get('homeAway')=='home':
+     home=name
+     hg=c.get('score')
+    elif c.get('homeAway')=='away':
+     away=name
+     ag=c.get('score')
+   if not home or not away:
+    continue
+   raw=ev.get('date','')
+   d=raw[:10]
+   t=raw[11:16]
+   try:
+    dt=datetime.fromisoformat(
+     raw.replace('Z','+00:00')).astimezone(CAIRO)
+    d=dt.date().isoformat()
+    t=dt.strftime('%H:%M')
+   except Exception:
+    pass
+   status=((comp.get('status') or {})
+    .get('type') or {})
+   state=status.get('state','')
+   completed=bool(status.get('completed'))
+   source='espn.com scoreboard '+code
+   if completed and str(hg).isdigit() and str(ag).isdigit():
+    add_result(results,d,league,home,away,
+     int(hg),int(ag),source)
+    fin+=1
+   elif state=='pre':
+    add_fixture(fixtures,d,t,league,home,away,source)
+    up+=1
+  print('ESPN_RAW',code,'events',len(events),
+   'finished',fin,'upcoming',up)
+  if events:
+   ok=True
+ return ok
 def merge(old,new,keep_from,keep_to=None):
  d={}
  for r in old+new:
@@ -202,21 +274,28 @@ def main():
  fixtures=[]
  errors=[]
  ok1=fetch_fd(token,results,fixtures,errors)
+ af_plan=''
  try:
   st=http_json('https://v3.football.api-sports.io/status',{'x-apisports-key':key})
   resp=st.get('response') or {}
   sub=resp.get('subscription') or {}
   req=resp.get('requests') or {}
-  print('AF_PLAN',sub.get('plan'),'active',sub.get('active'),'end',sub.get('end'))
+  af_plan=str(sub.get('plan') or '')
+  print('AF_PLAN',af_plan,'active',sub.get('active'),'end',sub.get('end'))
   print('AF_REQUESTS',req.get('current'),'/',req.get('limit_day'))
   print('AF_STATUS_ERRORS',st.get('errors'))
  except Exception as e:
   print('AF_STATUS_ERROR',str(e)[:220])
- ok2=fetch_af(key,results,fixtures,errors)
+ if af_plan.lower()=='free':
+  print('AF_SKIP free plan current season')
+  ok2=False
+ else:
+  ok2=fetch_af(key,results,fixtures,errors)
+ ok3=fetch_espn(results,fixtures,errors)
  for e in errors:
   print('FETCH_ERROR',e)
   print('::warning::'+e)
- if not ok1 and not ok2:
+ if not ok1 and not ok2 and not ok3:
   print('FETCH_STOP both sources failed')
   return 1
  old_r=load_rows('data/results_updates.json')
