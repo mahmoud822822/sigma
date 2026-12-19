@@ -200,46 +200,6 @@
     "researched": true
   },
   {
-    "away": "Borussia Dortmund",
-    "awayAr": "بوروسيا دورتموند",
-    "btts": 62,
-    "corners": "10-12",
-    "date": "2026-12-19",
-    "evidenceAr": "دورتموند أول وفاز 3 ورا بعض ويستقبل 0.8 هدف في الماتش، ولايبزيج بيسجل 2.8 ويستقبل 1.8.",
-    "evidenceEn": "Dortmund lead the league and won three straight; Leipzig score and concede heavily.",
-    "home": "RB Leipzig",
-    "homeAr": "لايبزيج",
-    "id": "lei-dor-20261219",
-    "league": "Bundesliga",
-    "leagueAr": "الدوري الألماني",
-    "over25": 64,
-    "probs": [
-      33,
-      25,
-      42
-    ],
-    "score": "1-2",
-    "status": "scheduled",
-    "time": "",
-    "expectedGoals": [
-      1.74,
-      0.96
-    ],
-    "elo": [
-      1500,
-      1500
-    ],
-    "confidence": 64,
-    "baseProbs": [
-      33,
-      25,
-      42
-    ],
-    "baseOver25": 64,
-    "baseBtts": 62,
-    "researched": true
-  },
-  {
     "away": "Juventus",
     "awayAr": "يوفنتوس",
     "btts": 56,
@@ -586,20 +546,6 @@
     "away": "Manchester United FC",
     "home_team": "Arsenal FC",
     "away_team": "Manchester United FC",
-    "league": "English Premier League 2026/27",
-    "competition": "English Premier League 2026/27",
-    "source": "OpenFootball",
-    "status": "upcoming"
-  },
-  {
-    "date": "2026-12-19",
-    "time": "15:00",
-    "team1": "Liverpool FC",
-    "team2": "Tottenham Hotspur FC",
-    "home": "Liverpool FC",
-    "away": "Tottenham Hotspur FC",
-    "home_team": "Liverpool FC",
-    "away_team": "Tottenham Hotspur FC",
     "league": "English Premier League 2026/27",
     "competition": "English Premier League 2026/27",
     "source": "OpenFootball",

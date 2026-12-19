@@ -1,37 +1,37 @@
 {
-  "history_count": 3468,
+  "history_count": 3480,
   "elo_teams": 599,
-  "pending_count": 62,
+  "pending_count": 60,
   "past_no_score_count": 0,
-  "predictions_count": 2121,
+  "predictions_count": 2154,
   "by_year": {
-    "2026": 164,
-    "2027": 1957
+    "2026": 176,
+    "2027": 1978
   },
   "leagues": {
-    "England": 16,
-    "English Championship": 296,
-    "الدوري الألماني": 373,
-    "الدوري الإسباني": 226,
+    "الدوري الألماني": 372,
+    "الدوري الإسباني": 225,
     "الدوري الإنجليزي": 236,
-    "الدوري الإيطالي": 256,
-    "الدوري البرتغالي": 224,
-    "الدوري الهولندي": 162,
+    "الدوري الإيطالي": 255,
+    "الدوري البرتغالي": 223,
+    "الدوري التركي": 28,
+    "الدوري الهولندي": 161,
     "دوري أبطال أوروبا": 41,
     "BL1": 29,
     "CAF Confederation Cup": 1,
     "Spain Primera División 2026/27": 10,
-    "الدوري التركي": 13,
     "الدوري السعودي": 29,
+    "الدوري المصري": 30,
+    "England": 15,
+    "English Championship": 290,
     "الدوري الفرنسي": 195,
     "Championship": 14
   },
   "missing_leagues_need_source": [
-    "الدوري المصري",
     "دوري المؤتمر الأوروبي",
     "الدوري الأوروبي"
   ],
-  "data_hash": "cd9b41ce819302152d74dc4150e61a7b00f87623f7e3a3bd158390d4f345041d",
-  "updated_at": "2026-12-19T19:02:16",
+  "data_hash": "98f8714589b82533fed5cc9d86b0024e768bca9c8ad1eff1280f9e57f080fc98",
+  "updated_at": "2026-12-19T21:36:07",
   "auto_update": "sigma_auto_update_2027.py every 3 hours by GitHub Actions"
 }
