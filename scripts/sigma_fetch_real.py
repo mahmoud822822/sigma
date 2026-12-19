@@ -183,71 +183,75 @@ def fetch_af(key,results,fixtures,errors):
     up+=1
   print('AF',lid,'finished',fin,'upcoming',up)
  return ok
-def fetch_espn(results,fixtures,errors):
- ok=False
- dates=(START.strftime('%Y%m%d')+'-'
-  +END.strftime('%Y%m%d'))
- for code,league in ESPN.items():
-  url=('https://site.api.espn.com/apis/site/v2'
-   +'/sports/soccer/'+code
-   +'/scoreboard?dates='+dates+'&limit=1000')
-  try:
-   data=http_json(url,{
-    'User-Agent':'python-requests/2.32.0',
-    'Accept':'application/json'})
-  except Exception as e:
-   errors.append('espn '+code+' '+str(e)[:220])
-   continue
-  events=data.get('events') or []
-  fin=0
-  up=0
-  for ev in events:
-   comps=ev.get('competitions') or []
-   if not comps:
-    continue
-   comp=comps[0]
-   home=''
-   away=''
-   hg=None
-   ag=None
-   for c in comp.get('competitors') or []:
-    name=((c.get('team') or {})
-     .get('displayName') or '')
-    if c.get('homeAway')=='home':
-     home=name
-     hg=c.get('score')
-    elif c.get('homeAway')=='away':
-     away=name
-     ag=c.get('score')
-   if not home or not away:
-    continue
-   raw=ev.get('date','')
-   d=raw[:10]
-   t=raw[11:16]
-   try:
-    dt=datetime.fromisoformat(
-     raw.replace('Z','+00:00')).astimezone(CAIRO)
-    d=dt.date().isoformat()
-    t=dt.strftime('%H:%M')
-   except Exception:
-    pass
-   status=((comp.get('status') or {})
-    .get('type') or {})
-   state=status.get('state','')
-   completed=bool(status.get('completed'))
-   source='espn.com scoreboard '+code
-   if completed and str(hg).isdigit() and str(ag).isdigit():
-    add_result(results,d,league,home,away,
-     int(hg),int(ag),source)
-    fin+=1
-   elif state=='pre':
-    add_fixture(fixtures,d,t,league,home,away,source)
-    up+=1
-  print('ESPN_RAW',code,'events',len(events),
-   'finished',fin,'upcoming',up)
-  if events:
-   ok=True
- return ok
+def fetch_espn(results, fixtures, errors):
+    from datetime import timedelta
+    import time
+    ok = False
+    for code, league in ESPN.items():
+        fin = 0
+        up = 0
+        total_events = 0
+        code_error = None
+        day = START
+        while day <= END:
+            dates = day.strftime('%Y%m%d')
+            url = ('https://site.api.espn.com/apis/site/v2'
+                   '/sports/soccer/' + code +
+                   '/scoreboard?dates=' + dates + '&limit=200')
+            try:
+                data = http_json(url, {'User-Agent': 'python-requests/2.32.0', 'Accept': 'application/json'})
+            except Exception as e:
+                code_error = str(e)[:220]
+                day += timedelta(days=1)
+                continue
+            events = data.get('events') or []
+            total_events += len(events)
+            for ev in events:
+                comps = ev.get('competitions') or []
+                if not comps:
+                    continue
+                comp = comps[0]
+                home = ''
+                away = ''
+                hg = None
+                ag = None
+                for c in comp.get('competitors') or []:
+                    name = ((c.get('team') or {}).get('displayName') or '')
+                    if c.get('homeAway') == 'home':
+                        home = name
+                        hg = c.get('score')
+                    elif c.get('homeAway') == 'away':
+                        away = name
+                        ag = c.get('score')
+                if not home or not away:
+                    continue
+                raw = ev.get('date', '')
+                d = raw[:10]
+                t = raw[11:16]
+                try:
+                    dt = datetime.fromisoformat(raw.replace('Z', '+00:00')).astimezone(CAIRO0)
+                    d = dt.date().isoformat()
+                    t = dt.strftime('%H:%M')
+                except Exception:
+                    pass
+                status = ((comp.get('status') or {}).get('type') or {})
+                state = status.get('state', '')
+                completed = bool(status.get('completed'))
+                source = '【entity-espn¦canonical_name=ESPN】.com scoreboard ' + code
+                if completed and str(hg).isdigit() and str(ag).isdigit():
+                    add_result(results, d, league, home, away, int(hg), int(ag), source)
+                    fin += 1
+                elif state == 'pre':
+                    add_fixture(fixtures, d, t, league, home, away, source)
+                    up += 1
+            day += timedelta(days=1)
+            time.sleep(0.15)
+        print('ESPN_RAW', code, 'events', total_events, 'finished', fin, 'upcoming', up)
+        if code_error and total_events == 0:
+            errors.append('espn ' + code + ' ' + code_error)
+        if total_events:
+            ok = True
+    return ok
 def merge(old,new,keep_from,keep_to=None):
  d={}
  for r in old+new:
