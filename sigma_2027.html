@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sigma 2027</title>
+<style>
+body{margin:0;background:#070b14;color:#eef4ff;font-family:system-ui,sans-serif}
+header{position:sticky;top:0;background:#0b1220;padding:14px;border-bottom:1px solid #22304d;z-index:2}
+h1{margin:0 0 8px;font-size:24px}.sub{color:#a9bad3;font-size:14px;line-height:1.7}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+input,select{width:100%;box-sizing:border-box;padding:11px;border-radius:10px;border:1px solid #2b3d5f;background:#101a2c;color:#fff}
+main{padding:12px;max-width:900px;margin:auto}.card{background:#101a2c;border:1px solid #22304d;border-radius:16px;padding:14px;margin:0 0 12px}
+.meta{color:#9fb3cf;font-size:13px}.teams{font-size:19px;font-weight:800;margin:7px 0}.score{color:#ffd166;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0}.box{background:#0b1220;border-radius:10px;padding:8px;text-align:center;font-size:13px}
+.best{color:#7CFC9A;font-weight:700}.decision{color:#ffb3b3;font-weight:700}details{margin-top:10px}summary{cursor:pointer;color:#8ec5ff;font-weight:700}
+.op{border-top:1px solid #22304d;padding:8px 0;line-height:1.7}.op b{color:#ffd166}.reason{color:#a9bad3;font-size:13px}
+a{color:#8ec5ff}
+</style>
+</head>
+<body>
+<header>
+<h1>سيجما - السنة الجاية</h1>
+<div class="sub" id="summary">جاري التحميل</div>
+<div class="controls">
+<input id="q" placeholder="ابحث عن فريق">
+<select id="league"><option value="">كل الدوريات</option></select>
+<select id="decision"><option value="">كل القرارات</option><option>ABSTAIN</option><option>NEED_SOURCE - توقع مش رهان</option><option>توقع مش رهان آمن</option></select>
+<a href="index.html">رجوع لسيجما</a>
+</div>
+</header>
+<main id="app"></main>
+<script>
+let DATA={matches:[],leagues:{},missing_leagues_need_source:[]};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+ const q=document.getElementById('q').value.trim().toLowerCase();
+ const league=document.getElementById('league').value;
+ const decision=document.getElementById('decision').value;
+ const rows=DATA.matches.filter(m=>(!league||m.league===league)&&(!decision||m.decision===decision)&&(!q||(m.home+' '+m.away+' '+m.league).toLowerCase().includes(q)));
+ document.getElementById('app').innerHTML=rows.length?rows.map(m=>`
+ <article class="card">
+  <div class="meta">${esc(m.date)} - ${esc(m.league)} - ${m.verified?'ماتش موثق':'NEED_SOURCE'}</div>
+  <div class="teams">${esc(m.home)} ضد ${esc(m.away)}</div>
+  <div>النتيجة الأقرب <span class="score">${esc(m.prediction)}</span> - الثقة ${esc(m.confidence)}%</div>
+  <div class="grid">
+   <div class="box">بيت<br><b>${esc(m.probabilities.home)}%</b></div>
+   <div class="box">تعادل<br><b>${esc(m.probabilities.draw)}%</b></div>
+   <div class="box">ضيف<br><b>${esc(m.probabilities.away)}%</b></div>
+   <div class="box">BTTS<br><b>${esc(m.probabilities.btts)}%</b></div>
+   <div class="box">Over 1.5<br><b>${esc(m.probabilities.over_1_5)}%</b></div>
+   <div class="box">Over 2.5<br><b>${esc(m.probabilities.over_2_5)}%</b></div>
+   <div class="box">Under 3.5<br><b>${esc(m.probabilities.under_3_5)}%</b></div>
+   <div class="box">Elo<br><b>${esc(Math.round(m.elo.home))} - ${esc(Math.round(m.elo.away))}</b></div>
+  </div>
+  <div class="best">الأضمن حسابيا: ${esc(m.best_safe.label)} - ${esc(m.best_safe.probability)}%</div>
+  <div class="decision">${esc(m.decision)}</div>
+  <details><summary>كل الآراء والأسباب</summary>
+   ${m.opinions.map(o=>`<div class="op"><b>${esc(o.agent)}:</b> ${esc(o.text)}<div class="reason">السبب: ${esc(o.reason)}</div></div>`).join('')}
+  </details>
+ </article>`).join(''):'<div class="card">مفيش ماتشات مطابقة. الدوريات الناقصة محتاجة مصدر حقيقي، ومش هنخترع ماتشات.</div>';
+}
+fetch('data/predictions_next_year.json?ts='+Date.now()).then(r=>r.json()).then(d=>{
+ DATA=d;
+ document.getElementById('summary').textContent='الماتشات: '+d.count+' - موثق: '+d.verified_count+' - NEED_SOURCE: '+d.need_source_count+' - دوريات ناقصة: '+(d.missing_leagues_need_source||[]).join('، ');
+ const sel=document.getElementById('league');
+ Object.keys(d.leagues||{}).sort().forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x+' ('+d.leagues[x]+')';sel.appendChild(o)});
+ render();
+}).catch(e=>{document.getElementById('summary').textContent='مش قادر أقرا data/predictions_next_year.json';});
+['q','league','decision'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+</script>
+</body>
+</html>

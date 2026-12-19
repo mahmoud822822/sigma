@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-19T06:53:47",
+  "count": 1945,
+  "duplicate_count": 100,
+  "by_league": {
+    "CAF Champions League": 1,
+    "Dutch Eredivisie": 162,
+    "English Championship": 299,
+    "English Premier League": 232,
+    "German Bundesliga": 380,
+    "Italian Serie A": 232,
+    "Spanish La Liga": 222,
+    "CAF Confederation Cup": 1,
+    "Portuguese Primeira Liga": 200,
+    "French Ligue 1": 180,
+    "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36
+  },
+  "by_source_tier": {
+    "NEED_SOURCE": 15,
+    "SOURCE_NAMED_OPENFOOTBALL": 1688,
+    "SOURCE_NAMED_OPENLIGADB": 190,
+    "SOURCE_NAMED_OTHER": 52
+  },
+  "by_source_file": {
+    "data/matches.json": 11,
+    "data/all_matches_v3.json": 1631,
+    "data/pending.json": 57,
+    "data/cards_simple.json": 221,
+    "data/sigma_bulk_predictions.json": 21,
+    "data/sigma_bulk_predictions_v43.json": 4
+  },
+  "missing_leagues_need_source": [
+    "Egyptian Premier League",
+    "Saudi Pro League",
+    "Turkish Super Lig",
+    "UEFA Europa League",
+    "UEFA Conference League"
+  ]
+}
