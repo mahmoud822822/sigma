@@ -3,12 +3,14 @@ from datetime import date
 DRY = "--dry-run" in sys.argv
 URL = (os.getenv("SUPABASE_URL") or "").rstrip("/")
 KEY = os.getenv("SUPABASE_KEY") or ""
+KEY_TYPE = ("publishable" if KEY.startswith("sb_publishable_") else "secret" if KEY.startswith("sb_secret_") else "jwt" if KEY.startswith("eyJ") else "other" if KEY else "empty")
+print("KEY_TYPE", KEY_TYPE, "len", len(KEY), flush=True)
 if not URL or not KEY:
     print("SYNC_SKIP_NO_ENV"); sys.exit(0)
 def req(method, path, body=None):
     r = urllib.request.Request(URL + path, method=method,
         data=json.dumps(body).encode() if body is not None else None,
-        headers={"apikey": KEY, "Authorization": "Bearer " + KEY,
+        headers={"apikey": KEY, **({} if KEY.startswith("sb_") else {"Authorization": "Bearer " + KEY}),
                  "Content-Type": "application/json", "Prefer": "return=minimal"})
     try:
         with urllib.request.urlopen(r, timeout=60) as x:
