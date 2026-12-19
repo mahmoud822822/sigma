@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:47:27",
-  "count": 1945,
-  "duplicate_count": 100,
+  "generated_at": "2026-12-19T08:26:37",
+  "count": 1950,
+  "duplicate_count": 146,
   "by_league": {
     "CAF Champions League": 1,
     "Dutch Eredivisie": 162,
@@ -11,22 +11,24 @@
     "Italian Serie A": 232,
     "Spanish La Liga": 222,
     "CAF Confederation Cup": 1,
-    "Portuguese Primeira Liga": 200,
+    "Portuguese Primeira Liga": 205,
     "French Ligue 1": 180,
     "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36
   },
   "by_source_tier": {
-    "NEED_SOURCE": 11,
-    "SOURCE_NAMED_OPENFOOTBALL": 1688,
+    "NEED_SOURCE": 9,
+    "SOURCE_NAMED_OPENFOOTBALL": 1690,
     "SOURCE_NAMED_OPENLIGADB": 190,
-    "SOURCE_NAMED_OTHER": 56
+    "SOURCE_NAMED_OTHER": 61
   },
   "by_source_file": {
-    "data/matches.json": 11,
+    "data/matches.json": 9,
     "data/all_matches_v3.json": 1631,
-    "data/pending.json": 57,
-    "data/cards_simple.json": 225,
-    "data/sigma_bulk_predictions.json": 21
+    "data/pending.json": 58,
+    "data/cards_simple.json": 224,
+    "data/sigma_matches.json": 1,
+    "data/sigma_bulk_predictions.json": 21,
+    "data/fixtures_live.json": 6
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",
