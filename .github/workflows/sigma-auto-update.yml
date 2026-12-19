@@ -1,4 +1,4 @@
-name: Sigma Auto Update
+name: سيجما تحديث تلقائي
 on:
   schedule:
     - cron: '0 */3 * * *'
@@ -16,30 +16,34 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Recalculate Sigma from real data
+      - name: سيجما جلب نتائج ومباريات حقيقية
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python3 scripts/sigma_fetch_real.py
+      - name: سيجما إعادة حساب من بيانات حقيقية
         run: python3 sigma_auto_update_2027.py
-      - name: Clean Sigma predictions
+      - name: سيجما تنظيف التوقعات
         run: python3 sigma_clean_2027.py
-      - name: Build Sigma cards
+      - name: سيجما بناء الكروت
         run: python3 sigma_cards_v2.py
-      - name: Sync Supabase
-        continue-on-error: true
+      - name: سيجما حفظ البيانات فقط
+        run: |
+          git config user.name "سيجما تحديث تلقائي"
+          git config user.email "actions@users.noreply.github.com"
+          for f in data/elo.json data/team_strength_2027.json data/predictions_next_year.json data/predictions_2027.json data/predictions_2027_summary.json data/predictions_2027_clean.json data/predictions_2027_clean_summary.json data/history.json data/pending.json data/fixtures_live.json data/results_updates.json data/finished_moved.json data/past_no_score.json data/learning_stats.json data/sigma_live_state.json data/cards_simple.json sigma_2027.html sigma_cards.html; do
+            [ -e "$f" ] && git add "$f"
+          done
+          if git diff --cached --quiet; then
+            echo "لا تغيير حقيقي"
+          else
+            git commit -m "سيجما تحديث تلقائي نتائج وكروت حقيقية"
+            git push
+          fi
+      - name: سيجما مزامنة قاعدة البيانات
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY || secrets.SUPABASE_KEY }}
         run: python3 scripts/sigma_supabase_sync.py
-      - name: Commit only Sigma data
-        run: |
-          git config user.name "Sigma Auto Update"
-          git config user.email "actions@users.noreply.github.com"
-          for f in data/elo.json data/team_strength_2027.json data/predictions_next_year.json data/predictions_2027.json data/predictions_2027_summary.json data/predictions_2027_clean.json data/predictions_2027_clean_summary.json data/history.json data/pending.json data/finished_moved.json data/past_no_score.json data/learning_stats.json data/sigma_live_state.json data/cards_simple.json sigma_2027.html sigma_cards.html; do
-            [ -e "$f" ] && git add "$f"
-          done
-          if git diff --cached --quiet; then
-            echo "No real data change"
-          else
-            git commit -m "Sigma auto update: real results, cards and Supabase sync"
-            git push
-          fi
