@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:27:44",
-  "count": 1950,
+  "generated_at": "2026-12-19T10:38:54",
+  "count": 1994,
   "duplicate_count": 146,
   "by_league": {
     "CAF Champions League": 1,
@@ -10,8 +10,10 @@
     "German Bundesliga": 380,
     "Italian Serie A": 232,
     "Spanish La Liga": 222,
+    "الدوري التركي": 15,
     "CAF Confederation Cup": 1,
     "Portuguese Primeira Liga": 205,
+    "الدوري السعودي": 29,
     "French Ligue 1": 180,
     "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36
   },
@@ -19,7 +21,7 @@
     "NEED_SOURCE": 9,
     "SOURCE_NAMED_OPENFOOTBALL": 1690,
     "SOURCE_NAMED_OPENLIGADB": 190,
-    "SOURCE_NAMED_OTHER": 61
+    "SOURCE_NAMED_OTHER": 105
   },
   "by_source_file": {
     "data/matches.json": 9,
@@ -27,8 +29,8 @@
     "data/pending.json": 58,
     "data/cards_simple.json": 224,
     "data/sigma_matches.json": 1,
-    "data/sigma_bulk_predictions.json": 21,
-    "data/fixtures_live.json": 6
+    "data/fixtures_live.json": 50,
+    "data/sigma_bulk_predictions.json": 21
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",

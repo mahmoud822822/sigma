@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-19T10:27:45.725935+00:00",
+  "generated_at": "2026-12-19T10:38:54.634303+00:00",
   "source": "data/sigma_history_merged.csv",
-  "history_rows": 10328,
+  "history_rows": 10422,
   "best_rho": 0.0,
   "variants": {
     "0.0": {
-      "n": 8915,
-      "logloss": 1.04465,
-      "brier": 0.6281,
-      "rps": 0.2192,
-      "accuracy": 46.44
+      "n": 8917,
+      "logloss": 1.04476,
+      "brier": 0.62817,
+      "rps": 0.21919,
+      "accuracy": 46.43
     },
     "-0.04": {
-      "n": 8915,
-      "logloss": 1.04471,
-      "brier": 0.62793,
-      "rps": 0.21917,
-      "accuracy": 46.39
+      "n": 8917,
+      "logloss": 1.04481,
+      "brier": 0.628,
+      "rps": 0.21916,
+      "accuracy": 46.38
     },
     "-0.08": {
-      "n": 8915,
-      "logloss": 1.04523,
-      "brier": 0.62802,
-      "rps": 0.21919,
-      "accuracy": 46.53
+      "n": 8917,
+      "logloss": 1.04532,
+      "brier": 0.62808,
+      "rps": 0.21917,
+      "accuracy": 46.52
     },
     "-0.12": {
-      "n": 8915,
-      "logloss": 1.04619,
-      "brier": 0.62835,
-      "rps": 0.21924,
-      "accuracy": 46.48
+      "n": 8917,
+      "logloss": 1.04627,
+      "brier": 0.62841,
+      "rps": 0.21923,
+      "accuracy": 46.47
     }
   },
   "calibration_rho_-0.04": [
@@ -48,9 +48,9 @@
     },
     {
       "bin": "20-30",
-      "n": 10638,
+      "n": 10642,
       "predicted": 25.47,
-      "actual": 27.46
+      "actual": 27.47
     },
     {
       "bin": "30-40",
@@ -66,9 +66,9 @@
     },
     {
       "bin": "50-60",
-      "n": 2095,
+      "n": 2097,
       "predicted": 54.36,
-      "actual": 50.5
+      "actual": 50.45
     },
     {
       "bin": "60-70",
