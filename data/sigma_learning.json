@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-19T09:07:52.709651+00:00",
+  "source": "data/sigma_history.csv",
+  "history_rows": 6977,
+  "best_rho": 0.0,
+  "variants": {
+    "0.0": {
+      "n": 6521,
+      "logloss": 1.03981,
+      "brier": 0.62465,
+      "rps": 0.21803,
+      "accuracy": 47.16
+    },
+    "-0.04": {
+      "n": 6521,
+      "logloss": 1.03981,
+      "brier": 0.62449,
+      "rps": 0.218,
+      "accuracy": 47.09
+    },
+    "-0.08": {
+      "n": 6521,
+      "logloss": 1.04026,
+      "brier": 0.62457,
+      "rps": 0.21801,
+      "accuracy": 47.14
+    },
+    "-0.12": {
+      "n": 6521,
+      "logloss": 1.04116,
+      "brier": 0.62489,
+      "rps": 0.21807,
+      "accuracy": 47.08
+    }
+  },
+  "calibration_rho_-0.04": [
+    {
+      "bin": "0-10",
+      "n": 363,
+      "predicted": 7.52,
+      "actual": 11.02
+    },
+    {
+      "bin": "10-20",
+      "n": 2212,
+      "predicted": 16.17,
+      "actual": 18.94
+    },
+    {
+      "bin": "20-30",
+      "n": 7945,
+      "predicted": 25.44,
+      "actual": 27.16
+    },
+    {
+      "bin": "30-40",
+      "n": 3690,
+      "predicted": 34.42,
+      "actual": 34.39
+    },
+    {
+      "bin": "40-50",
+      "n": 2545,
+      "predicted": 44.68,
+      "actual": 41.26
+    },
+    {
+      "bin": "50-60",
+      "n": 1570,
+      "predicted": 54.42,
+      "actual": 50.51
+    },
+    {
+      "bin": "60-70",
+      "n": 781,
+      "predicted": 64.44,
+      "actual": 58.26
+    },
+    {
+      "bin": "70-80",
+      "n": 353,
+      "predicted": 74.24,
+      "actual": 74.79
+    },
+    {
+      "bin": "80-90",
+      "n": 98,
+      "predicted": 83.86,
+      "actual": 70.41
+    },
+    {
+      "bin": "90-100",
+      "n": 6,
+      "predicted": 91.62,
+      "actual": 66.67
+    }
+  ]
+}
