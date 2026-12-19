@@ -311,14 +311,6 @@
     "gf": 53,
     "ga": 32
   },
-  "AS Roma": {
-    "elo": 1545.5,
-    "attack": 1.003,
-    "defense": 0.756,
-    "played": 102,
-    "gf": 155,
-    "ga": 91
-  },
   "Ferencvarosi TC": {
     "elo": 1545.0,
     "attack": 1.162,
@@ -334,6 +326,14 @@
     "played": 14,
     "gf": 29,
     "ga": 16
+  },
+  "FC Barcelona": {
+    "elo": 1543.8,
+    "attack": 1.724,
+    "defense": 0.974,
+    "played": 102,
+    "gf": 272,
+    "ga": 119
   },
   "Bodo/Glimt": {
     "elo": 1542.2,
@@ -423,14 +423,6 @@
     "gf": 12,
     "ga": 12
   },
-  "FC Barcelona": {
-    "elo": 1534.7,
-    "attack": 1.724,
-    "defense": 0.974,
-    "played": 102,
-    "gf": 272,
-    "ga": 119
-  },
   "Bayer 04 Leverkusen": {
     "elo": 1533.9,
     "attack": 1.24,
@@ -518,6 +510,14 @@
     "played": 18,
     "gf": 21,
     "ga": 22
+  },
+  "AS Roma": {
+    "elo": 1529.4,
+    "attack": 1.003,
+    "defense": 0.756,
+    "played": 102,
+    "gf": 155,
+    "ga": 91
   },
   "FC Nordsjælland": {
     "elo": 1528.8,
@@ -863,6 +863,14 @@
     "gf": 72,
     "ga": 115
   },
+  "SC Heerenveen": {
+    "elo": 1519.7,
+    "attack": 0.963,
+    "defense": 1.325,
+    "played": 68,
+    "gf": 99,
+    "ga": 110
+  },
   "Sporting CP": {
     "elo": 1519.4,
     "attack": 1.037,
@@ -910,14 +918,6 @@
     "played": 85,
     "gf": 144,
     "ga": 88
-  },
-  "SC Heerenveen": {
-    "elo": 1518.7,
-    "attack": 0.963,
-    "defense": 1.325,
-    "played": 68,
-    "gf": 99,
-    "ga": 110
   },
   "Huracan": {
     "elo": 1518.6,
@@ -1014,6 +1014,14 @@
     "played": 22,
     "gf": 26,
     "ga": 21
+  },
+  "Juventus FC": {
+    "elo": 1516.8,
+    "attack": 1.029,
+    "defense": 0.851,
+    "played": 96,
+    "gf": 150,
+    "ga": 97
   },
   "Atletico Tucuman": {
     "elo": 1516.6,
@@ -2015,14 +2023,6 @@
     "gf": null,
     "ga": null
   },
-  "Juventus FC": {
-    "elo": 1500.6,
-    "attack": 1.029,
-    "defense": 0.851,
-    "played": 96,
-    "gf": 150,
-    "ga": 97
-  },
   "Braga": {
     "elo": 1500.5,
     "attack": 1.086,
@@ -2174,14 +2174,6 @@
     "played": 68,
     "gf": 118,
     "ga": 86
-  },
-  "Real Sociedad de Fútbol": {
-    "elo": 1499.8,
-    "attack": 0.827,
-    "defense": 1.163,
-    "played": 76,
-    "gf": 94,
-    "ga": 107
   },
   "Al Faisaly": {
     "elo": 1499.8,
@@ -2503,14 +2495,6 @@
     "gf": 99,
     "ga": 96
   },
-  "FC Utrecht": {
-    "elo": 1496.2,
-    "attack": 1.126,
-    "defense": 1.062,
-    "played": 68,
-    "gf": 117,
-    "ga": 87
-  },
   "Malisheva": {
     "elo": 1496.1,
     "attack": 0.809,
@@ -2558,6 +2542,14 @@
     "played": 8,
     "gf": 15,
     "ga": 20
+  },
+  "FC Utrecht": {
+    "elo": 1495.1,
+    "attack": 1.126,
+    "defense": 1.062,
+    "played": 68,
+    "gf": 117,
+    "ga": 87
   },
   "Sabah FA": {
     "elo": 1494.9,
@@ -2638,14 +2630,6 @@
     "played": 12,
     "gf": 20,
     "ga": 23
-  },
-  "FC Arouca": {
-    "elo": 1493.4,
-    "attack": 0.997,
-    "defense": 1.191,
-    "played": 2,
-    "gf": 3,
-    "ga": 4
   },
   "Ružomberok": {
     "elo": 1493.2,
@@ -2831,6 +2815,14 @@
     "gf": 6,
     "ga": 7
   },
+  "FC Arouca": {
+    "elo": 1491.6,
+    "attack": 0.997,
+    "defense": 1.191,
+    "played": 2,
+    "gf": 3,
+    "ga": 4
+  },
   "RC Celta de Vigo": {
     "elo": 1491.6,
     "attack": 0.974,
@@ -2879,6 +2871,14 @@
     "gf": 7,
     "ga": 8
   },
+  "Casa Pia AC": {
+    "elo": 1491.3,
+    "attack": 0.701,
+    "defense": 1.222,
+    "played": 68,
+    "gf": 70,
+    "ga": 101
+  },
   "Fehérvár FC": {
     "elo": 1491.2,
     "attack": 0.702,
@@ -2918,6 +2918,14 @@
     "played": 8,
     "gf": 10,
     "ga": 13
+  },
+  "Real Sociedad de Fútbol": {
+    "elo": 1490.7,
+    "attack": 0.827,
+    "defense": 1.163,
+    "played": 76,
+    "gf": 94,
+    "ga": 107
   },
   "Sumqayıt": {
     "elo": 1490.6,
@@ -3206,14 +3214,6 @@
     "played": 102,
     "gf": 189,
     "ga": 120
-  },
-  "Casa Pia AC": {
-    "elo": 1489.5,
-    "attack": 0.701,
-    "defense": 1.222,
-    "played": 68,
-    "gf": 70,
-    "ga": 101
   },
   "Inter Club d'Escaldes": {
     "elo": 1489.4,

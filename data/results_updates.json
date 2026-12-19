@@ -3242,6 +3242,16 @@
  {
   "date": "2026-12-19",
   "league": "Dutch Eredivisie",
+  "team1": "FC Utrecht",
+  "team2": "SC Heerenveen",
+  "home_goals": 0,
+  "away_goals": 0,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-19",
+  "league": "Dutch Eredivisie",
   "team1": "Fortuna Sittard",
   "team2": "Sparta Rotterdam",
   "home_goals": 1,
@@ -3482,6 +3492,16 @@
  {
   "date": "2026-12-19",
   "league": "Italian Serie A",
+  "team1": "AS Roma",
+  "team2": "Juventus FC",
+  "home_goals": 0,
+  "away_goals": 3,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-19",
+  "league": "Italian Serie A",
   "team1": "US Sassuolo Calcio",
   "team2": "Parma Calcio 1913",
   "home_goals": 4,
@@ -3501,11 +3521,31 @@
  },
  {
   "date": "2026-12-19",
+  "league": "Portuguese Primeira Liga",
+  "team1": "FC Arouca",
+  "team2": "Casa Pia AC",
+  "home_goals": 1,
+  "away_goals": 1,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-19",
   "league": "Spanish La Liga",
   "team1": "CA Osasuna",
   "team2": "Villarreal CF",
   "home_goals": 1,
   "away_goals": 3,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-19",
+  "league": "Spanish La Liga",
+  "team1": "FC Barcelona",
+  "team2": "Real Sociedad de Fútbol",
+  "home_goals": 3,
+  "away_goals": 0,
   "source": "football-data.org",
   "verified": true
  },
