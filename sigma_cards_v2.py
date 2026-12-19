@@ -275,8 +275,77 @@ def build_choices(home, away, lam_h, lam_a, eh, ea):
     xg_text = f"الأهداف المتوقعة {lam_h:.2f} مقابل {lam_a:.2f}."
     choices = win_choices(home, away, ph, pd, pa, elo_text, xg_text)
     choices += goal_choices(total, o15, o25, u25, u35)
-    choices.sort(key=lambda x: -x["prob"])
-    return choices[:4]
+    choices += all_market_choices(home, away, lam_h, lam_a)
+    uniq = {}
+    for c in choices:
+        k = c["label"]
+        if k not in uniq or c["prob"] > uniq[k]["prob"]:
+            uniq[k] = c
+    choices = list(uniq.values())
+    ai_grade_choices(choices, eh, ea, home, away)
+    choices.sort(key=lambda x: (-x.get("ai_score", 0), -x["prob"]))
+    return choices[:12]
+
+def all_market_choices(home, away, lam_h, lam_a):
+    cells = [(i, j, poisson(i, lam_h) * poisson(j, lam_a)) for i in range(9) for j in range(9)]
+    total = sum(p for _, _, p in cells) or 1
+    cells = [(i, j, p / total) for i, j, p in cells]
+    P = lambda fn: sum(p for i, j, p in cells if fn(i, j))
+    out = []
+    def add(label, prob, kind):
+        pct = round(prob * 100, 1)
+        if 1 <= pct <= 99.5:
+            out.append({"label": label, "prob": pct, "kind": kind, "reason": f"من توزيع الأهداف المتوقع {lam_h:.2f} مقابل {lam_a:.2f}."})
+    rows = [
+        ("الفريقان يسجلان: نعم", P(lambda i, j: i > 0 and j > 0), "btts"),
+        ("الفريقان يسجلان: لا", P(lambda i, j: i == 0 or j == 0), "btts"),
+        (f"هدف على الأقل من {home}", P(lambda i, j: i >= 1), "team_goals"),
+        (f"هدفان على الأقل من {home}", P(lambda i, j: i >= 2), "team_goals"),
+        (f"هدف على الأقل من {away}", P(lambda i, j: j >= 1), "team_goals"),
+        (f"هدفان على الأقل من {away}", P(lambda i, j: j >= 2), "team_goals"),
+        ("أكثر من 0.5 هدف", P(lambda i, j: i + j >= 1), "goals"),
+        ("أكثر من 3.5 هدف", P(lambda i, j: i + j >= 4), "goals"),
+        ("أقل من 1.5 هدف", P(lambda i, j: i + j <= 1), "goals"),
+        ("أقل من 4.5 هدف", P(lambda i, j: i + j <= 4), "goals"),
+        (f"شباك نظيفة {home}", P(lambda i, j: j == 0), "clean_sheet"),
+        (f"شباك نظيفة {away}", P(lambda i, j: i == 0), "clean_sheet"),
+        (f"فوز {home} بشباك نظيفة", P(lambda i, j: i > j and j == 0), "win_to_nil"),
+        (f"فوز {away} بشباك نظيفة", P(lambda i, j: j > i and i == 0), "win_to_nil"),
+        (f"هانديكاب {home} -1", P(lambda i, j: i - j >= 2), "handicap"),
+        (f"هانديكاب {away} -1", P(lambda i, j: j - i >= 2), "handicap"),
+        (f"هانديكاب {home} +1.5", P(lambda i, j: i - j >= -1), "handicap"),
+        (f"هانديكاب {away} +1.5", P(lambda i, j: j - i >= -1), "handicap"),
+        ("مجموع الأهداف زوجي", P(lambda i, j: (i + j) % 2 == 0), "parity"),
+        ("مجموع الأهداف فردي", P(lambda i, j: (i + j) % 2 == 1), "parity"),
+    ]
+    for label, prob, kind in rows:
+        add(label, prob, kind)
+    for i, j, prob in sorted(cells, key=lambda x: -x[2])[:3]:
+        add(f"نتيجة دقيقة {i}-{j}", prob, "exact")
+    return out
+
+def ai_grade_choices(choices, eh, ea, home, away):
+    adj = {"win": 4, "dc": -12, "goals": -6, "btts": 0, "team_goals": -2, "exact": -25, "handicap": -4, "clean_sheet": -6, "win_to_nil": -8, "parity": -3}
+    for c in choices:
+        prob = float(c.get("prob") or 0)
+        score = prob + adj.get(c.get("kind"), 0)
+        if prob > 88:
+            score -= (prob - 88) * 1.2
+        if prob > 90:
+            score -= (prob - 90) * 2
+        if prob < 35:
+            score -= (35 - prob) * 0.5
+        if eh is not None and ea is not None and ((home in c.get("label", "") and eh > ea) or (away in c.get("label", "") and ea > eh)):
+            score += min(5, abs(eh - ea) / 80)
+        score = round(max(1, min(99, score)), 1)
+        verdict = "ممتاز" if score >= 75 else "جيد" if score >= 65 else "حذر" if score >= 55 else "ضعيف"
+        risk = "منخفضة" if prob >= 75 else "متوسطة" if prob >= 60 else "عالية" if prob >= 45 else "عالية جدًا"
+        fair = round(100 / prob, 2) if prob > 0 else None
+        c.update({"ai_score": score, "ai_verdict": verdict, "ai_risk": risk, "fair_odds": fair})
+        if "رأي الذكاء" not in c.get("reason", ""):
+            c["reason"] = (c.get("reason", "") + " " + f"رأي الذكاء: {verdict} ({score}/100)، مخاطرة {risk}، أودز عادل {fair}.").strip()
+    return choices
+
 
 def card_reasons(tier, basis, best, bp):
     reasons = []
@@ -287,6 +356,8 @@ def card_reasons(tier, basis, best, bp):
     reasons.append(basis)
     if bp is not None:
         reasons.append(f"أعلى اختيار {best['prob']:.1f}%، وحد الأمان عندنا 85%")
+        if best and best.get("ai_verdict"):
+            reasons.append(f"رأي الذكاء في الاختيار الأول: {best['ai_verdict']} ({best['ai_score']}/100)، مخاطرة {best['ai_risk']}، أودز عادل {best['fair_odds']}.")
     return reasons
 
 def card_status(tier, bp, lineup):
