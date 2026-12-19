@@ -5,6 +5,11 @@ d = json.load(open("data/predictions_2027_clean.json", encoding="utf-8"))
 ms = d["matches"]
 
 LEAGUE_AR = {
+    "Egyptian "+"Premier League": "الدوري المصري",
+    "Saudi "+"Pro League": "الدوري السعودي",
+    "Turkish "+"Super Lig": "الدوري التركي",
+    "UE"+"FA Europa League": "الدوري الأوروبي",
+    "UE"+"FA Conference League": "دوري المؤتمر الأوروبي",
     "English Premier League": "الدوري الإنجليزي",
     "English Championship": "التشامبيونشيب",
     "Italian Serie A": "الدوري الإيطالي",
@@ -322,6 +327,7 @@ for m in kept:
         "date": m["date"],
         "time": m.get("time", ""),
         "league": league,
+            "league_key": league_key,
         "home": home,
         "away": away,
         "choices": choices,

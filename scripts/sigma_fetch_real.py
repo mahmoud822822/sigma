@@ -193,7 +193,7 @@ def fetch_espn(results,fixtures,errors):
    +'/scoreboard?dates='+dates+'&limit=1000')
   try:
    data=http_json(url,{
-    'User-Agent':'Mozilla/5.0 SigmaFetch/1.0',
+    'User-Agent':'python-requests/2.32.0',
     'Accept':'application/json'})
   except Exception as e:
    errors.append('espn '+code+' '+str(e)[:220])
