@@ -1,6 +1,6 @@
 import csv, json
 from pathlib import Path
-ALIAS = {'home':['home_team','team_home','home_name'],'away':['away_team','team_away','away_name'],'date':['match_date','day','utc_date'],'home_goals':['hg','home_score','score_home','goals_home'],'away_goals':['ag','away_score','score_away','goals_away'],'league':['competition','league_key','league_name']}
+ALIAS = {'home':['team1','home_team','team_home','home_name'],'away':['team2','away_team','team_away','away_name'],'date':['match_date','day','utc_date'],'home_goals':['hg','home_score','score_home','goals_home'],'away_goals':['ag','away_score','score_away','goals_away'],'league':['competition','league_key','league_name']}
 def pick(r, field):
     keys = [field] + ALIAS.get(field, []) + [k for k, v in ALIAS.items() if field in v]
     for k in keys:
