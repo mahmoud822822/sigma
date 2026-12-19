@@ -145,6 +145,7 @@ def fetch_af(key,results,fixtures,errors):
     +' '+str(e)[:220])
    continue
   errs=data.get('errors')
+  print('AF_RAW',lid,'season',season,'response',len(data.get('response') or []),'errors',bool(errs))
   if errs:
    errors.append('api-football '+str(lid)
     +' '+str(errs)[:220])
@@ -201,6 +202,16 @@ def main():
  fixtures=[]
  errors=[]
  ok1=fetch_fd(token,results,fixtures,errors)
+ try:
+  st=http_json('https://v3.football.api-sports.io/status',{'x-apisports-key':key})
+  resp=st.get('response') or {}
+  sub=resp.get('subscription') or {}
+  req=resp.get('requests') or {}
+  print('AF_PLAN',sub.get('plan'),'active',sub.get('active'),'end',sub.get('end'))
+  print('AF_REQUESTS',req.get('current'),'/',req.get('limit_day'))
+  print('AF_STATUS_ERRORS',st.get('errors'))
+ except Exception as e:
+  print('AF_STATUS_ERROR',str(e)[:220])
  ok2=fetch_af(key,results,fixtures,errors)
  for e in errors:
   print('FETCH_ERROR',e)
