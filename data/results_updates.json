@@ -212,9 +212,9 @@
  {
   "date": "2026-12-05",
   "league": "French Ligue 1",
-  "team1": "AS Monaco FC",
-  "team2": "Angers SCO",
-  "home_goals": 2,
+  "team1": "Lille OSC",
+  "team2": "AJ Auxerre",
+  "home_goals": 1,
   "away_goals": 1,
   "source": "football-data.org",
   "verified": true
@@ -222,9 +222,9 @@
  {
   "date": "2026-12-05",
   "league": "French Ligue 1",
-  "team1": "Lille OSC",
-  "team2": "AJ Auxerre",
-  "home_goals": 1,
+  "team1": "AS Monaco FC",
+  "team2": "Angers SCO",
+  "home_goals": 2,
   "away_goals": 1,
   "source": "football-data.org",
   "verified": true
@@ -272,6 +272,16 @@
  {
   "date": "2026-12-05",
   "league": "German Bundesliga",
+  "team1": "FC Augsburg",
+  "team2": "1. FC Köln",
+  "home_goals": 2,
+  "away_goals": 0,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-05",
+  "league": "German Bundesliga",
   "team1": "Bayer 04 Leverkusen",
   "team2": "Borussia Mönchengladbach",
   "home_goals": 3,
@@ -292,10 +302,10 @@
  {
   "date": "2026-12-05",
   "league": "German Bundesliga",
-  "team1": "FC Augsburg",
-  "team2": "1. FC Köln",
-  "home_goals": 2,
-  "away_goals": 0,
+  "team1": "SC Freiburg",
+  "team2": "TSG 1899 Hoffenheim",
+  "home_goals": 1,
+  "away_goals": 1,
   "source": "football-data.org",
   "verified": true
  },
@@ -311,11 +321,11 @@
  },
  {
   "date": "2026-12-05",
-  "league": "German Bundesliga",
-  "team1": "SC Freiburg",
-  "team2": "TSG 1899 Hoffenheim",
-  "home_goals": 1,
-  "away_goals": 1,
+  "league": "Italian Serie A",
+  "team1": "Frosinone Calcio",
+  "team2": "FC Internazionale Milano",
+  "home_goals": 4,
+  "away_goals": 4,
   "source": "football-data.org",
   "verified": true
  },
@@ -326,16 +336,6 @@
   "team2": "Como 1907",
   "home_goals": 2,
   "away_goals": 0,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-05",
-  "league": "Italian Serie A",
-  "team1": "Frosinone Calcio",
-  "team2": "FC Internazionale Milano",
-  "home_goals": 4,
-  "away_goals": 4,
   "source": "football-data.org",
   "verified": true
  },
@@ -382,11 +382,11 @@
  {
   "date": "2026-12-05",
   "league": "Saudi Pro League",
-  "team1": "Al Fayha",
-  "team2": "Al Fateh",
+  "team1": "Al-Fayha",
+  "team2": "Al Fateh FC",
   "home_goals": 3,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -396,7 +396,7 @@
   "team2": "Al Hazem",
   "home_goals": 2,
   "away_goals": 6,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -442,21 +442,21 @@
  {
   "date": "2026-12-05",
   "league": "Turkish Super Lig",
-  "team1": "Amed SFK",
+  "team1": "Amed Sportif",
   "team2": "Alanyaspor",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-05",
   "league": "Turkish Super Lig",
-  "team1": "Istanbul Basaksehir",
-  "team2": "Fenerbahce",
+  "team1": "Başakşehir",
+  "team2": "Fenerbahçe",
   "home_goals": 2,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
@@ -466,7 +466,7 @@
   "team2": "Gaziantep FK",
   "home_goals": 2,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
@@ -592,16 +592,6 @@
  {
   "date": "2026-12-06",
   "league": "Italian Serie A",
-  "team1": "AC Milan",
-  "team2": "Parma Calcio 1913",
-  "home_goals": 1,
-  "away_goals": 0,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-06",
-  "league": "Italian Serie A",
   "team1": "Genoa CFC",
   "team2": "Torino FC",
   "home_goals": 2,
@@ -615,6 +605,16 @@
   "team1": "Juventus FC",
   "team2": "Udinese Calcio",
   "home_goals": 4,
+  "away_goals": 0,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-06",
+  "league": "Italian Serie A",
+  "team1": "AC Milan",
+  "team2": "Parma Calcio 1913",
+  "home_goals": 1,
   "away_goals": 0,
   "source": "football-data.org",
   "verified": true
@@ -682,20 +682,20 @@
  {
   "date": "2026-12-06",
   "league": "Spanish La Liga",
-  "team1": "CA Osasuna",
-  "team2": "Elche CF",
-  "home_goals": 2,
-  "away_goals": 0,
+  "team1": "Club Atlético de Madrid",
+  "team2": "Real Betis Balompié",
+  "home_goals": 5,
+  "away_goals": 6,
   "source": "football-data.org",
   "verified": true
  },
  {
   "date": "2026-12-06",
   "league": "Spanish La Liga",
-  "team1": "Club Atlético de Madrid",
-  "team2": "Real Betis Balompié",
-  "home_goals": 5,
-  "away_goals": 6,
+  "team1": "CA Osasuna",
+  "team2": "Elche CF",
+  "home_goals": 2,
+  "away_goals": 0,
   "source": "football-data.org",
   "verified": true
  },
@@ -712,31 +712,31 @@
  {
   "date": "2026-12-06",
   "league": "Turkish Super Lig",
-  "team1": "Besiktas",
+  "team1": "Beşiktaş",
   "team2": "Samsunspor",
   "home_goals": 6,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-06",
   "league": "Turkish Super Lig",
-  "team1": "Erzurum BB",
+  "team1": "Erzurumspor FK",
   "team2": "Kocaelispor",
   "home_goals": 2,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-06",
   "league": "Turkish Super Lig",
-  "team1": "Genclerbirligi",
-  "team2": "Eyupspor",
+  "team1": "Gençlerbirliği",
+  "team2": "Eyüpspor",
   "home_goals": 0,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
@@ -746,7 +746,7 @@
   "team2": "Çorum FK",
   "home_goals": 3,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
@@ -786,7 +786,7 @@
   "team2": "Al Kholood",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -802,11 +802,51 @@
  {
   "date": "2026-12-07",
   "league": "Turkish Super Lig",
-  "team1": "Kasimpasa",
-  "team2": "Goztepe",
+  "team1": "Kasımpaşa",
+  "team2": "Göztepe",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
+  "verified": true
+ },
+ {
+  "date": "2026-12-08",
+  "league": "Egyptian Premier League",
+  "team1": "Al Ittihad Alexandria",
+  "team2": "Al Sharkeyah-ENPPI",
+  "home_goals": 2,
+  "away_goals": 2,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-08",
+  "league": "Egyptian Premier League",
+  "team1": "Ceramica Cleopatra",
+  "team2": "Al Mokawloon Al Arab",
+  "home_goals": 0,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-08",
+  "league": "Egyptian Premier League",
+  "team1": "National Bank",
+  "team2": "El Gouna FC",
+  "home_goals": 3,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-08",
+  "league": "Egyptian Premier League",
+  "team1": "Tala'ea El Gaish",
+  "team2": "Wadi Degla FC",
+  "home_goals": 1,
+  "away_goals": 1,
+  "source": "pitchapi league l_46aZMC",
   "verified": true
  },
  {
@@ -892,16 +932,6 @@
  {
   "date": "2026-12-08",
   "league": "UEFA Champions League",
-  "team1": "AS Roma",
-  "team2": "Sporting Clube de Portugal",
-  "home_goals": 0,
-  "away_goals": 0,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-08",
-  "league": "UEFA Champions League",
   "team1": "Aston Villa FC",
   "team2": "Paris Saint-Germain FC",
   "home_goals": 1,
@@ -952,6 +982,16 @@
  {
   "date": "2026-12-08",
   "league": "UEFA Champions League",
+  "team1": "AS Roma",
+  "team2": "Sporting Clube de Portugal",
+  "home_goals": 0,
+  "away_goals": 0,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-08",
+  "league": "UEFA Champions League",
   "team1": "SSC Napoli",
   "team2": "Club Brugge KV",
   "home_goals": 2,
@@ -977,6 +1017,26 @@
   "home_goals": 4,
   "away_goals": 2,
   "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-09",
+  "league": "Egyptian Premier League",
+  "team1": "Modern Sport FC",
+  "team2": "Olympic El Qanah FC",
+  "home_goals": 0,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-09",
+  "league": "Egyptian Premier League",
+  "team1": "Zamalek SC",
+  "team2": "Al Masry SC",
+  "home_goals": 1,
+  "away_goals": 1,
+  "source": "pitchapi league l_46aZMC",
   "verified": true
  },
  {
@@ -1102,6 +1162,16 @@
  {
   "date": "2026-12-09",
   "league": "UEFA Champions League",
+  "team1": "ŠK Slovan Bratislava",
+  "team2": "FK Shakhtar Donetsk",
+  "home_goals": 0,
+  "away_goals": 3,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-09",
+  "league": "UEFA Champions League",
   "team1": "VfB Stuttgart",
   "team2": "Lille OSC",
   "home_goals": 0,
@@ -1110,13 +1180,43 @@
   "verified": true
  },
  {
-  "date": "2026-12-09",
-  "league": "UEFA Champions League",
-  "team1": "ŠK Slovan Bratislava",
-  "team2": "FK Shakhtar Donetsk",
+  "date": "2026-12-10",
+  "league": "Egyptian Premier League",
+  "team1": "Abo Qir Semad",
+  "team2": "Smouha SC",
+  "home_goals": 1,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-10",
+  "league": "Egyptian Premier League",
+  "team1": "Asyut Petroleum",
+  "team2": "ZED FC",
   "home_goals": 0,
-  "away_goals": 3,
-  "source": "football-data.org",
+  "away_goals": 2,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-10",
+  "league": "Egyptian Premier League",
+  "team1": "Ghazl Al Mahalla",
+  "team2": "Al Ahly SC",
+  "home_goals": 1,
+  "away_goals": 2,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-10",
+  "league": "Egyptian Premier League",
+  "team1": "Suez Petrojet",
+  "team2": "Pyramids FC",
+  "home_goals": 0,
+  "away_goals": 2,
+  "source": "pitchapi league l_46aZMC",
   "verified": true
  },
  {
@@ -1126,27 +1226,27 @@
   "team2": "Al Riyadh",
   "home_goals": 0,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "Saudi Pro League",
   "team1": "Al Diriyah",
-  "team2": "Al Fayha",
+  "team2": "Al-Fayha",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "Saudi Pro League",
-  "team1": "Al Faisaly",
+  "team1": "Al-Faisaly",
   "team2": "Al Khaleej",
   "home_goals": 3,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -1156,67 +1256,67 @@
   "team2": "FC Twente",
   "home_goals": 1,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
+  "verified": true
+ },
+ {
+  "date": "2026-12-10",
+  "league": "UEFA Conference League",
+  "team1": "Brann",
+  "team2": "Braga",
+  "home_goals": 1,
+  "away_goals": 0,
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
   "team1": "Brighton & Hove Albion",
-  "team2": "AS Monaco",
+  "team2": "Monaco",
   "home_goals": 2,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
   "team1": "Egnatia",
-  "team2": "Kauno Zalgiris",
+  "team2": "FK Kauno Žalgiris",
   "home_goals": 3,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
-  "team1": "F.C. København",
-  "team2": "FC Lugano",
-  "home_goals": 1,
-  "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-10",
-  "league": "UEFA Conference League",
-  "team1": "FC Thun",
-  "team2": "KAA Gent",
+  "team1": "Freiburg",
+  "team2": "Panathinaikos",
   "home_goals": 2,
-  "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "away_goals": 1,
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
   "team1": "Getafe",
-  "team2": "Inter D'Escaldes",
+  "team2": "Inter Club d'Escaldes",
   "home_goals": 4,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
   "team1": "Hajduk Split",
-  "team2": "FC Nordsjælland",
+  "team2": "Nordsjælland",
   "home_goals": 0,
   "away_goals": 4,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -1226,17 +1326,17 @@
   "team2": "Borac Banja Luka",
   "home_goals": 1,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
   "team1": "Iberia 1999",
-  "team2": "Red Star Belgrade",
+  "team2": "FK Crvena Zvezda",
   "home_goals": 0,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -1246,37 +1346,47 @@
   "team2": "Universitatea Craiova",
   "home_goals": 0,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
-  "team1": "KuPS Kuopio",
+  "team1": "FC København",
+  "team2": "Lugano",
+  "home_goals": 1,
+  "away_goals": 1,
+  "source": "pitchapi league l_2WZ2tt",
+  "verified": true
+ },
+ {
+  "date": "2026-12-10",
+  "league": "UEFA Conference League",
+  "team1": "KuPS",
   "team2": "CSKA Sofia",
   "home_goals": 0,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
-  "team1": "Lincoln Red Imps",
+  "team1": "Lincoln Red Imps FC",
   "team2": "FC Midtjylland",
   "home_goals": 0,
   "away_goals": 4,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
-  "team1": "Mjällby AIF",
-  "team2": "Pafos",
+  "team1": "Mjällby",
+  "team2": "Pafos FC",
   "home_goals": 0,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -1286,37 +1396,27 @@
   "team2": "Atalanta",
   "home_goals": 1,
   "away_goals": 6,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
-  "team1": "SC Freiburg",
-  "team2": "Panathinaikos",
-  "home_goals": 2,
-  "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-10",
-  "league": "UEFA Conference League",
-  "team1": "Sint-Truidense",
-  "team2": "Ajax Amsterdam",
+  "team1": "St.Truiden",
+  "team2": "Ajax",
   "home_goals": 2,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Conference League",
-  "team1": "SK Brann",
-  "team2": "Braga",
-  "home_goals": 1,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "team1": "Thun",
+  "team2": "Gent",
+  "home_goals": 2,
+  "away_goals": 3,
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -1326,67 +1426,57 @@
   "team2": "Jablonec",
   "home_goals": 2,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-10",
-  "league": "UEFA Europa League",
-  "team1": "AC Milan",
-  "team2": "Sunderland",
-  "home_goals": 3,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
   "team1": "AFC Bournemouth",
-  "team2": "Viktoria Plzen",
+  "team2": "Viktoria Plzeň",
   "home_goals": 2,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
   "team1": "Anderlecht",
-  "team2": "TSG Hoffenheim",
+  "team2": "Hoffenheim",
   "home_goals": 1,
   "away_goals": 4,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
-  "team1": "Ararat-Armenia",
+  "team1": "Ararat Armenia",
   "team2": "NEC Nijmegen",
   "home_goals": 2,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
   "team1": "AZ Alkmaar",
-  "team2": "SK Sturm Graz",
+  "team2": "Sturm Graz",
   "home_goals": 1,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
   "team1": "Bayer Leverkusen",
-  "team2": "Besiktas",
+  "team2": "Beşiktaş",
   "home_goals": 4,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
@@ -1396,57 +1486,57 @@
   "team2": "OFI Crete",
   "home_goals": 6,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
-  "team1": "Hapoel Be'er",
+  "team1": "Hapoel Beer Sheva",
   "team2": "Juventus",
   "home_goals": 1,
   "away_goals": 5,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
-  "team1": "Jagiellonia Bialystok",
+  "team1": "Jagiellonia Białystok",
   "team2": "Crystal Palace",
   "home_goals": 2,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
-  "team1": "Lech Poznan",
-  "team2": "Ferencvaros",
+  "team1": "Lech Poznań",
+  "team2": "Ferencváros",
   "home_goals": 2,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
   "team1": "Levski Sofia",
-  "team2": "Lillestrom",
+  "team2": "Lillestrøm",
   "home_goals": 3,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
   "team1": "Lyon",
-  "team2": "Union St.-Gilloise",
+  "team2": "Union St.Gilloise",
   "home_goals": 2,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
@@ -1456,7 +1546,17 @@
   "team2": "Celta Vigo",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
+  "verified": true
+ },
+ {
+  "date": "2026-12-10",
+  "league": "UEFA Europa League",
+  "team1": "Milan",
+  "team2": "Sunderland",
+  "home_goals": 3,
+  "away_goals": 0,
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
@@ -1466,7 +1566,7 @@
   "team2": "Olympiacos",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
@@ -1476,17 +1576,7 @@
   "team2": "Celtic",
   "home_goals": 2,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
-  "verified": true
- },
- {
-  "date": "2026-12-10",
-  "league": "UEFA Europa League",
-  "team1": "RB Salzburg",
-  "team2": "Sparta Prague",
-  "home_goals": 1,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
@@ -1496,17 +1586,27 @@
   "team2": "Torreense",
   "home_goals": 3,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
   "date": "2026-12-10",
   "league": "UEFA Europa League",
-  "team1": "Stade Rennais",
+  "team1": "Rennes",
   "team2": "Dinamo Zagreb",
   "home_goals": 2,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa",
+  "source": "pitchapi league l_38d9HA",
+  "verified": true
+ },
+ {
+  "date": "2026-12-10",
+  "league": "UEFA Europa League",
+  "team1": "Salzburg",
+  "team2": "Sparta Prague",
+  "home_goals": 1,
+  "away_goals": 0,
+  "source": "pitchapi league l_38d9HA",
   "verified": true
  },
  {
@@ -1566,7 +1666,7 @@
   "team2": "Al Ahli",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -1576,17 +1676,17 @@
   "team2": "Al Hilal",
   "home_goals": 2,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-11",
   "league": "Saudi Pro League",
   "team1": "Al Qadsiah",
-  "team2": "Al Fateh",
+  "team2": "Al Fateh FC",
   "home_goals": 2,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -1603,18 +1703,18 @@
   "date": "2026-12-11",
   "league": "Turkish Super Lig",
   "team1": "Çorum FK",
-  "team2": "Amed SFK",
+  "team2": "Amed Sportif",
   "home_goals": 0,
   "away_goals": 4,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-12",
   "league": "Dutch Eredivisie",
-  "team1": "FC Utrecht",
-  "team2": "Fortuna Sittard",
-  "home_goals": 1,
+  "team1": "SC Heerenveen",
+  "team2": "Go Ahead Eagles",
+  "home_goals": 3,
   "away_goals": 0,
   "source": "football-data.org",
   "verified": true
@@ -1632,9 +1732,9 @@
  {
   "date": "2026-12-12",
   "league": "Dutch Eredivisie",
-  "team1": "SC Heerenveen",
-  "team2": "Go Ahead Eagles",
-  "home_goals": 3,
+  "team1": "FC Utrecht",
+  "team2": "Fortuna Sittard",
+  "home_goals": 1,
   "away_goals": 0,
   "source": "football-data.org",
   "verified": true
@@ -1942,31 +2042,31 @@
  {
   "date": "2026-12-12",
   "league": "Saudi Pro League",
-  "team1": "Al Ettifaq",
+  "team1": "Al-Ettifaq",
   "team2": "Al Hazem",
   "home_goals": 2,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-12",
   "league": "Saudi Pro League",
-  "team1": "Al Nassr",
+  "team1": "Al Nassr FC",
   "team2": "Al Shabab",
   "home_goals": 2,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-12",
   "league": "Saudi Pro League",
   "team1": "Neom SC",
-  "team2": "Al Taawoun",
+  "team2": "Al-Taawoun",
   "home_goals": 0,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -2016,27 +2116,27 @@
   "team2": "Samsunspor",
   "home_goals": 1,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-12",
   "league": "Turkish Super Lig",
-  "team1": "Erzurum BB",
-  "team2": "Kasimpasa",
+  "team1": "Erzurumspor FK",
+  "team2": "Kasımpaşa",
   "home_goals": 0,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-12",
   "league": "Turkish Super Lig",
-  "team1": "Eyupspor",
+  "team1": "Eyüpspor",
   "team2": "Galatasaray",
   "home_goals": 0,
   "away_goals": 4,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
@@ -2262,9 +2362,9 @@
  {
   "date": "2026-12-13",
   "league": "Portuguese Primeira Liga",
-  "team1": "FC Porto",
-  "team2": "CF Estrela da Amadora",
-  "home_goals": 3,
+  "team1": "Moreirense FC",
+  "team2": "FC Famalicão",
+  "home_goals": 2,
   "away_goals": 2,
   "source": "football-data.org",
   "verified": true
@@ -2272,9 +2372,9 @@
  {
   "date": "2026-12-13",
   "league": "Portuguese Primeira Liga",
-  "team1": "Moreirense FC",
-  "team2": "FC Famalicão",
-  "home_goals": 2,
+  "team1": "FC Porto",
+  "team2": "CF Estrela da Amadora",
+  "home_goals": 3,
   "away_goals": 2,
   "source": "football-data.org",
   "verified": true
@@ -2332,41 +2432,81 @@
  {
   "date": "2026-12-13",
   "league": "Turkish Super Lig",
-  "team1": "Caykur Rizespor",
-  "team2": "Istanbul Basaksehir",
-  "home_goals": 2,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
-  "verified": true
- },
- {
-  "date": "2026-12-13",
-  "league": "Turkish Super Lig",
-  "team1": "Fenerbahce",
+  "team1": "Fenerbahçe",
   "team2": "Trabzonspor",
   "home_goals": 3,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-13",
   "league": "Turkish Super Lig",
-  "team1": "Goztepe",
+  "team1": "Göztepe",
   "team2": "Konyaspor",
   "home_goals": 3,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-13",
   "league": "Turkish Super Lig",
   "team1": "Kocaelispor",
-  "team2": "Genclerbirligi",
+  "team2": "Gençlerbirliği",
   "home_goals": 2,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
+  "verified": true
+ },
+ {
+  "date": "2026-12-13",
+  "league": "Turkish Super Lig",
+  "team1": "Rizespor",
+  "team2": "Başakşehir",
+  "home_goals": 2,
+  "away_goals": 0,
+  "source": "pitchapi league l_0S1uaf",
+  "verified": true
+ },
+ {
+  "date": "2026-12-14",
+  "league": "Egyptian Premier League",
+  "team1": "Al Ahly SC",
+  "team2": "Asyut Petroleum",
+  "home_goals": 4,
+  "away_goals": 1,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-14",
+  "league": "Egyptian Premier League",
+  "team1": "Pyramids FC",
+  "team2": "National Bank",
+  "home_goals": 2,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-14",
+  "league": "Egyptian Premier League",
+  "team1": "Smouha SC",
+  "team2": "Zamalek SC",
+  "home_goals": 1,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-14",
+  "league": "Egyptian Premier League",
+  "team1": "ZED FC",
+  "team2": "Suez Petrojet",
+  "home_goals": 5,
+  "away_goals": 2,
+  "source": "pitchapi league l_46aZMC",
   "verified": true
  },
  {
@@ -2423,20 +2563,50 @@
   "date": "2026-12-14",
   "league": "Turkish Super Lig",
   "team1": "Gaziantep FK",
-  "team2": "Besiktas",
+  "team2": "Beşiktaş",
   "home_goals": 1,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
+  "verified": true
+ },
+ {
+  "date": "2026-12-15",
+  "league": "Egyptian Premier League",
+  "team1": "El Gouna FC",
+  "team2": "Abo Qir Semad",
+  "home_goals": 1,
+  "away_goals": 1,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-15",
+  "league": "Egyptian Premier League",
+  "team1": "Olympic El Qanah FC",
+  "team2": "Al Ittihad Alexandria",
+  "home_goals": 0,
+  "away_goals": 2,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-15",
+  "league": "Egyptian Premier League",
+  "team1": "Wadi Degla FC",
+  "team2": "Ceramica Cleopatra",
+  "home_goals": 1,
+  "away_goals": 1,
+  "source": "pitchapi league l_46aZMC",
   "verified": true
  },
  {
   "date": "2026-12-15",
   "league": "Saudi Pro League",
   "team1": "Al Ahli",
-  "team2": "Al Ettifaq",
+  "team2": "Al-Ettifaq",
   "home_goals": 3,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -2446,27 +2616,57 @@
   "team2": "Al Qadsiah",
   "home_goals": 1,
   "away_goals": 6,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
+  "verified": true
+ },
+ {
+  "date": "2026-12-16",
+  "league": "Egyptian Premier League",
+  "team1": "Al Masry SC",
+  "team2": "Ghazl Al Mahalla",
+  "home_goals": 2,
+  "away_goals": 2,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-16",
+  "league": "Egyptian Premier League",
+  "team1": "Al Mokawloon Al Arab",
+  "team2": "Modern Sport FC",
+  "home_goals": 1,
+  "away_goals": 3,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-16",
+  "league": "Egyptian Premier League",
+  "team1": "Al Sharkeyah-ENPPI",
+  "team2": "Tala'ea El Gaish",
+  "home_goals": 1,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
   "verified": true
  },
  {
   "date": "2026-12-16",
   "league": "Saudi Pro League",
-  "team1": "Al Fateh",
+  "team1": "Al Fateh FC",
   "team2": "Al Kholood",
   "home_goals": 1,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-16",
   "league": "Saudi Pro League",
-  "team1": "Al Fayha",
-  "team2": "Al Nassr",
+  "team1": "Al-Fayha",
+  "team2": "Al Nassr FC",
   "home_goals": 2,
   "away_goals": 4,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -2476,7 +2676,7 @@
   "team2": "Neom SC",
   "home_goals": 4,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -2486,7 +2686,7 @@
   "team2": "Abha",
   "home_goals": 1,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
@@ -2496,37 +2696,27 @@
   "team2": "Al Ittihad",
   "home_goals": 0,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
-  "team1": "Ajax Amsterdam",
+  "team1": "Ajax",
   "team2": "Getafe",
   "home_goals": 1,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-17",
-  "league": "UEFA Conference League",
-  "team1": "AS Monaco",
-  "team2": "Lincoln Red Imps",
-  "home_goals": 6,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
   "team1": "Atalanta",
-  "team2": "Mjällby AIF",
+  "team2": "Mjällby",
   "home_goals": 4,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -2536,7 +2726,7 @@
   "team2": "Riga FC",
   "home_goals": 0,
   "away_goals": 6,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -2546,67 +2736,47 @@
   "team2": "Egnatia",
   "home_goals": 4,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
+  "verified": true
+ },
+ {
+  "date": "2026-12-17",
+  "league": "UEFA Conference League",
+  "team1": "FK Crvena Zvezda",
+  "team2": "Trabzonspor",
+  "home_goals": 2,
+  "away_goals": 1,
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
   "team1": "CSKA Sofia",
-  "team2": "FC Thun",
+  "team2": "Thun",
   "home_goals": 4,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
-  "team1": "FC Lugano",
-  "team2": "Sint-Truidense",
+  "team1": "Gent",
+  "team2": "Brann",
   "home_goals": 2,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
-  "team1": "FC Midtjylland",
-  "team2": "Hajduk Split",
-  "home_goals": 0,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-17",
-  "league": "UEFA Conference League",
-  "team1": "FC Nordsjælland",
-  "team2": "KuPS Kuopio",
-  "home_goals": 5,
-  "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-17",
-  "league": "UEFA Conference League",
-  "team1": "FC Twente",
-  "team2": "Kairat Almaty",
-  "home_goals": 1,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-17",
-  "league": "UEFA Conference League",
-  "team1": "Inter D'Escaldes",
+  "team1": "Inter Club d'Escaldes",
   "team2": "AGF",
   "home_goals": 0,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -2616,37 +2786,67 @@
   "team2": "Iberia 1999",
   "home_goals": 1,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
-  "team1": "KAA Gent",
-  "team2": "SK Brann",
-  "home_goals": 2,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
-  "verified": true
- },
- {
-  "date": "2026-12-17",
-  "league": "UEFA Conference League",
-  "team1": "Kauno Zalgiris",
-  "team2": "SC Freiburg",
+  "team1": "FK Kauno Žalgiris",
+  "team2": "Freiburg",
   "home_goals": 0,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
-  "team1": "Pafos",
+  "team1": "Lugano",
+  "team2": "St.Truiden",
+  "home_goals": 2,
+  "away_goals": 0,
+  "source": "pitchapi league l_2WZ2tt",
+  "verified": true
+ },
+ {
+  "date": "2026-12-17",
+  "league": "UEFA Conference League",
+  "team1": "FC Midtjylland",
+  "team2": "Hajduk Split",
+  "home_goals": 0,
+  "away_goals": 0,
+  "source": "pitchapi league l_2WZ2tt",
+  "verified": true
+ },
+ {
+  "date": "2026-12-17",
+  "league": "UEFA Conference League",
+  "team1": "Monaco",
+  "team2": "Lincoln Red Imps FC",
+  "home_goals": 6,
+  "away_goals": 0,
+  "source": "pitchapi league l_2WZ2tt",
+  "verified": true
+ },
+ {
+  "date": "2026-12-17",
+  "league": "UEFA Conference League",
+  "team1": "Nordsjælland",
+  "team2": "KuPS",
+  "home_goals": 5,
+  "away_goals": 1,
+  "source": "pitchapi league l_2WZ2tt",
+  "verified": true
+ },
+ {
+  "date": "2026-12-17",
+  "league": "UEFA Conference League",
+  "team1": "Pafos FC",
   "team2": "Heart of Midlothian",
   "home_goals": 0,
   "away_goals": 2,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -2656,27 +2856,27 @@
   "team2": "Brighton & Hove Albion",
   "home_goals": 1,
   "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
-  "team1": "Red Star Belgrade",
-  "team2": "Trabzonspor",
-  "home_goals": 2,
-  "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "team1": "FC Twente",
+  "team2": "Kairat Almaty",
+  "home_goals": 1,
+  "away_goals": 0,
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
   "date": "2026-12-17",
   "league": "UEFA Conference League",
   "team1": "Universitatea Craiova",
-  "team2": "F.C. København",
+  "team2": "FC København",
   "home_goals": 0,
   "away_goals": 3,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard uefa.europa.conf",
+  "source": "pitchapi league l_2WZ2tt",
   "verified": true
  },
  {
@@ -2736,237 +2936,37 @@
   "team2": "Al Diriyah",
   "home_goals": 1,
   "away_goals": 5,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-18",
   "league": "Saudi Pro League",
-  "team1": "Al Taawoun",
-  "team2": "Al Faisaly",
+  "team1": "Al-Taawoun",
+  "team2": "Al-Faisaly",
   "home_goals": 2,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard ksa.1",
+  "source": "pitchapi league l_0Lpz1f",
   "verified": true
  },
  {
   "date": "2026-12-18",
   "league": "Turkish Super Lig",
-  "team1": "Amed SFK",
-  "team2": "Goztepe",
+  "team1": "Amed Sportif",
+  "team2": "Göztepe",
   "home_goals": 3,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  },
  {
   "date": "2026-12-18",
   "league": "Turkish Super Lig",
-  "team1": "Kasimpasa",
-  "team2": "Fenerbahce",
+  "team1": "Kasımpaşa",
+  "team2": "Fenerbahçe",
   "home_goals": 0,
   "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "Dutch Eredivisie",
-  "team1": "SBV Excelsior",
-  "team2": "AZ",
-  "home_goals": 1,
-  "away_goals": 3,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Championship",
-  "team1": "Birmingham City FC",
-  "team2": "West Ham United FC",
-  "home_goals": 0,
-  "away_goals": 2,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Championship",
-  "team1": "Bristol City FC",
-  "team2": "Cardiff City FC",
-  "home_goals": 1,
-  "away_goals": 4,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Championship",
-  "team1": "Millwall FC",
-  "team2": "Charlton Athletic FC",
-  "home_goals": 1,
-  "away_goals": 1,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Championship",
-  "team1": "Swansea City AFC",
-  "team2": "Preston North End FC",
-  "home_goals": 1,
-  "away_goals": 1,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Championship",
-  "team1": "Watford FC",
-  "team2": "Bolton Wanderers FC",
-  "home_goals": 3,
-  "away_goals": 2,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Premier League",
-  "team1": "AFC Bournemouth",
-  "team2": "Coventry City FC",
-  "home_goals": 1,
-  "away_goals": 1,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Premier League",
-  "team1": "Brentford FC",
-  "team2": "Newcastle United FC",
-  "home_goals": 1,
-  "away_goals": 4,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Premier League",
-  "team1": "Leeds United FC",
-  "team2": "Fulham FC",
-  "home_goals": 3,
-  "away_goals": 0,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "English Premier League",
-  "team1": "Manchester City FC",
-  "team2": "Hull City AFC",
-  "home_goals": 2,
-  "away_goals": 1,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "German Bundesliga",
-  "team1": "1. FSV Mainz 05",
-  "team2": "1. FC Köln",
-  "home_goals": 2,
-  "away_goals": 2,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "German Bundesliga",
-  "team1": "Bayer 04 Leverkusen",
-  "team2": "Eintracht Frankfurt",
-  "home_goals": 4,
-  "away_goals": 1,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "German Bundesliga",
-  "team1": "FC Augsburg",
-  "team2": "SC Paderborn 07",
-  "home_goals": 3,
-  "away_goals": 2,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "German Bundesliga",
-  "team1": "SV 07 Elversberg",
-  "team2": "Hamburger SV",
-  "home_goals": 1,
-  "away_goals": 1,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "Italian Serie A",
-  "team1": "US Sassuolo Calcio",
-  "team2": "Parma Calcio 1913",
-  "home_goals": 4,
-  "away_goals": 1,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "Spanish La Liga",
-  "team1": "Sevilla FC",
-  "team2": "Real Racing Club de Santander",
-  "home_goals": 4,
-  "away_goals": 0,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "Spanish La Liga",
-  "team1": "Valencia CF",
-  "team2": "RCD Espanyol de Barcelona",
-  "home_goals": 0,
-  "away_goals": 2,
-  "source": "football-data.org",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "Turkish Super Lig",
-  "team1": "Galatasaray",
-  "team2": "Alanyaspor",
-  "home_goals": 1,
-  "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "Turkish Super Lig",
-  "team1": "Istanbul Basaksehir",
-  "team2": "Erzurum BB",
-  "home_goals": 1,
-  "away_goals": 1,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
-  "verified": true
- },
- {
-  "date": "2026-12-19",
-  "league": "Turkish Super Lig",
-  "team1": "Konyaspor",
-  "team2": "Eyupspor",
-  "home_goals": 1,
-  "away_goals": 0,
-  "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+  "source": "pitchapi league l_0S1uaf",
   "verified": true
  }
 ]

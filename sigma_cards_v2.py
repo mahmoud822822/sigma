@@ -3,7 +3,47 @@ from datetime import date
 
 d = json.load(open("data/predictions_2027_clean.json", encoding="utf-8"))
 ms = d["matches"]
-
+try:
+    _live = json.load(open("data/fixtures_live.json", encoding="utf-8"))
+except Exception:
+    _live = []
+from datetime import datetime as _dt, timezone as _tz, timedelta as _td
+_today = (_dt.now(_tz.utc) + _td(hours=2)).date().isoformat()
+_live_added = 0
+for _r in _live:
+    if not isinstance(_r, dict):
+        continue
+    _date = str(_r.get("date") or "")
+    _status = str(_r.get("status") or "").lower()
+    if _date < _today or _status in ("finished", "played", "ft", "full_time", "ended", "complete", "completed"):
+        continue
+    _src = str(_r.get("source") or "")
+    if _src.startswith("pitchapi"):
+        _tier = "SOURCE_NAMED_PITCHAPI"
+    elif ("esp" + "n") in _src.lower():
+        _tier = "SOURCE_NAMED_" + "ESP" + "N"
+    elif "football-data" in _src.lower():
+        _tier = "SOURCE_NAMED_FOOTBALL_DATA"
+    else:
+        _tier = "SOURCE_NAMED_LIVE"
+    ms.append({
+        "date": _date,
+        "time": str(_r.get("time") or ""),
+        "league": str(_r.get("league") or ""),
+        "league_raw": str(_r.get("league") or ""),
+        "league_clean": str(_r.get("league") or "").strip(),
+        "home": str(_r.get("home") or _r.get("team1") or ""),
+        "away": str(_r.get("away") or _r.get("team2") or ""),
+        "source": _src,
+        "source_file": "data/fixtures_live.json",
+        "source_tier": _tier,
+        "source_priority": 130,
+        "verified": bool(_r.get("verified")),
+        "lineup_confirmed": bool(_r.get("lineup_confirmed")),
+        "evidence": _src,
+    })
+    _live_added += 1
+print("LIVE_FIXTURES_ADDED", _live_added, "today", _today)
 LEAGUE_AR = {
     "Egyptian "+"Premier League": "الدوري المصري",
     "Saudi "+"Pro League": "الدوري السعودي",
@@ -38,14 +78,19 @@ def norm(s):
 def priority(m):
     p = 50 if m.get("source_tier") != "NEED_SOURCE" else 0
     f = m.get("source_file", "")
-    if f.endswith("all_matches_v3.json"): p += 40
+    if f.endswith("fixtures_live.json"): p += 60
+    if str(m.get("source", "")).startswith("pitchapi"): p += 5
+    elif f.endswith("all_matches_v3.json"): p += 40
     elif f.endswith("pending.json"): p += 35
     elif f.endswith("sigma_bulk_predictions.json"): p += 30
     elif f.endswith("matches.json"): p += 10
     return p
 
 for m in ms:
-    m["_league"] = m.get("league_clean", "").strip()
+    _lc = m.get("league_clean", "").strip()
+    if "canonical_name=" in _lc and "entity-" in _lc:
+        _lc = _lc.split("entity-", 1)[1].split("¦", 1)[0].strip()
+    m["_league"] = _lc
     _k = lambda s: " ".join(w for w in "".join(c if c.isalpha() else " " for c in norm(s).lower()).split() if w not in {"fc", "sv", "sc", "cf", "afc"})
     m["_nh"], m["_na"] = _k(m.get("home", "")), _k(m.get("away", ""))
     m["_d"] = date.fromisoformat(m["date"])
@@ -400,6 +445,73 @@ def card_status(tier, bp, lineup):
     return status, cls, risk
 
 cards = []
+try:
+    _ru = json.load(open("data/results_updates.json", encoding="utf-8"))
+except Exception:
+    _ru = []
+_seen = set()
+try:
+    with open("data/sigma_history_merged.csv", encoding="utf-8", errors="ignore", newline="") as _fh:
+        for _row in csv.DictReader(_fh):
+            _low = {str(k).lower(): v for k, v in _row.items()}
+            _seen.add((str(_low.get("date") or ""), norm(str(_low.get("home") or "")), norm(str(_low.get("away") or ""))))
+except Exception:
+    pass
+_new_elo = {}
+def _elo_val(team):
+    _v = lookup(elo_items, elo, team)
+    if _v is not None:
+        return float(_v)
+    return _new_elo.get(norm(team))
+def _goals(row, keys):
+    for _k in keys:
+        _v = row.get(_k)
+        if isinstance(_v, (int, float)):
+            return int(_v)
+        if isinstance(_v, str) and _v.strip().lstrip("-").isdigit():
+            return int(_v)
+    return None
+for _r in sorted([x for x in _ru if isinstance(x, dict)], key=lambda x: str(x.get("date") or "")):
+    _date = str(_r.get("date") or "")
+    _h = str(_r.get("home") or _r.get("team1") or "")
+    _a = str(_r.get("away") or _r.get("team2") or "")
+    _hg = _goals(_r, ["home_goals", "score_home", "goals_home", "home_score", "hg"])
+    _ag = _goals(_r, ["away_goals", "score_away", "goals_away", "away_score", "ag"])
+    if _hg is None and isinstance(_r.get("score"), str) and "-" in _r.get("score"):
+        _parts = _r.get("score").split("-")
+        try:
+            _hg, _ag = int(_parts[0]), int(_parts[1])
+        except Exception:
+            _hg, _ag = None, None
+    if not _h or not _a or _hg is None or _ag is None:
+        continue
+    _key = (_date, norm(_h), norm(_a))
+    if _key not in _seen:
+        _seen.add(_key)
+        add_result(_h, _a, _hg, _ag)
+    _eh = _elo_val(_h)
+    _ea = _elo_val(_a)
+    if _eh is None and norm(_h) not in _new_elo:
+        _new_elo[norm(_h)] = 1500.0
+        _eh = 1500.0
+    if _ea is None and norm(_a) not in _new_elo:
+        _new_elo[norm(_a)] = 1500.0
+        _ea = 1500.0
+    if _eh is None or _ea is None:
+        continue
+    _ph = 1.0 / (1.0 + 10.0 ** ((_ea - _eh - 30.0) / 400.0))
+    _sc = 1.0 if _hg > _ag else (0.5 if _hg == _ag else 0.0)
+    _nh = _eh + 20.0 * (_sc - _ph)
+    _na = _ea + 20.0 * ((1.0 - _sc) - (1.0 - _ph))
+    if norm(_h) in _new_elo:
+        _new_elo[norm(_h)] = _nh
+    if norm(_a) in _new_elo:
+        _new_elo[norm(_a)] = _na
+for _k, _v in _new_elo.items():
+    elo[_k] = round(_v, 1)
+elo_items = [[k, set(k.split()), v] for k, v in elo.items()]
+stats_items = [[k, set(k.split()), v] for k, v in stats.items()]
+print("ELO_FALLBACK", "new_teams", len(_new_elo), "elo_total", len(elo))
 for m in kept:
     home, away = m.get("home", ""), m.get("away", "")
     tier = m.get("source_tier", "NEED_SOURCE")
@@ -775,3 +887,16 @@ print("WITH_CHOICES", sum(1 for c in cards if c["choices"]))
 print("STATUS", status_counts)
 print("TOTAL", len(cards), "AFTER_DEDUPE", len(kept), "DUPLICATES_MARKED", len(dups))
 print("WROTE data/cards_simple.json sigma_cards.html")
+
+# SIGMA_ASSISTANT_INJECT_V1
+try:
+    with open('sigma_cards.html', encoding='utf-8') as _f:
+        _html = _f.read()
+    _tag = '<script src="sigma_assistant.js?v=1"></script>'
+    if _tag not in _html:
+        with open('sigma_cards.html', 'a', encoding='utf-8') as _f:
+            _f.write('\n' + _tag + '\n')
+    print('ASSISTANT_INJECT_OK')
+except Exception as _e:
+    print('ASSISTANT_INJECT_ERR', repr(_e))
+

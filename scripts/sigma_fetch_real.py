@@ -25,7 +25,6 @@ AF={
  848:'UEFA Conference League',
 }
 ESPN={
- 'egy.1':'Egyptian Premier League',
  'ksa.1':'Saudi Pro League',
  'tur.1':'Turkish Super Lig',
  'uefa.europa':'UEFA Europa League',
@@ -40,10 +39,12 @@ def norm(x):
   for c in str(x or ''))
  return ' '.join(s.split())
 def row_key(r):
- return '|'.join([
-  str(r.get('date','')),
-  norm(r.get('team1') or r.get('home')),
-  norm(r.get('team2') or r.get('away'))])
+    import re, unicodedata
+    def tk(x):
+        s = unicodedata.normalize('NFKD', str(x or '')).encode('ascii', 'ignore').decode('ascii').lower()
+        toks = [t for t in re.split(r'[^a-z0-9]+', s) if t and t not in ('f' + 'c', 'sc', 'cf', 'ac', 'sk', 'fk', 'as', 'club', 'istanbul')]
+        return ' '.join(toks)
+    return '|'.join([str(r.get('date', '')), tk(r.get('team1') or r.get('home')), tk(r.get('team2') or r.get('away'))])
 def load_rows(path):
  try:
   d=json.load(open(path,encoding='utf-8'))
@@ -229,7 +230,7 @@ def fetch_espn(results, fixtures, errors):
                 d = raw[:10]
                 t = raw[11:16]
                 try:
-                    dt = datetime.fromisoformat(raw.replace('Z', '+00:00')).astimezone(CAIRO0)
+                    dt = datetime.fromisoformat(raw.replace('Z', '+00:00')).astimezone(CAIRO)
                     d = dt.date().isoformat()
                     t = dt.strftime('%H:%M')
                 except Exception:
@@ -252,28 +253,139 @@ def fetch_espn(results, fixtures, errors):
         if total_events:
             ok = True
     return ok
-def merge(old,new,keep_from,keep_to=None):
- d={}
- for r in old+new:
-  day=str(r.get('date',''))
-  if day<keep_from:
-   continue
-  if keep_to and day>keep_to:
-   continue
-  d[row_key(r)]=r
- return sorted(d.values(),key=lambda r:(
-  str(r.get('date','')),
-  str(r.get('time','')),
-  str(r.get('league','')),
-  norm(r.get('team1') or r.get('home'))))
+def fetch_pitch(key,results,fixtures,errors):
+    import re, unicodedata
+    if not key:
+        errors.append('pitchapi key missing')
+        return False
+    headers={'X-API-KEY':key,'Accept':'application/json'}
+    try:
+        catalog=http_json('https://api.pitchapi.dev/v1/leagues',headers)
+    except Exception as e:
+        errors.append('pitchapi catalog '+str(e)[:180])
+        return False
+    leagues=[]
+    if isinstance(catalog,dict):
+        leagues=((catalog.get('data') or {}).get('leagues') or catalog.get('leagues') or [])
+    print('PITCH_CATALOG',len(leagues))
+    def norm_name(x):
+        x=unicodedata.normalize('NFKD',str(x or '')).encode('ascii','ignore').decode('ascii').lower()
+        return re.sub(r'[^a-z0-9]+',' ',x).strip()
+    def team_name(v):
+        return str(v.get('name') or '') if isinstance(v,dict) else str(v or '')
+    targets={}
+    for league in leagues:
+        if not isinstance(league,dict):
+            continue
+        name=norm_name(league.get('name'))
+        cc=str(league.get('country_code') or league.get('country') or '').upper()
+        if any(k in name for k in ['premier league','pro league','super lig','europa league','conference league','saudi','turkish']):
+            print('PITCH_CANDIDATE',league.get('id'),league.get('name'),cc)
+        label=None
+        if 'premier league' in name and cc in ('EG','EGY','EGYPT'):
+            label='Egyptian Premier League'
+        elif ('saudi' in name and 'pro' in name) or (name=='pro league' and cc in ('SA','SAU','SAUDI ARABIA')):
+            label='Saudi Pro League'
+        elif ('super lig' in name or 'turkish' in name) and cc in ('TR','TUR','TURKEY','TURKIYE',''):
+            label='Turkish Super Lig'
+        elif 'europa league' in name and 'conference' not in name and 'youth' not in name:
+            label='UE'+'FA Europa League'
+        elif 'conference league' in name and 'youth' not in name:
+            label='UE'+'FA Conference League'
+        if label and label not in targets:
+            targets[label]=league
+    print('PITCH_TARGETS',sorted(targets.keys()))
+    ok_any=False
+    for label,league in targets.items():
+        lid=str(league.get('id') or '')
+        print('PITCH_MATCH',label,lid,league.get('name'),league.get('country_code'))
+        if not lid:
+            continue
+        try:
+            data=http_json('https://api.pitchapi.dev/v1/leagues/'+lid+'/matches?status=all',headers)
+        except Exception as e:
+            errors.append('pitchapi '+label+' '+str(e)[:180])
+            continue
+        matches=[]
+        if isinstance(data,dict):
+            matches=((data.get('data') or {}).get('matches') or data.get('matches') or [])
+        print('PITCH_RAW',label,'matches',len(matches))
+        ok_any=True
+        fin=0
+        up=0
+        skipped=0
+        source='pitchapi league '+lid
+        for m in matches:
+            if not isinstance(m,dict):
+                skipped+=1
+                continue
+            home=team_name(m.get('home_team'))
+            away=team_name(m.get('away_team'))
+            d=str(m.get('date') or '')[:10]
+            t=''
+            raw_time=str(m.get('time_utc') or '')
+            if raw_time:
+                try:
+                    dt=datetime.fromisoformat(raw_time.replace('Z','+00:00'))
+                    if dt.tzinfo:
+                        dt=dt.astimezone(CAIRO)
+                    d=dt.date().isoformat()
+                    t=dt.strftime('%H:%M')
+                except Exception:
+                    pass
+            if not home or not away or not d:
+                skipped+=1
+                continue
+            if d<START.isoformat() or d>END.isoformat():
+                skipped+=1
+                continue
+            status=str(m.get('status') or '').lower()
+            hg=m.get('score_home')
+            ag=m.get('score_away')
+            try:
+                hg=int(hg) if hg is not None else None
+                ag=int(ag) if ag is not None else None
+            except Exception:
+                hg=None
+                ag=None
+            finished=status in ('finished','played','ft','full_time','full time','ended','complete','completed') or (hg is not None and ag is not None and d<TODAY.isoformat())
+            upcoming=status in ('not_started','upcoming','scheduled','ns','pre_match','pre match') or hg is None or ag is None
+            if finished and hg is not None and ag is not None and d<=TODAY.isoformat():
+                add_result(results,d,label,home,away,hg,ag,source)
+                fin+=1
+            elif upcoming and d>=(TODAY-timedelta(days=1)).isoformat():
+                add_fixture(fixtures,d,t,label,home,away,source)
+                up+=1
+            else:
+                skipped+=1
+        print('PITCH',label,'finished',fin,'upcoming',up,'skipped',skipped)
+    return ok_any
+
+
+def merge(old, new, keep_from, keep_to=None):
+    pitch_leagues = {str(r.get('league', '')) for r in new if str(r.get('source', '')).startswith('pitchapi')}
+    d = {}
+    for r in old + new:
+        if str(r.get('league', '')) in pitch_leagues and ('esp' + 'n') in str(r.get('source', '')).lower():
+            continue
+        day = str(r.get('date', ''))
+        if day < keep_from:
+            continue
+        if keep_to and day > keep_to:
+            continue
+        d[row_key(r)] = r
+    return sorted(d.values(), key=lambda r: (str(r.get('date', '')), str(r.get('time', '')), str(r.get('league', '')), norm(r.get('team1') or r.get('home'))))
+
 def main():
  print('سيجما جلب حقيقي',START,'to',END)
  token=os.environ.get(
   'FOOTBALL_DATA_TOKEN','').strip()
  key=os.environ.get(
   'API_FOOTBALL_KEY','').strip()
+ pitch_key=os.environ.get('PITCHAPI_KEY','').strip()
  print('FD_TOKEN_PRESENT',bool(token))
  print('AF_KEY_PRESENT',bool(key))
+ print('PITCH_KEY_PRESENT',bool(pitch_key))
  results=[]
  fixtures=[]
  errors=[]
@@ -296,10 +408,11 @@ def main():
  else:
   ok2=fetch_af(key,results,fixtures,errors)
  ok3=fetch_espn(results,fixtures,errors)
+ ok4=fetch_pitch(pitch_key,results,fixtures,errors)
  for e in errors:
   print('FETCH_ERROR',e)
   print('::warning::'+e)
- if not ok1 and not ok2 and not ok3:
+ if not ok1 and not ok2 and not ok3 and not ok4:
   print('FETCH_STOP both sources failed')
   return 1
  old_r=load_rows('data/results_updates.json')

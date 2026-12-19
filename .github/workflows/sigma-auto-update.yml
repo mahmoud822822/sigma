@@ -20,6 +20,7 @@ jobs:
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
         run: python3 scripts/sigma_fetch_real.py
       - name: سيجما إعادة حساب من بيانات حقيقية
         run: python3 sigma_auto_update_2027.py
@@ -51,5 +52,6 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          PITCHAPI_KEY: ${{ secrets.PITCHAPI_KEY }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY || secrets.SUPABASE_KEY }}
         run: python3 scripts/sigma_supabase_sync.py
