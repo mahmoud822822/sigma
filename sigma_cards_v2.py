@@ -146,7 +146,7 @@ def parse_row(row):
             hg, ag = found.groups()
     add_result(home, away, hg, ag)
 
-for path in ["data/sigma_history.csv", "data/history.csv", "data/results.csv"]:
+for path in ["data/sigma_history_merged.csv", "data/sigma_history.csv", "data/history.csv", "data/results.csv"]:
     if os.path.exists(path):
         with open(path, encoding="utf-8", errors="ignore", newline="") as f:
             for row in csv.DictReader(f):
@@ -199,6 +199,23 @@ def getf(m, names):
 def poisson(k, lam):
     return math.exp(-lam) * lam**k / math.factorial(k)
 
+try:
+    SIGMA_RHO = float(json.load(open("data/sigma_learning.json", encoding="utf-8")).get("best_rho") or 0)
+except Exception:
+    SIGMA_RHO = 0.0
+SIGMA_RHO = max(-0.2, min(0.2, SIGMA_RHO))
+
+def sigma_tau(i, j, lam_h, lam_a):
+    if i == 0 and j == 0:
+        return max(0.05, 1 - lam_h * lam_a * SIGMA_RHO)
+    if i == 0 and j == 1:
+        return max(0.05, 1 + lam_h * SIGMA_RHO)
+    if i == 1 and j == 0:
+        return max(0.05, 1 + lam_a * SIGMA_RHO)
+    if i == 1 and j == 1:
+        return max(0.05, 1 - SIGMA_RHO)
+    return 1.0
+
 def expected_goals(home, away, eh, ea, sh, sa):
     if sh and sa and sh[0] >= 3 and sa[0] >= 3:
         atk_h = (sh[1] + league_avg * 5) / (sh[0] + 5)
@@ -230,7 +247,7 @@ def choice_probs(lam_h, lam_a):
     ph = pd = pa = o15 = o25 = u25 = u35 = 0.0
     for i in range(11):
         for j in range(11):
-            p = poisson(i, lam_h) * poisson(j, lam_a)
+            p = poisson(i, lam_h) * poisson(j, lam_a) * sigma_tau(i, j, lam_h, lam_a)
             if i > j:
                 ph += p
             elif i == j:
@@ -245,6 +262,9 @@ def choice_probs(lam_h, lam_a):
                 u25 += p
             if i + j <= 3:
                 u35 += p
+    _prob_mass = ph + pd + pa
+    if _prob_mass > 0:
+        ph, pd, pa, o15, o25, u25, u35 = [x / _prob_mass for x in (ph, pd, pa, o15, o25, u25, u35)]
     return ph, pd, pa, o15, o25, u25, u35, total, lam_h, lam_a
 
 def win_choices(home, away, ph, pd, pa, elo_text, xg_text):
@@ -287,7 +307,7 @@ def build_choices(home, away, lam_h, lam_a, eh, ea):
     return choices[:12]
 
 def all_market_choices(home, away, lam_h, lam_a):
-    cells = [(i, j, poisson(i, lam_h) * poisson(j, lam_a)) for i in range(9) for j in range(9)]
+    cells = [(i, j, poisson(i, lam_h) * poisson(j, lam_a) * sigma_tau(i, j, lam_h, lam_a)) for i in range(9) for j in range(9)]
     total = sum(p for _, _, p in cells) or 1
     cells = [(i, j, p / total) for i, j, p in cells]
     P = lambda fn: sum(p for i, j, p in cells if fn(i, j))
@@ -750,6 +770,7 @@ status_counts = {}
 for c in cards:
     status_counts[c["cls"]] = status_counts.get(c["cls"], 0) + 1
 print("ELO_TEAMS", len(elo))
+print("SIGMA_RHO", SIGMA_RHO, "HISTORY_MATCHES", history_matches, "LEAGUE_AVG", round(league_avg, 3))
 print("WITH_CHOICES", sum(1 for c in cards if c["choices"]))
 print("STATUS", status_counts)
 print("TOTAL", len(cards), "AFTER_DEDUPE", len(kept), "DUPLICATES_MARKED", len(dups))
