@@ -3,7 +3,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-CANDIDATES = [Path('data/sigma_history.csv'), Path('sigma_history.csv'), Path('data/history.csv')]
+CANDIDATES = [Path('data/sigma_history_merged.csv'), Path('data/sigma_history.csv'), Path('sigma_history.csv'), Path('data/history.csv')]
 path = next((p for p in CANDIDATES if p.exists()), None)
 if path is None:
     print('BACKTEST_STOP no history csv')

@@ -545,7 +545,7 @@ body{padding-bottom:96px!important}
 <div class="controls">
 <div class="daynav"><button id="prevDay" onclick="moveDay(-1)" aria-label="اليوم اللي قبله">قبله</button><div class="row" id="dates"></div><button id="nextDay" onclick="moveDay(1)" aria-label="اليوم اللي بعده">بعده</button></div>
 <div class="row" id="statuses"></div>
-<div class="row"><select id="league"></select><input id="q" placeholder="ابحث عن فريق"></div>
+<div class="row"><select id="league"></select><input id="q" placeholder="ابحث عن فريق"></div><div class="row" id="sigmaExtraFilters"><select id="market"><option>الكل</option><option>النتيجة</option><option>فرصة مزدوجة</option><option>أهداف</option><option>كلا الفريقين</option><option>شباك نظيفة</option><option>هانديكاب</option><option>ركنيات</option><option>بطاقات</option><option>أخرى</option></select><select id="aiMin"><option value="0">ذكاء: الكل</option><option value="60">ذكاء 60+</option><option value="70">ذكاء 70+</option><option value="75">ذكاء 75+</option><option value="80">ذكاء 80+</option><option value="85">ذكاء 85+</option></select><select id="risk"><option>الكل</option><option>منخفضة</option><option>متوسطة</option><option>عالية</option></select><select id="sortBy"><option value="ai">ترتيب: الذكاء</option><option value="prob">ترتيب: الاحتمال</option><option value="time">ترتيب: الوقت</option></select></div><div id="sigmaInfo" class="row"></div><style>.dimchoice{opacity:.35;filter:grayscale(.4)}#sigmaInfo{flex-wrap:wrap;gap:6px}.sigma-finished{width:100%;font-size:13px;line-height:1.7}</style>
 </div></header>
 <div id="summary"></div><main id="list"></main>
 """
@@ -554,7 +554,7 @@ html += """<script>
 const CARDS = __DATA__;
 CARDS.sort((a,b)=>a.date.localeCompare(b.date)||b.prob-a.prob);
 let LIMIT=60;
-let F={date:(CARDS.find(c=>c.date===new Date().toLocaleDateString("en-CA"))||CARDS[0]||{}).date||"الكل",status:"الكل",league:"الكل",q:""};
+let F={date:(CARDS.find(c=>c.date===new Date().toLocaleDateString("en-CA"))||CARDS[0]||{}).date||"الكل",status:"الكل",league:"الكل",q:"",market:"الكل",ai:"0",risk:"الكل",sort:"ai"};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/&/g,"&amp;").replace(/</g,"&lt;");
 
@@ -584,16 +584,37 @@ function pick(i,j){
 function bind(){
  buttons("dates",["الكل",...uniq(CARDS.map(c=>c.date))],"date");
  buttons("statuses",["الكل","آمن","مراجعة","ABSTAIN - لا رهان"],"status");
- $("league").innerHTML=["الكل",...uniq(CARDS.map(c=>c.league))].map(v=>`<option ${F.league===v?"selected":""}>${esc(v)}</option>`).join("");
- $("league").onchange=e=>setF("league",e.target.value);
+ $("league").innerHTML=["الكل",...uniq(CARDS.map(c=>c.league))].map(v=>{const n=v==="الكل"?CARDS.length:CARDS.filter(c=>c.league===v).length;return `<option value="${esc(v)}" ${F.league===v?"selected":""}>${esc(v)} (${n})</option>`}).join("");
+ $("league").onchange=e=>setF("league",e.target.value);const _set=(k,v)=>{F[k]=v;LIMIT=60;draw(false);save();};const _sm=$("market"),_sa=$("aiMin"),_sr=$("risk"),_ss=$("sortBy");if(_sm){_sm.value=F.market||"الكل";_sm.onchange=e=>_set("market",e.target.value);}if(_sa){_sa.value=F.ai||"0";_sa.onchange=e=>_set("ai",e.target.value);}if(_sr){_sr.value=F.risk||"الكل";_sr.onchange=e=>_set("risk",e.target.value);}if(_ss){_ss.value=F.sort||"ai";_ss.onchange=e=>_set("sort",e.target.value);}sigmaInfoLoad();
  $("q").oninput=e=>{F.q=e.target.value.trim().toLowerCase();LIMIT=60;draw(false)};
 }
 """
 
-html += """function choiceHtml(c,i){
+html += """function sigmaMarket(ch){const t=((ch.kind||"")+" "+(ch.label||"")).toLowerCase();
+if(/corner|ركن/.test(t))return "ركنيات";
+if(/card|بطاق|إنذار|انذار/.test(t))return "بطاقات";
+if(/btts|both teams|كلا|يسجل الفريقان|الفريقان يسجل/.test(t))return "كلا الفريقين";
+if(/clean sheet|شباك نظيفة/.test(t))return "شباك نظيفة";
+if(/double chance|فرصة مزدوجة|1x|x2/.test(t))return "فرصة مزدوجة";
+if(/handicap|هانديكاب/.test(t))return "هانديكاب";
+if(/over|under|أكثر من|اكثر من|أقل من|اقل من|أهداف|اهداف|total goals/.test(t))return "أهداف";
+if(/فوز|تعادل|draw|home win|away win|1x2/.test(t))return "النتيجة";
+return "أخرى";}
+function sigmaRiskPass(ch){const r=F.risk||"الكل";if(r==="الكل")return true;const t=(ch.ai_risk||"").toLowerCase();if(r==="منخفضة")return /منخفض|low/.test(t);if(r==="متوسطة")return /متوسط|medium|med/.test(t);if(r==="عالية")return /عالي|مرتفع|high/.test(t);return t.includes(r);}
+function sigmaChoicePass(ch){return ((F.market||"الكل")==="الكل"||sigmaMarket(ch)===F.market)&&((+F.ai||0)===0||(+ch.ai_score||0)>=(+F.ai||0))&&sigmaRiskPass(ch);}
+function sigmaCardPass(c){const active=(F.market||"الكل")!=="الكل"||(+F.ai||0)>0||(F.risk||"الكل")!=="الكل";if(!active)return true;return !!(c.choices&&c.choices.some(sigmaChoicePass));}
+function sigmaBestAi(c){return Math.max(0,...((c.choices||[]).map(ch=>+ch.ai_score||0)));}
+function sigmaBestProb(c){return Math.max(0,...((c.choices||[]).map(ch=>+ch.prob||0)));}
+function sigmaRows(x){if(Array.isArray(x))return x;if(x&&typeof x==="object"){for(const k of ["results","matches","rows","data","items"])if(Array.isArray(x[k]))return x[k];}return [];}
+function sigmaInfoLoad(){if(window._sigmaInfoLoaded)return;window._sigmaInfoLoaded=true;const el=document.getElementById("sigmaInfo");if(!el)return;const upd=document.lastModified||"";el.innerHTML=`<span class="pill">آخر تحديث ${esc(String(upd))}</span>`;
+Promise.allSettled([fetch("data/sigma_learning.json").then(r=>r.ok?r.json():null),fetch("data/results_updates.json").then(r=>r.ok?r.json():null)]).then(([a,b])=>{let h=`<span class="pill">آخر تحديث ${esc(String(upd))}</span>`;const L=a.status==="fulfilled"?a.value:null;if(L){h+=`<span class="pill">التعلم: ${esc(String(L.history_rows??""))} مباراة</span><span class="pill">rho ${esc(String(L.best_rho??""))}</span>`;const acc=L.accuracy??L.acc??L.hit_rate;if(acc!=null)h+=`<span class="pill">الدقة ${esc(String(acc))}</span>`;if(L.generated_at)h+=`<span class="pill">تعلم ${esc(String(L.generated_at))}</span>`;}
+const R=b.status==="fulfilled"?sigmaRows(b.value):[];const fin=R.filter(r=>r&&(r.home_goals!=null||r.score||r.result)).slice(-8).reverse();if(fin.length){h+=`<div class="sigma-finished"><b>نتائج منتهية مقابل توقع سيجما</b>`+fin.map(r=>{const card=CARDS.find(c=>c.home===r.home&&c.away===r.away&&(!r.date||c.date===r.date));const top=card&&card.choices&&card.choices[0];const sc=r.score||((r.home_goals??"")+"-"+(r.away_goals??""));return `<div>${esc(String(r.date||""))} ${esc(String(r.home||""))} ${esc(String(sc))} ${esc(String(r.away||""))}${top?` • التوقع: ${esc(String(top.label))} ${esc(String(top.prob))}% ذكاء ${esc(String(top.ai_score??""))}`:""}</div>`}).join("")+"</div>";}
+el.innerHTML=h;}).catch(()=>{});}
+
+function choiceHtml(c,i){
  return c.choices.map((ch,j)=>{
-  const on=(c._pick??0)===j?"on":"";
-  return `<button class="choice ${on}" onclick="pick(${i},${j})"><span>${esc(ch.label)}<small>${esc(ch.reason)}</small></span><b>${ch.prob}%</b></button>`;
+  const on=((c._pick??0)===j?"on":"")+(sigmaChoicePass(ch)?"":" dimchoice");
+  return `<button class="choice ${on}" onclick="pick(${i},${j})"><span>${esc(ch.label)}<small>${esc(ch.reason)}${ch.ai_score!=null?` • ذكاء ${ch.ai_score}/100 ${esc(String(ch.ai_verdict||""))} • مخاطرة ${esc(String(ch.ai_risk||""))} • أودز عادل ${ch.fair_odds||""}`:""}</small></span><b>${ch.prob}%</b></button>`;
  }).join("");
 }
 function cardHtml(c,i){
@@ -619,12 +640,12 @@ html += """function draw(animate){
   (F.date==="الكل"||c.date===F.date)&&
   
   (F.league==="الكل"||c.league===F.league)&&
-  (!F.q||(c.home+" "+c.away).toLowerCase().includes(F.q))
+  (!F.q||(c.home+" "+c.away).toLowerCase().includes(F.q))&&sigmaCardPass(c)
  );
  const safe=rows.filter(([c])=>c.cls==="safe").length;
  const review=rows.filter(([c])=>c.cls==="review").length;
  const abstain=rows.filter(([c])=>c.cls==="abstain").length;
- /*11C3*/ rows.splice(0,rows.length,...rows.filter(([c])=>F.status==="الكل"||c.status===F.status));
+ /*11C3*/ rows.splice(0,rows.length,...rows.filter(([c])=>F.status==="الكل"||c.status===F.status));if(F.sort==="ai")rows.sort((a,b)=>sigmaBestAi(b[0])-sigmaBestAi(a[0]));else if(F.sort==="prob")rows.sort((a,b)=>sigmaBestProb(b[0])-sigmaBestProb(a[0]));else if(F.sort==="time")rows.sort((a,b)=>String(a[0].date+" "+(a[0].time||"")).localeCompare(String(b[0].date+" "+(b[0].time||""))));
  $("summary").innerHTML=`<span class="pill">الظاهر ${rows.length}</span><span class="pill">آمن ${safe}</span><span class="pill">مراجعة ${review}</span><span class="pill">ABSTAIN ${abstain}</span>`;
  const list=$("list");
  const render=()=>{
@@ -681,7 +702,7 @@ window.moveDay=function(dir){
 };
 window.resetFilters=function(){
  F.date=allDates.includes(today)?today:(allDates[0]||"الكل");
- F.status="الكل";F.league="الكل";F.q="";
+ F.status="الكل";F.league="الكل";F.q="";F.market="الكل";F.ai="0";F.risk="الكل";F.sort="ai";
  const q=document.getElementById("q");if(q)q.value="";
  if(typeof draw==="function")draw(true);
  setTimeout(afterFilter,220);

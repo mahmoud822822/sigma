@@ -25,6 +25,10 @@ jobs:
         run: python3 sigma_auto_update_2027.py
       - name: سيجما تنظيف التوقعات
         run: python3 sigma_clean_2027.py
+      - name: Sigma learning merge
+        run: python3 scripts/sigma_learning_merge.py || true
+      - name: Sigma learning backtest
+        run: python3 scripts/sigma_backtest.py || true
       - name: سيجما بناء الكروت
         run: python3 sigma_cards_v2.py
       - name: سيجما حفظ البيانات فقط
