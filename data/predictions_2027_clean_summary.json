@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T10:38:54",
-  "count": 1994,
+  "generated_at": "2026-12-19T14:56:11",
+  "count": 1987,
   "duplicate_count": 146,
   "by_league": {
     "CAF Champions League": 1,
     "Dutch Eredivisie": 162,
-    "English Championship": 299,
-    "English Premier League": 232,
+    "English Championship": 294,
+    "English Premier League": 231,
     "German Bundesliga": 380,
     "Italian Serie A": 232,
     "Spanish La Liga": 222,
-    "الدوري التركي": 15,
+    "الدوري التركي": 14,
     "CAF Confederation Cup": 1,
     "Portuguese Primeira Liga": 205,
     "الدوري السعودي": 29,
@@ -19,17 +19,17 @@
   },
   "by_source_tier": {
     "NEED_SOURCE": 9,
-    "SOURCE_NAMED_OPENFOOTBALL": 1690,
+    "SOURCE_NAMED_OPENFOOTBALL": 1684,
     "SOURCE_NAMED_OPENLIGADB": 190,
-    "SOURCE_NAMED_OTHER": 105
+    "SOURCE_NAMED_OTHER": 104
   },
   "by_source_file": {
     "data/matches.json": 9,
-    "data/all_matches_v3.json": 1631,
-    "data/pending.json": 58,
+    "data/all_matches_v3.json": 1626,
+    "data/pending.json": 57,
     "data/cards_simple.json": 224,
     "data/sigma_matches.json": 1,
-    "data/fixtures_live.json": 50,
+    "data/fixtures_live.json": 49,
     "data/sigma_bulk_predictions.json": 21
   },
   "missing_leagues_need_source": [
