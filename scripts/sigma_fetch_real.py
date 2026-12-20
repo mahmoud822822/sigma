@@ -34,6 +34,7 @@ TODAY=(datetime.now(timezone.utc)
  +timedelta(hours=2)).date()
 START=TODAY-timedelta(days=14)
 END=TODAY+timedelta(days=30)
+UEFA_END=TODAY+timedelta(days=75)
 def norm(x):
  s=''.join(c.lower() if c.isalnum() else ' '
   for c in str(x or ''))
@@ -194,7 +195,8 @@ def fetch_espn(results, fixtures, errors):
         total_events = 0
         code_error = None
         day = START
-        while day <= END:
+        league_end = UEFA_END if code.startswith('ue'+'fa.') else END
+        while day <= league_end:
             dates = day.strftime('%Y%m%d')
             url = ('https://site.api.espn.com/apis/site/v2'
                    '/sports/soccer/' + code +
@@ -336,7 +338,8 @@ def fetch_pitch(key,results,fixtures,errors):
             if not home or not away or not d:
                 skipped+=1
                 continue
-            if d<START.isoformat() or d>END.isoformat():
+            pitch_end=UEFA_END if label.startswith('UEFA ') else END
+            if d<START.isoformat() or d>pitch_end.isoformat():
                 skipped+=1
                 continue
             status=str(m.get('status') or '').lower()
@@ -362,7 +365,7 @@ def fetch_pitch(key,results,fixtures,errors):
     return ok_any
 
 
-def merge(old, new, keep_from, keep_to=None):
+def merge(old,new,keep_from,keep_to=None,uefa_keep_to=None):
     pitch_leagues = {str(r.get('league', '')) for r in new if str(r.get('source', '')).startswith('pitchapi')}
     d = {}
     for r in old + new:
@@ -371,7 +374,8 @@ def merge(old, new, keep_from, keep_to=None):
         day = str(r.get('date', ''))
         if day < keep_from:
             continue
-        if keep_to and day > keep_to:
+        limit=uefa_keep_to if uefa_keep_to and str(r.get('league','')).startswith('UEFA ') else keep_to
+        if limit and day > limit:
             continue
         d[row_key(r)] = r
     return sorted(d.values(), key=lambda r: (str(r.get('date', '')), str(r.get('time', '')), str(r.get('league', '')), norm(r.get('team1') or r.get('home'))))
@@ -453,7 +457,7 @@ def main():
  final_r=merge(old_r,results,keep_r)
  keep_f=(TODAY-timedelta(days=1)).isoformat()
  keep_to=(END+timedelta(days=7)).isoformat()
- final_f=merge(old_f,fixtures,keep_f,keep_to)
+ final_f=merge(old_f,fixtures,keep_f,keep_to,(UEFA_END+timedelta(days=7)).isoformat())
  save_rows('data/results_updates.json',final_r)
  save_rows('data/fixtures_live.json',final_f)
  print('FETCH_OK results',len(final_r),
