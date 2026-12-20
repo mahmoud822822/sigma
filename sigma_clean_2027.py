@@ -105,13 +105,18 @@ for m in rows:
 kept.sort(key=lambda x: (x["date"], x["league_clean"], x["home"]))
 def canon_league(x):
     x = str(x)
-    if '【entity-Champions League¦canonical_name=Champions League】' in x: return 'UEFA 【entity-Champions League¦canonical_name=Champions League】'
+    if 'Champions League' in x: return 'UEFA Champions League'
     if '\u0627\u0644\u0645\u0624\u062a\u0645\u0631' in x: return 'UEFA Confer' + 'ence League'
     if '\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a' in x: return 'UEFA Euro' + 'pa League'
     if '\u0627\u0644\u0645\u0635\u0631\u064a' in x: return 'Egyptian Premier League'
-    if '\u0627\u0644\u0633\u0639\u0648\u062f\u064a' in x: return '【entity-Saudi Pro League¦canonical_name=Saudi Pro League】'
+    if '\u0627\u0644\u0633\u0639\u0648\u062f\u064a' in x: return 'Saudi Pro League'
     if '\u0627\u0644\u062a\u0631\u0643\u064a' in x: return 'Turkish Super Lig'
     return x
+# EGYPTIAN_FIX
+for _m in kept:
+    _raw = str(_m.get('league_raw') or _m.get('league') or '')
+    if '\u0627\u0644\u0645\u0635\u0631\u064a' in _raw:
+        _m['league_clean'] = 'Egyptian Premier League'
 by_league = collections.Counter(canon_league(m["league_clean"]) for m in kept)
 by_tier = collections.Counter(m["source_tier"] for m in kept)
 by_file = collections.Counter(m["source_file"] for m in kept)
