@@ -512,6 +512,8 @@ for _k, _v in _new_elo.items():
 elo_items = [[k, set(k.split()), v] for k, v in elo.items()]
 stats_items = [[k, set(k.split()), v] for k, v in stats.items()]
 print("ELO_FALLBACK", "new_teams", len(_new_elo), "elo_total", len(elo))
+_fallback_teams = set(_new_elo.keys())
+print("FALLBACK_TEAMS", len(_fallback_teams))
 for m in kept:
     home, away = m.get("home", ""), m.get("away", "")
     tier = m.get("source_tier", "NEED_SOURCE")
@@ -526,6 +528,9 @@ for m in kept:
     status, cls, risk = card_status(tier, bp, lineup)
     if cls == "review" and best and best.get("ai_score", 0) >= 85 and bp is not None and bp >= 0.85:
         status, cls, risk = "آمن", "safe", "منخفضة"
+    if cls == "safe" and (norm(home) in _fallback_teams or norm(away) in _fallback_teams):
+        status, cls = "مراجعة", "review"
+        risk = (risk + " - Elo fallback") if risk else "Elo fallback"
     league_key = m["_league"]
     league = LEAGUE_AR.get(league_key, LEAGUE_AR.get(" " + league_key, league_key))
     cards.append({

@@ -15,10 +15,23 @@ AR = {
     "دوري أبطال أوروبا": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
 }
 
+BL2_TEAMS = {
+    "FC St. Pauli", "Hertha BSC", "Karlsruher SC",
+    "Dynamo Dresden", "VfL Bochum", "1. FC Magdeburg",
+    "VfL Wolfsburg", "DSC Arminia Bielefeld",
+    "1. FC Heidenheim 1846", "Eintracht Braunschweig",
+    "Hannover 96", "1. FC Kaiserslautern", "SV Darmstadt 98",
+    "SpVgg Greuther Fürth", "1. FC Nürnberg", "Holstein Kiel",
+    "Energie Cottbus", "VfL Osnabrück",
+}
+
+
 def canon(m):
     raw = m.get("league_raw", "")
     low = raw.lower()
     league = m.get("league", "")
+    if m.get("home") in BL2_TEAMS or m.get("away") in BL2_TEAMS:
+        return "German 2. Bundesliga"
     if raw == "BL2": return "German 2. Bundesliga"
     if raw == "BL1" or "bundesliga" in low: return "German Bundesliga"
     if raw == "England" or "premier league" in low: return "English Premier League"

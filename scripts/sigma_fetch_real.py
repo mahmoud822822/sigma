@@ -376,6 +376,37 @@ def merge(old, new, keep_from, keep_to=None):
         d[row_key(r)] = r
     return sorted(d.values(), key=lambda r: (str(r.get('date', '')), str(r.get('time', '')), str(r.get('league', '')), norm(r.get('team1') or r.get('home'))))
 
+def fetch_openligadb(results,fixtures,errors):
+ season=TODAY.year if TODAY.month>=7 else TODAY.year-1
+ try:
+  data=http_json('https://api.openligadb.de/getmatchdata/bl2/'+str(season),{'User-Agent':'Sigma/1.0'})
+ except Exception as e:
+  errors.append('openligadb '+str(e)[:200])
+  return False
+ if not isinstance(data,list):
+  errors.append('openligadb bad payload')
+  return False
+ nr=0
+ nf=0
+ for m in data:
+  home=str((m.get('team1') or {}).get('teamName') or '')
+  away=str((m.get('team2') or {}).get('teamName') or '')
+  dt=str(m.get('matchDateTime') or '')
+  if not home or not away or len(dt)<10:
+   continue
+  if m.get('matchIsFinished'):
+   fin=[r for r in (m.get('matchResults') or []) if r.get('resultTypeID')==2]
+   if not fin:
+    fin=(m.get('matchResults') or [])[-1:]
+   if fin and fin[0].get('pointsTeam1') is not None and fin[0].get('pointsTeam2') is not None:
+    add_result(results,dt[:10],'German 2. Bundesliga',home,away,fin[0]['pointsTeam1'],fin[0]['pointsTeam2'],'openligadb')
+    nr+=1
+  else:
+   add_fixture(fixtures,dt[:10],dt[11:16],'German 2. Bundesliga',home,away,'openligadb')
+   nf+=1
+ print('OPENLIGADB','results',nr,'fixtures',nf)
+ return nr+nf>0
+
 def main():
  print('سيجما جلب حقيقي',START,'to',END)
  token=os.environ.get(
@@ -409,15 +440,16 @@ def main():
   ok2=fetch_af(key,results,fixtures,errors)
  ok3=fetch_espn(results,fixtures,errors)
  ok4=fetch_pitch(pitch_key,results,fixtures,errors)
+ ok5=fetch_openligadb(results,fixtures,errors)
  for e in errors:
   print('FETCH_ERROR',e)
   print('::warning::'+e)
- if not ok1 and not ok2 and not ok3 and not ok4:
+ if not ok1 and not ok2 and not ok3 and not ok4 and not ok5:
   print('FETCH_STOP both sources failed')
   return 1
  old_r=load_rows('data/results_updates.json')
  old_f=load_rows('data/fixtures_live.json')
- keep_r=(START-timedelta(days=45)).isoformat()
+ keep_r=date(TODAY.year if TODAY.month>=7 else TODAY.year-1,7,1).isoformat()
  final_r=merge(old_r,results,keep_r)
  keep_f=(TODAY-timedelta(days=1)).isoformat()
  keep_to=(END+timedelta(days=7)).isoformat()
