@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T00:55:31",
+  "generated_at": "2026-12-20T01:05:05",
   "count": 1996,
-  "duplicate_count": 132,
+  "duplicate_count": 133,
   "by_league": {
     "CAF Confederation Cup": 1,
     "Dutch Eredivisie": 159,
@@ -26,10 +26,10 @@
   "by_source_file": {
     "data/matches.json": 3,
     "data/all_matches_v3.json": 1617,
-    "data/fixtures_live.json": 65,
-    "data/cards_simple.json": 250,
+    "data/fixtures_live.json": 87,
     "data/sigma_bulk_predictions.json": 21,
-    "data/pending.json": 40
+    "data/pending.json": 40,
+    "data/cards_simple.json": 228
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",
