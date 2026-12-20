@@ -554,6 +554,10 @@ for m in kept:
     })
 
 # SIGMA_IDENTITY_DEDUPE_V1
+# SIGMA_TURKISH_KEY_V2
+for _r in cards:
+    if _r.get("league_key") == "الدوري التركي":
+        _r["league_key"] = "Turkish Super Lig"
 def _sigma_norm_team(x):
     return ' '.join(str(x or '').strip().lower().split())
 def _sigma_card_rank(r):
