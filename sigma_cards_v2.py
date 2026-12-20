@@ -70,6 +70,7 @@ def norm(s):
     s = s.replace("man city", "manchester city").replace("man utd", "manchester united")
     s = s.replace("fc bayern munchen", "bayern munich").replace("bayern munchen", "bayern munich")
     s = re.sub(r"[^0-9a-z]+", " ", s)
+    s = s.replace("vitoria sc", "vitoria guimaraes")
     stop = {"fc", "afc", "cf", "cfc", "sc", "club", "sv", "tsg", "fsv", "vfl", "ac", "as", "ss", "us", "acf", "calcio", "1913", "1"}
     s = " ".join(x for x in s.split() if x not in stop)
     alias = {"newcastle united": "newcastle", "tottenham hotspur": "tottenham", "brighton hove albion": "brighton", "west ham united": "west ham", "leeds united": "leeds", "wolverhampton wanderers": "wolverhampton", "wolves": "wolverhampton"}

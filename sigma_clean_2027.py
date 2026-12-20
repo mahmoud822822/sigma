@@ -71,7 +71,7 @@ def priority(m):
 def norm(s):
     s = str(s).lower()
     s = s.replace("man city", "manchester city").replace("man utd", "manchester united")
-    s = s.replace("【entity-vitória sc¦canonical_name=vitória sc】", "vitória guimarães")
+    s = s.replace("vitória sc", "vitória guimarães")
     s = s.replace("fc bayern münchen", "bayern munich").replace("bayern münchen", "bayern munich")
     s = re.sub(r"[^0-9a-z]+", " ", s)
     stop = {"fc", "afc", "cf", "cfc", "sc", "club", "sv", "tsg", "fsv", "vfl", "ac", "as", "ss", "us", "acf", "calcio", "1913", "1"}
