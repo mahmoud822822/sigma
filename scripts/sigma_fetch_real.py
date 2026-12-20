@@ -240,7 +240,7 @@ def fetch_espn(results, fixtures, errors):
                 status = ((comp.get('status') or {}).get('type') or {})
                 state = status.get('state', '')
                 completed = bool(status.get('completed'))
-                source = '【entity-espn¦canonical_name=ESPN】.com scoreboard ' + code
+                source = 'ESPN scoreboard ' + code
                 if completed and str(hg).isdigit() and str(ag).isdigit():
                     add_result(results, d, league, home, away, int(hg), int(ag), source)
                     fin += 1
