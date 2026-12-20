@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T07:55:35",
-  "count": 2085,
-  "duplicate_count": 177,
+  "generated_at": "2026-12-20T08:07:03",
+  "count": 2065,
+  "duplicate_count": 158,
   "by_league": {
     "Dutch Eredivisie": 159,
     "English Premier League": 225,
     "German 2. Bundesliga": 165,
     "German Bundesliga": 204,
     "Italian Serie A": 230,
-    "Portuguese Primeira Liga": 205,
+    "Portuguese Primeira Liga": 185,
     "Spanish La Liga": 220,
     "Turkish Super Lig": 40,
     "Saudi Pro League": 47,
@@ -20,18 +20,17 @@
   },
   "by_source_tier": {
     "SOURCE_NAMED_OPENFOOTBALL": 1657,
-    "SOURCE_NAMED_FOOTBALL_DATA": 50,
+    "SOURCE_NAMED_FOOTBALL_DATA": 49,
     "SOURCE_NAMED_OPENLIGADB": 186,
     "SOURCE_NAMED_ESPN": 9,
-    "SOURCE_NAMED_PITCHAPI": 164,
-    "SOURCE_NAMED_OTHER": 19
+    "SOURCE_NAMED_PITCHAPI": 164
   },
   "by_source_file": {
     "data/all_matches_v3.json": 1617,
-    "data/fixtures_live.json": 247,
+    "data/fixtures_live.json": 221,
+    "data/cards_simple.json": 166,
     "data/sigma_bulk_predictions.json": 21,
-    "data/pending.json": 40,
-    "data/cards_simple.json": 160
+    "data/pending.json": 40
   },
   "missing_leagues_need_source": [
     "UEFA Conference League"
