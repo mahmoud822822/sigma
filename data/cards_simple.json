@@ -1,7 +1,7 @@
 {
   "count": 2005,
-  "duplicates_marked": 350,
-  "identity_duplicates_removed": 108,
+  "duplicates_marked": 380,
+  "identity_duplicates_removed": 78,
   "cards": [
     {
       "date": "2026-12-20",
@@ -1292,7 +1292,7 @@
     },
     {
       "date": "2026-12-20",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "1. FC Heidenheim 1846",
@@ -1425,17 +1425,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 83.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.5/100)، مخاطرة منخفضة، أودز عادل 1.2."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2026-12-20",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Hannover 96",
@@ -1568,17 +1568,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 85.6%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (82.1/100)، مخاطرة منخفضة، أودز عادل 1.17."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2026-12-20",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "SV Darmstadt 98",
@@ -1711,13 +1711,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 85.3%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.5/100)، مخاطرة منخفضة، أودز عادل 1.17."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2026-12-20",
@@ -7298,7 +7298,7 @@
     },
     {
       "date": "2026-12-22",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Abo Qir Semad",
@@ -7431,17 +7431,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 87.2%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.3/100)، مخاطرة منخفضة، أودز عادل 1.15."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-22",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Asyut Petroleum",
@@ -7574,17 +7574,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 87.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.6/100)، مخاطرة منخفضة، أودز عادل 1.14."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-22",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Ghazl Al Mahalla",
@@ -7717,17 +7717,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 87.2%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.3/100)، مخاطرة منخفضة، أودز عادل 1.15."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-22",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "National Bank",
@@ -7860,13 +7860,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 89.6%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.2/100)، مخاطرة منخفضة، أودز عادل 1.12."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-22",
@@ -8156,7 +8156,7 @@
     },
     {
       "date": "2026-12-23",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Al Masry SC",
@@ -8289,17 +8289,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 87.2%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.2/100)، مخاطرة منخفضة، أودز عادل 1.15."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-23",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Smouha SC",
@@ -8432,17 +8432,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 88.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.9/100)، مخاطرة منخفضة، أودز عادل 1.13."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-23",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Zamalek SC",
@@ -8575,17 +8575,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 84.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.1/100)، مخاطرة منخفضة، أودز عادل 1.18."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-24",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Al Ittihad Alexandria",
@@ -8718,17 +8718,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 83.6%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.3/100)، مخاطرة منخفضة، أودز عادل 1.2."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-24",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Ceramica Cleopatra",
@@ -8861,17 +8861,17 @@
       "status": "آمن",
       "cls": "safe",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 90.3%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (85.4/100)، مخاطرة منخفضة، أودز عادل 1.11."
       ],
       "risk": "منخفضة",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-24",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Suez Petrojet",
@@ -9004,13 +9004,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 83.9%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (79.9/100)، مخاطرة منخفضة، أودز عادل 1.19."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-26",
@@ -11731,7 +11731,7 @@
     },
     {
       "date": "2026-12-27",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Al Sharkeyah-ENPPI",
@@ -11864,17 +11864,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 83.7%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.4/100)، مخاطرة منخفضة، أودز عادل 1.19."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-27",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Pyramids FC",
@@ -12007,13 +12007,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 90.3%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (82.9/100)، مخاطرة منخفضة، أودز عادل 1.11."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-27",
@@ -13161,7 +13161,7 @@
     },
     {
       "date": "2026-12-28",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Al Ahly SC",
@@ -13294,17 +13294,17 @@
       "status": "آمن",
       "cls": "safe",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 89.2%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (89.0/100)، مخاطرة منخفضة، أودز عادل 1.12."
       ],
       "risk": "منخفضة",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-28",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Al Mokawloon Al Arab",
@@ -13437,17 +13437,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 85.4%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.4/100)، مخاطرة منخفضة، أودز عادل 1.17."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-28",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "El Gouna FC",
@@ -13580,17 +13580,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 84.0%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.0/100)، مخاطرة منخفضة، أودز عادل 1.19."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-28",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Olympic El Qanah FC",
@@ -13723,13 +13723,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 87.8%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.0/100)، مخاطرة منخفضة، أودز عادل 1.14."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-28",
@@ -14162,7 +14162,7 @@
     },
     {
       "date": "2026-12-29",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Modern Sport FC",
@@ -14295,17 +14295,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 83.7%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.4/100)، مخاطرة منخفضة، أودز عادل 1.19."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-29",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Tala'ea El Gaish",
@@ -14438,17 +14438,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 85.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (79.5/100)، مخاطرة منخفضة، أودز عادل 1.17."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-29",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Wadi Degla FC",
@@ -14581,17 +14581,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 87.8%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.0/100)، مخاطرة منخفضة، أودز عادل 1.14."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-29",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "ZED FC",
@@ -14724,13 +14724,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 90.1%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.0/100)، مخاطرة منخفضة، أودز عادل 1.11."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2026-12-29",
@@ -27175,7 +27175,7 @@
     },
     {
       "date": "2027-01-04",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Pyramids FC",
@@ -27308,17 +27308,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 88.0%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.2/100)، مخاطرة منخفضة، أودز عادل 1.14."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-04",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Smouha SC",
@@ -27451,17 +27451,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 85.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (79.5/100)، مخاطرة منخفضة، أودز عادل 1.17."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-04",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Zamalek SC",
@@ -27594,13 +27594,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 84.0%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.5/100)، مخاطرة منخفضة، أودز عادل 1.19."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-04",
@@ -27890,7 +27890,7 @@
     },
     {
       "date": "2027-01-05",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "El Gouna FC",
@@ -28023,17 +28023,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 90.3%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.9/100)، مخاطرة منخفضة، أودز عادل 1.11."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-05",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Ghazl Al Mahalla",
@@ -28166,17 +28166,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 85.1%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.1/100)، مخاطرة منخفضة، أودز عادل 1.18."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-05",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Suez Petrojet",
@@ -28309,13 +28309,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 86.6%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (82.6/100)، مخاطرة منخفضة، أودز عادل 1.15."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-05",
@@ -29463,7 +29463,7 @@
     },
     {
       "date": "2027-01-06",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Abo Qir Semad",
@@ -29596,17 +29596,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 88.1%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.2/100)، مخاطرة منخفضة، أودز عادل 1.14."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-06",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Al Masry SC",
@@ -29739,17 +29739,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 87.0%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.4/100)، مخاطرة منخفضة، أودز عادل 1.15."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-06",
-      "time": "17:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "Asyut Petroleum",
@@ -29882,17 +29882,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 86.4%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (82.4/100)، مخاطرة منخفضة، أودز عادل 1.16."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-06",
-      "time": "20:00",
+      "time": "",
       "league": "الدوري المصري",
       "league_key": "Egyptian Premier League",
       "home": "National Bank",
@@ -30025,13 +30025,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: PITCHAPI",
+        "المصدر مسمى: OTHER",
         "الحساب من فرق Elo وأفضلية الأرض",
         "أعلى اختيار 91.2%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.8/100)، مخاطرة منخفضة، أودز عادل 1.1."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_PITCHAPI"
+      "source": "SOURCE_NAMED_OTHER"
     },
     {
       "date": "2027-01-06",
@@ -42047,7 +42047,7 @@
     },
     {
       "date": "2027-01-15",
-      "time": "18:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "DSC Arminia Bielefeld",
@@ -42180,17 +42180,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 89.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.9/100)، مخاطرة منخفضة، أودز عادل 1.12."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-15",
-      "time": "18:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "SpVgg Greuther Fürth",
@@ -42323,13 +42323,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 86.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (82.8/100)، مخاطرة منخفضة، أودز عادل 1.16."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-15",
@@ -47195,7 +47195,7 @@
     },
     {
       "date": "2027-01-16",
-      "time": "13:00",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "1. FC Magdeburg",
@@ -47328,17 +47328,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 89.9%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.6/100)، مخاطرة منخفضة، أودز عادل 1.11."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-16",
-      "time": "13:00",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Eintracht Braunschweig",
@@ -47471,17 +47471,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 87.3%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.3/100)، مخاطرة منخفضة، أودز عادل 1.15."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-16",
-      "time": "20:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Hertha BSC",
@@ -47614,17 +47614,17 @@
       "status": "آمن",
       "cls": "safe",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 90.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (85.8/100)، مخاطرة منخفضة، أودز عادل 1.1."
       ],
       "risk": "منخفضة",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-16",
-      "time": "13:00",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Holstein Kiel",
@@ -47757,13 +47757,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 84.4%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.6/100)، مخاطرة منخفضة، أودز عادل 1.18."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-16",
@@ -52057,7 +52057,7 @@
     },
     {
       "date": "2027-01-17",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "1. FC Kaiserslautern",
@@ -52190,17 +52190,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 89.4%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.4/100)، مخاطرة منخفضة، أودز عادل 1.12."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-17",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Dynamo Dresden",
@@ -52333,17 +52333,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 85.7%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.7/100)، مخاطرة منخفضة، أودز عادل 1.17."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-17",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "VfL Osnabrück",
@@ -52476,13 +52476,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 88.8%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.8/100)، مخاطرة منخفضة، أودز عادل 1.13."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-17",
@@ -62353,7 +62353,7 @@
     },
     {
       "date": "2027-01-22",
-      "time": "18:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Dynamo Dresden",
@@ -62486,17 +62486,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 83.2%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (81.3/100)، مخاطرة منخفضة، أودز عادل 1.2."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-22",
-      "time": "18:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Eintracht Braunschweig",
@@ -62629,13 +62629,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 84.4%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.4/100)، مخاطرة منخفضة، أودز عادل 1.18."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-23",
@@ -67644,7 +67644,7 @@
     },
     {
       "date": "2027-01-23",
-      "time": "",
+      "time": "20:30",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "1. FC Kaiserslautern",
@@ -67777,17 +67777,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: OPENLIGADB",
+        "المصدر مسمى: LIVE",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 87.1%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (83.1/100)، مخاطرة منخفضة، أودز عادل 1.15."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_OPENLIGADB"
+      "source": "SOURCE_NAMED_LIVE"
     },
     {
       "date": "2027-01-23",
-      "time": "13:00",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Hannover 96",
@@ -67920,17 +67920,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 84.1%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.3/100)، مخاطرة منخفضة، أودز عادل 1.19."
       ],
       "risk": "النسبة أقل من 85%، التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-23",
-      "time": "13:00",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Hertha BSC",
@@ -68063,17 +68063,17 @@
       "status": "آمن",
       "cls": "safe",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 88.5%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (87.4/100)، مخاطرة منخفضة، أودز عادل 1.13."
       ],
       "risk": "منخفضة",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-23",
-      "time": "13:00",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "VfL Osnabrück",
@@ -68206,13 +68206,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 88.2%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (84.0/100)، مخاطرة منخفضة، أودز عادل 1.13."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-23",
@@ -70075,7 +70075,7 @@
     },
     {
       "date": "2027-01-24",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "DSC Arminia Bielefeld",
@@ -70208,17 +70208,17 @@
       "status": "آمن",
       "cls": "safe",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 87.4%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (86.3/100)، مخاطرة منخفضة، أودز عادل 1.14."
       ],
       "risk": "منخفضة",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-24",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "Holstein Kiel",
@@ -70351,17 +70351,17 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 86.3%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (82.5/100)، مخاطرة منخفضة، أودز عادل 1.16."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-24",
-      "time": "13:30",
+      "time": "",
       "league": "الألماني درجة تانية",
       "league_key": "German 2. Bundesliga",
       "home": "SpVgg Greuther Fürth",
@@ -70494,13 +70494,13 @@
       "status": "مراجعة",
       "cls": "review",
       "reasons": [
-        "المصدر مسمى: LIVE",
+        "المصدر مسمى: OPENLIGADB",
         "الحساب من أهداف الفريقين في النتائج التاريخية",
         "أعلى اختيار 86.3%، وحد الأمان عندنا 85%",
         "رأي الذكاء في الاختيار الأول: ممتاز (80.3/100)، مخاطرة منخفضة، أودز عادل 1.16."
       ],
       "risk": "التشكيل غير مؤكد",
-      "source": "SOURCE_NAMED_LIVE"
+      "source": "SOURCE_NAMED_OPENLIGADB"
     },
     {
       "date": "2027-01-24",

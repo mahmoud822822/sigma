@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-20T05:05:55",
+  "generated_at": "2026-12-20T06:32:02",
   "count": 2032,
   "duplicate_count": 133,
   "by_league": {
     "CAF Confederation Cup": 1,
     "Dutch Eredivisie": 159,
-    "English Premier League": 255,
+    "English Premier League": 225,
     "German 2. Bundesliga": 165,
     "German Bundesliga": 204,
     "Italian Serie A": 231,
     "Portuguese Primeira Liga": 205,
     "Spanish La Liga": 221,
-    "الدوري التركي": 22,
-    "الدوري السعودي": 29,
+    "Turkish Super Lig": 22,
+    "Saudi Pro League": 29,
+    "Egyptian Premier League": 30,
     "English Championship": 288,
     "French Ligue 1": 180,
-    "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36,
-    "الدوري الأوروبي": 36
+    "UEFA Champions League": 36,
+    "UEFA Europa League": 36
   },
   "by_source_tier": {
     "NEED_SOURCE": 3,
@@ -27,16 +28,12 @@
   "by_source_file": {
     "data/matches.json": 3,
     "data/all_matches_v3.json": 1617,
-    "data/fixtures_live.json": 135,
-    "data/cards_simple.json": 216,
+    "data/fixtures_live.json": 154,
     "data/sigma_bulk_predictions.json": 21,
-    "data/pending.json": 40
+    "data/pending.json": 40,
+    "data/cards_simple.json": 197
   },
   "missing_leagues_need_source": [
-    "Egyptian Premier League",
-    "Saudi Pro League",
-    "Turkish Super Lig",
-    "UEFA Europa League",
     "UEFA Conference League"
   ]
 }

@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-20T05:05:55",
+  "generated_at": "2026-12-20T06:32:02",
   "count": 2032,
   "duplicate_count": 133,
   "by_league": {
     "CAF Confederation Cup": 1,
     "Dutch Eredivisie": 159,
-    "English Premier League": 255,
+    "English Premier League": 225,
     "German 2. Bundesliga": 165,
     "German Bundesliga": 204,
     "Italian Serie A": 231,
     "Portuguese Primeira Liga": 205,
     "Spanish La Liga": 221,
-    "الدوري التركي": 22,
-    "الدوري السعودي": 29,
+    "Turkish Super Lig": 22,
+    "Saudi Pro League": 29,
+    "Egyptian Premier League": 30,
     "English Championship": 288,
     "French Ligue 1": 180,
-    "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36,
-    "الدوري الأوروبي": 36
+    "UEFA Champions League": 36,
+    "UEFA Europa League": 36
   },
   "by_source_tier": {
     "NEED_SOURCE": 3,
@@ -27,16 +28,12 @@
   "by_source_file": {
     "data/matches.json": 3,
     "data/all_matches_v3.json": 1617,
-    "data/fixtures_live.json": 135,
-    "data/cards_simple.json": 216,
+    "data/fixtures_live.json": 154,
     "data/sigma_bulk_predictions.json": 21,
-    "data/pending.json": 40
+    "data/pending.json": 40,
+    "data/cards_simple.json": 197
   },
   "missing_leagues_need_source": [
-    "Egyptian Premier League",
-    "Saudi Pro League",
-    "Turkish Super Lig",
-    "UEFA Europa League",
     "UEFA Conference League"
   ],
   "matches": [
@@ -883,11 +880,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "1. FC Heidenheim 1846",
       "away": "Eintracht Braunschweig",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -936,7 +933,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -967,11 +964,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Hannover 96",
       "away": "1. FC Kaiserslautern",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1020,7 +1017,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -1051,11 +1048,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "SV Darmstadt 98",
       "away": "SpVgg Greuther Fürth",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1104,7 +1101,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -4992,7 +4989,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5076,7 +5073,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5160,7 +5157,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5244,7 +5241,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5328,7 +5325,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 88.7%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5412,7 +5409,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 87.2%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5496,7 +5493,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5580,7 +5577,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5664,7 +5661,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.6%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -5748,7 +5745,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -7428,7 +7425,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -7764,7 +7761,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 78.5%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -8688,7 +8685,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.2%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -8772,7 +8769,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -8856,7 +8853,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 85.4%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -8940,7 +8937,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -10200,7 +10197,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 81.7%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -10284,7 +10281,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.3%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -10452,7 +10449,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -10536,7 +10533,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 82.9%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -16584,7 +16581,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.8%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -16668,7 +16665,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 85.6%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -16752,7 +16749,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -17088,7 +17085,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 79.2%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -17256,7 +17253,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -17424,7 +17421,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -17592,7 +17589,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -17676,7 +17673,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 80.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -17760,7 +17757,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -18180,7 +18177,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
-      "league_clean": "English Premier League",
+      "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -25159,11 +25156,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "DSC Arminia Bielefeld",
       "away": "Hannover 96",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -25212,7 +25209,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -25243,11 +25240,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "SpVgg Greuther Fürth",
       "away": "Karlsruher SC",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -25296,7 +25293,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28603,11 +28600,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "1. FC Magdeburg",
       "away": "1. FC Heidenheim 1846",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28656,7 +28653,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28687,11 +28684,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Eintracht Braunschweig",
       "away": "FC St. Pauli",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28740,7 +28737,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28771,11 +28768,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Hertha BSC",
       "away": "1. FC Nürnberg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28824,7 +28821,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28855,11 +28852,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Holstein Kiel",
       "away": "VfL Bochum",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28908,7 +28905,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30787,11 +30784,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "1. FC Kaiserslautern",
       "away": "Energie Cottbus",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -30840,7 +30837,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30871,11 +30868,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Dynamo Dresden",
       "away": "VfL Wolfsburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -30924,7 +30921,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30955,11 +30952,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "VfL Osnabrück",
       "away": "SV Darmstadt 98",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31008,7 +31005,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -34476,7 +34473,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.7%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -34560,7 +34557,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -34644,7 +34641,7 @@
           "reason": "الأضمن حسابيا فوز FC Porto بنسبة 88.3%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -34728,7 +34725,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -34812,7 +34809,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.5%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -34896,7 +34893,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -34980,7 +34977,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 79.7%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35064,7 +35061,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.0%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35148,7 +35145,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.2%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35232,7 +35229,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.1%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35316,7 +35313,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.9%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35400,7 +35397,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.0%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35484,7 +35481,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.1%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35568,7 +35565,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35652,7 +35649,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.2%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35736,7 +35733,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 79.0%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35820,7 +35817,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 89.3%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -35904,7 +35901,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 89.5%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -37507,11 +37504,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Dynamo Dresden",
       "away": "1. FC Nürnberg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -37560,7 +37557,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -37591,11 +37588,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Magdeburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -37644,7 +37641,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40615,11 +40612,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Kaiserslautern",
       "away": "VfL Wolfsburg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40668,7 +40665,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40699,11 +40696,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Hannover 96",
       "away": "Energie Cottbus",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40752,7 +40749,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40783,11 +40780,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Hertha BSC",
       "away": "VfL Bochum",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40836,7 +40833,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40867,11 +40864,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "VfL Osnabrück",
       "away": "1. FC Heidenheim 1846",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40920,7 +40917,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -42043,11 +42040,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "DSC Arminia Bielefeld",
       "away": "Karlsruher SC",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42096,7 +42093,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -42127,11 +42124,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "Holstein Kiel",
       "away": "SV Darmstadt 98",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42180,7 +42177,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -42211,11 +42208,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "SpVgg Greuther Fürth",
       "away": "FC St. Pauli",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42264,7 +42261,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -45984,7 +45981,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 78.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46068,7 +46065,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.1%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46152,7 +46149,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46236,7 +46233,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.2%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46320,7 +46317,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 92.3%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46404,7 +46401,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.1%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46488,7 +46485,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.2%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46572,7 +46569,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.9%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46656,7 +46653,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.2%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46740,7 +46737,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.7%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46824,7 +46821,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.1%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46908,7 +46905,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -46992,7 +46989,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 96.9%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -47076,7 +47073,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 92.4%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -47160,7 +47157,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.5%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -47244,7 +47241,7 @@
           "reason": "الأضمن حسابيا Under 3.5 بنسبة 77.1%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -47328,7 +47325,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.0%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -47412,7 +47409,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.6%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -179810,7 +179807,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.9%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20,
       "duplicate_of": {
@@ -179900,7 +179897,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.6%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20,
       "duplicate_of": {
@@ -179995,7 +179992,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-01-23",
-        "source_file": "data/fixtures_live.json",
+        "source_file": "data/cards_simple.json",
         "home": "1. FC Kaiserslautern",
         "away": "VfL Wolfsburg"
       }
@@ -180080,7 +180077,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.7%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20,
       "duplicate_of": {
@@ -180170,7 +180167,7 @@
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.8%"
         }
       ],
-      "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "league_clean": "UEFA Champions League",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20,
       "duplicate_of": {
