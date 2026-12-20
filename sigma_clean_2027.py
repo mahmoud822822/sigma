@@ -114,8 +114,8 @@ def canon_league(x):
     return x
 # EGYPTIAN_FIX
 for _m in kept:
-    _raw = str(_m.get('league_raw') or _m.get('league') or '')
-    if '\u0627\u0644\u0645\u0635\u0631\u064a' in _raw:
+    _raw = str(_m.get('league_raw') or '') + ' ' + str(_m.get('league') or '')
+    if 'Egyptian' in _raw or '\u0627\u0644\u0645\u0635\u0631\u064a' in _raw:
         _m['league_clean'] = 'Egyptian Premier League'
 by_league = collections.Counter(canon_league(m["league_clean"]) for m in kept)
 by_tier = collections.Counter(m["source_tier"] for m in kept)
