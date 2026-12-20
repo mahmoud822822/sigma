@@ -49,6 +49,7 @@ def canon(m):
 def tier(m):
     src = " ".join(str(m.get(k, "")) for k in ["source", "source_detail", "sourceDetail"]).lower()
     f = m.get("source_file", "")
+    if f.endswith("matches.json"): return "NEED_SOURCE"
     if "http" in src: return "VERIFIED_URL"
     if "openfootball" in src or f.endswith("all_matches_v3.json"): return "SOURCE_NAMED_OPENFOOTBALL"
     if "openligadb" in src or (f.endswith("sigma_bulk_predictions.json") and m.get("league_raw") in ["BL1", "BL2"]): return "SOURCE_NAMED_OPENLIGADB"
@@ -61,7 +62,7 @@ def priority(m):
     if f.endswith("all_matches_v3.json"): p = 100
     elif f.endswith("sigma_bulk_predictions.json"): p = 90
     elif f.endswith("pending.json"): p = 80
-    elif f.endswith("matches.json"): p = 70
+    elif f.endswith("matches.json"): p = 0
     elif f.endswith("sigma_all_13_matches.json"): p = 40
     elif f.endswith("sigma_bulk_predictions_v43.json"): p = 30
     if tier(m) != "NEED_SOURCE": p += 20

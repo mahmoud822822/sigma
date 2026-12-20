@@ -517,6 +517,8 @@ print("FALLBACK_TEAMS", len(_fallback_teams))
 for m in kept:
     home, away = m.get("home", ""), m.get("away", "")
     tier = m.get("source_tier", "NEED_SOURCE")
+    if tier == "NEED_SOURCE":
+        continue
     eh, ea = lookup(elo_items, elo, home), lookup(elo_items, elo, away)
     sh, sa = lookup(stats_items, stats, home), lookup(stats_items, stats, away)
     lineup = bool(getf(m, ["lineup_confirmed", "confirmed_lineup", "lineups_confirmed"]))
