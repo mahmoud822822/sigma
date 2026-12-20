@@ -1,36 +1,35 @@
 {
-  "generated_at": "2026-12-19T23:48:49",
-  "count": 2010,
-  "duplicate_count": 140,
+  "generated_at": "2026-12-20T00:55:31",
+  "count": 1996,
+  "duplicate_count": 132,
   "by_league": {
-    "CAF Champions League": 1,
-    "English Premier League": 258,
-    "German Bundesliga": 375,
-    "Italian Serie A": 232,
-    "Spanish La Liga": 222,
-    "الدوري التركي": 24,
     "CAF Confederation Cup": 1,
     "Dutch Eredivisie": 159,
+    "English Premier League": 255,
+    "German 2. Bundesliga": 165,
+    "German Bundesliga": 204,
+    "Italian Serie A": 231,
     "Portuguese Primeira Liga": 205,
+    "Spanish La Liga": 221,
+    "الدوري التركي": 22,
     "الدوري السعودي": 29,
     "English Championship": 288,
     "French Ligue 1": 180,
     "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36
   },
   "by_source_tier": {
-    "NEED_SOURCE": 10,
-    "SOURCE_NAMED_OPENFOOTBALL": 1666,
-    "SOURCE_NAMED_OPENLIGADB": 190,
-    "SOURCE_NAMED_OTHER": 144
+    "NEED_SOURCE": 3,
+    "SOURCE_NAMED_OPENFOOTBALL": 1657,
+    "SOURCE_NAMED_OTHER": 150,
+    "SOURCE_NAMED_OPENLIGADB": 186
   },
   "by_source_file": {
-    "data/matches.json": 9,
-    "data/pending.json": 49,
-    "data/prediction_archive.json": 1,
-    "data/cards_simple.json": 255,
-    "data/fixtures_live.json": 58,
+    "data/matches.json": 3,
     "data/all_matches_v3.json": 1617,
-    "data/sigma_bulk_predictions.json": 21
+    "data/fixtures_live.json": 65,
+    "data/cards_simple.json": 250,
+    "data/sigma_bulk_predictions.json": 21,
+    "data/pending.json": 40
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",

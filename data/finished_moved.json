@@ -1,5 +1,285 @@
 [
   {
+    "away": "Newcastle",
+    "awayAr": "نيوكاسل",
+    "btts": 52,
+    "corners": "9-12",
+    "date": "2026-12-19",
+    "evidenceAr": "برينتفورد خامس وبدون هزيمة في 5 وسجل 28 واستقبل 13، ونيوكاسل عاشر.",
+    "evidenceEn": "Brentford are fifth, unbeaten in five, scored 28 and conceded 13.",
+    "home": "Brentford",
+    "homeAr": "برينتفورد",
+    "id": "bre-new-20261219",
+    "league": "Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "over25": 54,
+    "probs": [
+      42,
+      30,
+      28
+    ],
+    "score": "2-1",
+    "status": "scheduled",
+    "time": "14:30",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 54,
+    "baseProbs": [
+      42,
+      30,
+      28
+    ],
+    "baseOver25": 54,
+    "baseBtts": 52,
+    "researched": true
+  },
+  {
+    "away": "Eintracht Frankfurt",
+    "awayAr": "آينتراخت فرانكفورت",
+    "btts": 58,
+    "corners": "10-12",
+    "date": "2026-12-19",
+    "evidenceAr": "ليفركوزن تاني وفاز 5 ورا بعض وسجل 14 واستقبل 2 في آخر 5، وفرانكفورت سادس وبدون هزيمة في 5.",
+    "evidenceEn": "Leverkusen won five straight, scoring 14 and conceding 2.",
+    "home": "Bayer Leverkusen",
+    "homeAr": "باير ليفركوزن",
+    "id": "lev-fra-20261219",
+    "league": "Bundesliga",
+    "leagueAr": "الدوري الألماني",
+    "over25": 64,
+    "probs": [
+      60,
+      22,
+      18
+    ],
+    "score": "2-1",
+    "status": "scheduled",
+    "time": "16:30",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 64,
+    "baseProbs": [
+      60,
+      22,
+      18
+    ],
+    "baseOver25": 64,
+    "baseBtts": 58,
+    "researched": true
+  },
+  {
+    "away": "Young Africans",
+    "awayAr": "يانج أفريكانز",
+    "btts": 40,
+    "corners": "8-10",
+    "date": "2026-12-19",
+    "evidenceAr": "الزمالك 6 نقاط من فوزين، ويانج أفريكانز بدون نقاط وحارسه موقوف بعد الطرد، مع غياب أحمد ربيع للإيقاف.",
+    "evidenceEn": "Zamalek have 6 points; Young Africans have none and their goalkeeper is suspended.",
+    "home": "Zamalek",
+    "homeAr": "الزمالك",
+    "id": "zam-you-20261219",
+    "league": "CAF Champions League",
+    "leagueAr": "دوري أبطال أفريقيا",
+    "over25": 48,
+    "probs": [
+      65,
+      23,
+      12
+    ],
+    "score": "2-0",
+    "status": "scheduled",
+    "time": "18:00",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 65,
+    "baseProbs": [
+      65,
+      23,
+      12
+    ],
+    "baseOver25": 48,
+    "baseBtts": 40,
+    "researched": true
+  },
+  {
+    "away": "Como",
+    "awayAr": "كومو",
+    "btts": 42,
+    "corners": "9-11",
+    "date": "2026-12-19",
+    "evidenceAr": "ميلان تالت وبدون هزيمة في آخر 5 وفاز 4 وسجل 10 واستقبل 3، وكومو خامس وما سجلش في آخر 3 بره أرضه.",
+    "evidenceEn": "Milan are unbeaten in five; Como failed to score in three straight away games.",
+    "home": "AC Milan",
+    "homeAr": "ميلان",
+    "id": "mil-com-20261219",
+    "league": "Serie A",
+    "leagueAr": "الدوري الإيطالي",
+    "over25": 46,
+    "probs": [
+      52,
+      28,
+      20
+    ],
+    "score": "2-0",
+    "status": "scheduled",
+    "time": "",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 58,
+    "baseProbs": [
+      52,
+      28,
+      20
+    ],
+    "baseOver25": 46,
+    "baseBtts": 42,
+    "researched": true
+  },
+  {
+    "away": "Tottenham",
+    "awayAr": "توتنهام",
+    "btts": 60,
+    "corners": "10-12",
+    "date": "2026-12-19",
+    "evidenceAr": "ليفربول رابع وتوتنهام 12، والغيابات الدفاعية عند الطرفين مخليين الأهداف وBTTS أقوى من فوز صريح.",
+    "evidenceEn": "Liverpool are fourth and Tottenham twelfth, with defensive absences on both sides.",
+    "home": "Liverpool",
+    "homeAr": "ليفربول",
+    "id": "liv-tot-20261219",
+    "league": "Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "over25": 62,
+    "probs": [
+      48,
+      26,
+      26
+    ],
+    "score": "2-1",
+    "status": "scheduled",
+    "time": "",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 62,
+    "baseProbs": [
+      48,
+      26,
+      26
+    ],
+    "baseOver25": 62,
+    "baseBtts": 60,
+    "researched": true
+  },
+  {
+    "away": "Juventus",
+    "awayAr": "يوفنتوس",
+    "btts": 56,
+    "corners": "9-11",
+    "date": "2026-12-19",
+    "evidenceAr": "روما رابع لكن فاز مرة في آخر 5 ومدربه موقوف وغياب لاعبي الأطراف، ويوفنتوس سابع وفاز 3 في آخر 5.",
+    "evidenceEn": "Roma are fourth but won once in five and their coach is suspended.",
+    "home": "Roma",
+    "homeAr": "روما",
+    "id": "rom-juv-20261219",
+    "league": "Serie A",
+    "leagueAr": "الدوري الإيطالي",
+    "over25": 52,
+    "probs": [
+      38,
+      30,
+      32
+    ],
+    "score": "1-1",
+    "status": "scheduled",
+    "time": "21:45",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 56,
+    "baseProbs": [
+      38,
+      30,
+      32
+    ],
+    "baseOver25": 52,
+    "baseBtts": 56,
+    "researched": true
+  },
+  {
+    "away": "Real Sociedad",
+    "awayAr": "ريال سوسيداد",
+    "btts": 50,
+    "corners": "10-13",
+    "date": "2026-12-19",
+    "evidenceAr": "برشلونة أول بـ48 نقطة، فاز 16 وخسر 1 وسجل 68 هدف وفاز كل ماتشاته على أرضه، رغم غياب يامال ودي يونج.",
+    "evidenceEn": "Barcelona lead with 48 points, 16 wins and 68 goals.",
+    "home": "Barcelona",
+    "homeAr": "برشلونة",
+    "id": "bar-soc-20261219",
+    "league": "La Liga",
+    "leagueAr": "الدوري الإسباني",
+    "over25": 72,
+    "probs": [
+      78,
+      14,
+      8
+    ],
+    "score": "3-1",
+    "status": "scheduled",
+    "time": "23:00",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 78,
+    "baseProbs": [
+      78,
+      14,
+      8
+    ],
+    "baseOver25": 72,
+    "baseBtts": 50,
+    "researched": true
+  },
+  {
     "away": "Borussia Dortmund",
     "awayAr": "بوروسيا دورتموند",
     "btts": 62,
