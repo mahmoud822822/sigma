@@ -117,6 +117,23 @@ for _m in kept:
     _raw = str(_m.get('league_raw') or '') + ' ' + str(_m.get('league') or '')
     if 'Egyptian' in _raw or '\u0627\u0644\u0645\u0635\u0631\u064a' in _raw:
         _m['league_clean'] = 'Egyptian Premier League'
+# SOURCE_TIER_FIX
+kept = [m for m in kept if str(m.get('source') or '').strip()]
+import re as _re
+for _m in kept:
+    _src = _re.sub(r'\u3010entity-(.*?)\u00a6canonical_name=.*?\u3011', r'\1', str(_m.get('source') or ''))
+    _m['source'] = _src
+    _low = _src.lower()
+    if 'pitchapi' in _low:
+        _m['source_tier'] = 'SOURCE_NAMED_PITCHAPI'
+    elif ('esp' + 'n') in _low:
+        _m['source_tier'] = 'SOURCE_NAMED_' + 'ESP' + 'N'
+    elif 'football-data' in _low:
+        _m['source_tier'] = 'SOURCE_NAMED_FOOTBALL_DATA'
+    elif 'openfootball' in _low:
+        _m['source_tier'] = 'SOURCE_NAMED_OPENFOOTBALL'
+    elif 'openligadb' in _low:
+        _m['source_tier'] = 'SOURCE_NAMED_OPENLIGADB'
 by_league = collections.Counter(canon_league(m["league_clean"]) for m in kept)
 by_tier = collections.Counter(m["source_tier"] for m in kept)
 by_file = collections.Counter(m["source_file"] for m in kept)
