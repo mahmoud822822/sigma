@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:05:03",
+  "generated_at": "2026-12-20T01:32:04",
   "today": "2026-12-20",
   "target_end": "2027-12-31",
   "count": 2129,
@@ -1008,11 +1008,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Heidenheim 1846",
       "away": "Eintracht Braunschweig",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1061,7 +1061,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -1251,11 +1251,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hannover 96",
       "away": "1. FC Kaiserslautern",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1304,7 +1304,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -1413,11 +1413,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SV Darmstadt 98",
       "away": "SpVgg Greuther Fürth",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1466,7 +1466,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -3924,11 +3924,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري التركي",
-      "league_raw": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
       "home": "Samsunspor",
       "away": "Gaziantep FK",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -3977,7 +3977,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -4734,11 +4734,11 @@
     {
       "date": "2026-12-21",
       "league": "الدوري التركي",
-      "league_raw": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
       "home": "Trabzonspor",
       "away": "Kocaelispor",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -4787,7 +4787,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -4815,11 +4815,11 @@
     {
       "date": "2026-12-21",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Ittihad",
       "away": "Al Shabab",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -4868,7 +4868,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -4896,11 +4896,11 @@
     {
       "date": "2026-12-21",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Riyadh",
       "away": "Al Hilal",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -4949,7 +4949,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -11862,92 +11862,11 @@
     {
       "date": "2026-12-31",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-0",
-      "confidence": 60.4,
-      "probabilities": {
-        "home": 60.4,
-        "draw": 23.6,
-        "away": 16.0,
-        "over_1_5": 70.2,
-        "over_2_5": 44.3,
-        "under_3_5": 76.8,
-        "btts": 43.0
-      },
-      "lambda": {
-        "home": 1.706,
-        "away": 0.744
-      },
-      "elo": {
-        "home": 1500.2,
-        "away": 1463.8
-      },
-      "best_safe": {
-        "label": "Under 3.5",
-        "probability": 76.8
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Al Ettifaq بنسبة 60.4%",
-          "reason": "Elo Al Ettifaq 1500 مقابل Al Fayha 1464"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.71 - 0.74، Over 2.5 بنسبة 44.3%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.855/0.71، دفاع 0.971/1.222",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.8%"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Ittihad",
-      "away": "Al Taawoun",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "away": "Al-Taawoun",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -11982,7 +11901,7 @@
         {
           "agent": "سيجما",
           "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Al Ittihad بنسبة 56.0%",
-          "reason": "Elo Al Ittihad 1464 مقابل Al Taawoun 1510"
+          "reason": "Elo Al Ittihad 1464 مقابل Al-Taawoun 1510"
         },
         {
           "agent": "بواسون",
@@ -11996,7 +11915,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -12024,11 +11943,11 @@
     {
       "date": "2026-12-31",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Kholood",
       "away": "Al Hazem",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -12077,7 +11996,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -12099,6 +12018,87 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.1%"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Ettifaq",
+      "away": "Al-Fayha",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 60.4,
+      "probabilities": {
+        "home": 60.4,
+        "draw": 23.6,
+        "away": 16.0,
+        "over_1_5": 70.2,
+        "over_2_5": 44.3,
+        "under_3_5": 76.8,
+        "btts": 43.0
+      },
+      "lambda": {
+        "home": 1.706,
+        "away": 0.744
+      },
+      "elo": {
+        "home": 1500.2,
+        "away": 1463.8
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 76.8
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Al-Ettifaq بنسبة 60.4%",
+          "reason": "Elo Al-Ettifaq 1500 مقابل Al-Fayha 1464"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.71 - 0.74، Over 2.5 بنسبة 44.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.855/0.71، دفاع 0.971/1.222",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.8%"
         }
       ]
     },
@@ -13158,11 +13158,11 @@
     {
       "date": "2027-01-01",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Abha",
-      "away": "Al Fateh",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "away": "Al Fateh FC",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -13196,8 +13196,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Al Fateh بنسبة 50.0%",
-          "reason": "Elo Abha 1404 مقابل Al Fateh 1472"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Al Fateh FC بنسبة 50.0%",
+          "reason": "Elo Abha 1404 مقابل Al Fateh FC 1472"
         },
         {
           "agent": "بواسون",
@@ -13211,7 +13211,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -13239,11 +13239,11 @@
     {
       "date": "2027-01-01",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Nassr",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Nassr FC",
       "away": "Al Hilal",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -13277,8 +13277,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Al Nassr بنسبة 71.4%",
-          "reason": "Elo Al Nassr 1522 مقابل Al Hilal 1498"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Al Nassr FC بنسبة 71.4%",
+          "reason": "Elo Al Nassr FC 1522 مقابل Al Hilal 1498"
         },
         {
           "agent": "بواسون",
@@ -13292,7 +13292,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -13320,11 +13320,11 @@
     {
       "date": "2027-01-01",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Neom SC",
       "away": "Al Ahli",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -13373,7 +13373,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -14859,11 +14859,11 @@
     {
       "date": "2027-01-02",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Diriyah",
       "away": "Al Shabab",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -14912,7 +14912,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -14940,92 +14940,11 @@
     {
       "date": "2027-01-02",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Faisaly",
-      "away": "Al Riyadh",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "2-0",
-      "confidence": 71.9,
-      "probabilities": {
-        "home": 71.9,
-        "draw": 17.6,
-        "away": 10.5,
-        "over_1_5": 79.6,
-        "over_2_5": 56.9,
-        "under_3_5": 65.5,
-        "btts": 46.0
-      },
-      "lambda": {
-        "home": 2.243,
-        "away": 0.724
-      },
-      "elo": {
-        "home": 1499.8,
-        "away": 1410.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 79.6
-      },
-      "decision": "توقع مش رهان آمن",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al Faisaly بنسبة 71.9%",
-          "reason": "Elo Al Faisaly 1500 مقابل Al Riyadh 1410"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.24 - 0.72، Over 2.5 بنسبة 56.9%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.701، دفاع 1.0/1.314",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.6%"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Qadsiah",
       "away": "Al Khaleej",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -15074,7 +14993,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -15096,6 +15015,87 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.5%"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Faisaly",
+      "away": "Al Riyadh",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-0",
+      "confidence": 71.9,
+      "probabilities": {
+        "home": 71.9,
+        "draw": 17.6,
+        "away": 10.5,
+        "over_1_5": 79.6,
+        "over_2_5": 56.9,
+        "under_3_5": 65.5,
+        "btts": 46.0
+      },
+      "lambda": {
+        "home": 2.243,
+        "away": 0.724
+      },
+      "elo": {
+        "home": 1499.8,
+        "away": 1410.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 79.6
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al-Faisaly بنسبة 71.9%",
+          "reason": "Elo Al-Faisaly 1500 مقابل Al Riyadh 1410"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.24 - 0.72، Over 2.5 بنسبة 56.9%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.701، دفاع 1.0/1.314",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.6%"
         }
       ]
     },
@@ -21258,11 +21258,11 @@
     {
       "date": "2027-01-07",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Fateh",
-      "away": "Al Nassr",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Fateh FC",
+      "away": "Al Nassr FC",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -21296,8 +21296,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Al Nassr بنسبة 62.4%",
-          "reason": "Elo Al Fateh 1472 مقابل Al Nassr 1522"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Al Nassr FC بنسبة 62.4%",
+          "reason": "Elo Al Fateh FC 1472 مقابل Al Nassr FC 1522"
         },
         {
           "agent": "بواسون",
@@ -21311,7 +21311,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -21339,92 +21339,11 @@
     {
       "date": "2027-01-07",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Fayha",
-      "away": "Neom SC",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 43.6,
-      "probabilities": {
-        "home": 29.7,
-        "draw": 26.7,
-        "away": 43.6,
-        "over_1_5": 71.1,
-        "over_2_5": 45.4,
-        "under_3_5": 76.0,
-        "btts": 50.1
-      },
-      "lambda": {
-        "home": 1.099,
-        "away": 1.392
-      },
-      "elo": {
-        "home": 1463.8,
-        "away": 1491.8
-      },
-      "best_safe": {
-        "label": "Under 3.5",
-        "probability": 76.0
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Neom SC بنسبة 43.6%",
-          "reason": "Elo Al Fayha 1464 مقابل Neom SC 1492"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.1 - 1.39، Over 2.5 بنسبة 45.4%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.71/1.0، دفاع 1.222/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.0%"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-07",
-      "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Kholood",
       "away": "Al Ittihad",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -21473,7 +21392,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -21495,6 +21414,87 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.2%"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Fayha",
+      "away": "Neom SC",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 43.6,
+      "probabilities": {
+        "home": 29.7,
+        "draw": 26.7,
+        "away": 43.6,
+        "over_1_5": 71.1,
+        "over_2_5": 45.4,
+        "under_3_5": 76.0,
+        "btts": 50.1
+      },
+      "lambda": {
+        "home": 1.099,
+        "away": 1.392
+      },
+      "elo": {
+        "home": 1463.8,
+        "away": 1491.8
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 76.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Neom SC بنسبة 43.6%",
+          "reason": "Elo Al-Fayha 1464 مقابل Neom SC 1492"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.1 - 1.39، Over 2.5 بنسبة 45.4%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.71/1.0، دفاع 1.222/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.0%"
         }
       ]
     },
@@ -21663,11 +21663,11 @@
     {
       "date": "2027-01-08",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Ahli",
       "away": "Al Diriyah",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -21716,7 +21716,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -21744,92 +21744,11 @@
     {
       "date": "2027-01-08",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Faisaly",
-      "away": "Al Hilal",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 48.3,
-      "probabilities": {
-        "home": 48.3,
-        "draw": 25.0,
-        "away": 26.7,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.5,
-        "btts": 53.4
-      },
-      "lambda": {
-        "home": 1.586,
-        "away": 1.111
-      },
-      "elo": {
-        "home": 1499.8,
-        "away": 1498.2
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.1
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Faisaly بنسبة 48.3%",
-          "reason": "Elo Al Faisaly 1500 مقابل Al Hilal 1498"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.6%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-08",
-      "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Khaleej",
-      "away": "Al Taawoun",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "away": "Al-Taawoun",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -21864,7 +21783,7 @@
         {
           "agent": "سيجما",
           "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Khaleej بنسبة 46.3%",
-          "reason": "Elo Al Khaleej 1474 مقابل Al Taawoun 1510"
+          "reason": "Elo Al Khaleej 1474 مقابل Al-Taawoun 1510"
         },
         {
           "agent": "بواسون",
@@ -21878,7 +21797,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -21900,6 +21819,87 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.8%"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Faisaly",
+      "away": "Al Hilal",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.3,
+      "probabilities": {
+        "home": 48.3,
+        "draw": 25.0,
+        "away": 26.7,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.586,
+        "away": 1.111
+      },
+      "elo": {
+        "home": 1499.8,
+        "away": 1498.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al-Faisaly بنسبة 48.3%",
+          "reason": "Elo Al-Faisaly 1500 مقابل Al Hilal 1498"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ]
     },
@@ -23364,11 +23364,11 @@
     {
       "date": "2027-01-09",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Hazem",
       "away": "Abha",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -23417,7 +23417,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -23445,11 +23445,11 @@
     {
       "date": "2027-01-09",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Qadsiah",
       "away": "Al Shabab",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -23498,7 +23498,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -23526,11 +23526,11 @@
     {
       "date": "2027-01-09",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Riyadh",
-      "away": "Al Ettifaq",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "away": "Al-Ettifaq",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -23564,8 +23564,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Ettifaq بنسبة 44.7%",
-          "reason": "Elo Al Riyadh 1410 مقابل Al Ettifaq 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al-Ettifaq بنسبة 44.7%",
+          "reason": "Elo Al Riyadh 1410 مقابل Al-Ettifaq 1500"
         },
         {
           "agent": "بواسون",
@@ -23579,7 +23579,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28467,11 +28467,11 @@
     {
       "date": "2027-01-14",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Abha",
       "away": "Al Ahli",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28520,7 +28520,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28548,92 +28548,11 @@
     {
       "date": "2027-01-14",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Ettifaq",
-      "away": "Al Fateh",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 57.6,
-      "probabilities": {
-        "home": 57.6,
-        "draw": 21.9,
-        "away": 20.5,
-        "over_1_5": 80.0,
-        "over_2_5": 57.6,
-        "under_3_5": 64.8,
-        "btts": 56.0
-      },
-      "lambda": {
-        "home": 1.934,
-        "away": 1.064
-      },
-      "elo": {
-        "home": 1500.2,
-        "away": 1471.5
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 80.0
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Ettifaq بنسبة 57.6%",
-          "reason": "Elo Al Ettifaq 1500 مقابل Al Fateh 1472"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.93 - 1.06، Over 2.5 بنسبة 57.6%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.855/1.008، دفاع 0.971/1.394",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.0%"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-14",
-      "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Shabab",
       "away": "Al Khaleej",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28682,7 +28601,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28704,6 +28623,87 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.0%"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Ettifaq",
+      "away": "Al Fateh FC",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 57.6,
+      "probabilities": {
+        "home": 57.6,
+        "draw": 21.9,
+        "away": 20.5,
+        "over_1_5": 80.0,
+        "over_2_5": 57.6,
+        "under_3_5": 64.8,
+        "btts": 56.0
+      },
+      "lambda": {
+        "home": 1.934,
+        "away": 1.064
+      },
+      "elo": {
+        "home": 1500.2,
+        "away": 1471.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 80.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al-Ettifaq بنسبة 57.6%",
+          "reason": "Elo Al-Ettifaq 1500 مقابل Al Fateh FC 1472"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.93 - 1.06، Over 2.5 بنسبة 57.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.855/1.008، دفاع 0.971/1.394",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.0%"
         }
       ]
     },
@@ -28791,11 +28791,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "DSC Arminia Bielefeld",
       "away": "Hannover 96",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28844,7 +28844,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28872,11 +28872,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SpVgg Greuther Fürth",
       "away": "Karlsruher SC",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28925,7 +28925,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -29358,11 +29358,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Ittihad",
       "away": "Al Qadsiah",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -29411,7 +29411,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -29439,11 +29439,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Nassr",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Nassr FC",
       "away": "Al Riyadh",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -29477,8 +29477,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Al Nassr بنسبة 89.8%",
-          "reason": "Elo Al Nassr 1522 مقابل Al Riyadh 1410"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Al Nassr FC بنسبة 89.8%",
+          "reason": "Elo Al Nassr FC 1522 مقابل Al Riyadh 1410"
         },
         {
           "agent": "بواسون",
@@ -29492,7 +29492,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -29520,11 +29520,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
-      "home": "Al Taawoun",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Taawoun",
       "away": "Al Kholood",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -29558,8 +29558,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al Taawoun بنسبة 70.9%",
-          "reason": "Elo Al Taawoun 1510 مقابل Al Kholood 1478"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al-Taawoun بنسبة 70.9%",
+          "reason": "Elo Al-Taawoun 1510 مقابل Al Kholood 1478"
         },
         {
           "agent": "بواسون",
@@ -29573,7 +29573,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30978,11 +30978,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Magdeburg",
       "away": "1. FC Heidenheim 1846",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31031,7 +31031,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -31302,11 +31302,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Eintracht Braunschweig",
       "away": "FC St. Pauli",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31355,7 +31355,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -31545,11 +31545,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hertha BSC",
       "away": "1. FC Nürnberg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31598,7 +31598,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -31626,11 +31626,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Holstein Kiel",
       "away": "VfL Bochum",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31679,7 +31679,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -33732,11 +33732,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Diriyah",
       "away": "Al Hazem",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -33785,7 +33785,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -33813,11 +33813,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Al Hilal",
-      "away": "Al Fayha",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "away": "Al-Fayha",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -33852,7 +33852,7 @@
         {
           "agent": "سيجما",
           "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Al Hilal بنسبة 66.1%",
-          "reason": "Elo Al Hilal 1498 مقابل Al Fayha 1464"
+          "reason": "Elo Al Hilal 1498 مقابل Al-Fayha 1464"
         },
         {
           "agent": "بواسون",
@@ -33866,7 +33866,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -33894,11 +33894,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري السعودي",
-      "league_raw": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
       "home": "Neom SC",
-      "away": "Al Faisaly",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
+      "away": "Al-Faisaly",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -33933,7 +33933,7 @@
         {
           "agent": "سيجما",
           "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Neom SC بنسبة 47.8%",
-          "reason": "Elo Neom SC 1492 مقابل Al Faisaly 1500"
+          "reason": "Elo Neom SC 1492 مقابل Al-Faisaly 1500"
         },
         {
           "agent": "بواسون",
@@ -33947,7 +33947,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -35190,11 +35190,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Kaiserslautern",
       "away": "Energie Cottbus",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -35243,7 +35243,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -35352,11 +35352,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Dynamo Dresden",
       "away": "VfL Wolfsburg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -35405,7 +35405,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -35514,11 +35514,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "VfL Osnabrück",
       "away": "SV Darmstadt 98",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -35567,7 +35567,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -38187,87 +38187,6 @@
     {
       "date": "2027-01-17",
       "league": "الدوري التركي",
-      "league_raw": "الدوري التركي",
-      "home": "Alanyaspor",
-      "away": "Istanbul Basaksehir",
-      "source": "SOURCE_NAMED_ESPN",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 48.5,
-      "probabilities": {
-        "home": 48.5,
-        "draw": 25.0,
-        "away": 26.6,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.4,
-        "btts": 53.3
-      },
-      "lambda": {
-        "home": 1.59,
-        "away": 1.109
-      },
-      "elo": {
-        "home": 1492.2,
-        "away": 1488.2
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.1
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Alanyaspor بنسبة 48.5%",
-          "reason": "Elo Alanyaspor 1492 مقابل Istanbul Basaksehir 1488"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.6%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-17",
-      "league": "الدوري التركي",
       "league_raw": "Turkish Super Lig",
       "home": "Alanyaspor",
       "away": "Başakşehir",
@@ -38343,6 +38262,87 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.5%"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "league": "الدوري التركي",
+      "league_raw": "الدوري التركي",
+      "home": "Alanyaspor",
+      "away": "Istanbul Basaksehir",
+      "source": "SOURCE_NAMED_ESPN",
+      "source_file": "data/cards_simple.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.5,
+      "probabilities": {
+        "home": 48.5,
+        "draw": 25.0,
+        "away": 26.6,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.4,
+        "btts": 53.3
+      },
+      "lambda": {
+        "home": 1.59,
+        "away": 1.109
+      },
+      "elo": {
+        "home": 1492.2,
+        "away": 1488.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Alanyaspor بنسبة 48.5%",
+          "reason": "Elo Alanyaspor 1492 مقابل Istanbul Basaksehir 1488"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ]
     },
@@ -41994,11 +41994,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Dynamo Dresden",
       "away": "1. FC Nürnberg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42047,7 +42047,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -42075,11 +42075,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Magdeburg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42128,7 +42128,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -43533,11 +43533,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "1. FC Kaiserslautern",
       "away": "VfL Wolfsburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -43586,7 +43586,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -44019,11 +44019,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hannover 96",
       "away": "Energie Cottbus",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -44072,7 +44072,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -44100,11 +44100,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hertha BSC",
       "away": "VfL Bochum",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -44153,7 +44153,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -44505,11 +44505,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "VfL Osnabrück",
       "away": "1. FC Heidenheim 1846",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -44558,7 +44558,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -46773,11 +46773,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "DSC Arminia Bielefeld",
       "away": "Karlsruher SC",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -46826,7 +46826,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -46935,11 +46935,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Holstein Kiel",
       "away": "SV Darmstadt 98",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -46988,7 +46988,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -47016,11 +47016,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SpVgg Greuther Fürth",
       "away": "FC St. Pauli",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -47069,7 +47069,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
