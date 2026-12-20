@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:32:05",
+  "generated_at": "2026-12-20T04:24:00",
   "count": 1996,
   "duplicate_count": 133,
   "by_league": {
@@ -26,10 +26,10 @@
   "by_source_file": {
     "data/matches.json": 3,
     "data/all_matches_v3.json": 1617,
-    "data/fixtures_live.json": 99,
-    "data/cards_simple.json": 216,
+    "data/fixtures_live.json": 118,
     "data/sigma_bulk_predictions.json": 21,
-    "data/pending.json": 40
+    "data/pending.json": 40,
+    "data/cards_simple.json": 197
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",
