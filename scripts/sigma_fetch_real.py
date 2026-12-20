@@ -455,7 +455,7 @@ def main():
  old_f=load_rows('data/fixtures_live.json')
  keep_r=date(TODAY.year if TODAY.month>=7 else TODAY.year-1,7,1).isoformat()
  final_r=merge(old_r,results,keep_r)
- keep_f=(TODAY-timedelta(days=1)).isoformat()
+ keep_f=TODAY.isoformat()
  keep_to=(END+timedelta(days=7)).isoformat()
  final_f=merge(old_f,fixtures,keep_f,keep_to,(UEFA_END+timedelta(days=7)).isoformat())
  save_rows('data/results_updates.json',final_r)

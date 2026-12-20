@@ -13,3 +13,12 @@ data_backup_2026-12-04/
 *backup*.html
 fetch_upcoming*.py
 sigma_v51_en.py
+__pycache__/
+*.pyc
+server.log
+test_token.py
+patch*.py
+backup_repair_*/
+.github/workflows/*.disabled
+data/results_updates.local-*.json
+data/sigma_history_merged.csv

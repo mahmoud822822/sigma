@@ -553,8 +553,38 @@ for m in kept:
         "source": tier,
     })
 
+# SIGMA_IDENTITY_DEDUPE_V1
+def _sigma_norm_team(x):
+    return ' '.join(str(x or '').strip().lower().split())
+def _sigma_card_rank(r):
+    src = str(r.get('source', ''))
+    rank = 0
+    if 'PITCHAPI' in src:
+        rank = 50
+    elif 'FOOTBALL_DATA' in src:
+        rank = 40
+    elif 'OPENFOOTBALL' in src or 'OPENLIGADB' in src or 'LIVE' in src:
+        rank = 30
+    elif 'OTHER' in src:
+        rank = 10
+    return (1 if r.get('cls') == 'safe' else 0, rank,
+            1 if r.get('time') else 0, float(r.get('prob') or 0))
+_sigma_best = {}
+_sigma_order = []
+for _r in cards:
+    _k = (str(_r.get('date'))[:10], _sigma_norm_team(_r.get('home')),
+          _sigma_norm_team(_r.get('away')))
+    if _k not in _sigma_best:
+        _sigma_best[_k] = _r
+        _sigma_order.append(_k)
+    elif _sigma_card_rank(_r) > _sigma_card_rank(_sigma_best[_k]):
+        _sigma_best[_k] = _r
+_sigma_removed = len(cards) - len(_sigma_order)
+print('CARD_DEDUPE', len(cards), '->', len(_sigma_order),
+      'REMOVED', _sigma_removed)
+cards = [_sigma_best[_k] for _k in _sigma_order]
 with open("data/cards_simple.json", "w", encoding="utf-8") as f:
-    json.dump({"count": len(cards), "duplicates_marked": len(dups), "cards": cards}, f, ensure_ascii=False, indent=2)
+    json.dump({"count": len(cards), "duplicates_marked": len(dups), "identity_duplicates_removed": _sigma_removed, "cards": cards}, f, ensure_ascii=False, indent=2)
 
 html = """<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
