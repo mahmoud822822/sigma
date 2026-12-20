@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T04:24:00",
-  "count": 1996,
+  "generated_at": "2026-12-20T05:05:55",
+  "count": 2032,
   "duplicate_count": 133,
   "by_league": {
     "CAF Confederation Cup": 1,
@@ -15,21 +15,22 @@
     "الدوري السعودي": 29,
     "English Championship": 288,
     "French Ligue 1": 180,
-    "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36
+    "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】": 36,
+    "الدوري الأوروبي": 36
   },
   "by_source_tier": {
     "NEED_SOURCE": 3,
     "SOURCE_NAMED_OPENFOOTBALL": 1657,
-    "SOURCE_NAMED_OTHER": 150,
+    "SOURCE_NAMED_OTHER": 186,
     "SOURCE_NAMED_OPENLIGADB": 186
   },
   "by_source_file": {
     "data/matches.json": 3,
     "data/all_matches_v3.json": 1617,
-    "data/fixtures_live.json": 118,
+    "data/fixtures_live.json": 135,
+    "data/cards_simple.json": 216,
     "data/sigma_bulk_predictions.json": 21,
-    "data/pending.json": 40,
-    "data/cards_simple.json": 197
+    "data/pending.json": 40
   },
   "missing_leagues_need_source": [
     "Egyptian Premier League",
@@ -882,11 +883,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Heidenheim 1846",
       "away": "Eintracht Braunschweig",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -935,7 +936,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -966,11 +967,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hannover 96",
       "away": "1. FC Kaiserslautern",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1019,7 +1020,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -1050,11 +1051,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SV Darmstadt 98",
       "away": "SpVgg Greuther Fürth",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1103,7 +1104,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -25158,11 +25159,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "DSC Arminia Bielefeld",
       "away": "Hannover 96",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -25211,7 +25212,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -25242,11 +25243,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SpVgg Greuther Fürth",
       "away": "Karlsruher SC",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -25295,7 +25296,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28602,11 +28603,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Magdeburg",
       "away": "1. FC Heidenheim 1846",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28655,7 +28656,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28686,11 +28687,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Eintracht Braunschweig",
       "away": "FC St. Pauli",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28739,7 +28740,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28770,11 +28771,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hertha BSC",
       "away": "1. FC Nürnberg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28823,7 +28824,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28854,11 +28855,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Holstein Kiel",
       "away": "VfL Bochum",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28907,7 +28908,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30786,11 +30787,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Kaiserslautern",
       "away": "Energie Cottbus",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -30839,7 +30840,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30870,11 +30871,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Dynamo Dresden",
       "away": "VfL Wolfsburg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -30923,7 +30924,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30954,11 +30955,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "VfL Osnabrück",
       "away": "SV Darmstadt 98",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31007,7 +31008,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -35908,6 +35909,1518 @@
       "source_priority": 20
     },
     {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "AZ Alkmaar",
+      "away": "Dinamo Zagreb",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 46.3,
+      "probabilities": {
+        "home": 46.3,
+        "draw": 22.9,
+        "away": 30.8,
+        "over_1_5": 83.3,
+        "over_2_5": 62.8,
+        "under_3_5": 59.4,
+        "btts": 63.6
+      },
+      "lambda": {
+        "home": 1.802,
+        "away": 1.434
+      },
+      "elo": {
+        "home": 1525.8,
+        "away": 1509.4
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 83.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز AZ Alkmaar بنسبة 46.3%",
+          "reason": "Elo AZ Alkmaar 1526 مقابل Dinamo Zagreb 1509"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.8 - 1.43، Over 2.5 بنسبة 62.8%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.04/1.032، دفاع 1.266/1.079",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.3%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Anderlecht",
+      "away": "Sunderland",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 48.3,
+      "probabilities": {
+        "home": 48.3,
+        "draw": 26.2,
+        "away": 25.5,
+        "over_1_5": 70.7,
+        "over_2_5": 44.9,
+        "under_3_5": 76.3,
+        "btts": 48.7
+      },
+      "lambda": {
+        "home": 1.477,
+        "away": 0.996
+      },
+      "elo": {
+        "home": 1509.4,
+        "away": 1490.1
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 76.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Anderlecht بنسبة 48.3%",
+          "reason": "Elo Anderlecht 1509 مقابل Sunderland 1490"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.48 - 1.0، Over 2.5 بنسبة 44.9%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.993/0.806، دفاع 1.128/0.924",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.3%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Ararat Armenia",
+      "away": "NK Celje",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 49.4,
+      "probabilities": {
+        "home": 49.4,
+        "draw": 23.1,
+        "away": 27.5,
+        "over_1_5": 81.5,
+        "over_2_5": 59.8,
+        "under_3_5": 62.5,
+        "btts": 60.6
+      },
+      "lambda": {
+        "home": 1.805,
+        "away": 1.293
+      },
+      "elo": {
+        "home": 1491.1,
+        "away": 1498.3
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 81.5
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Ararat Armenia بنسبة 49.4%",
+          "reason": "Elo Ararat Armenia 1491 مقابل NK Celje 1498"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.8 - 1.29، Over 2.5 بنسبة 59.8%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.146/1.0، دفاع 1.155/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.5%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Bayer Leverkusen",
+      "away": "Salzburg",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-0",
+      "confidence": 70.7,
+      "probabilities": {
+        "home": 70.7,
+        "draw": 17.1,
+        "away": 12.3,
+        "over_1_5": 84.4,
+        "over_2_5": 64.5,
+        "under_3_5": 57.5,
+        "btts": 54.3
+      },
+      "lambda": {
+        "home": 2.417,
+        "away": 0.908
+      },
+      "elo": {
+        "home": 1591.1,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 84.4
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Bayer Leverkusen بنسبة 70.7%",
+          "reason": "Elo Bayer Leverkusen 1591 مقابل Salzburg 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.42 - 0.91، Over 2.5 بنسبة 64.5%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.414/1.0، دفاع 0.88/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.4%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Beşiktaş",
+      "away": "Union St.Gilloise",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 51.7,
+      "probabilities": {
+        "home": 51.7,
+        "draw": 23.7,
+        "away": 24.6,
+        "over_1_5": 77.9,
+        "over_2_5": 54.4,
+        "under_3_5": 67.9,
+        "btts": 55.6
+      },
+      "lambda": {
+        "home": 1.736,
+        "away": 1.123
+      },
+      "elo": {
+        "home": 1510.2,
+        "away": 1503.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 77.9
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Beşiktaş بنسبة 51.7%",
+          "reason": "Elo Beşiktaş 1510 مقابل Union St.Gilloise 1503"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.74 - 1.12، Over 2.5 بنسبة 54.4%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.138/0.747، دفاع 1.359/0.957",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.9%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Celtic",
+      "away": "Marseille",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 43.3,
+      "probabilities": {
+        "home": 43.3,
+        "draw": 21.7,
+        "away": 35.0,
+        "over_1_5": 87.8,
+        "over_2_5": 70.5,
+        "under_3_5": 50.6,
+        "btts": 70.1
+      },
+      "lambda": {
+        "home": 1.925,
+        "away": 1.717
+      },
+      "elo": {
+        "home": 1512.6,
+        "away": 1518.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 87.8
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Celtic بنسبة 43.3%",
+          "reason": "Elo Celtic 1513 مقابل Marseille 1518"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.92 - 1.72، Over 2.5 بنسبة 70.5%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.993/1.201، دفاع 1.279/1.229",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.8%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Crystal Palace",
+      "away": "Sparta Prague",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 38.0,
+      "probabilities": {
+        "home": 38.0,
+        "draw": 26.8,
+        "away": 35.2,
+        "over_1_5": 71.8,
+        "over_2_5": 46.3,
+        "under_3_5": 75.2,
+        "btts": 51.4
+      },
+      "lambda": {
+        "home": 1.292,
+        "away": 1.235
+      },
+      "elo": {
+        "home": 1501.7,
+        "away": 1491.7
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Crystal Palace بنسبة 38.0%",
+          "reason": "Elo Crystal Palace 1502 مقابل Sparta Prague 1492"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.29 - 1.24، Over 2.5 بنسبة 46.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.809/1.0، دفاع 1.119/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.2%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Ferencváros",
+      "away": "Juventus",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 40.5,
+      "probabilities": {
+        "home": 40.5,
+        "draw": 26.9,
+        "away": 32.5,
+        "over_1_5": 71.1,
+        "over_2_5": 45.4,
+        "under_3_5": 76.0,
+        "btts": 50.5
+      },
+      "lambda": {
+        "home": 1.329,
+        "away": 1.161
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1516.8
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 76.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Ferencváros بنسبة 40.5%",
+          "reason": "Elo Ferencváros 1500 مقابل Juventus 1517"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.33 - 1.16، Over 2.5 بنسبة 45.4%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.029، دفاع 1.0/0.851",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.0%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Hapoel Beer Sheva",
+      "away": "Celta Vigo",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 40.4,
+      "probabilities": {
+        "home": 40.4,
+        "draw": 28.1,
+        "away": 31.5,
+        "over_1_5": 67.5,
+        "over_2_5": 41.0,
+        "under_3_5": 79.5,
+        "btts": 47.0
+      },
+      "lambda": {
+        "home": 1.252,
+        "away": 1.072
+      },
+      "elo": {
+        "home": 1501.2,
+        "away": 1502.3
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 79.5
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Hapoel Beer Sheva بنسبة 40.4%",
+          "reason": "Elo Hapoel Beer Sheva 1501 مقابل Celta Vigo 1502"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.25 - 1.07، Over 2.5 بنسبة 41.0%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.791/1.0، دفاع 0.962/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 79.5%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Jagiellonia Białystok",
+      "away": "Lyon",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 38.5,
+      "probabilities": {
+        "home": 38.4,
+        "draw": 23.1,
+        "away": 38.5,
+        "over_1_5": 84.0,
+        "over_2_5": 63.8,
+        "under_3_5": 58.3,
+        "btts": 65.1
+      },
+      "lambda": {
+        "home": 1.642,
+        "away": 1.646
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1548.6
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 84.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Lyon بنسبة 38.5%",
+          "reason": "Elo Jagiellonia Białystok 1500 مقابل Lyon 1549"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.64 - 1.65، Over 2.5 بنسبة 63.8%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.42، دفاع 1.0/1.079",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.0%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Lech Poznań",
+      "away": "Torreense",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.7,
+      "probabilities": {
+        "home": 48.7,
+        "draw": 24.9,
+        "away": 26.4,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.4,
+        "btts": 53.3
+      },
+      "lambda": {
+        "home": 1.594,
+        "away": 1.106
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1492.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Lech Poznań بنسبة 48.7%",
+          "reason": "Elo Lech Poznań 1500 مقابل Torreense 1492"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Levski Sofia",
+      "away": "Milan",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 47.7,
+      "probabilities": {
+        "home": 47.7,
+        "draw": 28.5,
+        "away": 23.8,
+        "over_1_5": 63.0,
+        "over_2_5": 36.1,
+        "under_3_5": 83.1,
+        "btts": 41.2
+      },
+      "lambda": {
+        "home": 1.307,
+        "away": 0.833
+      },
+      "elo": {
+        "home": 1515.8,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 83.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Levski Sofia بنسبة 47.7%",
+          "reason": "Elo Levski Sofia 1516 مقابل Milan 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.31 - 0.83، Over 2.5 بنسبة 36.1%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.814/1.0، دفاع 0.758/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 83.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Lillestrøm",
+      "away": "AFC Bournemouth",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 53.4,
+      "probabilities": {
+        "home": 53.4,
+        "draw": 23.5,
+        "away": 23.1,
+        "over_1_5": 77.4,
+        "over_2_5": 53.8,
+        "under_3_5": 68.5,
+        "btts": 54.5
+      },
+      "lambda": {
+        "home": 1.758,
+        "away": 1.075
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1465.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 77.4
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Lillestrøm بنسبة 53.4%",
+          "reason": "Elo Lillestrøm 1500 مقابل AFC Bournemouth 1466"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.76 - 1.07، Over 2.5 بنسبة 53.8%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.994، دفاع 1.0/1.078",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.4%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "NEC Nijmegen",
+      "away": "Benfica",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 43.6,
+      "probabilities": {
+        "home": 43.6,
+        "draw": 28.0,
+        "away": 28.4,
+        "over_1_5": 66.6,
+        "over_2_5": 40.1,
+        "under_3_5": 80.2,
+        "btts": 45.7
+      },
+      "lambda": {
+        "home": 1.298,
+        "away": 0.99
+      },
+      "elo": {
+        "home": 1511.8,
+        "away": 1532.7
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 80.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز NEC Nijmegen بنسبة 43.6%",
+          "reason": "Elo NEC Nijmegen 1512 مقابل Benfica 1533"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.3 - 0.99، Over 2.5 بنسبة 40.1%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.874، دفاع 1.0/0.834",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 80.2%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Olympiacos",
+      "away": "Hoffenheim",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.4,
+      "probabilities": {
+        "home": 48.4,
+        "draw": 25.0,
+        "away": 26.7,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.587,
+        "away": 1.111
+      },
+      "elo": {
+        "home": 1501.7,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Olympiacos بنسبة 48.4%",
+          "reason": "Elo Olympiacos 1502 مقابل Hoffenheim 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Real Sociedad",
+      "away": "Viktoria Plzeň",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 52.8,
+      "probabilities": {
+        "home": 52.8,
+        "draw": 22.5,
+        "away": 24.7,
+        "over_1_5": 81.4,
+        "over_2_5": 59.7,
+        "under_3_5": 62.6,
+        "btts": 59.6
+      },
+      "lambda": {
+        "home": 1.876,
+        "away": 1.217
+      },
+      "elo": {
+        "home": 1537.2,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 81.4
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Sociedad بنسبة 52.8%",
+          "reason": "Elo Real Sociedad 1537 مقابل Viktoria Plzeň 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.88 - 1.22، Over 2.5 بنسبة 59.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.148/1.0، دفاع 1.128/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.4%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Rennes",
+      "away": "Omonia Nicosia",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.8,
+      "probabilities": {
+        "home": 48.8,
+        "draw": 22.6,
+        "away": 28.5,
+        "over_1_5": 83.3,
+        "over_2_5": 62.7,
+        "under_3_5": 59.5,
+        "btts": 63.1
+      },
+      "lambda": {
+        "home": 1.858,
+        "away": 1.376
+      },
+      "elo": {
+        "home": 1519.3,
+        "away": 1518.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 83.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Rennes بنسبة 48.8%",
+          "reason": "Elo Rennes 1519 مقابل Omonia Nicosia 1518"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.86 - 1.38، Over 2.5 بنسبة 62.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.197/1.135، دفاع 1.09/0.979",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.3%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-21",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Sturm Graz",
+      "away": "OFI Crete",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 36.9,
+      "probabilities": {
+        "home": 35.9,
+        "draw": 27.2,
+        "away": 36.9,
+        "over_1_5": 70.5,
+        "over_2_5": 44.6,
+        "under_3_5": 76.6,
+        "btts": 50.1
+      },
+      "lambda": {
+        "home": 1.221,
+        "away": 1.242
+      },
+      "elo": {
+        "home": 1484.4,
+        "away": 1488.4
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 76.6
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز OFI Crete بنسبة 36.9%",
+          "reason": "Elo Sturm Graz 1484 مقابل OFI Crete 1488"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.22 - 1.24، Over 2.5 بنسبة 44.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.773/1.0، دفاع 1.112/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.6%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
       "date": "2027-01-22",
       "league": "الدوري الهولندي",
       "league_raw": "Dutch Eredivisie",
@@ -35994,11 +37507,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Dynamo Dresden",
       "away": "1. FC Nürnberg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -36047,7 +37560,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -36078,11 +37591,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Magdeburg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -36131,7 +37644,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -39102,11 +40615,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "1. FC Kaiserslautern",
       "away": "VfL Wolfsburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -39155,7 +40668,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -39186,11 +40699,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hannover 96",
       "away": "Energie Cottbus",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -39239,7 +40752,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -39270,11 +40783,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hertha BSC",
       "away": "VfL Bochum",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -39323,7 +40836,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -39354,11 +40867,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "VfL Osnabrück",
       "away": "1. FC Heidenheim 1846",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -39407,7 +40920,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40530,11 +42043,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "DSC Arminia Bielefeld",
       "away": "Karlsruher SC",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40583,7 +42096,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40614,11 +42127,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Holstein Kiel",
       "away": "SV Darmstadt 98",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40667,7 +42180,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40698,11 +42211,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SpVgg Greuther Fürth",
       "away": "FC St. Pauli",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40751,7 +42264,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -45900,6 +47413,1518 @@
         }
       ],
       "league_clean": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "AFC Bournemouth",
+      "away": "Hapoel Beer Sheva",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 48.6,
+      "probabilities": {
+        "home": 48.6,
+        "draw": 26.3,
+        "away": 25.1,
+        "over_1_5": 70.2,
+        "over_2_5": 44.3,
+        "under_3_5": 76.9,
+        "btts": 48.0
+      },
+      "lambda": {
+        "home": 1.471,
+        "away": 0.978
+      },
+      "elo": {
+        "home": 1465.5,
+        "away": 1501.2
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 76.9
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز AFC Bournemouth بنسبة 48.6%",
+          "reason": "Elo AFC Bournemouth 1466 مقابل Hapoel Beer Sheva 1501"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.47 - 0.98، Over 2.5 بنسبة 44.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.994/0.791، دفاع 1.078/0.962",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.9%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Benfica",
+      "away": "AZ Alkmaar",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 56.3,
+      "probabilities": {
+        "home": 56.3,
+        "draw": 23.4,
+        "away": 20.4,
+        "over_1_5": 75.5,
+        "over_2_5": 51.2,
+        "under_3_5": 70.9,
+        "btts": 51.1
+      },
+      "lambda": {
+        "home": 1.763,
+        "away": 0.96
+      },
+      "elo": {
+        "home": 1532.7,
+        "away": 1525.8
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.5
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Benfica بنسبة 56.3%",
+          "reason": "Elo Benfica 1533 مقابل AZ Alkmaar 1526"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.76 - 0.96، Over 2.5 بنسبة 51.2%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.874/1.04، دفاع 0.834/1.266",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.5%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Celta Vigo",
+      "away": "Lillestrøm",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.4,
+      "probabilities": {
+        "home": 48.4,
+        "draw": 25.0,
+        "away": 26.6,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.587,
+        "away": 1.111
+      },
+      "elo": {
+        "home": 1502.3,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Celta Vigo بنسبة 48.4%",
+          "reason": "Elo Celta Vigo 1502 مقابل Lillestrøm 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Dinamo Zagreb",
+      "away": "Sturm Graz",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 59.6,
+      "probabilities": {
+        "home": 59.6,
+        "draw": 22.3,
+        "away": 18.0,
+        "over_1_5": 76.3,
+        "over_2_5": 52.2,
+        "under_3_5": 70.0,
+        "btts": 50.4
+      },
+      "lambda": {
+        "home": 1.856,
+        "away": 0.909
+      },
+      "elo": {
+        "home": 1509.4,
+        "away": 1484.4
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 76.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Dinamo Zagreb بنسبة 59.6%",
+          "reason": "Elo Dinamo Zagreb 1509 مقابل Sturm Graz 1484"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.86 - 0.91، Over 2.5 بنسبة 52.2%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.032/0.773، دفاع 1.079/1.112",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.3%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Hoffenheim",
+      "away": "Ferencváros",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.3,
+      "probabilities": {
+        "home": 48.3,
+        "draw": 25.0,
+        "away": 26.7,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.584,
+        "away": 1.113
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Hoffenheim بنسبة 48.3%",
+          "reason": "Elo Hoffenheim 1500 مقابل Ferencváros 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.58 - 1.11، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Juventus",
+      "away": "Real Sociedad",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 53.8,
+      "probabilities": {
+        "home": 53.8,
+        "draw": 23.1,
+        "away": 23.1,
+        "over_1_5": 78.8,
+        "over_2_5": 55.7,
+        "under_3_5": 66.7,
+        "btts": 55.9
+      },
+      "lambda": {
+        "home": 1.808,
+        "away": 1.106
+      },
+      "elo": {
+        "home": 1516.8,
+        "away": 1537.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 78.8
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Juventus بنسبة 53.8%",
+          "reason": "Elo Juventus 1517 مقابل Real Sociedad 1537"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.81 - 1.11، Over 2.5 بنسبة 55.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.029/1.148، دفاع 0.851/1.128",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.8%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Lyon",
+      "away": "Bayer Leverkusen",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 42.2,
+      "probabilities": {
+        "home": 42.2,
+        "draw": 21.7,
+        "away": 36.1,
+        "over_1_5": 88.1,
+        "over_2_5": 70.9,
+        "under_3_5": 50.1,
+        "btts": 70.5
+      },
+      "lambda": {
+        "home": 1.911,
+        "away": 1.759
+      },
+      "elo": {
+        "home": 1548.6,
+        "away": 1591.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 88.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Lyon بنسبة 42.2%",
+          "reason": "Elo Lyon 1549 مقابل Bayer Leverkusen 1591"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.91 - 1.76، Over 2.5 بنسبة 70.9%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.42/1.414، دفاع 1.079/0.88",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Marseille",
+      "away": "Anderlecht",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 56.0,
+      "probabilities": {
+        "home": 56.0,
+        "draw": 20.5,
+        "away": 23.5,
+        "over_1_5": 86.5,
+        "over_2_5": 68.1,
+        "under_3_5": 53.5,
+        "btts": 65.5
+      },
+      "lambda": {
+        "home": 2.162,
+        "away": 1.348
+      },
+      "elo": {
+        "home": 1518.1,
+        "away": 1509.4
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 86.5
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Marseille بنسبة 56.0%",
+          "reason": "Elo Marseille 1518 مقابل Anderlecht 1509"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.16 - 1.35، Over 2.5 بنسبة 68.1%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.201/0.993، دفاع 1.229/1.128",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.5%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Milan",
+      "away": "Ararat Armenia",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 50.9,
+      "probabilities": {
+        "home": 50.9,
+        "draw": 22.8,
+        "away": 26.3,
+        "over_1_5": 81.7,
+        "over_2_5": 60.1,
+        "under_3_5": 62.3,
+        "btts": 60.4
+      },
+      "lambda": {
+        "home": 1.843,
+        "away": 1.266
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1491.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 81.7
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Milan بنسبة 50.9%",
+          "reason": "Elo Milan 1500 مقابل Ararat Armenia 1491"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.84 - 1.27، Over 2.5 بنسبة 60.1%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.146، دفاع 1.0/1.155",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.7%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "NK Celje",
+      "away": "NEC Nijmegen",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 47.5,
+      "probabilities": {
+        "home": 47.5,
+        "draw": 25.1,
+        "away": 27.3,
+        "over_1_5": 75.0,
+        "over_2_5": 50.4,
+        "under_3_5": 71.6,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.567,
+        "away": 1.126
+      },
+      "elo": {
+        "home": 1498.3,
+        "away": 1511.8
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز NK Celje بنسبة 47.5%",
+          "reason": "Elo NK Celje 1498 مقابل NEC Nijmegen 1512"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.57 - 1.13، Over 2.5 بنسبة 50.4%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.0%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "OFI Crete",
+      "away": "Lech Poznań",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 47.6,
+      "probabilities": {
+        "home": 47.6,
+        "draw": 25.1,
+        "away": 27.3,
+        "over_1_5": 75.0,
+        "over_2_5": 50.5,
+        "under_3_5": 71.6,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.569,
+        "away": 1.124
+      },
+      "elo": {
+        "home": 1488.4,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز OFI Crete بنسبة 47.6%",
+          "reason": "Elo OFI Crete 1488 مقابل Lech Poznań 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.57 - 1.12، Over 2.5 بنسبة 50.5%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.0%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Omonia Nicosia",
+      "away": "Beşiktaş",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 64.3,
+      "probabilities": {
+        "home": 64.3,
+        "draw": 18.1,
+        "away": 17.6,
+        "over_1_5": 88.3,
+        "over_2_5": 71.3,
+        "under_3_5": 49.6,
+        "btts": 64.8
+      },
+      "lambda": {
+        "home": 2.461,
+        "away": 1.231
+      },
+      "elo": {
+        "home": 1518.5,
+        "away": 1510.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 88.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Omonia Nicosia بنسبة 64.3%",
+          "reason": "Elo Omonia Nicosia 1518 مقابل Beşiktaş 1510"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.46 - 1.23، Over 2.5 بنسبة 71.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.135/1.138، دفاع 0.979/1.359",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.3%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Salzburg",
+      "away": "Crystal Palace",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 57.9,
+      "probabilities": {
+        "home": 57.9,
+        "draw": 23.2,
+        "away": 18.9,
+        "over_1_5": 74.6,
+        "over_2_5": 49.9,
+        "under_3_5": 72.0,
+        "btts": 49.3
+      },
+      "lambda": {
+        "home": 1.77,
+        "away": 0.902
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1501.7
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 74.6
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Salzburg بنسبة 57.9%",
+          "reason": "Elo Salzburg 1500 مقابل Crystal Palace 1502"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.77 - 0.9، Over 2.5 بنسبة 49.9%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.809، دفاع 1.0/1.119",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.6%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Sparta Prague",
+      "away": "Rennes",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 45.2,
+      "probabilities": {
+        "home": 45.2,
+        "draw": 23.7,
+        "away": 31.1,
+        "over_1_5": 80.8,
+        "over_2_5": 58.8,
+        "under_3_5": 63.6,
+        "btts": 60.6
+      },
+      "lambda": {
+        "home": 1.688,
+        "away": 1.363
+      },
+      "elo": {
+        "home": 1491.7,
+        "away": 1519.3
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 80.8
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sparta Prague بنسبة 45.2%",
+          "reason": "Elo Sparta Prague 1492 مقابل Rennes 1519"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.69 - 1.36، Over 2.5 بنسبة 58.8%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.197، دفاع 1.0/1.09",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.8%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Sunderland",
+      "away": "Levski Sofia",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "0-0",
+      "confidence": 36.1,
+      "probabilities": {
+        "home": 36.1,
+        "draw": 32.8,
+        "away": 31.1,
+        "over_1_5": 53.8,
+        "over_2_5": 27.0,
+        "under_3_5": 89.1,
+        "btts": 35.2
+      },
+      "lambda": {
+        "home": 0.947,
+        "away": 0.855
+      },
+      "elo": {
+        "home": 1490.1,
+        "away": 1515.8
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 89.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 0-0، أعلى احتمال فوز Sunderland بنسبة 36.1%",
+          "reason": "Elo Sunderland 1490 مقابل Levski Sofia 1516"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 0.95 - 0.86، Over 2.5 بنسبة 27.0%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.806/0.814، دفاع 0.924/0.758",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 89.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Torreense",
+      "away": "Olympiacos",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 47.8,
+      "probabilities": {
+        "home": 47.8,
+        "draw": 25.1,
+        "away": 27.1,
+        "over_1_5": 75.0,
+        "over_2_5": 50.5,
+        "under_3_5": 71.6,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.572,
+        "away": 1.122
+      },
+      "elo": {
+        "home": 1492.5,
+        "away": 1501.7
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Torreense بنسبة 47.8%",
+          "reason": "Elo Torreense 1492 مقابل Olympiacos 1502"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.57 - 1.12، Over 2.5 بنسبة 50.5%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.0%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Union St.Gilloise",
+      "away": "Celtic",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 47.3,
+      "probabilities": {
+        "home": 47.3,
+        "draw": 25.8,
+        "away": 26.9,
+        "over_1_5": 72.6,
+        "over_2_5": 47.3,
+        "under_3_5": 74.3,
+        "btts": 51.0
+      },
+      "lambda": {
+        "home": 1.502,
+        "away": 1.066
+      },
+      "elo": {
+        "home": 1503.1,
+        "away": 1512.6
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 74.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Union St.Gilloise بنسبة 47.3%",
+          "reason": "Elo Union St.Gilloise 1503 مقابل Celtic 1513"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.5 - 1.07، Over 2.5 بنسبة 47.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.747/0.993، دفاع 0.957/1.279",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.3%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-01-28",
+      "league": "الدوري الأوروبي",
+      "league_raw": "UEFA Europa League",
+      "home": "Viktoria Plzeň",
+      "away": "Jagiellonia Białystok",
+      "source": "pitchapi league l_38d9HA",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.3,
+      "probabilities": {
+        "home": 48.3,
+        "draw": 25.0,
+        "away": 26.7,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.584,
+        "away": 1.113
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Viktoria Plzeň بنسبة 48.3%",
+          "reason": "Elo Viktoria Plzeň 1500 مقابل Jagiellonia Białystok 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.58 - 1.11، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "الدوري الأوروبي",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -176970,7 +179995,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-01-23",
-        "source_file": "data/cards_simple.json",
+        "source_file": "data/fixtures_live.json",
         "home": "1. FC Kaiserslautern",
         "away": "VfL Wolfsburg"
       }
