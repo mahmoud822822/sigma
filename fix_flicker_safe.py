@@ -1,0 +1,10 @@
+import pathlib
+p=pathlib.Path('index.html')
+t=p.read_text(encoding='utf-8')
+n=t.count('setInterval')
+t=t.replace('setInterval', 'setTimeout')
+p.write_text(t,encoding='utf-8')
+print('CHANGED',n)
+print('HAS_INTERVAL', 'setInterval' in t)
+print('HAS_TIMEOUT', 'setTimeout' in t)
+print('HAS_FETCH', 'fetch' in t)

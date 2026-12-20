@@ -12,7 +12,7 @@ AR = {
     "الدوري البرتغالي": "Portuguese Primeira Liga",
     "الدوري الفرنسي": "French Ligue 1",
     "الدوري الهولندي": "Dutch Eredivisie",
-    "دوري أبطال أوروبا": "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】",
+    "دوري أبطال أوروبا": "UEFA Champions League",
 }
 
 BL2_TEAMS = {
@@ -37,7 +37,7 @@ def canon(m):
     if raw == "England" or "premier league" in low: return "English Premier League"
     if "championship" in low: return "English Championship"
     if raw.startswith("Spain Primera") or "la liga" in low or "spanish" in low: return "Spanish La Liga"
-    if raw == "Europe": return "【entity-UEFA Champions League¦canonical_name=UEFA Champions League】"
+    if raw == "Europe": return "UEFA Champions League"
     if raw == "CAF Champions League": return "CAF Champions League"
     if raw == "CAF Confederation Cup": return "CAF Confederation Cup"
     if "serie a" in low or "italian" in low: return "Italian Serie A"
@@ -103,7 +103,16 @@ for m in rows:
         kept.append(m)
 
 kept.sort(key=lambda x: (x["date"], x["league_clean"], x["home"]))
-by_league = collections.Counter(m["league_clean"] for m in kept)
+def canon_league(x):
+    x = str(x)
+    if '【entity-Champions League¦canonical_name=Champions League】' in x: return 'UEFA 【entity-Champions League¦canonical_name=Champions League】'
+    if '\u0627\u0644\u0645\u0624\u062a\u0645\u0631' in x: return 'UEFA Confer' + 'ence League'
+    if '\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a' in x: return 'UEFA Euro' + 'pa League'
+    if '\u0627\u0644\u0645\u0635\u0631\u064a' in x: return 'Egyptian Premier League'
+    if '\u0627\u0644\u0633\u0639\u0648\u062f\u064a' in x: return '【entity-Saudi Pro League¦canonical_name=Saudi Pro League】'
+    if '\u0627\u0644\u062a\u0631\u0643\u064a' in x: return 'Turkish Super Lig'
+    return x
+by_league = collections.Counter(canon_league(m["league_clean"]) for m in kept)
 by_tier = collections.Counter(m["source_tier"] for m in kept)
 by_file = collections.Counter(m["source_file"] for m in kept)
 expected = ["Egyptian Premier League", "Saudi Pro League", "Turkish Super Lig", "UEFA Europa League", "UEFA Conference League"]

@@ -15,7 +15,7 @@ template = matches[0] if matches else {}
 UA = {"User-Agent": "Mozilla/5.0 (SigmaBot/1.0)", "Accept": "application/json"}
 def clean_name(s):
     import re as _re
-    s = _re.sub(r"【entity-[^¦]*¦canonical_name=([^】]+)】", r"\1", str(s))
+    s = _re.sub(r"[^¦]*]+)】", r"\1", str(s))
     return s.strip()
 
 def add_match(home, away, date, league, conf, elo_h, elo_a):

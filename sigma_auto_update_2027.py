@@ -9,7 +9,7 @@ os.makedirs(".github/workflows", exist_ok=True)
 EXPECTED = [
     ("الدوري المصري", ["egypt", "مصري", "مصر"]),
     ("الدوري السعودي", ["saudi", "سعودي", "السعودية"]),
-    ("دوري أبطال أوروبا", ["champions league", "【entity-uefa¦canonical_name=UEFA】 champions", "أبطال أوروبا", "ابطال اوروبا"]),
+    ("دوري أبطال أوروبا", ["champions league", "uefa champions", "أبطال أوروبا", "ابطال اوروبا"]),
     ("دوري المؤتمر الأوروبي", ["conference league", "المؤتمر"]),
     ("الدوري الأوروبي", ["europa league", "الدوري الأوروبي", "الدوري الاوروبي"]),
     ("الدوري الإنجليزي", ["premier league", "english premier", "الإنجليزي", "الانجليزي"]),

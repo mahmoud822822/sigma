@@ -43,7 +43,7 @@ for item in matches:
     date = str(m.get("date") or m.get("datetime") or m.get("day") or "")[:10]
     home = str(m.get("home") or m.get("home_team") or m.get("homeTeam") or "")
     away = str(m.get("away") or m.get("away_team") or m.get("awayTeam") or "")
-    if "【entity-Tottenham¦canonical_name=Tottenham Hotspur】" in home and "【entity-Arsenal¦canonical_name=Arsenal】" in away:
+    if "Tottenham" in home and "Arsenal" in away:
         m["date"] = "2026-12-06"
         kept.append(m)
         continue

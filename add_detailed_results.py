@@ -4,7 +4,7 @@ hist_p = pathlib.Path('data/history.json')
 pending = json.loads(pend_p.read_text(encoding='utf-8'))
 # نتايج مؤكدة من بحث كل يوم - مش من API
 RESULTS = {
-    ('2026-12-02','【entity-Tottenham¦canonical_name=Tottenham Hotspur】 Hotspur FC','Fulham FC'): (1,1,'Muniz 21, Bergvall 60 - تعادل متأخر'),
+    ('2026-12-02','Tottenham Hotspur FC','Fulham FC'): (1,1,'Muniz 21, Bergvall 60 - تعادل متأخر'),
     ('2026-12-02','Liverpool FC','Sunderland AFC'): (2,1,'Wirtz 9, Isidor 33, Barcola 90+5 - فوز قاتل'),
     ('2026-12-02','Hull City AFC','Nottingham Forest FC'): (1,1,'تعادل - هال صمد'),
     ('2026-12-02','Chelsea FC','Crystal Palace FC'): (2,1,'Mateta 49, Colwill 90+4, Estevao 90+6 - ريمونتادا'),
