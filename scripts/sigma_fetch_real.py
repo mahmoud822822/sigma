@@ -33,7 +33,7 @@ ESPN={
 TODAY=(datetime.now(timezone.utc)
  +timedelta(hours=2)).date()
 START=TODAY-timedelta(days=14)
-END=TODAY+timedelta(days=30)
+END=TODAY+timedelta(days=45)
 UEFA_END=TODAY+timedelta(days=75)
 def norm(x):
  s=''.join(c.lower() if c.isalnum() else ' '
