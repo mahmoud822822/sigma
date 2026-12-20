@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-12-20T06:32:02",
-  "count": 2032,
+  "generated_at": "2026-12-20T07:48:26",
+  "count": 2029,
   "duplicate_count": 133,
   "by_league": {
-    "CAF Confederation Cup": 1,
     "Dutch Eredivisie": 159,
     "English Premier League": 225,
     "German 2. Bundesliga": 165,
     "German Bundesliga": 204,
-    "Italian Serie A": 231,
+    "Italian Serie A": 230,
     "Portuguese Primeira Liga": 205,
-    "Spanish La Liga": 221,
+    "Spanish La Liga": 220,
     "Turkish Super Lig": 22,
     "Saudi Pro League": 29,
     "Egyptian Premier League": 30,
@@ -20,107 +19,24 @@
     "UEFA Europa League": 36
   },
   "by_source_tier": {
-    "NEED_SOURCE": 3,
     "SOURCE_NAMED_OPENFOOTBALL": 1657,
-    "SOURCE_NAMED_OTHER": 186,
-    "SOURCE_NAMED_OPENLIGADB": 186
+    "SOURCE_NAMED_FOOTBALL_DATA": 25,
+    "SOURCE_NAMED_OPENLIGADB": 186,
+    "SOURCE_NAMED_ESPN": 9,
+    "SOURCE_NAMED_PITCHAPI": 108,
+    "SOURCE_NAMED_OTHER": 44
   },
   "by_source_file": {
-    "data/matches.json": 3,
     "data/all_matches_v3.json": 1617,
-    "data/fixtures_live.json": 154,
+    "data/fixtures_live.json": 135,
+    "data/cards_simple.json": 216,
     "data/sigma_bulk_predictions.json": 21,
-    "data/pending.json": 40,
-    "data/cards_simple.json": 197
+    "data/pending.json": 40
   },
   "missing_leagues_need_source": [
     "UEFA Conference League"
   ],
   "matches": [
-    {
-      "date": "2026-12-20",
-      "league": "CAF Confederation Cup",
-      "league_raw": "CAF Confederation Cup",
-      "home": "Al Ahly",
-      "away": "Raja Casablanca",
-      "source": "",
-      "source_file": "data/matches.json",
-      "verified": false,
-      "evidence": "الأهلي 6 نقاط وسجل 6 واستقبل 0، والرجاء نقطة واحدة وعنده 5 غيابات.",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "2-0",
-      "confidence": 76.6,
-      "probabilities": {
-        "home": 76.6,
-        "draw": 15.2,
-        "away": 8.3,
-        "over_1_5": 82.2,
-        "over_2_5": 61.0,
-        "under_3_5": 61.4,
-        "btts": 45.3
-      },
-      "lambda": {
-        "home": 2.47,
-        "away": 0.682
-      },
-      "elo": {
-        "home": 1724.4,
-        "away": 1500.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 82.2
-      },
-      "decision": "NEED_SOURCE - توقع مش رهان",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al Ahly بنسبة 76.6%",
-          "reason": "Elo Al Ahly 1724 مقابل Raja Casablanca 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.47 - 0.68، Over 2.5 بنسبة 61.0%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.389/1.0، دفاع 0.688/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/matches.json، غير موثق NEED_SOURCE",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "دليل محفوظ في الملف: الأهلي 6 نقاط وسجل 6 واستقبل 0، والرجاء نقطة واحدة وعنده 5 غيابات.",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "NEED_SOURCE - توقع مش رهان",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.2%"
-        }
-      ],
-      "league_clean": "CAF Confederation Cup",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 0
-    },
     {
       "date": "2026-12-20",
       "league": "الدوري الهولندي",
@@ -622,7 +538,7 @@
         }
       ],
       "league_clean": "English Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -706,7 +622,7 @@
         }
       ],
       "league_clean": "English Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -790,7 +706,7 @@
         }
       ],
       "league_clean": "English Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -874,17 +790,17 @@
         }
       ],
       "league_clean": "English Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Heidenheim 1846",
       "away": "Eintracht Braunschweig",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -933,7 +849,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -964,11 +880,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hannover 96",
       "away": "1. FC Kaiserslautern",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1017,7 +933,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -1048,11 +964,11 @@
     {
       "date": "2026-12-20",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SV Darmstadt 98",
       "away": "SpVgg Greuther Fürth",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -1101,7 +1017,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -1294,7 +1210,7 @@
         }
       ],
       "league_clean": "German Bundesliga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -1378,7 +1294,7 @@
         }
       ],
       "league_clean": "German Bundesliga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -1462,7 +1378,7 @@
         }
       ],
       "league_clean": "German Bundesliga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -1716,90 +1632,6 @@
       "league_clean": "Italian Serie A",
       "source_tier": "SOURCE_NAMED_OPENFOOTBALL",
       "source_priority": 100
-    },
-    {
-      "date": "2026-12-20",
-      "league": "الدوري الإيطالي",
-      "league_raw": "Serie A",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "source": "",
-      "source_file": "data/matches.json",
-      "verified": false,
-      "evidence": "أتالانتا بدون هزيمة في 5 وسجل 16 واستقبل 6 وفوق 2.5 حصل في الخمسة، ونابولي سجل 4 واستقبل 4 في آخر 5.",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "2-0",
-      "confidence": 69.9,
-      "probabilities": {
-        "home": 69.9,
-        "draw": 19.2,
-        "away": 10.9,
-        "over_1_5": 75.4,
-        "over_2_5": 51.1,
-        "under_3_5": 71.0,
-        "btts": 42.3
-      },
-      "lambda": {
-        "home": 2.053,
-        "away": 0.664
-      },
-      "elo": {
-        "home": 1598.5,
-        "away": 1500.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.4
-      },
-      "decision": "NEED_SOURCE - توقع مش رهان",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Atalanta بنسبة 69.9%",
-          "reason": "Elo Atalanta 1598 مقابل Napoli 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.05 - 0.66، Over 2.5 بنسبة 51.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.194/1.0، دفاع 0.648/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/matches.json، غير موثق NEED_SOURCE",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "دليل محفوظ في الملف: أتالانتا بدون هزيمة في 5 وسجل 16 واستقبل 6 وفوق 2.5 حصل في الخمسة، ونابولي سجل 4 واستقبل 4 في آخر 5.",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "NEED_SOURCE - توقع مش رهان",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.4%"
-        }
-      ],
-      "league_clean": "Italian Serie A",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 0
     },
     {
       "date": "2026-12-20",
@@ -2638,7 +2470,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -3483,90 +3315,6 @@
     },
     {
       "date": "2026-12-20",
-      "league": "الدوري الإسباني",
-      "league_raw": "La Liga",
-      "home": "Deportivo La Coruna",
-      "away": "Real Madrid",
-      "source": "",
-      "source_file": "data/matches.json",
-      "verified": false,
-      "evidence": "ريال مدريد تاني بـ40 نقطة وسجل 44 واستقبل 14، وديبورتيفو تعادل 7 من 16 ماتش.",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 40.5,
-      "probabilities": {
-        "home": 35.4,
-        "draw": 24.1,
-        "away": 40.5,
-        "over_1_5": 80.6,
-        "over_2_5": 58.4,
-        "under_3_5": 64.0,
-        "btts": 60.8
-      },
-      "lambda": {
-        "home": 1.458,
-        "away": 1.575
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1526.7
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 80.6
-      },
-      "decision": "NEED_SOURCE - توقع مش رهان",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Madrid بنسبة 40.5%",
-          "reason": "Elo Deportivo La Coruna 1500 مقابل Real Madrid 1527"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.46 - 1.57، Over 2.5 بنسبة 58.4%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.17 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.384، دفاع 1.0/0.941",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/matches.json، غير موثق NEED_SOURCE",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "دليل محفوظ في الملف: ريال مدريد تاني بـ40 نقطة وسجل 44 واستقبل 14، وديبورتيفو تعادل 7 من 16 ماتش.",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "NEED_SOURCE - توقع مش رهان",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.6%"
-        }
-      ],
-      "league_clean": "Spanish La Liga",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 0
-    },
-    {
-      "date": "2026-12-20",
       "league": "Spain Primera División 2026/27",
       "league_raw": "Spain Primera División 2026/27",
       "home": "FC Barcelona",
@@ -4234,7 +3982,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -4318,7 +4066,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -4402,7 +4150,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -4486,7 +4234,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -4570,7 +4318,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -4654,7 +4402,7 @@
         }
       ],
       "league_clean": "English Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -4738,7 +4486,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -4822,7 +4570,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -4906,7 +4654,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -4990,7 +4738,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5074,7 +4822,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5158,7 +4906,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5242,7 +4990,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5326,7 +5074,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5410,7 +5158,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5494,7 +5242,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5578,7 +5326,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5662,7 +5410,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -5746,7 +5494,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -7426,7 +7174,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -7762,7 +7510,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -8686,7 +8434,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -8770,7 +8518,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -8854,7 +8602,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -8938,7 +8686,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -10198,7 +9946,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -10282,7 +10030,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -10450,7 +10198,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -10534,7 +10282,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -11206,7 +10954,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -11290,7 +11038,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -11374,7 +11122,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -11458,7 +11206,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -12634,7 +12382,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -12718,7 +12466,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -12802,7 +12550,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -14146,7 +13894,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -14230,7 +13978,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -14314,7 +14062,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -14398,7 +14146,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -15574,7 +15322,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -15658,7 +15406,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -16582,7 +16330,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -16666,7 +16414,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -16750,7 +16498,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -16834,7 +16582,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -17086,7 +16834,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -17254,7 +17002,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -17422,7 +17170,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -17590,7 +17338,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -17674,7 +17422,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -17758,7 +17506,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -18178,7 +17926,7 @@
         }
       ],
       "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -19186,7 +18934,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -19270,7 +19018,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -19354,7 +19102,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -19522,7 +19270,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -19606,7 +19354,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -19690,7 +19438,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -20950,7 +20698,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -21034,7 +20782,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -21118,7 +20866,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -23974,7 +23722,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -24898,7 +24646,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -24982,7 +24730,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -25066,7 +24814,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -25156,11 +24904,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "DSC Arminia Bielefeld",
       "away": "Hannover 96",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -25209,7 +24957,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -25240,11 +24988,11 @@
     {
       "date": "2027-01-15",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SpVgg Greuther Fürth",
       "away": "Karlsruher SC",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -25293,7 +25041,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -25402,7 +25150,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -25486,7 +25234,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -25570,7 +25318,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -25654,7 +25402,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -28600,11 +28348,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Magdeburg",
       "away": "1. FC Heidenheim 1846",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28653,7 +28401,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28684,11 +28432,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Eintracht Braunschweig",
       "away": "FC St. Pauli",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28737,7 +28485,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28768,11 +28516,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hertha BSC",
       "away": "1. FC Nürnberg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28821,7 +28569,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -28852,11 +28600,11 @@
     {
       "date": "2027-01-16",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Holstein Kiel",
       "away": "VfL Bochum",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -28905,7 +28653,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -29854,7 +29602,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -29938,7 +29686,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -30022,7 +29770,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -30106,7 +29854,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -30190,7 +29938,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -30274,7 +30022,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -30358,7 +30106,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -30442,7 +30190,7 @@
         }
       ],
       "league_clean": "الدوري السعودي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -30784,11 +30532,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Kaiserslautern",
       "away": "Energie Cottbus",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -30837,7 +30585,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30868,11 +30616,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Dynamo Dresden",
       "away": "VfL Wolfsburg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -30921,7 +30669,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -30952,11 +30700,11 @@
     {
       "date": "2027-01-17",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "VfL Osnabrück",
       "away": "SV Darmstadt 98",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -31005,7 +30753,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -33550,7 +33298,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -33634,7 +33382,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -33718,7 +33466,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -33802,7 +33550,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -33886,7 +33634,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -33970,7 +33718,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -34054,7 +33802,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -34138,7 +33886,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -34222,7 +33970,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -34306,7 +34054,7 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -34315,7 +34063,7 @@
       "league_raw": "الدوري التركي",
       "home": "Eyupspor",
       "away": "Samsunspor",
-      "source": "【entity-espn¦canonical_name=ESPN】.com scoreboard tur.1",
+      "source": "espn.com scoreboard tur.1",
       "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
@@ -34390,7 +34138,7 @@
         }
       ],
       "league_clean": "الدوري التركي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_ESPN",
       "source_priority": 20
     },
     {
@@ -34474,7 +34222,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -34558,7 +34306,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -34642,7 +34390,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -34726,7 +34474,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -34810,7 +34558,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -34894,7 +34642,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -34978,7 +34726,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -35062,7 +34810,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -35146,7 +34894,7 @@
         }
       ],
       "league_clean": "UEFA Champions League",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -35986,7 +35734,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36070,7 +35818,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36154,7 +35902,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36238,7 +35986,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36322,7 +36070,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36406,7 +36154,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36490,7 +36238,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36574,7 +36322,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36658,7 +36406,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36742,7 +36490,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36826,7 +36574,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36910,7 +36658,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -36994,7 +36742,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -37078,7 +36826,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -37162,7 +36910,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -37246,7 +36994,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -37330,7 +37078,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -37414,7 +37162,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -37504,11 +37252,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Dynamo Dresden",
       "away": "1. FC Nürnberg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -37557,7 +37305,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -37588,11 +37336,11 @@
     {
       "date": "2027-01-22",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Eintracht Braunschweig",
       "away": "1. FC Magdeburg",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -37641,7 +37389,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40612,11 +40360,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "German 2. Bundesliga",
       "home": "1. FC Kaiserslautern",
       "away": "VfL Wolfsburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40665,7 +40413,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40696,11 +40444,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hannover 96",
       "away": "Energie Cottbus",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40749,7 +40497,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40780,11 +40528,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Hertha BSC",
       "away": "VfL Bochum",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40833,7 +40581,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -40864,11 +40612,11 @@
     {
       "date": "2027-01-23",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "VfL Osnabrück",
       "away": "1. FC Heidenheim 1846",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -40917,7 +40665,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -42040,11 +41788,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "DSC Arminia Bielefeld",
       "away": "Karlsruher SC",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42093,7 +41841,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -42124,11 +41872,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Holstein Kiel",
       "away": "SV Darmstadt 98",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42177,7 +41925,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -42208,11 +41956,11 @@
     {
       "date": "2027-01-24",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "SpVgg Greuther Fürth",
       "away": "FC St. Pauli",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -42261,7 +42009,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -47494,7 +47242,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -47578,7 +47326,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -47662,7 +47410,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -47746,7 +47494,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -47830,7 +47578,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -47914,7 +47662,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -47998,7 +47746,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48082,7 +47830,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48166,7 +47914,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48250,7 +47998,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48334,7 +48082,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48418,7 +48166,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48502,7 +48250,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48586,7 +48334,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48670,7 +48418,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48754,7 +48502,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48838,7 +48586,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -48922,7 +48670,7 @@
         }
       ],
       "league_clean": "الدوري الأوروبي",
-      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
     {
@@ -179992,7 +179740,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-01-23",
-        "source_file": "data/cards_simple.json",
+        "source_file": "data/fixtures_live.json",
         "home": "1. FC Kaiserslautern",
         "away": "VfL Wolfsburg"
       }
