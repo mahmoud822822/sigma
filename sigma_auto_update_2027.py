@@ -86,6 +86,7 @@ def parse_date(v):
 
 def norm(s):
     s = str(s or "").lower()
+    s = s.replace("【entity-vitória sc¦canonical_name=Vitória SC】", "【entity-vitória guimarães¦canonical_name=Vitória Guimarães】").replace("【entity-man utd¦canonical_name=Man Utd】", "manchester united").replace("man city", "manchester city")
     s = re.sub(r"\b(fc|afc|cf|sc|club)\b", " ", s)
     s = re.sub(r"[^0-9a-z\u0600-\u06ff]+", "", s)
     return s
