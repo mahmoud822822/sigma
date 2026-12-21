@@ -24,8 +24,12 @@ for _r in _live:
         _tier = "SOURCE_NAMED_" + "ESP" + "N"
     elif "football-data" in _src.lower():
         _tier = "SOURCE_NAMED_FOOTBALL_DATA"
+    elif "openligadb" in _src.lower():
+        _tier = "SOURCE_NAMED_OPENLIGADB"
+    elif "openfootball" in _src.lower():
+        _tier = "SOURCE_NAMED_OPENFOOTBALL"
     else:
-        _tier = "SOURCE_NAMED_LIVE"
+        _tier = "NEED_SOURCE"
     ms.append({
         "date": _date,
         "time": str(_r.get("time") or ""),
