@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T22:05:08",
-  "count": 2026,
+  "generated_at": "2026-12-21T22:28:53",
+  "count": 2024,
   "duplicate_count": 156,
   "by_league": {
-    "English Premier League": 221,
     "Portuguese Primeira Liga": 179,
-    "Spanish La Liga": 211,
     "Turkish Super Lig": 35,
     "Saudi Pro League": 47,
     "Egyptian Premier League": 56,
     "English Championship": 288,
+    "English Premier League": 220,
     "French Ligue 1": 180,
     "Italian Serie A": 220,
+    "Spanish La Liga": 210,
     "Dutch Eredivisie": 155,
     "German Bundesliga": 200,
     "German 2. Bundesliga": 162,
@@ -19,107 +19,23 @@
     "UEFA Europa League": 36
   },
   "by_source_tier": {
-    "SOURCE_NAMED_FOOTBALL_DATA": 47,
+    "SOURCE_NAMED_FOOTBALL_DATA": 45,
     "SOURCE_NAMED_PITCHAPI": 167,
     "SOURCE_NAMED_OPENFOOTBALL": 1623,
     "SOURCE_NAMED_OPENLIGADB": 182,
     "SOURCE_NAMED_ESPN": 7
   },
   "by_source_file": {
-    "data/fixtures_live.json": 217,
+    "data/fixtures_live.json": 213,
     "data/all_matches_v3.json": 1603,
     "data/pending.json": 20,
     "data/sigma_bulk_predictions.json": 20,
-    "data/cards_simple.json": 166
+    "data/cards_simple.json": 168
   },
   "missing_leagues_need_source": [
     "UEFA Conference League"
   ],
   "matches": [
-    {
-      "date": "2026-12-21",
-      "league": "الدوري الإنجليزي",
-      "league_raw": "الدوري الإنجليزي",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "source": "football-data.org",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "2-1",
-      "confidence": 71.1,
-      "probabilities": {
-        "home": 71.1,
-        "draw": 16.0,
-        "away": 12.9,
-        "over_1_5": 88.5,
-        "over_2_5": 71.7,
-        "under_3_5": 49.2,
-        "btts": 60.9
-      },
-      "lambda": {
-        "home": 2.65,
-        "away": 1.065
-      },
-      "elo": {
-        "home": 1511.6,
-        "away": 1514.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 88.5
-      },
-      "decision": "توقع مش رهان آمن",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Chelsea FC بنسبة 71.1%",
-          "reason": "Elo Chelsea FC 1512 مقابل Aston Villa FC 1514"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.65 - 1.06، Over 2.5 بنسبة 71.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.735/1.27، دفاع 0.75/0.966",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.5%"
-        }
-      ],
-      "league_clean": "English Premier League",
-      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
-      "source_priority": 20
-    },
     {
       "date": "2026-12-21",
       "league": "الدوري البرتغالي",
@@ -201,90 +117,6 @@
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-21",
-      "league": "الدوري الإسباني",
-      "league_raw": "الدوري الإسباني",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompié",
-      "source": "football-data.org",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 47.6,
-      "probabilities": {
-        "home": 47.6,
-        "draw": 25.5,
-        "away": 26.9,
-        "over_1_5": 73.6,
-        "over_2_5": 48.6,
-        "under_3_5": 73.2,
-        "btts": 51.9
-      },
-      "lambda": {
-        "home": 1.533,
-        "away": 1.085
-      },
-      "elo": {
-        "home": 1554.3,
-        "away": 1507.2
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 73.6
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 47.6%",
-          "reason": "Elo Athletic Club 1554 مقابل Real Betis Balompié 1507"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.53 - 1.08، Over 2.5 بنسبة 48.6%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.869/1.007، دفاع 1.004/1.071",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 73.6%"
-        }
-      ],
-      "league_clean": "Spanish La Liga",
       "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
@@ -2570,39 +2402,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 50.1,
+      "confidence": 50.8,
       "probabilities": {
-        "home": 50.1,
-        "draw": 23.6,
-        "away": 26.3,
-        "over_1_5": 79.3,
-        "over_2_5": 56.5,
-        "under_3_5": 65.9,
+        "home": 50.8,
+        "draw": 23.4,
+        "away": 25.8,
+        "over_1_5": 79.4,
+        "over_2_5": 56.6,
+        "under_3_5": 65.8,
         "btts": 57.7
       },
       "lambda": {
-        "home": 1.745,
-        "away": 1.202
+        "home": 1.762,
+        "away": 1.191
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1518.8
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 79.3
+        "probability": 79.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 50.1%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Leeds United FC 1519"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 50.8%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Leeds United FC 1519"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.75 - 1.2، Over 2.5 بنسبة 56.5%",
+          "text": "Lambda 1.76 - 1.19، Over 2.5 بنسبة 56.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -2633,7 +2465,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.4%"
         }
       ],
       "league_clean": "English Premier League",
@@ -3242,39 +3074,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 50.3,
+      "confidence": 49.6,
       "probabilities": {
-        "home": 27.1,
-        "draw": 22.6,
-        "away": 50.3,
-        "over_1_5": 82.6,
-        "over_2_5": 61.5,
-        "under_3_5": 60.8,
+        "home": 27.6,
+        "draw": 22.7,
+        "away": 49.6,
+        "over_1_5": 82.5,
+        "over_2_5": 61.4,
+        "under_3_5": 60.9,
         "btts": 61.8
       },
       "lambda": {
-        "home": 1.314,
-        "away": 1.863
+        "home": 1.326,
+        "away": 1.845
       },
       "elo": {
         "home": 1475.9,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 82.6
+        "probability": 82.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 50.3%",
-          "reason": "Elo Coventry City FC 1476 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 49.6%",
+          "reason": "Elo Coventry City FC 1476 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.31 - 1.86، Over 2.5 بنسبة 61.5%",
+          "text": "Lambda 1.33 - 1.84، Over 2.5 بنسبة 61.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -3305,7 +3137,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.5%"
         }
       ],
       "league_clean": "English Premier League",
@@ -6266,22 +6098,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 46.7,
+      "confidence": 47.4,
       "probabilities": {
-        "home": 46.7,
-        "draw": 21.1,
-        "away": 32.2,
+        "home": 47.4,
+        "draw": 21.0,
+        "away": 31.5,
         "over_1_5": 88.9,
         "over_2_5": 72.4,
-        "under_3_5": 48.3,
+        "under_3_5": 48.2,
         "btts": 71.2
       },
       "lambda": {
-        "home": 2.061,
-        "away": 1.694
+        "home": 2.081,
+        "away": 1.678
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1486.1
       },
       "best_safe": {
@@ -6293,12 +6125,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 46.7%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Liverpool FC 1486"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 47.4%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Liverpool FC 1486"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.06 - 1.69، Over 2.5 بنسبة 72.4%",
+          "text": "Lambda 2.08 - 1.68، Over 2.5 بنسبة 72.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -6602,39 +6434,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 70.1,
+      "confidence": 69.5,
       "probabilities": {
-        "home": 13.3,
-        "draw": 16.6,
-        "away": 70.1,
-        "over_1_5": 87.3,
-        "over_2_5": 69.5,
-        "under_3_5": 51.8,
-        "btts": 59.5
+        "home": 13.7,
+        "draw": 16.8,
+        "away": 69.5,
+        "over_1_5": 87.2,
+        "over_2_5": 69.3,
+        "under_3_5": 52.1,
+        "btts": 59.7
       },
       "lambda": {
-        "home": 1.036,
-        "away": 2.554
+        "home": 1.046,
+        "away": 2.529
       },
       "elo": {
         "home": 1465.9,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 87.3
+        "probability": 87.2
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 70.1%",
-          "reason": "Elo Ipswich Town FC 1466 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 69.5%",
+          "reason": "Elo Ipswich Town FC 1466 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.04 - 2.55، Over 2.5 بنسبة 69.5%",
+          "text": "Lambda 1.05 - 2.53، Over 2.5 بنسبة 69.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -6665,7 +6497,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.2%"
         }
       ],
       "league_clean": "English Premier League",
@@ -8534,39 +8366,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 40.8,
+      "confidence": 41.5,
       "probabilities": {
-        "home": 35.2,
+        "home": 34.5,
         "draw": 24.0,
-        "away": 40.8,
-        "over_1_5": 80.8,
-        "over_2_5": 58.8,
-        "under_3_5": 63.6,
+        "away": 41.5,
+        "over_1_5": 80.9,
+        "over_2_5": 58.9,
+        "under_3_5": 63.5,
         "btts": 61.1
       },
       "lambda": {
-        "home": 1.461,
-        "away": 1.591
+        "home": 1.447,
+        "away": 1.606
       },
       "elo": {
         "home": 1465.5,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.8
+        "probability": 80.9
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 40.8%",
-          "reason": "Elo AFC Bournemouth 1466 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 41.5%",
+          "reason": "Elo AFC Bournemouth 1466 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.46 - 1.59، Over 2.5 بنسبة 58.8%",
+          "text": "Lambda 1.45 - 1.61، Over 2.5 بنسبة 58.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -8597,7 +8429,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.9%"
         }
       ],
       "league_clean": "English Premier League",
@@ -10130,39 +9962,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 79.5,
+      "confidence": 79.0,
       "probabilities": {
-        "home": 79.5,
-        "draw": 12.3,
-        "away": 8.2,
-        "over_1_5": 91.0,
-        "over_2_5": 76.4,
-        "under_3_5": 43.1,
-        "btts": 58.2
+        "home": 79.0,
+        "draw": 12.5,
+        "away": 8.5,
+        "over_1_5": 90.8,
+        "over_2_5": 76.1,
+        "under_3_5": 43.5,
+        "btts": 58.5
       },
       "lambda": {
-        "home": 3.082,
-        "away": 0.942
+        "home": 3.052,
+        "away": 0.951
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1517.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 91.0
+        "probability": 90.8
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 79.5%",
-          "reason": "Elo Chelsea FC 1512 مقابل Newcastle United FC 1518"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 79.0%",
+          "reason": "Elo Chelsea FC 1500 مقابل Newcastle United FC 1518"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.08 - 0.94، Over 2.5 بنسبة 76.4%",
+          "text": "Lambda 3.05 - 0.95، Over 2.5 بنسبة 76.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -10193,7 +10025,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.8%"
         }
       ],
       "league_clean": "English Premier League",
@@ -11810,39 +11642,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 59.3,
+      "confidence": 59.0,
       "probabilities": {
-        "home": 59.3,
-        "draw": 22.8,
-        "away": 17.9,
-        "over_1_5": 74.7,
-        "over_2_5": 50.1,
-        "under_3_5": 71.9,
-        "btts": 48.7
+        "home": 59.0,
+        "draw": 22.9,
+        "away": 18.1,
+        "over_1_5": 74.6,
+        "over_2_5": 50.0,
+        "under_3_5": 72.0,
+        "btts": 48.8
       },
       "lambda": {
-        "home": 1.804,
-        "away": 0.874
+        "home": 1.793,
+        "away": 0.879
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1509.5
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 74.7
+        "probability": 74.6
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.3%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Deportivo Alavés 1510"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.0%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Deportivo Alavés 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.8 - 0.87، Over 2.5 بنسبة 50.1%",
+          "text": "Lambda 1.79 - 0.88، Over 2.5 بنسبة 50.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -11873,7 +11705,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.7%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.6%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -11978,39 +11810,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 47.9,
+      "confidence": 47.5,
       "probabilities": {
-        "home": 47.9,
+        "home": 47.5,
         "draw": 26.0,
-        "away": 26.2,
+        "away": 26.5,
         "over_1_5": 71.8,
-        "over_2_5": 46.3,
-        "under_3_5": 75.2,
-        "btts": 49.9
+        "over_2_5": 46.2,
+        "under_3_5": 75.3,
+        "btts": 50.0
       },
       "lambda": {
-        "home": 1.494,
-        "away": 1.032
+        "home": 1.485,
+        "away": 1.038
       },
       "elo": {
         "home": 1479.1,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 75.2
+        "probability": 75.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Racing Club de Santander بنسبة 47.9%",
-          "reason": "Elo Real Racing Club de Santander 1479 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Racing Club de Santander بنسبة 47.5%",
+          "reason": "Elo Real Racing Club de Santander 1479 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.49 - 1.03، Over 2.5 بنسبة 46.3%",
+          "text": "Lambda 1.49 - 1.04، Over 2.5 بنسبة 46.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -12041,7 +11873,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.2%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.3%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -12818,39 +12650,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.1,
+      "confidence": 45.7,
       "probabilities": {
-        "home": 29.4,
-        "draw": 25.5,
-        "away": 45.1,
-        "over_1_5": 74.7,
-        "over_2_5": 50.1,
-        "under_3_5": 71.9,
+        "home": 28.9,
+        "draw": 25.4,
+        "away": 45.7,
+        "over_1_5": 74.8,
+        "over_2_5": 50.2,
+        "under_3_5": 71.8,
         "btts": 53.7
       },
       "lambda": {
-        "home": 1.17,
-        "away": 1.509
+        "home": 1.159,
+        "away": 1.524
       },
       "elo": {
         "home": 1482.1,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 74.7
+        "probability": 74.8
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 45.1%",
-          "reason": "Elo Everton FC 1482 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 45.7%",
+          "reason": "Elo Everton FC 1482 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.17 - 1.51، Over 2.5 بنسبة 50.1%",
+          "text": "Lambda 1.16 - 1.52، Over 2.5 بنسبة 50.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -12881,7 +12713,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.7%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.8%"
         }
       ],
       "league_clean": "English Premier League",
@@ -13490,39 +13322,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-2",
-      "confidence": 65.4,
+      "confidence": 64.8,
       "probabilities": {
-        "home": 15.3,
-        "draw": 19.3,
-        "away": 65.4,
-        "over_1_5": 82.0,
-        "over_2_5": 60.7,
-        "under_3_5": 61.7,
-        "btts": 54.5
+        "home": 15.7,
+        "draw": 19.6,
+        "away": 64.8,
+        "over_1_5": 81.9,
+        "over_2_5": 60.4,
+        "under_3_5": 61.9,
+        "btts": 54.7
       },
       "lambda": {
-        "home": 0.953,
-        "away": 2.184
+        "home": 0.963,
+        "away": 2.163
       },
       "elo": {
         "home": 1501.7,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 82.0
+        "probability": 81.9
       },
-      "decision": "توقع مش رهان آمن",
+      "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Chelsea FC بنسبة 65.4%",
-          "reason": "Elo Crystal Palace FC 1502 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Chelsea FC بنسبة 64.8%",
+          "reason": "Elo Crystal Palace FC 1502 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.95 - 2.18، Over 2.5 بنسبة 60.7%",
+          "text": "Lambda 0.96 - 2.16، Over 2.5 بنسبة 60.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -13552,8 +13384,8 @@
         },
         {
           "agent": "البرنامج",
-          "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.0%"
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.9%"
         }
       ],
       "league_clean": "English Premier League",
@@ -18782,39 +18614,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 50.0,
+      "confidence": 50.4,
       "probabilities": {
-        "home": 50.0,
+        "home": 50.4,
         "draw": 24.6,
-        "away": 25.4,
-        "over_1_5": 75.4,
-        "over_2_5": 51.0,
-        "under_3_5": 71.1,
-        "btts": 53.3
+        "away": 25.1,
+        "over_1_5": 75.5,
+        "over_2_5": 51.1,
+        "under_3_5": 71.0,
+        "btts": 53.2
       },
       "lambda": {
-        "home": 1.629,
-        "away": 1.087
+        "home": 1.639,
+        "away": 1.08
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1525.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.4
+        "probability": 75.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 50.0%",
-          "reason": "Elo Athletic Club 1554 مقابل Villarreal CF 1525"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 50.4%",
+          "reason": "Elo Athletic Club 1561 مقابل Villarreal CF 1525"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.63 - 1.09، Over 2.5 بنسبة 51.0%",
+          "text": "Lambda 1.64 - 1.08، Over 2.5 بنسبة 51.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -18845,7 +18677,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.4%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.5%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -19286,23 +19118,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 37.5,
+      "confidence": 37.2,
       "probabilities": {
-        "home": 35.8,
+        "home": 36.1,
         "draw": 26.7,
-        "away": 37.5,
+        "away": 37.2,
         "over_1_5": 72.2,
         "over_2_5": 46.8,
         "under_3_5": 74.7,
         "btts": 51.9
       },
       "lambda": {
-        "home": 1.255,
-        "away": 1.292
+        "home": 1.263,
+        "away": 1.285
       },
       "elo": {
         "home": 1510.2,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -19313,12 +19145,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 37.5%",
-          "reason": "Elo RCD Espanyol de Barcelona 1510 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 37.2%",
+          "reason": "Elo RCD Espanyol de Barcelona 1510 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.26 - 1.29، Over 2.5 بنسبة 46.8%",
+          "text": "Lambda 1.26 - 1.28، Over 2.5 بنسبة 46.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -22730,22 +22562,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 52.6,
+      "confidence": 53.4,
       "probabilities": {
-        "home": 52.6,
-        "draw": 20.8,
-        "away": 26.6,
+        "home": 53.4,
+        "draw": 20.6,
+        "away": 26.0,
         "over_1_5": 87.7,
-        "over_2_5": 70.1,
-        "under_3_5": 51.0,
-        "btts": 68.2
+        "over_2_5": 70.2,
+        "under_3_5": 50.9,
+        "btts": 68.1
       },
       "lambda": {
-        "home": 2.14,
-        "away": 1.484
+        "home": 2.161,
+        "away": 1.469
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1489.4
       },
       "best_safe": {
@@ -22757,12 +22589,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 52.6%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Manchester United FC 1489"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 53.4%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Manchester United FC 1489"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.14 - 1.48، Over 2.5 بنسبة 70.1%",
+          "text": "Lambda 2.16 - 1.47، Over 2.5 بنسبة 70.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -22898,39 +22730,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 78.7,
+      "confidence": 78.2,
       "probabilities": {
-        "home": 78.7,
-        "draw": 14.0,
-        "away": 7.3,
-        "over_1_5": 83.5,
-        "over_2_5": 63.0,
-        "under_3_5": 59.3,
-        "btts": 44.8
+        "home": 78.2,
+        "draw": 14.3,
+        "away": 7.5,
+        "over_1_5": 83.2,
+        "over_2_5": 62.6,
+        "under_3_5": 59.7,
+        "btts": 45.0
       },
       "lambda": {
-        "home": 2.586,
-        "away": 0.663
+        "home": 2.561,
+        "away": 0.669
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1490.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 83.5
+        "probability": 83.2
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 78.7%",
-          "reason": "Elo Chelsea FC 1512 مقابل Sunderland AFC 1490"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 78.2%",
+          "reason": "Elo Chelsea FC 1500 مقابل Sunderland AFC 1490"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.59 - 0.66، Over 2.5 بنسبة 63.0%",
+          "text": "Lambda 2.56 - 0.67، Over 2.5 بنسبة 62.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -22961,7 +22793,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.2%"
         }
       ],
       "league_clean": "English Premier League",
@@ -28442,23 +28274,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-0",
-      "confidence": 34.0,
+      "confidence": 33.8,
       "probabilities": {
-        "home": 34.0,
+        "home": 33.8,
         "draw": 33.1,
-        "away": 32.8,
+        "away": 33.1,
         "over_1_5": 53.0,
         "over_2_5": 26.3,
         "under_3_5": 89.5,
         "btts": 34.7
       },
       "lambda": {
-        "home": 0.9,
-        "away": 0.878
+        "home": 0.895,
+        "away": 0.883
       },
       "elo": {
         "home": 1485.9,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -28469,12 +28301,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-0، أعلى احتمال فوز Getafe CF بنسبة 34.0%",
-          "reason": "Elo Getafe CF 1486 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 0-0، أعلى احتمال فوز Getafe CF بنسبة 33.8%",
+          "reason": "Elo Getafe CF 1486 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.9 - 0.88، Over 2.5 بنسبة 26.3%",
+          "text": "Lambda 0.89 - 0.88، Over 2.5 بنسبة 26.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -28862,39 +28694,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 47.2,
+      "confidence": 46.8,
       "probabilities": {
-        "home": 47.2,
+        "home": 46.8,
         "draw": 24.7,
-        "away": 28.1,
-        "over_1_5": 76.8,
-        "over_2_5": 52.9,
-        "under_3_5": 69.3,
-        "btts": 55.5
+        "away": 28.4,
+        "over_1_5": 76.7,
+        "over_2_5": 52.8,
+        "under_3_5": 69.4,
+        "btts": 55.6
       },
       "lambda": {
-        "home": 1.609,
-        "away": 1.185
+        "home": 1.599,
+        "away": 1.192
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1497.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 76.8
+        "probability": 76.7
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 47.2%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل RC Deportivo La Coruña 1497"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 46.8%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل RC Deportivo La Coruña 1497"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.61 - 1.18، Over 2.5 بنسبة 52.9%",
+          "text": "Lambda 1.6 - 1.19، Over 2.5 بنسبة 52.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -28925,7 +28757,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.7%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -29954,39 +29786,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 55.1,
+      "confidence": 55.8,
       "probabilities": {
-        "home": 55.1,
-        "draw": 20.1,
-        "away": 24.9,
-        "over_1_5": 88.7,
-        "over_2_5": 72.1,
-        "under_3_5": 48.6,
-        "btts": 69.2
+        "home": 55.8,
+        "draw": 19.9,
+        "away": 24.3,
+        "over_1_5": 88.8,
+        "over_2_5": 72.2,
+        "under_3_5": 48.4,
+        "btts": 69.1
       },
       "lambda": {
-        "home": 2.258,
-        "away": 1.483
+        "home": 2.28,
+        "away": 1.469
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1518.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 88.7
+        "probability": 88.8
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 55.1%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Borussia Dortmund 1518"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 55.8%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Borussia Dortmund 1518"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.26 - 1.48، Over 2.5 بنسبة 72.1%",
+          "text": "Lambda 2.28 - 1.47، Over 2.5 بنسبة 72.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -30017,7 +29849,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.7%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.8%"
         }
       ],
       "league_clean": "UEFA Champions League",
@@ -31130,39 +30962,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 47.5,
+      "confidence": 47.9,
       "probabilities": {
-        "home": 26.7,
+        "home": 26.4,
         "draw": 25.7,
-        "away": 47.5,
-        "over_1_5": 72.8,
-        "over_2_5": 47.6,
-        "under_3_5": 74.1,
+        "away": 47.9,
+        "over_1_5": 72.9,
+        "over_2_5": 47.7,
+        "under_3_5": 74.0,
         "btts": 51.1
       },
       "lambda": {
-        "home": 1.066,
-        "away": 1.512
+        "home": 1.06,
+        "away": 1.521
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1508.2
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 74.1
+        "probability": 74.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 47.5%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 47.9%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Arsenal FC 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.07 - 1.51، Over 2.5 بنسبة 47.6%",
+          "text": "Lambda 1.06 - 1.52، Over 2.5 بنسبة 47.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -31193,7 +31025,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.1%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.0%"
         }
       ],
       "league_clean": "UEFA Champions League",
@@ -35498,23 +35330,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.6,
+      "confidence": 46.3,
       "probabilities": {
-        "home": 30.3,
-        "draw": 24.0,
-        "away": 45.6,
+        "home": 29.8,
+        "draw": 23.9,
+        "away": 46.3,
         "over_1_5": 79.7,
         "over_2_5": 57.1,
         "under_3_5": 65.3,
-        "btts": 59.2
+        "btts": 59.1
       },
       "lambda": {
-        "home": 1.312,
-        "away": 1.66
+        "home": 1.3,
+        "away": 1.676
       },
       "elo": {
         "home": 1480.2,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -35525,12 +35357,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 45.6%",
-          "reason": "Elo Fulham FC 1480 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 46.3%",
+          "reason": "Elo Fulham FC 1480 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.31 - 1.66، Over 2.5 بنسبة 57.1%",
+          "text": "Lambda 1.3 - 1.68، Over 2.5 بنسبة 57.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -35666,23 +35498,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.7,
+      "confidence": 45.0,
       "probabilities": {
-        "home": 30.4,
-        "draw": 23.9,
-        "away": 45.7,
+        "home": 31.0,
+        "draw": 24.0,
+        "away": 45.0,
         "over_1_5": 80.1,
-        "over_2_5": 57.8,
-        "under_3_5": 64.6,
-        "btts": 59.7
+        "over_2_5": 57.7,
+        "under_3_5": 64.7,
+        "btts": 59.8
       },
       "lambda": {
-        "home": 1.328,
-        "away": 1.676
+        "home": 1.341,
+        "away": 1.66
       },
       "elo": {
         "home": 1518.8,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -35693,12 +35525,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 45.7%",
-          "reason": "Elo Leeds United FC 1519 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 45.0%",
+          "reason": "Elo Leeds United FC 1519 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.33 - 1.68، Over 2.5 بنسبة 57.8%",
+          "text": "Lambda 1.34 - 1.66، Over 2.5 بنسبة 57.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -40622,39 +40454,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 61.3,
+      "confidence": 61.6,
       "probabilities": {
-        "home": 61.3,
-        "draw": 21.8,
-        "away": 16.9,
-        "over_1_5": 76.6,
-        "over_2_5": 52.6,
-        "under_3_5": 69.6,
-        "btts": 49.9
+        "home": 61.6,
+        "draw": 21.7,
+        "away": 16.7,
+        "over_1_5": 76.7,
+        "over_2_5": 52.8,
+        "under_3_5": 69.5,
+        "btts": 49.8
       },
       "lambda": {
-        "home": 1.9,
-        "away": 0.883
+        "home": 1.911,
+        "away": 0.877
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1481.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 76.6
+        "probability": 76.7
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 61.3%",
-          "reason": "Elo Athletic Club 1554 مقابل Levante UD 1482"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 61.6%",
+          "reason": "Elo Athletic Club 1561 مقابل Levante UD 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.9 - 0.88، Over 2.5 بنسبة 52.6%",
+          "text": "Lambda 1.91 - 0.88، Over 2.5 بنسبة 52.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -40685,7 +40517,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.7%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -41126,39 +40958,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 67.9,
+      "confidence": 68.3,
       "probabilities": {
-        "home": 67.9,
-        "draw": 17.7,
-        "away": 14.4,
-        "over_1_5": 85.8,
-        "over_2_5": 66.8,
-        "under_3_5": 54.9,
-        "btts": 58.5
+        "home": 68.3,
+        "draw": 17.5,
+        "away": 14.2,
+        "over_1_5": 85.9,
+        "over_2_5": 67.0,
+        "under_3_5": 54.8,
+        "btts": 58.4
       },
       "lambda": {
-        "home": 2.415,
-        "away": 1.028
+        "home": 2.429,
+        "away": 1.022
       },
       "elo": {
         "home": 1540.8,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 85.8
+        "probability": 85.9
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Real Madrid CF بنسبة 67.9%",
-          "reason": "Elo Real Madrid CF 1541 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Real Madrid CF بنسبة 68.3%",
+          "reason": "Elo Real Madrid CF 1541 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.41 - 1.03، Over 2.5 بنسبة 66.8%",
+          "text": "Lambda 2.43 - 1.02، Over 2.5 بنسبة 67.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -41189,7 +41021,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.9%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -44066,23 +43898,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-1",
-      "confidence": 76.4,
+      "confidence": 76.8,
       "probabilities": {
-        "home": 76.4,
-        "draw": 13.4,
-        "away": 10.1,
+        "home": 76.8,
+        "draw": 13.3,
+        "away": 9.9,
         "over_1_5": 91.3,
-        "over_2_5": 77.0,
-        "under_3_5": 42.3,
-        "btts": 62.0
+        "over_2_5": 77.2,
+        "under_3_5": 42.1,
+        "btts": 61.8
       },
       "lambda": {
-        "home": 3.007,
-        "away": 1.056
+        "home": 3.025,
+        "away": 1.049
       },
       "elo": {
         "home": 1488.6,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -44093,12 +43925,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-1، أعلى احتمال فوز FC Bayern München بنسبة 76.4%",
-          "reason": "Elo FC Bayern München 1489 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 3-1، أعلى احتمال فوز FC Bayern München بنسبة 76.8%",
+          "reason": "Elo FC Bayern München 1489 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.01 - 1.06، Over 2.5 بنسبة 77.0%",
+          "text": "Lambda 3.03 - 1.05، Over 2.5 بنسبة 77.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -44738,39 +44570,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-2",
-      "confidence": 66.7,
+      "confidence": 67.3,
       "probabilities": {
-        "home": 14.8,
-        "draw": 18.6,
-        "away": 66.7,
-        "over_1_5": 83.5,
-        "over_2_5": 63.1,
-        "under_3_5": 59.1,
-        "btts": 55.9
+        "home": 14.4,
+        "draw": 18.4,
+        "away": 67.3,
+        "over_1_5": 83.7,
+        "over_2_5": 63.3,
+        "under_3_5": 58.9,
+        "btts": 55.7
       },
       "lambda": {
-        "home": 0.975,
-        "away": 2.277
+        "home": 0.965,
+        "away": 2.299
       },
       "elo": {
         "home": 1511.7,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 83.5
+        "probability": 83.7
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Aston Villa FC بنسبة 66.7%",
-          "reason": "Elo SK Slavia Praha 1512 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Aston Villa FC بنسبة 67.3%",
+          "reason": "Elo SK Slavia Praha 1512 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.97 - 2.28، Over 2.5 بنسبة 63.1%",
+          "text": "Lambda 0.97 - 2.3، Over 2.5 بنسبة 63.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -44801,7 +44633,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.7%"
         }
       ],
       "league_clean": "UEFA Champions League",
@@ -49106,39 +48938,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 73.9,
+      "confidence": 74.5,
       "probabilities": {
-        "home": 73.9,
-        "draw": 15.2,
-        "away": 10.9,
-        "over_1_5": 87.4,
-        "over_2_5": 69.6,
-        "under_3_5": 51.7,
-        "btts": 56.6
+        "home": 74.5,
+        "draw": 15.0,
+        "away": 10.5,
+        "over_1_5": 87.6,
+        "over_2_5": 69.9,
+        "under_3_5": 51.3,
+        "btts": 56.4
       },
       "lambda": {
-        "home": 2.66,
-        "away": 0.938
+        "home": 2.686,
+        "away": 0.929
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1465.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 87.4
+        "probability": 87.6
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Aston Villa FC بنسبة 73.9%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Ipswich Town FC 1466"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Aston Villa FC بنسبة 74.5%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Ipswich Town FC 1466"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.66 - 0.94، Over 2.5 بنسبة 69.6%",
+          "text": "Lambda 2.69 - 0.93، Over 2.5 بنسبة 69.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -49169,7 +49001,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.4%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.6%"
         }
       ],
       "league_clean": "English Premier League",
@@ -49274,39 +49106,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 80.8,
+      "confidence": 80.3,
       "probabilities": {
-        "home": 80.8,
-        "draw": 12.2,
-        "away": 7.0,
-        "over_1_5": 88.2,
-        "over_2_5": 71.1,
-        "under_3_5": 49.9,
-        "btts": 50.8
+        "home": 80.3,
+        "draw": 12.5,
+        "away": 7.2,
+        "over_1_5": 88.0,
+        "over_2_5": 70.8,
+        "under_3_5": 50.3,
+        "btts": 51.0
       },
       "lambda": {
-        "home": 2.916,
-        "away": 0.77
+        "home": 2.888,
+        "away": 0.777
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1508.4
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 88.2
+        "probability": 88.0
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 80.8%",
-          "reason": "Elo Chelsea FC 1512 مقابل Nottingham Forest FC 1508"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 80.3%",
+          "reason": "Elo Chelsea FC 1500 مقابل Nottingham Forest FC 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.92 - 0.77، Over 2.5 بنسبة 71.1%",
+          "text": "Lambda 2.89 - 0.78، Over 2.5 بنسبة 70.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -49337,7 +49169,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.0%"
         }
       ],
       "league_clean": "English Premier League",
@@ -55490,39 +55322,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 60.0,
+      "confidence": 59.6,
       "probabilities": {
-        "home": 60.0,
-        "draw": 21.3,
-        "away": 18.7,
-        "over_1_5": 80.2,
-        "over_2_5": 57.8,
-        "under_3_5": 64.6,
-        "btts": 55.1
+        "home": 59.6,
+        "draw": 21.4,
+        "away": 19.0,
+        "over_1_5": 80.1,
+        "over_2_5": 57.7,
+        "under_3_5": 64.7,
+        "btts": 55.2
       },
       "lambda": {
-        "home": 1.99,
-        "away": 1.016
+        "home": 1.978,
+        "away": 1.022
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1482.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.2
+        "probability": 80.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 60.0%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Elche CF 1483"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 59.6%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Elche CF 1483"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.99 - 1.02، Over 2.5 بنسبة 57.8%",
+          "text": "Lambda 1.98 - 1.02، Over 2.5 بنسبة 57.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -55553,7 +55385,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.1%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -55574,23 +55406,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 37.0,
+      "confidence": 37.4,
       "probabilities": {
-        "home": 35.6,
+        "home": 35.3,
         "draw": 27.3,
-        "away": 37.0,
+        "away": 37.4,
         "over_1_5": 70.2,
         "over_2_5": 44.3,
         "under_3_5": 76.9,
         "btts": 49.8
       },
       "lambda": {
-        "home": 1.209,
-        "away": 1.238
+        "home": 1.202,
+        "away": 1.245
       },
       "elo": {
         "home": 1525.0,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -55601,12 +55433,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 37.0%",
-          "reason": "Elo Sevilla FC 1525 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 37.4%",
+          "reason": "Elo Sevilla FC 1525 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.21 - 1.24، Over 2.5 بنسبة 44.3%",
+          "text": "Lambda 1.2 - 1.25، Over 2.5 بنسبة 44.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -58934,23 +58766,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 47.7,
+      "confidence": 46.9,
       "probabilities": {
-        "home": 31.1,
-        "draw": 21.2,
-        "away": 47.7,
+        "home": 31.8,
+        "draw": 21.3,
+        "away": 46.9,
         "over_1_5": 88.3,
         "over_2_5": 71.3,
         "under_3_5": 49.6,
         "btts": 70.3
       },
       "lambda": {
-        "home": 1.639,
-        "away": 2.055
+        "home": 1.655,
+        "away": 2.035
       },
       "elo": {
         "home": 1489.4,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -58961,12 +58793,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 47.7%",
-          "reason": "Elo Manchester United FC 1489 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 46.9%",
+          "reason": "Elo Manchester United FC 1489 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.64 - 2.05، Over 2.5 بنسبة 71.3%",
+          "text": "Lambda 1.65 - 2.04، Over 2.5 بنسبة 71.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -59102,23 +58934,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.7,
+      "confidence": 40.3,
       "probabilities": {
-        "home": 33.7,
-        "draw": 26.7,
-        "away": 39.7,
+        "home": 33.1,
+        "draw": 26.6,
+        "away": 40.3,
         "over_1_5": 72.2,
         "over_2_5": 46.8,
         "under_3_5": 74.8,
         "btts": 51.7
       },
       "lambda": {
-        "home": 1.209,
-        "away": 1.336
+        "home": 1.198,
+        "away": 1.349
       },
       "elo": {
         "home": 1490.1,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -59129,12 +58961,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 39.7%",
-          "reason": "Elo Sunderland AFC 1490 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 40.3%",
+          "reason": "Elo Sunderland AFC 1490 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.21 - 1.34، Over 2.5 بنسبة 46.8%",
+          "text": "Lambda 1.2 - 1.35، Over 2.5 بنسبة 46.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -62966,39 +62798,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 55.4,
+      "confidence": 55.8,
       "probabilities": {
-        "home": 55.4,
-        "draw": 24.8,
-        "away": 19.8,
-        "over_1_5": 70.8,
-        "over_2_5": 45.1,
-        "under_3_5": 76.2,
-        "btts": 46.2
+        "home": 55.8,
+        "draw": 24.7,
+        "away": 19.6,
+        "over_1_5": 70.9,
+        "over_2_5": 45.2,
+        "under_3_5": 76.1,
+        "btts": 46.1
       },
       "lambda": {
-        "home": 1.622,
-        "away": 0.858
+        "home": 1.631,
+        "away": 0.853
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1485.2
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 76.2
+        "probability": 76.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 55.4%",
-          "reason": "Elo Athletic Club 1554 مقابل CA Osasuna 1485"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 55.8%",
+          "reason": "Elo Athletic Club 1561 مقابل CA Osasuna 1485"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.62 - 0.86، Over 2.5 بنسبة 45.1%",
+          "text": "Lambda 1.63 - 0.85، Over 2.5 بنسبة 45.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -63029,7 +62861,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.2%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 76.1%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -63554,39 +63386,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 61.0,
+      "confidence": 60.6,
       "probabilities": {
-        "home": 61.0,
-        "draw": 21.4,
-        "away": 17.6,
-        "over_1_5": 78.6,
-        "over_2_5": 55.5,
-        "under_3_5": 66.9,
-        "btts": 52.5
+        "home": 60.6,
+        "draw": 21.5,
+        "away": 17.8,
+        "over_1_5": 78.5,
+        "over_2_5": 55.3,
+        "under_3_5": 67.0,
+        "btts": 52.6
       },
       "lambda": {
-        "home": 1.959,
-        "away": 0.945
+        "home": 1.947,
+        "away": 0.95
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1525.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.6
+        "probability": 78.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 61.0%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Sevilla FC 1525"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 60.6%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Sevilla FC 1525"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.96 - 0.94، Over 2.5 بنسبة 55.5%",
+          "text": "Lambda 1.95 - 0.95، Over 2.5 بنسبة 55.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -63617,7 +63449,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.5%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -63806,39 +63638,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 65.1,
+      "confidence": 65.7,
       "probabilities": {
-        "home": 65.1,
-        "draw": 19.0,
-        "away": 16.0,
-        "over_1_5": 84.0,
-        "over_2_5": 63.8,
-        "under_3_5": 58.3,
-        "btts": 57.5
+        "home": 65.7,
+        "draw": 18.8,
+        "away": 15.6,
+        "over_1_5": 84.1,
+        "over_2_5": 64.0,
+        "under_3_5": 58.1,
+        "btts": 57.4
       },
       "lambda": {
-        "home": 2.258,
-        "away": 1.029
+        "home": 2.28,
+        "away": 1.019
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1465.5
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 84.0
+        "probability": 84.1
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 65.1%",
-          "reason": "Elo Aston Villa FC 1514 مقابل AFC Bournemouth 1466"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 65.7%",
+          "reason": "Elo Aston Villa FC 1526 مقابل AFC Bournemouth 1466"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.26 - 1.03، Over 2.5 بنسبة 63.8%",
+          "text": "Lambda 2.28 - 1.02، Over 2.5 بنسبة 64.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -63869,7 +63701,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.1%"
         }
       ],
       "league_clean": "English Premier League",
@@ -64478,39 +64310,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 56.4,
+      "confidence": 55.7,
       "probabilities": {
-        "home": 23.1,
-        "draw": 20.5,
-        "away": 56.4,
-        "over_1_5": 86.5,
-        "over_2_5": 68.1,
-        "under_3_5": 53.5,
-        "btts": 65.3
+        "home": 23.7,
+        "draw": 20.6,
+        "away": 55.7,
+        "over_1_5": 86.4,
+        "over_2_5": 67.9,
+        "under_3_5": 53.7,
+        "btts": 65.5
       },
       "lambda": {
-        "home": 1.338,
-        "away": 2.17
+        "home": 1.351,
+        "away": 2.149
       },
       "elo": {
         "home": 1517.9,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 86.5
+        "probability": 86.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 56.4%",
-          "reason": "Elo Newcastle United FC 1518 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 55.7%",
+          "reason": "Elo Newcastle United FC 1518 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.34 - 2.17، Over 2.5 بنسبة 68.1%",
+          "text": "Lambda 1.35 - 2.15، Over 2.5 بنسبة 67.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -64541,7 +64373,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.4%"
         }
       ],
       "league_clean": "English Premier League",
@@ -64635,11 +64467,11 @@
     {
       "date": "2027-02-12",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "1. FC Heidenheim 1846",
       "away": "SpVgg Greuther Fürth",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -64688,7 +64520,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -64719,11 +64551,11 @@
     {
       "date": "2027-02-12",
       "league": "الدوري الألماني",
-      "league_raw": "German 2. Bundesliga",
+      "league_raw": "الألماني درجة تانية",
       "home": "Karlsruher SC",
       "away": "Hannover 96",
-      "source": "openligadb",
-      "source_file": "data/fixtures_live.json",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -64772,7 +64604,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
+          "text": "المصدر data/cards_simple.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -70694,39 +70526,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 66.0,
+      "confidence": 65.6,
       "probabilities": {
-        "home": 66.0,
-        "draw": 19.3,
-        "away": 14.8,
-        "over_1_5": 81.5,
-        "over_2_5": 59.9,
-        "under_3_5": 62.5,
-        "btts": 53.4
+        "home": 65.6,
+        "draw": 19.4,
+        "away": 15.0,
+        "over_1_5": 81.4,
+        "over_2_5": 59.7,
+        "under_3_5": 62.7,
+        "btts": 53.5
       },
       "lambda": {
-        "home": 2.177,
-        "away": 0.923
+        "home": 2.164,
+        "away": 0.928
       },
       "elo": {
         "home": 1540.8,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 81.5
+        "probability": 81.4
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Real Madrid CF بنسبة 66.0%",
-          "reason": "Elo Real Madrid CF 1541 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Real Madrid CF بنسبة 65.6%",
+          "reason": "Elo Real Madrid CF 1541 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.18 - 0.92، Over 2.5 بنسبة 59.9%",
+          "text": "Lambda 2.16 - 0.93، Over 2.5 بنسبة 59.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -70757,7 +70589,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.4%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -70862,23 +70694,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 38.5,
+      "confidence": 38.9,
       "probabilities": {
-        "home": 38.5,
-        "draw": 25.8,
-        "away": 35.8,
+        "home": 38.9,
+        "draw": 25.7,
+        "away": 35.4,
         "over_1_5": 75.3,
         "over_2_5": 50.9,
         "under_3_5": 71.2,
         "btts": 55.0
       },
       "lambda": {
-        "home": 1.384,
-        "away": 1.325
+        "home": 1.392,
+        "away": 1.317
       },
       "elo": {
         "home": 1490.7,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -70889,12 +70721,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Sociedad de Fútbol بنسبة 38.5%",
-          "reason": "Elo Real Sociedad de Fútbol 1491 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Sociedad de Fútbol بنسبة 38.9%",
+          "reason": "Elo Real Sociedad de Fútbol 1491 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.38 - 1.32، Over 2.5 بنسبة 50.9%",
+          "text": "Lambda 1.39 - 1.32، Over 2.5 بنسبة 50.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -74306,39 +74138,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 88.3,
+      "confidence": 88.0,
       "probabilities": {
-        "home": 88.3,
-        "draw": 7.8,
-        "away": 3.9,
-        "over_1_5": 93.0,
-        "over_2_5": 80.7,
-        "under_3_5": 37.2,
-        "btts": 50.4
+        "home": 88.0,
+        "draw": 8.0,
+        "away": 4.0,
+        "over_1_5": 92.9,
+        "over_2_5": 80.4,
+        "under_3_5": 37.6,
+        "btts": 50.7
       },
       "lambda": {
-        "home": 3.626,
-        "away": 0.73
+        "home": 3.591,
+        "away": 0.737
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1465.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 93.0
+        "probability": 92.9
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 88.3%",
-          "reason": "Elo Chelsea FC 1512 مقابل Ipswich Town FC 1466"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 88.0%",
+          "reason": "Elo Chelsea FC 1500 مقابل Ipswich Town FC 1466"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.63 - 0.73، Over 2.5 بنسبة 80.7%",
+          "text": "Lambda 3.59 - 0.74، Over 2.5 بنسبة 80.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -74369,7 +74201,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 93.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 92.9%"
         }
       ],
       "league_clean": "English Premier League",
@@ -74390,39 +74222,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 48.6,
+      "confidence": 47.9,
       "probabilities": {
-        "home": 48.6,
-        "draw": 23.8,
-        "away": 27.6,
-        "over_1_5": 79.1,
-        "over_2_5": 56.2,
-        "under_3_5": 66.2,
-        "btts": 57.9
+        "home": 47.9,
+        "draw": 23.9,
+        "away": 28.1,
+        "over_1_5": 79.0,
+        "over_2_5": 56.1,
+        "under_3_5": 66.3,
+        "btts": 58.0
       },
       "lambda": {
-        "home": 1.707,
-        "away": 1.229
+        "home": 1.691,
+        "away": 1.241
       },
       "elo": {
         "home": 1518.8,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 79.1
+        "probability": 79.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Leeds United FC بنسبة 48.6%",
-          "reason": "Elo Leeds United FC 1519 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Leeds United FC بنسبة 47.9%",
+          "reason": "Elo Leeds United FC 1519 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.71 - 1.23، Over 2.5 بنسبة 56.2%",
+          "text": "Lambda 1.69 - 1.24، Over 2.5 بنسبة 56.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -74453,7 +74285,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.0%"
         }
       ],
       "league_clean": "English Premier League",
@@ -78758,39 +78590,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 52.6,
+      "confidence": 52.9,
       "probabilities": {
-        "home": 52.6,
-        "draw": 24.3,
-        "away": 23.2,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.4,
+        "home": 52.9,
+        "draw": 24.2,
+        "away": 22.9,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.3,
         "btts": 52.1
       },
       "lambda": {
-        "home": 1.674,
-        "away": 1.026
+        "home": 1.684,
+        "away": 1.02
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1479.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.1
+        "probability": 75.2
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 52.6%",
-          "reason": "Elo Athletic Club 1554 مقابل RC Celta de Vigo 1480"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 52.9%",
+          "reason": "Elo Athletic Club 1561 مقابل RC Celta de Vigo 1480"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.67 - 1.03، Over 2.5 بنسبة 50.6%",
+          "text": "Lambda 1.68 - 1.02، Over 2.5 بنسبة 50.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -78821,7 +78653,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -79094,39 +78926,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 48.3,
+      "confidence": 48.7,
       "probabilities": {
-        "home": 48.3,
-        "draw": 24.5,
-        "away": 27.2,
-        "over_1_5": 76.9,
-        "over_2_5": 53.1,
-        "under_3_5": 69.2,
+        "home": 48.7,
+        "draw": 24.4,
+        "away": 26.9,
+        "over_1_5": 77.0,
+        "over_2_5": 53.2,
+        "under_3_5": 69.1,
         "btts": 55.4
       },
       "lambda": {
-        "home": 1.636,
-        "away": 1.165
+        "home": 1.646,
+        "away": 1.158
       },
       "elo": {
         "home": 1463.4,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 76.9
+        "probability": 77.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Málaga CF بنسبة 48.3%",
-          "reason": "Elo Málaga CF 1463 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Málaga CF بنسبة 48.7%",
+          "reason": "Elo Málaga CF 1463 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.64 - 1.17، Over 2.5 بنسبة 53.1%",
+          "text": "Lambda 1.65 - 1.16، Over 2.5 بنسبة 53.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -79157,7 +78989,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.9%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.0%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -81362,39 +81194,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 46.2,
+      "confidence": 44.7,
       "probabilities": {
-        "home": 31.5,
-        "draw": 22.4,
-        "away": 46.2,
-        "over_1_5": 85.1,
-        "over_2_5": 65.6,
-        "under_3_5": 56.3,
-        "btts": 65.9
+        "home": 32.7,
+        "draw": 22.5,
+        "away": 44.7,
+        "over_1_5": 85.0,
+        "over_2_5": 65.5,
+        "under_3_5": 56.5,
+        "btts": 66.0
       },
       "lambda": {
-        "home": 1.512,
-        "away": 1.866
+        "home": 1.542,
+        "away": 1.831
       },
       "elo": {
-        "home": 1514.0,
-        "away": 1511.6
+        "home": 1525.6,
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 85.1
+        "probability": 85.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 46.2%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 44.7%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.51 - 1.87، Over 2.5 بنسبة 65.6%",
+          "text": "Lambda 1.54 - 1.83، Over 2.5 بنسبة 65.5%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -81425,7 +81257,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.0%"
         }
       ],
       "league_clean": "English Premier League",
@@ -86150,22 +85982,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 50.6,
+      "confidence": 50.2,
       "probabilities": {
-        "home": 27.1,
-        "draw": 22.2,
-        "away": 50.6,
+        "home": 27.5,
+        "draw": 22.3,
+        "away": 50.2,
         "over_1_5": 83.7,
-        "over_2_5": 63.4,
+        "over_2_5": 63.3,
         "under_3_5": 58.8,
-        "btts": 63.2
+        "btts": 63.3
       },
       "lambda": {
-        "home": 1.353,
-        "away": 1.914
+        "home": 1.361,
+        "away": 1.903
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1543.8
       },
       "best_safe": {
@@ -86177,12 +86009,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Barcelona بنسبة 50.6%",
-          "reason": "Elo Athletic Club 1554 مقابل FC Barcelona 1544"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Barcelona بنسبة 50.2%",
+          "reason": "Elo Athletic Club 1561 مقابل FC Barcelona 1544"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.35 - 1.91، Over 2.5 بنسبة 63.4%",
+          "text": "Lambda 1.36 - 1.9، Over 2.5 بنسبة 63.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -86654,39 +86486,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 51.7,
+      "confidence": 51.3,
       "probabilities": {
-        "home": 51.7,
-        "draw": 23.0,
-        "away": 25.3,
-        "over_1_5": 80.4,
+        "home": 51.3,
+        "draw": 23.1,
+        "away": 25.6,
+        "over_1_5": 80.3,
         "over_2_5": 58.1,
         "under_3_5": 64.3,
-        "btts": 58.6
+        "btts": 58.7
       },
       "lambda": {
-        "home": 1.815,
-        "away": 1.206
+        "home": 1.805,
+        "away": 1.213
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1525.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.4
+        "probability": 80.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 51.7%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Villarreal CF 1525"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 51.3%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Villarreal CF 1525"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.82 - 1.21، Over 2.5 بنسبة 58.1%",
+          "text": "Lambda 1.8 - 1.21، Over 2.5 بنسبة 58.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -86717,7 +86549,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.4%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.3%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -88418,39 +88250,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 73.9,
+      "confidence": 73.4,
       "probabilities": {
-        "home": 73.9,
-        "draw": 15.3,
-        "away": 10.8,
-        "over_1_5": 87.1,
-        "over_2_5": 69.1,
-        "under_3_5": 52.2,
-        "btts": 56.1
+        "home": 73.4,
+        "draw": 15.5,
+        "away": 11.1,
+        "over_1_5": 86.9,
+        "over_2_5": 68.8,
+        "under_3_5": 52.6,
+        "btts": 56.3
       },
       "lambda": {
-        "home": 2.645,
-        "away": 0.925
+        "home": 2.619,
+        "away": 0.934
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1475.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 87.1
+        "probability": 86.9
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 73.9%",
-          "reason": "Elo Chelsea FC 1512 مقابل Coventry City FC 1476"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 73.4%",
+          "reason": "Elo Chelsea FC 1500 مقابل Coventry City FC 1476"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.64 - 0.93، Over 2.5 بنسبة 69.1%",
+          "text": "Lambda 2.62 - 0.93، Over 2.5 بنسبة 68.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -88481,7 +88313,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.9%"
         }
       ],
       "league_clean": "English Premier League",
@@ -88586,23 +88418,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 58.6,
+      "confidence": 57.9,
       "probabilities": {
-        "home": 58.6,
-        "draw": 19.1,
-        "away": 22.3,
+        "home": 57.9,
+        "draw": 19.2,
+        "away": 22.9,
         "over_1_5": 89.7,
-        "over_2_5": 74.0,
-        "under_3_5": 46.2,
-        "btts": 69.7
+        "over_2_5": 73.9,
+        "under_3_5": 46.4,
+        "btts": 69.8
       },
       "lambda": {
-        "home": 2.406,
-        "away": 1.452
+        "home": 2.383,
+        "away": 1.466
       },
       "elo": {
         "home": 1486.1,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -88613,12 +88445,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Liverpool FC بنسبة 58.6%",
-          "reason": "Elo Liverpool FC 1486 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Liverpool FC بنسبة 57.9%",
+          "reason": "Elo Liverpool FC 1486 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.41 - 1.45، Over 2.5 بنسبة 74.0%",
+          "text": "Lambda 2.38 - 1.47، Over 2.5 بنسبة 73.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -96230,23 +96062,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 36.2,
+      "confidence": 36.5,
       "probabilities": {
-        "home": 35.1,
+        "home": 34.8,
         "draw": 28.7,
-        "away": 36.2,
+        "away": 36.5,
         "over_1_5": 66.0,
         "over_2_5": 39.3,
         "under_3_5": 80.8,
         "btts": 45.8
       },
       "lambda": {
-        "home": 1.119,
-        "away": 1.14
+        "home": 1.112,
+        "away": 1.147
       },
       "elo": {
         "home": 1509.5,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -96257,12 +96089,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 36.2%",
-          "reason": "Elo Deportivo Alavés 1510 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 36.5%",
+          "reason": "Elo Deportivo Alavés 1510 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.12 - 1.14، Over 2.5 بنسبة 39.3%",
+          "text": "Lambda 1.11 - 1.15، Over 2.5 بنسبة 39.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -96398,23 +96230,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-1",
-      "confidence": 76.4,
+      "confidence": 76.8,
       "probabilities": {
-        "home": 76.4,
-        "draw": 13.4,
-        "away": 10.1,
+        "home": 76.8,
+        "draw": 13.3,
+        "away": 9.9,
         "over_1_5": 91.4,
-        "over_2_5": 77.2,
-        "under_3_5": 42.0,
-        "btts": 62.2
+        "over_2_5": 77.4,
+        "under_3_5": 41.8,
+        "btts": 62.0
       },
       "lambda": {
-        "home": 3.016,
-        "away": 1.062
+        "home": 3.034,
+        "away": 1.055
       },
       "elo": {
         "home": 1543.8,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -96425,12 +96257,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-1، أعلى احتمال فوز FC Barcelona بنسبة 76.4%",
-          "reason": "Elo FC Barcelona 1544 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 3-1، أعلى احتمال فوز FC Barcelona بنسبة 76.8%",
+          "reason": "Elo FC Barcelona 1544 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.02 - 1.06، Over 2.5 بنسبة 77.2%",
+          "text": "Lambda 3.03 - 1.06، Over 2.5 بنسبة 77.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -98834,39 +98666,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 65.8,
+      "confidence": 66.4,
       "probabilities": {
-        "home": 65.8,
-        "draw": 19.7,
-        "away": 14.6,
-        "over_1_5": 80.0,
-        "over_2_5": 57.6,
-        "under_3_5": 64.8,
-        "btts": 51.5
+        "home": 66.4,
+        "draw": 19.4,
+        "away": 14.2,
+        "over_1_5": 80.2,
+        "over_2_5": 57.9,
+        "under_3_5": 64.5,
+        "btts": 51.4
       },
       "lambda": {
-        "home": 2.117,
-        "away": 0.881
+        "home": 2.137,
+        "away": 0.873
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1510.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.0
+        "probability": 80.2
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Aston Villa FC بنسبة 65.8%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Hull City AFC 1511"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Aston Villa FC بنسبة 66.4%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Hull City AFC 1511"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.12 - 0.88، Over 2.5 بنسبة 57.6%",
+          "text": "Lambda 2.14 - 0.87، Over 2.5 بنسبة 57.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -98897,7 +98729,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.2%"
         }
       ],
       "league_clean": "English Premier League",
@@ -98918,39 +98750,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 55.8,
+      "confidence": 55.2,
       "probabilities": {
-        "home": 55.8,
-        "draw": 22.7,
-        "away": 21.5,
-        "over_1_5": 78.5,
-        "over_2_5": 55.4,
-        "under_3_5": 67.0,
-        "btts": 54.9
+        "home": 55.2,
+        "draw": 22.9,
+        "away": 21.9,
+        "over_1_5": 78.4,
+        "over_2_5": 55.2,
+        "under_3_5": 67.2,
+        "btts": 55.0
       },
       "lambda": {
-        "home": 1.844,
-        "away": 1.055
+        "home": 1.826,
+        "away": 1.065
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1508.2
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.5
+        "probability": 78.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 55.8%",
-          "reason": "Elo Chelsea FC 1512 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 55.2%",
+          "reason": "Elo Chelsea FC 1500 مقابل Arsenal FC 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.84 - 1.05، Over 2.5 بنسبة 55.4%",
+          "text": "Lambda 1.83 - 1.07، Over 2.5 بنسبة 55.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -98981,7 +98813,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.4%"
         }
       ],
       "league_clean": "English Premier League",
@@ -103538,39 +103370,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 57.4,
+      "confidence": 57.8,
       "probabilities": {
-        "home": 57.4,
-        "draw": 23.9,
-        "away": 18.7,
-        "over_1_5": 72.4,
-        "over_2_5": 47.0,
-        "under_3_5": 74.6,
+        "home": 57.8,
+        "draw": 23.8,
+        "away": 18.4,
+        "over_1_5": 72.5,
+        "over_2_5": 47.1,
+        "under_3_5": 74.5,
         "btts": 46.9
       },
       "lambda": {
-        "home": 1.701,
-        "away": 0.854
+        "home": 1.71,
+        "away": 0.849
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1503.5
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 74.6
+        "probability": 74.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 57.4%",
-          "reason": "Elo Athletic Club 1554 مقابل Valencia CF 1504"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 57.8%",
+          "reason": "Elo Athletic Club 1561 مقابل Valencia CF 1504"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.7 - 0.85، Over 2.5 بنسبة 47.0%",
+          "text": "Lambda 1.71 - 0.85، Over 2.5 بنسبة 47.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -103601,7 +103433,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.6%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.5%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -104126,39 +103958,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 63.5,
+      "confidence": 63.1,
       "probabilities": {
-        "home": 63.5,
-        "draw": 20.0,
-        "away": 16.5,
-        "over_1_5": 81.5,
-        "over_2_5": 59.8,
-        "under_3_5": 62.6,
-        "btts": 54.9
+        "home": 63.1,
+        "draw": 20.2,
+        "away": 16.8,
+        "over_1_5": 81.4,
+        "over_2_5": 59.6,
+        "under_3_5": 62.7,
+        "btts": 55.0
       },
       "lambda": {
-        "home": 2.117,
-        "away": 0.979
+        "home": 2.105,
+        "away": 0.985
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1481.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 81.5
+        "probability": 81.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Real Betis Balompié بنسبة 63.5%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Levante UD 1482"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Real Betis Balompié بنسبة 63.1%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Levante UD 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.12 - 0.98، Over 2.5 بنسبة 59.8%",
+          "text": "Lambda 2.1 - 0.98، Over 2.5 بنسبة 59.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -104189,7 +104021,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.4%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -107570,39 +107402,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-2",
-      "confidence": 61.9,
+      "confidence": 61.2,
       "probabilities": {
-        "home": 17.3,
-        "draw": 20.8,
-        "away": 61.9,
-        "over_1_5": 80.2,
-        "over_2_5": 57.8,
-        "under_3_5": 64.6,
-        "btts": 54.1
+        "home": 17.8,
+        "draw": 21.0,
+        "away": 61.2,
+        "over_1_5": 80.0,
+        "over_2_5": 57.6,
+        "under_3_5": 64.8,
+        "btts": 54.2
       },
       "lambda": {
-        "home": 0.974,
-        "away": 2.032
+        "home": 0.983,
+        "away": 2.013
       },
       "elo": {
         "home": 1510.6,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.2
+        "probability": 80.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Chelsea FC بنسبة 61.9%",
-          "reason": "Elo Hull City AFC 1511 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Chelsea FC بنسبة 61.2%",
+          "reason": "Elo Hull City AFC 1511 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.97 - 2.03، Over 2.5 بنسبة 57.8%",
+          "text": "Lambda 0.98 - 2.01، Over 2.5 بنسبة 57.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -107633,7 +107465,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.0%"
         }
       ],
       "league_clean": "English Premier League",
@@ -107906,23 +107738,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.9,
+      "confidence": 40.6,
       "probabilities": {
-        "home": 35.4,
+        "home": 34.8,
         "draw": 24.7,
-        "away": 39.9,
+        "away": 40.6,
         "over_1_5": 78.7,
-        "over_2_5": 55.6,
+        "over_2_5": 55.7,
         "under_3_5": 66.7,
         "btts": 58.7
       },
       "lambda": {
-        "home": 1.404,
-        "away": 1.506
+        "home": 1.391,
+        "away": 1.521
       },
       "elo": {
         "home": 1508.4,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -107933,12 +107765,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 39.9%",
-          "reason": "Elo Nottingham Forest FC 1508 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 40.6%",
+          "reason": "Elo Nottingham Forest FC 1508 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.4 - 1.51، Over 2.5 بنسبة 55.6%",
+          "text": "Lambda 1.39 - 1.52، Over 2.5 بنسبة 55.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -112190,23 +112022,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 36.5,
+      "confidence": 36.8,
       "probabilities": {
-        "home": 35.1,
+        "home": 34.8,
         "draw": 28.4,
-        "away": 36.5,
+        "away": 36.8,
         "over_1_5": 66.7,
         "over_2_5": 40.2,
         "under_3_5": 80.1,
         "btts": 46.5
       },
       "lambda": {
-        "home": 1.132,
-        "away": 1.16
+        "home": 1.125,
+        "away": 1.167
       },
       "elo": {
         "home": 1510.2,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -112217,12 +112049,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 36.5%",
-          "reason": "Elo RCD Espanyol de Barcelona 1510 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 36.8%",
+          "reason": "Elo RCD Espanyol de Barcelona 1510 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.13 - 1.16، Over 2.5 بنسبة 40.2%",
+          "text": "Lambda 1.12 - 1.17، Over 2.5 بنسبة 40.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -112358,39 +112190,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 49.2,
+      "confidence": 49.6,
       "probabilities": {
-        "home": 49.2,
+        "home": 49.6,
         "draw": 24.3,
-        "away": 26.5,
-        "over_1_5": 77.0,
-        "over_2_5": 53.2,
+        "away": 26.1,
+        "over_1_5": 77.1,
+        "over_2_5": 53.3,
         "under_3_5": 69.0,
         "btts": 55.3
       },
       "lambda": {
-        "home": 1.657,
-        "away": 1.15
+        "home": 1.667,
+        "away": 1.143
       },
       "elo": {
         "home": 1479.1,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.0
+        "probability": 77.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Racing Club de Santander بنسبة 49.2%",
-          "reason": "Elo Real Racing Club de Santander 1479 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Racing Club de Santander بنسبة 49.6%",
+          "reason": "Elo Real Racing Club de Santander 1479 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.66 - 1.15، Over 2.5 بنسبة 53.2%",
+          "text": "Lambda 1.67 - 1.14، Over 2.5 بنسبة 53.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -112421,7 +112253,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.1%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -118490,35 +118322,35 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 46.7,
+      "confidence": 47.0,
       "probabilities": {
-        "home": 46.7,
-        "draw": 26.2,
-        "away": 27.1,
-        "over_1_5": 71.6,
+        "home": 47.0,
+        "draw": 26.1,
+        "away": 26.8,
+        "over_1_5": 71.7,
         "over_2_5": 46.1,
-        "under_3_5": 75.4,
-        "btts": 50.1
+        "under_3_5": 75.3,
+        "btts": 50.0
       },
       "lambda": {
-        "home": 1.466,
-        "away": 1.052
+        "home": 1.474,
+        "away": 1.046
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1479.1
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 75.4
+        "probability": 75.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 46.7%",
-          "reason": "Elo Athletic Club 1554 مقابل Real Racing Club de Santander 1479"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 47.0%",
+          "reason": "Elo Athletic Club 1561 مقابل Real Racing Club de Santander 1479"
         },
         {
           "agent": "بواسون",
@@ -118553,7 +118385,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.4%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.3%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -119078,22 +118910,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 54.4,
+      "confidence": 54.0,
       "probabilities": {
-        "home": 54.4,
-        "draw": 22.6,
-        "away": 23.0,
+        "home": 54.0,
+        "draw": 22.7,
+        "away": 23.3,
         "over_1_5": 80.1,
         "over_2_5": 57.7,
-        "under_3_5": 64.7,
-        "btts": 57.4
+        "under_3_5": 64.8,
+        "btts": 57.5
       },
       "lambda": {
-        "home": 1.865,
-        "away": 1.138
+        "home": 1.854,
+        "away": 1.145
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1479.9
       },
       "best_safe": {
@@ -119105,12 +118937,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 54.4%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل RC Celta de Vigo 1480"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 54.0%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل RC Celta de Vigo 1480"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.87 - 1.14، Over 2.5 بنسبة 57.7%",
+          "text": "Lambda 1.85 - 1.14، Over 2.5 بنسبة 57.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -122186,39 +122018,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 64.7,
+      "confidence": 65.4,
       "probabilities": {
-        "home": 64.7,
-        "draw": 18.8,
-        "away": 16.4,
-        "over_1_5": 85.0,
-        "over_2_5": 65.5,
-        "under_3_5": 56.4,
-        "btts": 59.3
+        "home": 65.4,
+        "draw": 18.6,
+        "away": 16.0,
+        "over_1_5": 85.1,
+        "over_2_5": 65.7,
+        "under_3_5": 56.2,
+        "btts": 59.1
       },
       "lambda": {
-        "home": 2.298,
-        "away": 1.076
+        "home": 2.32,
+        "away": 1.066
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1500.2
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 85.0
+        "probability": 85.1
       },
-      "decision": "ABSTAIN",
+      "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 64.7%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Brighton & Hove Albion FC 1500"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 65.4%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Brighton & Hove Albion FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.3 - 1.08، Over 2.5 بنسبة 65.5%",
+          "text": "Lambda 2.32 - 1.07، Over 2.5 بنسبة 65.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -122248,8 +122080,8 @@
         },
         {
           "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.0%"
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.1%"
         }
       ],
       "league_clean": "English Premier League",
@@ -122270,39 +122102,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 85.0,
+      "confidence": 84.5,
       "probabilities": {
-        "home": 85.0,
-        "draw": 9.9,
-        "away": 5.1,
-        "over_1_5": 90.3,
-        "over_2_5": 75.0,
-        "under_3_5": 44.9,
-        "btts": 49.2
+        "home": 84.5,
+        "draw": 10.2,
+        "away": 5.3,
+        "over_1_5": 90.1,
+        "over_2_5": 74.7,
+        "under_3_5": 45.4,
+        "btts": 49.5
       },
       "lambda": {
-        "home": 3.214,
-        "away": 0.719
+        "home": 3.183,
+        "away": 0.726
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1480.2
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 90.3
+        "probability": 90.1
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 85.0%",
-          "reason": "Elo Chelsea FC 1512 مقابل Fulham FC 1480"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 84.5%",
+          "reason": "Elo Chelsea FC 1500 مقابل Fulham FC 1480"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.21 - 0.72، Over 2.5 بنسبة 75.0%",
+          "text": "Lambda 3.18 - 0.73، Over 2.5 بنسبة 74.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -122333,7 +122165,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.1%"
         }
       ],
       "league_clean": "English Premier League",
@@ -127058,23 +126890,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 37.2,
+      "confidence": 36.9,
       "probabilities": {
-        "home": 35.8,
+        "home": 36.2,
         "draw": 26.9,
-        "away": 37.2,
+        "away": 36.9,
         "over_1_5": 71.5,
         "over_2_5": 45.9,
         "under_3_5": 75.5,
         "btts": 51.1
       },
       "lambda": {
-        "home": 1.241,
-        "away": 1.271
+        "home": 1.248,
+        "away": 1.263
       },
       "elo": {
         "home": 1509.5,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -127085,12 +126917,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 37.2%",
-          "reason": "Elo Deportivo Alavés 1510 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 36.9%",
+          "reason": "Elo Deportivo Alavés 1510 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.24 - 1.27، Over 2.5 بنسبة 45.9%",
+          "text": "Lambda 1.25 - 1.26، Over 2.5 بنسبة 45.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -127646,39 +127478,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 46.4,
+      "confidence": 46.0,
       "probabilities": {
-        "home": 46.4,
+        "home": 46.0,
         "draw": 25.3,
-        "away": 28.3,
-        "over_1_5": 75.0,
-        "over_2_5": 50.4,
-        "under_3_5": 71.6,
+        "away": 28.6,
+        "over_1_5": 74.9,
+        "over_2_5": 50.3,
+        "under_3_5": 71.7,
         "btts": 53.7
       },
       "lambda": {
-        "home": 1.543,
-        "away": 1.148
+        "home": 1.534,
+        "away": 1.154
       },
       "elo": {
         "home": 1525.1,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.0
+        "probability": 74.9
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Villarreal CF بنسبة 46.4%",
-          "reason": "Elo Villarreal CF 1525 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Villarreal CF بنسبة 46.0%",
+          "reason": "Elo Villarreal CF 1525 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.54 - 1.15، Over 2.5 بنسبة 50.4%",
+          "text": "Lambda 1.53 - 1.15، Over 2.5 بنسبة 50.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -127709,7 +127541,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.9%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -128738,39 +128570,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 60.1,
+      "confidence": 59.5,
       "probabilities": {
-        "home": 60.1,
-        "draw": 21.8,
-        "away": 18.1,
-        "over_1_5": 78.2,
-        "over_2_5": 54.9,
-        "under_3_5": 67.5,
-        "btts": 52.5
+        "home": 59.5,
+        "draw": 22.0,
+        "away": 18.6,
+        "over_1_5": 78.0,
+        "over_2_5": 54.7,
+        "under_3_5": 67.7,
+        "btts": 52.6
       },
       "lambda": {
-        "home": 1.925,
-        "away": 0.953
+        "home": 1.907,
+        "away": 0.962
       },
       "elo": {
         "home": 1508.2,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.2
+        "probability": 78.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 60.1%",
-          "reason": "Elo Arsenal FC 1508 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 59.5%",
+          "reason": "Elo Arsenal FC 1508 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.93 - 0.95، Over 2.5 بنسبة 54.9%",
+          "text": "Lambda 1.91 - 0.96، Over 2.5 بنسبة 54.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -128801,7 +128633,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.0%"
         }
       ],
       "league_clean": "English Premier League",
@@ -128906,39 +128738,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 60.4,
+      "confidence": 59.7,
       "probabilities": {
-        "home": 19.7,
-        "draw": 19.9,
-        "away": 60.4,
-        "over_1_5": 85.3,
-        "over_2_5": 65.9,
-        "under_3_5": 56.0,
-        "btts": 61.9
+        "home": 20.1,
+        "draw": 20.1,
+        "away": 59.7,
+        "over_1_5": 85.1,
+        "over_2_5": 65.7,
+        "under_3_5": 56.2,
+        "btts": 62.0
       },
       "lambda": {
-        "home": 1.189,
-        "away": 2.206
+        "home": 1.2,
+        "away": 2.185
       },
       "elo": {
         "home": 1500.2,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 85.3
+        "probability": 85.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 60.4%",
-          "reason": "Elo Brighton & Hove Albion FC 1500 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 59.7%",
+          "reason": "Elo Brighton & Hove Albion FC 1500 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.19 - 2.21، Over 2.5 بنسبة 65.9%",
+          "text": "Lambda 1.2 - 2.19، Over 2.5 بنسبة 65.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -128969,7 +128801,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.1%"
         }
       ],
       "league_clean": "English Premier League",
@@ -134198,39 +134030,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 47.9,
+      "confidence": 47.2,
       "probabilities": {
-        "home": 47.9,
-        "draw": 25.5,
-        "away": 26.6,
-        "over_1_5": 73.6,
-        "over_2_5": 48.7,
-        "under_3_5": 73.2,
-        "btts": 51.9
+        "home": 47.2,
+        "draw": 25.6,
+        "away": 27.3,
+        "over_1_5": 73.5,
+        "over_2_5": 48.5,
+        "under_3_5": 73.3,
+        "btts": 52.0
       },
       "lambda": {
-        "home": 1.54,
-        "away": 1.08
+        "home": 1.522,
+        "away": 1.093
       },
       "elo": {
-        "home": 1507.2,
-        "away": 1554.3
+        "home": 1500.1,
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 73.6
+        "probability": 73.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 47.9%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 47.2%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.54 - 1.08، Over 2.5 بنسبة 48.7%",
+          "text": "Lambda 1.52 - 1.09، Over 2.5 بنسبة 48.5%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -134261,7 +134093,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 73.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 73.5%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -135374,22 +135206,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.7,
+      "confidence": 46.1,
       "probabilities": {
-        "home": 45.7,
-        "draw": 26.4,
-        "away": 27.9,
-        "over_1_5": 71.5,
-        "over_2_5": 45.9,
+        "home": 46.1,
+        "draw": 26.3,
+        "away": 27.6,
+        "over_1_5": 71.6,
+        "over_2_5": 46.0,
         "under_3_5": 75.5,
         "btts": 50.1
       },
       "lambda": {
-        "home": 1.444,
-        "away": 1.068
+        "home": 1.452,
+        "away": 1.062
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1497.1
       },
       "best_safe": {
@@ -135401,12 +135233,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 45.7%",
-          "reason": "Elo Athletic Club 1554 مقابل RC Deportivo La Coruña 1497"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 46.1%",
+          "reason": "Elo Athletic Club 1561 مقابل RC Deportivo La Coruña 1497"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.44 - 1.07، Over 2.5 بنسبة 45.9%",
+          "text": "Lambda 1.45 - 1.06، Over 2.5 بنسبة 46.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -135541,24 +135373,24 @@
       "lineup_confirmed": false,
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
-      "prediction": "0-0",
-      "confidence": 35.0,
+      "prediction": "1-0",
+      "confidence": 35.3,
       "probabilities": {
-        "home": 35.0,
+        "home": 35.3,
         "draw": 31.1,
-        "away": 33.9,
+        "away": 33.6,
         "over_1_5": 58.8,
         "over_2_5": 31.7,
         "under_3_5": 86.1,
         "btts": 39.4
       },
       "lambda": {
-        "home": 0.998,
-        "away": 0.978
+        "home": 1.004,
+        "away": 0.972
       },
       "elo": {
         "home": 1485.9,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -135569,12 +135401,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-0، أعلى احتمال فوز Getafe CF بنسبة 35.0%",
-          "reason": "Elo Getafe CF 1486 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Getafe CF بنسبة 35.3%",
+          "reason": "Elo Getafe CF 1486 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.0 - 0.98، Over 2.5 بنسبة 31.7%",
+          "text": "Lambda 1.0 - 0.97، Over 2.5 بنسبة 31.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -138062,39 +137894,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 54.8,
+      "confidence": 55.5,
       "probabilities": {
-        "home": 54.8,
-        "draw": 22.0,
-        "away": 23.1,
-        "over_1_5": 81.9,
-        "over_2_5": 60.5,
-        "under_3_5": 61.8,
-        "btts": 59.6
+        "home": 55.5,
+        "draw": 21.9,
+        "away": 22.6,
+        "over_1_5": 82.0,
+        "over_2_5": 60.7,
+        "under_3_5": 61.7,
+        "btts": 59.4
       },
       "lambda": {
-        "home": 1.94,
-        "away": 1.189
+        "home": 1.959,
+        "away": 1.178
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1475.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 81.9
+        "probability": 82.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 54.8%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Coventry City FC 1476"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 55.5%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Coventry City FC 1476"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.94 - 1.19، Over 2.5 بنسبة 60.5%",
+          "text": "Lambda 1.96 - 1.18، Over 2.5 بنسبة 60.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -138125,7 +137957,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.9%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.0%"
         }
       ],
       "league_clean": "English Premier League",
@@ -138230,39 +138062,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 72.1,
+      "confidence": 71.5,
       "probabilities": {
-        "home": 72.1,
-        "draw": 15.6,
-        "away": 12.3,
-        "over_1_5": 88.8,
-        "over_2_5": 72.2,
-        "under_3_5": 48.5,
-        "btts": 60.6
+        "home": 71.5,
+        "draw": 15.8,
+        "away": 12.7,
+        "over_1_5": 88.6,
+        "over_2_5": 71.9,
+        "under_3_5": 48.9,
+        "btts": 60.8
       },
       "lambda": {
-        "home": 2.697,
-        "away": 1.05
+        "home": 2.671,
+        "away": 1.06
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1501.5
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 88.8
+        "probability": 88.6
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Chelsea FC بنسبة 72.1%",
-          "reason": "Elo Chelsea FC 1512 مقابل Manchester City FC 1502"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Chelsea FC بنسبة 71.5%",
+          "reason": "Elo Chelsea FC 1500 مقابل Manchester City FC 1502"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.7 - 1.05، Over 2.5 بنسبة 72.2%",
+          "text": "Lambda 2.67 - 1.06، Over 2.5 بنسبة 71.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -138293,7 +138125,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.6%"
         }
       ],
       "league_clean": "English Premier League",
@@ -144782,23 +144614,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 46.1,
+      "confidence": 46.8,
       "probabilities": {
-        "home": 29.2,
-        "draw": 24.6,
-        "away": 46.1,
+        "home": 28.7,
+        "draw": 24.5,
+        "away": 46.8,
         "over_1_5": 77.4,
-        "over_2_5": 53.7,
-        "under_3_5": 68.6,
-        "btts": 56.4
+        "over_2_5": 53.8,
+        "under_3_5": 68.5,
+        "btts": 56.3
       },
       "lambda": {
-        "home": 1.225,
-        "away": 1.602
+        "home": 1.214,
+        "away": 1.618
       },
       "elo": {
         "home": 1501.7,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -144809,12 +144641,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 46.1%",
-          "reason": "Elo Crystal Palace FC 1502 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 46.8%",
+          "reason": "Elo Crystal Palace FC 1502 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.23 - 1.6، Over 2.5 بنسبة 53.7%",
+          "text": "Lambda 1.21 - 1.62، Over 2.5 بنسبة 53.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -145118,23 +144950,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 41.6,
+      "confidence": 40.8,
       "probabilities": {
-        "home": 37.3,
+        "home": 38.0,
         "draw": 21.1,
-        "away": 41.6,
+        "away": 40.8,
         "over_1_5": 89.7,
         "over_2_5": 73.9,
         "under_3_5": 46.3,
         "btts": 72.9
       },
       "lambda": {
-        "home": 1.872,
-        "away": 1.979
+        "home": 1.89,
+        "away": 1.96
       },
       "elo": {
         "home": 1486.1,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -145145,12 +144977,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 41.6%",
-          "reason": "Elo Liverpool FC 1486 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 40.8%",
+          "reason": "Elo Liverpool FC 1486 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.87 - 1.98، Over 2.5 بنسبة 73.9%",
+          "text": "Lambda 1.89 - 1.96، Over 2.5 بنسبة 73.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -148394,39 +148226,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 59.6,
+      "confidence": 59.2,
       "probabilities": {
-        "home": 59.6,
-        "draw": 22.0,
-        "away": 18.4,
-        "over_1_5": 77.6,
-        "over_2_5": 54.0,
-        "under_3_5": 68.3,
-        "btts": 52.0
+        "home": 59.2,
+        "draw": 22.2,
+        "away": 18.7,
+        "over_1_5": 77.5,
+        "over_2_5": 53.9,
+        "under_3_5": 68.4,
+        "btts": 52.1
       },
       "lambda": {
-        "home": 1.895,
-        "away": 0.947
+        "home": 1.884,
+        "away": 0.953
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1503.5
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.6
+        "probability": 77.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.6%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Valencia CF 1504"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.2%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Valencia CF 1504"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.89 - 0.95، Over 2.5 بنسبة 54.0%",
+          "text": "Lambda 1.88 - 0.95، Over 2.5 بنسبة 53.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -148457,7 +148289,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.5%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -148478,23 +148310,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 37.7,
+      "confidence": 37.4,
       "probabilities": {
-        "home": 37.7,
+        "home": 37.4,
         "draw": 27.4,
-        "away": 34.9,
+        "away": 35.2,
         "over_1_5": 69.9,
         "over_2_5": 44.0,
         "under_3_5": 77.1,
         "btts": 49.6
       },
       "lambda": {
-        "home": 1.248,
-        "away": 1.189
+        "home": 1.24,
+        "away": 1.196
       },
       "elo": {
         "home": 1490.7,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -148505,12 +148337,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Sociedad de Fútbol بنسبة 37.7%",
-          "reason": "Elo Real Sociedad de Fútbol 1491 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Sociedad de Fútbol بنسبة 37.4%",
+          "reason": "Elo Real Sociedad de Fútbol 1491 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.25 - 1.19، Over 2.5 بنسبة 44.0%",
+          "text": "Lambda 1.24 - 1.2، Over 2.5 بنسبة 44.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -149402,23 +149234,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 41.1,
+      "confidence": 41.8,
       "probabilities": {
-        "home": 35.8,
+        "home": 35.1,
         "draw": 23.1,
-        "away": 41.1,
+        "away": 41.8,
         "over_1_5": 83.8,
-        "over_2_5": 63.4,
+        "over_2_5": 63.5,
         "under_3_5": 58.7,
         "btts": 64.7
       },
       "lambda": {
-        "home": 1.571,
-        "away": 1.699
+        "home": 1.556,
+        "away": 1.715
       },
       "elo": {
         "home": 1495.2,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -149429,12 +149261,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 41.1%",
-          "reason": "Elo Brentford FC 1495 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa FC بنسبة 41.8%",
+          "reason": "Elo Brentford FC 1495 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.57 - 1.7، Over 2.5 بنسبة 63.4%",
+          "text": "Lambda 1.56 - 1.72، Over 2.5 بنسبة 63.5%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -150074,39 +149906,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 67.2,
+      "confidence": 66.6,
       "probabilities": {
-        "home": 15.6,
-        "draw": 17.1,
-        "away": 67.2,
-        "over_1_5": 88.9,
-        "over_2_5": 72.4,
-        "under_3_5": 48.3,
-        "btts": 64.1
+        "home": 16.1,
+        "draw": 17.4,
+        "away": 66.6,
+        "over_1_5": 88.8,
+        "over_2_5": 72.2,
+        "under_3_5": 48.6,
+        "btts": 64.3
       },
       "lambda": {
-        "home": 1.186,
-        "away": 2.572
+        "home": 1.197,
+        "away": 2.547
       },
       "elo": {
         "home": 1481.7,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 88.9
+        "probability": 88.8
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 67.2%",
-          "reason": "Elo Tottenham Hotspur FC 1482 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 66.6%",
+          "reason": "Elo Tottenham Hotspur FC 1482 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.19 - 2.57، Over 2.5 بنسبة 72.4%",
+          "text": "Lambda 1.2 - 2.55، Over 2.5 بنسبة 72.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -150137,7 +149969,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.9%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.8%"
         }
       ],
       "league_clean": "English Premier League",
@@ -154106,39 +153938,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 47.5,
+      "confidence": 47.9,
       "probabilities": {
-        "home": 47.5,
-        "draw": 26.1,
-        "away": 26.5,
+        "home": 47.9,
+        "draw": 26.0,
+        "away": 26.2,
         "over_1_5": 71.8,
-        "over_2_5": 46.2,
-        "under_3_5": 75.3,
-        "btts": 50.0
+        "over_2_5": 46.3,
+        "under_3_5": 75.2,
+        "btts": 49.9
       },
       "lambda": {
-        "home": 1.485,
-        "away": 1.039
+        "home": 1.494,
+        "away": 1.032
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1463.4
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 75.3
+        "probability": 75.2
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 47.5%",
-          "reason": "Elo Athletic Club 1554 مقابل Málaga CF 1463"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Athletic Club بنسبة 47.9%",
+          "reason": "Elo Athletic Club 1561 مقابل Málaga CF 1463"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.49 - 1.04، Over 2.5 بنسبة 46.2%",
+          "text": "Lambda 1.49 - 1.03، Over 2.5 بنسبة 46.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -154169,7 +154001,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.3%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.2%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -154526,39 +154358,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 59.8,
+      "confidence": 59.4,
       "probabilities": {
-        "home": 59.8,
-        "draw": 22.5,
-        "away": 17.7,
-        "over_1_5": 75.5,
-        "over_2_5": 51.1,
-        "under_3_5": 71.0,
-        "btts": 49.3
+        "home": 59.4,
+        "draw": 22.6,
+        "away": 18.0,
+        "over_1_5": 75.4,
+        "over_2_5": 51.0,
+        "under_3_5": 71.1,
+        "btts": 49.4
       },
       "lambda": {
-        "home": 1.835,
-        "away": 0.884
+        "home": 1.824,
+        "away": 0.889
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1510.2
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.5
+        "probability": 75.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.8%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل RCD Espanyol de Barcelona 1510"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.4%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل RCD Espanyol de Barcelona 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.83 - 0.88، Over 2.5 بنسبة 51.1%",
+          "text": "Lambda 1.82 - 0.89، Over 2.5 بنسبة 51.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -154589,7 +154421,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.4%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -155030,39 +154862,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 61.0,
+      "confidence": 61.7,
       "probabilities": {
-        "home": 61.0,
-        "draw": 19.6,
-        "away": 19.5,
-        "over_1_5": 86.1,
-        "over_2_5": 67.4,
-        "under_3_5": 54.3,
-        "btts": 62.9
+        "home": 61.7,
+        "draw": 19.4,
+        "away": 19.0,
+        "over_1_5": 86.2,
+        "over_2_5": 67.6,
+        "under_3_5": 54.1,
+        "btts": 62.7
       },
       "lambda": {
-        "home": 2.26,
-        "away": 1.211
+        "home": 2.282,
+        "away": 1.199
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1517.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 86.1
+        "probability": 86.2
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 61.0%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Newcastle United FC 1518"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 61.7%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Newcastle United FC 1518"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.26 - 1.21، Over 2.5 بنسبة 67.4%",
+          "text": "Lambda 2.28 - 1.2، Over 2.5 بنسبة 67.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -155093,7 +154925,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.2%"
         }
       ],
       "league_clean": "English Premier League",
@@ -155114,39 +154946,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 83.3,
+      "confidence": 82.9,
       "probabilities": {
-        "home": 83.3,
-        "draw": 11.3,
-        "away": 5.4,
-        "over_1_5": 87.0,
-        "over_2_5": 69.0,
-        "under_3_5": 52.5,
-        "btts": 44.8
+        "home": 82.9,
+        "draw": 11.5,
+        "away": 5.6,
+        "over_1_5": 86.8,
+        "over_2_5": 68.6,
+        "under_3_5": 53.0,
+        "btts": 45.0
       },
       "lambda": {
-        "home": 2.921,
-        "away": 0.641
+        "home": 2.893,
+        "away": 0.647
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1482.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 87.0
+        "probability": 86.8
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 83.3%",
-          "reason": "Elo Chelsea FC 1512 مقابل Everton FC 1482"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Chelsea FC بنسبة 82.9%",
+          "reason": "Elo Chelsea FC 1500 مقابل Everton FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.92 - 0.64، Over 2.5 بنسبة 69.0%",
+          "text": "Lambda 2.89 - 0.65، Over 2.5 بنسبة 68.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -155177,7 +155009,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.8%"
         }
       ],
       "league_clean": "English Premier League",
@@ -160490,23 +160322,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 38.7,
+      "confidence": 39.1,
       "probabilities": {
-        "home": 38.7,
+        "home": 39.1,
         "draw": 26.2,
-        "away": 35.1,
+        "away": 34.7,
         "over_1_5": 73.7,
-        "over_2_5": 48.7,
+        "over_2_5": 48.8,
         "under_3_5": 73.1,
         "btts": 53.3
       },
       "lambda": {
-        "home": 1.351,
-        "away": 1.273
+        "home": 1.359,
+        "away": 1.265
       },
       "elo": {
         "home": 1485.2,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -160517,12 +160349,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CA Osasuna بنسبة 38.7%",
-          "reason": "Elo CA Osasuna 1485 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CA Osasuna بنسبة 39.1%",
+          "reason": "Elo CA Osasuna 1485 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.35 - 1.27، Over 2.5 بنسبة 48.7%",
+          "text": "Lambda 1.36 - 1.27، Over 2.5 بنسبة 48.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -160658,23 +160490,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 37.7,
+      "confidence": 37.3,
       "probabilities": {
-        "home": 37.7,
+        "home": 37.3,
         "draw": 26.6,
-        "away": 35.7,
+        "away": 36.0,
         "over_1_5": 72.4,
         "over_2_5": 47.1,
         "under_3_5": 74.5,
         "btts": 52.1
       },
       "lambda": {
-        "home": 1.301,
-        "away": 1.258
+        "home": 1.293,
+        "away": 1.265
       },
       "elo": {
         "home": 1482.6,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -160685,12 +160517,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Elche CF بنسبة 37.7%",
-          "reason": "Elo Elche CF 1483 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Elche CF بنسبة 37.3%",
+          "reason": "Elo Elche CF 1483 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.3 - 1.26، Over 2.5 بنسبة 47.1%",
+          "text": "Lambda 1.29 - 1.27، Over 2.5 بنسبة 47.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -163682,39 +163514,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 60.9,
+      "confidence": 60.2,
       "probabilities": {
-        "home": 19.1,
-        "draw": 20.1,
-        "away": 60.9,
-        "over_1_5": 84.2,
-        "over_2_5": 64.1,
-        "under_3_5": 57.9,
-        "btts": 60.1
+        "home": 19.5,
+        "draw": 20.3,
+        "away": 60.2,
+        "over_1_5": 84.1,
+        "over_2_5": 63.9,
+        "under_3_5": 58.2,
+        "btts": 60.3
       },
       "lambda": {
-        "home": 1.137,
-        "away": 2.169
+        "home": 1.148,
+        "away": 2.148
       },
       "elo": {
         "home": 1465.5,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 84.2
+        "probability": 84.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 60.9%",
-          "reason": "Elo AFC Bournemouth 1466 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea FC بنسبة 60.2%",
+          "reason": "Elo AFC Bournemouth 1466 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.14 - 2.17، Over 2.5 بنسبة 64.1%",
+          "text": "Lambda 1.15 - 2.15، Over 2.5 بنسبة 63.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -163745,7 +163577,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.1%"
         }
       ],
       "league_clean": "English Premier League",
@@ -164186,23 +164018,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 49.8,
+      "confidence": 49.1,
       "probabilities": {
-        "home": 49.8,
-        "draw": 22.2,
-        "away": 28.0,
+        "home": 49.1,
+        "draw": 22.3,
+        "away": 28.6,
         "over_1_5": 84.2,
-        "over_2_5": 64.2,
-        "under_3_5": 57.8,
-        "btts": 64.1
+        "over_2_5": 64.1,
+        "under_3_5": 58.0,
+        "btts": 64.2
       },
       "lambda": {
-        "home": 1.916,
-        "away": 1.393
+        "home": 1.897,
+        "away": 1.407
       },
       "elo": {
         "home": 1501.5,
-        "away": 1514.0
+        "away": 1525.6
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -164213,12 +164045,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Manchester City FC بنسبة 49.8%",
-          "reason": "Elo Manchester City FC 1502 مقابل Aston Villa FC 1514"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Manchester City FC بنسبة 49.1%",
+          "reason": "Elo Manchester City FC 1502 مقابل Aston Villa FC 1526"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.92 - 1.39، Over 2.5 بنسبة 64.2%",
+          "text": "Lambda 1.9 - 1.41، Over 2.5 بنسبة 64.1%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -166117,40 +165949,40 @@
       "lineup_confirmed": false,
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
-      "prediction": "1-0",
-      "confidence": 57.3,
+      "prediction": "1-1",
+      "confidence": 56.9,
       "probabilities": {
-        "home": 57.3,
-        "draw": 22.6,
-        "away": 20.1,
-        "over_1_5": 77.6,
-        "over_2_5": 54.0,
-        "under_3_5": 68.3,
+        "home": 56.9,
+        "draw": 22.7,
+        "away": 20.4,
+        "over_1_5": 77.5,
+        "over_2_5": 53.9,
+        "under_3_5": 68.4,
         "btts": 53.1
       },
       "lambda": {
-        "home": 1.845,
-        "away": 0.995
+        "home": 1.834,
+        "away": 1.001
       },
       "elo": {
         "home": 1501.4,
-        "away": 1554.3
+        "away": 1561.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.6
+        "probability": 77.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Club Atlético de Madrid بنسبة 57.3%",
-          "reason": "Elo Club Atlético de Madrid 1501 مقابل Athletic Club 1554"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Club Atlético de Madrid بنسبة 56.9%",
+          "reason": "Elo Club Atlético de Madrid 1501 مقابل Athletic Club 1561"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.84 - 1.0، Over 2.5 بنسبة 54.0%",
+          "text": "Lambda 1.83 - 1.0، Over 2.5 بنسبة 53.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -166181,7 +166013,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.5%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -166538,23 +166370,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 38.7,
+      "confidence": 39.0,
       "probabilities": {
-        "home": 38.7,
-        "draw": 28.1,
-        "away": 33.3,
-        "over_1_5": 67.7,
-        "over_2_5": 41.3,
+        "home": 39.0,
+        "draw": 28.0,
+        "away": 32.9,
+        "over_1_5": 67.8,
+        "over_2_5": 41.4,
         "under_3_5": 79.2,
         "btts": 47.4
       },
       "lambda": {
-        "home": 1.223,
-        "away": 1.113
+        "home": 1.231,
+        "away": 1.106
       },
       "elo": {
         "home": 1492.3,
-        "away": 1507.2
+        "away": 1500.1
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -166565,12 +166397,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Rayo Vallecano de Madrid بنسبة 38.7%",
-          "reason": "Elo Rayo Vallecano de Madrid 1492 مقابل Real Betis Balompié 1507"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Rayo Vallecano de Madrid بنسبة 39.0%",
+          "reason": "Elo Rayo Vallecano de Madrid 1492 مقابل Real Betis Balompié 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.22 - 1.11، Over 2.5 بنسبة 41.3%",
+          "text": "Lambda 1.23 - 1.11، Over 2.5 بنسبة 41.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -167798,39 +167630,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 71.3,
+      "confidence": 72.0,
       "probabilities": {
-        "home": 71.3,
-        "draw": 15.8,
-        "away": 12.8,
-        "over_1_5": 88.8,
-        "over_2_5": 72.3,
-        "under_3_5": 48.4,
-        "btts": 61.3
+        "home": 72.0,
+        "draw": 15.6,
+        "away": 12.4,
+        "over_1_5": 89.0,
+        "over_2_5": 72.5,
+        "under_3_5": 48.1,
+        "btts": 61.1
       },
       "lambda": {
-        "home": 2.679,
-        "away": 1.073
+        "home": 2.705,
+        "away": 1.063
       },
       "elo": {
-        "home": 1514.0,
+        "home": 1525.6,
         "away": 1481.7
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 88.8
+        "probability": 89.0
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 71.3%",
-          "reason": "Elo Aston Villa FC 1514 مقابل Tottenham Hotspur FC 1482"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Aston Villa FC بنسبة 72.0%",
+          "reason": "Elo Aston Villa FC 1526 مقابل Tottenham Hotspur FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.68 - 1.07، Over 2.5 بنسبة 72.3%",
+          "text": "Lambda 2.7 - 1.06، Over 2.5 بنسبة 72.5%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -167861,7 +167693,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 89.0%"
         }
       ],
       "league_clean": "English Premier League",
@@ -167882,39 +167714,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 83.3,
+      "confidence": 82.8,
       "probabilities": {
-        "home": 83.3,
-        "draw": 10.5,
-        "away": 6.3,
-        "over_1_5": 91.8,
-        "over_2_5": 78.1,
-        "under_3_5": 40.8,
-        "btts": 55.6
+        "home": 82.8,
+        "draw": 10.7,
+        "away": 6.5,
+        "over_1_5": 91.7,
+        "over_2_5": 77.8,
+        "under_3_5": 41.2,
+        "btts": 55.8
       },
       "lambda": {
-        "home": 3.288,
-        "away": 0.861
+        "home": 3.256,
+        "away": 0.869
       },
       "elo": {
-        "home": 1511.6,
+        "home": 1500.0,
         "away": 1495.2
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 91.8
+        "probability": 91.7
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 83.3%",
-          "reason": "Elo Chelsea FC 1512 مقابل Brentford FC 1495"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Chelsea FC بنسبة 82.8%",
+          "reason": "Elo Chelsea FC 1500 مقابل Brentford FC 1495"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.29 - 0.86، Over 2.5 بنسبة 78.1%",
+          "text": "Lambda 3.26 - 0.87، Over 2.5 بنسبة 77.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -167945,7 +167777,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.7%"
         }
       ],
       "league_clean": "English Premier League",
@@ -169394,22 +169226,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 52.2,
+      "confidence": 52.6,
       "probabilities": {
-        "home": 52.2,
-        "draw": 27.2,
-        "away": 20.5,
-        "over_1_5": 64.4,
-        "over_2_5": 37.6,
+        "home": 52.6,
+        "draw": 27.1,
+        "away": 20.3,
+        "over_1_5": 64.5,
+        "over_2_5": 37.7,
         "under_3_5": 82.0,
         "btts": 40.9
       },
       "lambda": {
-        "home": 1.418,
-        "away": 0.777
+        "home": 1.426,
+        "away": 0.772
       },
       "elo": {
-        "home": 1554.3,
+        "home": 1561.3,
         "away": 1492.3
       },
       "best_safe": {
@@ -169421,12 +169253,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 52.2%",
-          "reason": "Elo Athletic Club 1554 مقابل Rayo Vallecano de Madrid 1492"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Athletic Club بنسبة 52.6%",
+          "reason": "Elo Athletic Club 1561 مقابل Rayo Vallecano de Madrid 1492"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.42 - 0.78، Over 2.5 بنسبة 37.6%",
+          "text": "Lambda 1.43 - 0.77، Over 2.5 بنسبة 37.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -169982,22 +169814,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 40.8,
+      "confidence": 40.4,
       "probabilities": {
-        "home": 40.8,
+        "home": 40.4,
         "draw": 24.2,
-        "away": 35.0,
+        "away": 35.4,
         "over_1_5": 80.3,
         "over_2_5": 58.0,
         "under_3_5": 64.4,
         "btts": 60.5
       },
       "lambda": {
-        "home": 1.574,
-        "away": 1.441
+        "home": 1.565,
+        "away": 1.45
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1501.4
       },
       "best_safe": {
@@ -170009,12 +169841,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 40.8%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Club Atlético de Madrid 1501"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Real Betis Balompié بنسبة 40.4%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Club Atlético de Madrid 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.57 - 1.44، Over 2.5 بنسبة 58.0%",
+          "text": "Lambda 1.56 - 1.45، Over 2.5 بنسبة 58.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -172486,39 +172318,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 59.3,
+      "confidence": 59.0,
       "probabilities": {
-        "home": 59.3,
-        "draw": 22.8,
-        "away": 17.9,
-        "over_1_5": 74.7,
-        "over_2_5": 50.1,
-        "under_3_5": 71.9,
-        "btts": 48.7
+        "home": 59.0,
+        "draw": 22.9,
+        "away": 18.1,
+        "over_1_5": 74.6,
+        "over_2_5": 50.0,
+        "under_3_5": 72.0,
+        "btts": 48.8
       },
       "lambda": {
-        "home": 1.804,
-        "away": 0.874
+        "home": 1.793,
+        "away": 0.879
       },
       "elo": {
-        "home": 1507.2,
+        "home": 1500.1,
         "away": 1509.5
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 74.7
+        "probability": 74.6
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.3%",
-          "reason": "Elo Real Betis Balompié 1507 مقابل Deportivo Alavés 1510"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Real Betis Balompié بنسبة 59.0%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Deportivo Alavés 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.8 - 0.87، Over 2.5 بنسبة 50.1%",
+          "text": "Lambda 1.79 - 0.88، Over 2.5 بنسبة 50.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -172549,7 +172381,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.7%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.6%"
         }
       ],
       "league_clean": "Spanish La Liga",
@@ -179866,23 +179698,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.7,
+      "confidence": 45.0,
       "probabilities": {
-        "home": 30.4,
-        "draw": 23.9,
-        "away": 45.7,
+        "home": 31.0,
+        "draw": 24.0,
+        "away": 45.0,
         "over_1_5": 80.1,
-        "over_2_5": 57.8,
-        "under_3_5": 64.6,
-        "btts": 59.7
+        "over_2_5": 57.7,
+        "under_3_5": 64.7,
+        "btts": 59.8
       },
       "lambda": {
-        "home": 1.328,
-        "away": 1.676
+        "home": 1.341,
+        "away": 1.66
       },
       "elo": {
         "home": 1518.8,
-        "away": 1511.6
+        "away": 1500.0
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -179893,12 +179725,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 45.7%",
-          "reason": "Elo Leeds United FC 1519 مقابل Chelsea FC 1512"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 45.0%",
+          "reason": "Elo Leeds United FC 1519 مقابل Chelsea FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.33 - 1.68، Over 2.5 بنسبة 57.8%",
+          "text": "Lambda 1.34 - 1.66، Over 2.5 بنسبة 57.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.173 للضيف"
         },
         {
@@ -183275,7 +183107,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "1. FC Heidenheim 1846",
       "away": "SpVgg Greuther Fürth",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -183357,7 +183189,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-02-12",
-        "source_file": "data/fixtures_live.json",
+        "source_file": "data/cards_simple.json",
         "home": "1. FC Heidenheim 1846",
         "away": "SpVgg Greuther Fürth"
       }
@@ -183365,7 +183197,7 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الألماني درجة تانية",
+      "league_raw": "الدوري الألماني",
       "home": "Karlsruher SC",
       "away": "Hannover 96",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -183447,7 +183279,7 @@
       "source_priority": 20,
       "duplicate_of": {
         "date": "2027-02-12",
-        "source_file": "data/fixtures_live.json",
+        "source_file": "data/cards_simple.json",
         "home": "Karlsruher SC",
         "away": "Hannover 96"
       }
