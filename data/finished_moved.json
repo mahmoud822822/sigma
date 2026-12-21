@@ -1,5 +1,249 @@
 [
   {
+    "away": "Raja Casablanca",
+    "awayAr": "الرجاء المغربي",
+    "btts": 38,
+    "corners": "8-10",
+    "date": "2026-12-20",
+    "evidenceAr": "الأهلي 6 نقاط وسجل 6 واستقبل 0، والرجاء نقطة واحدة وعنده 5 غيابات.",
+    "evidenceEn": "Al Ahly scored 6 and conceded 0; Raja have one point and five absences.",
+    "home": "Al Ahly",
+    "homeAr": "الأهلي",
+    "id": "ahl-raj-20261220",
+    "league": "CAF Confederation Cup",
+    "leagueAr": "الكونفدرالية الأفريقية",
+    "over25": 46,
+    "probs": [
+      64,
+      23,
+      13
+    ],
+    "score": "2-0",
+    "status": "scheduled",
+    "time": "18:00",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 64,
+    "baseProbs": [
+      64,
+      23,
+      13
+    ],
+    "baseOver25": 46,
+    "baseBtts": 38,
+    "researched": true
+  },
+  {
+    "away": "Manchester United",
+    "awayAr": "مانشستر يونايتد",
+    "btts": 48,
+    "corners": "10-12",
+    "date": "2026-12-20",
+    "evidenceAr": "أرسنال أول بـ34 نقطة ويونايتد 19 بـ11 نقطة، مع تعادل أرسنال 4 من آخر 5 وغياب ساكا وغيابات كبيرة في يونايتد.",
+    "evidenceEn": "Arsenal lead with 34 points; United are 19th with 11.",
+    "home": "Arsenal",
+    "homeAr": "أرسنال",
+    "id": "ars-mun-20261220",
+    "league": "Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "over25": 56,
+    "probs": [
+      68,
+      21,
+      11
+    ],
+    "score": "2-0",
+    "status": "scheduled",
+    "time": "18:30",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 68,
+    "baseProbs": [
+      68,
+      21,
+      11
+    ],
+    "baseOver25": 56,
+    "baseBtts": 48,
+    "researched": true
+  },
+  {
+    "away": "Napoli",
+    "awayAr": "نابولي",
+    "btts": 56,
+    "corners": "9-12",
+    "date": "2026-12-20",
+    "evidenceAr": "أتالانتا بدون هزيمة في 5 وسجل 16 واستقبل 6 وفوق 2.5 حصل في الخمسة، ونابولي سجل 4 واستقبل 4 في آخر 5.",
+    "evidenceEn": "Atalanta scored 16 in five unbeaten games; Over 2.5 landed in all five.",
+    "home": "Atalanta",
+    "homeAr": "أتالانتا",
+    "id": "ata-nap-20261220",
+    "league": "Serie A",
+    "leagueAr": "الدوري الإيطالي",
+    "over25": 60,
+    "probs": [
+      48,
+      28,
+      24
+    ],
+    "score": "2-1",
+    "status": "scheduled",
+    "time": "",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 60,
+    "baseProbs": [
+      48,
+      28,
+      24
+    ],
+    "baseOver25": 60,
+    "baseBtts": 56,
+    "researched": true
+  },
+  {
+    "away": "Real Madrid",
+    "awayAr": "ريال مدريد",
+    "btts": 46,
+    "corners": "9-12",
+    "date": "2026-12-20",
+    "evidenceAr": "ريال مدريد تاني بـ40 نقطة وسجل 44 واستقبل 14، وديبورتيفو تعادل 7 من 16 ماتش.",
+    "evidenceEn": "Real Madrid are second with 40 points and only 14 conceded.",
+    "home": "Deportivo La Coruna",
+    "homeAr": "ديبورتيفو لاكورونيا",
+    "id": "dep-rma-20261220",
+    "league": "La Liga",
+    "leagueAr": "الدوري الإسباني",
+    "over25": 58,
+    "probs": [
+      14,
+      22,
+      64
+    ],
+    "score": "0-2",
+    "status": "scheduled",
+    "time": "22:00",
+    "expectedGoals": [
+      1.74,
+      0.96
+    ],
+    "elo": [
+      1500,
+      1500
+    ],
+    "confidence": 64,
+    "baseProbs": [
+      14,
+      22,
+      64
+    ],
+    "baseOver25": 58,
+    "baseBtts": 46,
+    "researched": true
+  },
+  {
+    "date": "2026-12-20",
+    "time": null,
+    "team1": "Getafe CF",
+    "team2": "Levante UD",
+    "home": "Getafe CF",
+    "away": "Levante UD",
+    "home_team": "Getafe CF",
+    "away_team": "Levante UD",
+    "league": "Spain Primera División 2026/27",
+    "competition": "Spain Primera División 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-20",
+    "time": null,
+    "team1": "Deportivo Alavés",
+    "team2": "Elche CF",
+    "home": "Deportivo Alavés",
+    "away": "Elche CF",
+    "home_team": "Deportivo Alavés",
+    "away_team": "Elche CF",
+    "league": "Spain Primera División 2026/27",
+    "competition": "Spain Primera División 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-20",
+    "time": null,
+    "team1": "RC Celta de Vigo",
+    "team2": "Club Atlético de Madrid",
+    "home": "RC Celta de Vigo",
+    "away": "Club Atlético de Madrid",
+    "home_team": "RC Celta de Vigo",
+    "away_team": "Club Atlético de Madrid",
+    "league": "Spain Primera División 2026/27",
+    "competition": "Spain Primera División 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-20",
+    "time": null,
+    "team1": "RC Deportivo La Coruña",
+    "team2": "Real Madrid CF",
+    "home": "RC Deportivo La Coruña",
+    "away": "Real Madrid CF",
+    "home_team": "RC Deportivo La Coruña",
+    "away_team": "Real Madrid CF",
+    "league": "Spain Primera División 2026/27",
+    "competition": "Spain Primera División 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-20",
+    "time": null,
+    "team1": "Atalanta BC",
+    "team2": "SSC Napoli",
+    "home": "Atalanta BC",
+    "away": "SSC Napoli",
+    "home_team": "Atalanta BC",
+    "away_team": "SSC Napoli",
+    "league": "Italian Serie A 2026/27",
+    "competition": "Italian Serie A 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming"
+  },
+  {
+    "date": "2026-12-20",
+    "time": null,
+    "team1": "Genoa CFC",
+    "team2": "Udinese Calcio",
+    "home": "Genoa CFC",
+    "away": "Udinese Calcio",
+    "home_team": "Genoa CFC",
+    "away_team": "Udinese Calcio",
+    "league": "Italian Serie A 2026/27",
+    "competition": "Italian Serie A 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming"
+  },
+  {
     "date": "2026-12-20",
     "time": null,
     "team1": "Rayo Vallecano de Madrid",

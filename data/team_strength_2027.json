@@ -143,14 +143,6 @@
     "gf": 76,
     "ga": 50
   },
-  "Vitória SC": {
-    "elo": 1583.7,
-    "attack": 0.961,
-    "defense": 1.031,
-    "played": 84,
-    "gf": 122,
-    "ga": 104
-  },
   "Tottenham": {
     "elo": 1583.5,
     "attack": 1.174,
@@ -158,6 +150,14 @@
     "played": 15,
     "gf": 28,
     "ga": 13
+  },
+  "Vitória SC": {
+    "elo": 1582.8,
+    "attack": 0.961,
+    "defense": 1.031,
+    "played": 84,
+    "gf": 122,
+    "ga": 104
   },
   "Gent": {
     "elo": 1578.6,
@@ -366,6 +366,14 @@
     "played": 98,
     "gf": 177,
     "ga": 158
+  },
+  "Real Madrid CF": {
+    "elo": 1540.8,
+    "attack": 1.384,
+    "defense": 0.941,
+    "played": 104,
+    "gf": 221,
+    "ga": 117
   },
   "Estudiantes L.P.": {
     "elo": 1538.7,
@@ -614,14 +622,6 @@
     "played": 68,
     "gf": 111,
     "ga": 120
-  },
-  "Real Madrid CF": {
-    "elo": 1526.7,
-    "attack": 1.384,
-    "defense": 0.941,
-    "played": 104,
-    "gf": 221,
-    "ga": 117
   },
   "Rangers": {
     "elo": 1526.6,
@@ -1319,14 +1319,6 @@
     "gf": null,
     "ga": null
   },
-  "Atalanta BC": {
-    "elo": 1512.0,
-    "attack": 1.118,
-    "defense": 0.915,
-    "played": 98,
-    "gf": 167,
-    "ga": 107
-  },
   "Jagiellonia": {
     "elo": 1511.8,
     "attack": 0.992,
@@ -1377,14 +1369,6 @@
   },
   "Viktoria Plzen": {
     "elo": 1511.4,
-    "attack": 1.0,
-    "defense": 1.0,
-    "played": null,
-    "gf": null,
-    "ga": null
-  },
-  "RC Deportivo La Coruña": {
-    "elo": 1511.2,
     "attack": 1.0,
     "defense": 1.0,
     "played": null,
@@ -1495,6 +1479,14 @@
     "gf": 105,
     "ga": 105
   },
+  "Atalanta BC": {
+    "elo": 1509.9,
+    "attack": 1.118,
+    "defense": 0.915,
+    "played": 98,
+    "gf": 167,
+    "ga": 107
+  },
   "Kocaelispor": {
     "elo": 1509.9,
     "attack": 1.0,
@@ -1534,6 +1526,14 @@
     "played": null,
     "gf": null,
     "ga": null
+  },
+  "Deportivo Alavés": {
+    "elo": 1509.5,
+    "attack": 0.73,
+    "defense": 1.133,
+    "played": 76,
+    "gf": 82,
+    "ga": 104
   },
   "Rosenborg": {
     "elo": 1509.4,
@@ -1662,6 +1662,14 @@
     "played": 68,
     "gf": 80,
     "ga": 112
+  },
+  "Arsenal FC": {
+    "elo": 1508.2,
+    "attack": 1.264,
+    "defense": 0.669,
+    "played": 106,
+    "gf": 205,
+    "ga": 83
   },
   "Caykur Rizespor": {
     "elo": 1508.2,
@@ -2015,14 +2023,6 @@
     "gf": 123,
     "ga": 86
   },
-  "Deportivo Alavés": {
-    "elo": 1501.5,
-    "attack": 0.73,
-    "defense": 1.133,
-    "played": 76,
-    "gf": 82,
-    "ga": 104
-  },
   "FC Midtjylland": {
     "elo": 1501.4,
     "attack": 1.142,
@@ -2030,6 +2030,14 @@
     "played": 4,
     "gf": 8,
     "ga": 4
+  },
+  "Club Atlético de Madrid": {
+    "elo": 1501.4,
+    "attack": 1.212,
+    "defense": 0.982,
+    "played": 102,
+    "gf": 189,
+    "ga": 120
   },
   "FC Basel 1893": {
     "elo": 1501.2,
@@ -2094,6 +2102,14 @@
     "played": 10,
     "gf": 16,
     "ga": 18
+  },
+  "SSC Napoli": {
+    "elo": 1500.7,
+    "attack": 0.99,
+    "defense": 0.787,
+    "played": 84,
+    "gf": 126,
+    "ga": 78
   },
   "Braga": {
     "elo": 1500.5,
@@ -2222,14 +2238,6 @@
     "played": 68,
     "gf": 61,
     "ga": 101
-  },
-  "Arsenal FC": {
-    "elo": 1499.9,
-    "attack": 1.264,
-    "defense": 0.669,
-    "played": 106,
-    "gf": 205,
-    "ga": 83
   },
   "Olympique Lyonnais": {
     "elo": 1499.9,
@@ -2383,14 +2391,6 @@
     "gf": 50,
     "ga": 56
   },
-  "SSC Napoli": {
-    "elo": 1498.6,
-    "attack": 0.99,
-    "defense": 0.787,
-    "played": 84,
-    "gf": 126,
-    "ga": 78
-  },
   "Struga": {
     "elo": 1498.5,
     "attack": 0.994,
@@ -2487,14 +2487,6 @@
     "gf": 34,
     "ga": 56
   },
-  "Manchester United FC": {
-    "elo": 1497.6,
-    "attack": 1.405,
-    "defense": 1.042,
-    "played": 15,
-    "gf": 35,
-    "ga": 19
-  },
   "Mornar": {
     "elo": 1497.5,
     "attack": 0.874,
@@ -2550,6 +2542,14 @@
     "played": 22,
     "gf": 26,
     "ga": 33
+  },
+  "RC Deportivo La Coruña": {
+    "elo": 1497.1,
+    "attack": 1.0,
+    "defense": 1.0,
+    "played": null,
+    "gf": null,
+    "ga": null
   },
   "Go Ahead Eagles": {
     "elo": 1496.8,
@@ -2911,14 +2911,6 @@
     "gf": 3,
     "ga": 4
   },
-  "RC Celta de Vigo": {
-    "elo": 1491.6,
-    "attack": 0.974,
-    "defense": 1.143,
-    "played": 76,
-    "gf": 112,
-    "ga": 105
-  },
   "Haverfordwest County AFC": {
     "elo": 1491.5,
     "attack": 0.775,
@@ -2991,6 +2983,14 @@
     "gf": 3,
     "ga": 5
   },
+  "CD Santa Clara": {
+    "elo": 1491.1,
+    "attack": 0.683,
+    "defense": 0.903,
+    "played": 68,
+    "gf": 68,
+    "ga": 73
+  },
   "Paide": {
     "elo": 1490.7,
     "attack": 0.892,
@@ -3022,14 +3022,6 @@
     "played": 4,
     "gf": 3,
     "ga": 5
-  },
-  "Elche CF": {
-    "elo": 1490.6,
-    "attack": 0.868,
-    "defense": 1.222,
-    "played": 38,
-    "gf": 49,
-    "ga": 57
   },
   "Honka": {
     "elo": 1490.5,
@@ -3095,14 +3087,6 @@
     "gf": 1,
     "ga": 2
   },
-  "Levante UD": {
-    "elo": 1490.2,
-    "attack": 0.837,
-    "defense": 1.299,
-    "played": 38,
-    "gf": 47,
-    "ga": 61
-  },
   "Haka": {
     "elo": 1490.1,
     "attack": 0.903,
@@ -3158,14 +3142,6 @@
     "played": 34,
     "gf": 47,
     "ga": 50
-  },
-  "CD Santa Clara": {
-    "elo": 1490.1,
-    "attack": 0.683,
-    "defense": 0.903,
-    "played": 68,
-    "gf": 68,
-    "ga": 73
   },
   "Genclerbirligi": {
     "elo": 1490.1,
@@ -3263,20 +3239,20 @@
     "gf": 0,
     "ga": 2
   },
-  "Club Atlético de Madrid": {
-    "elo": 1489.6,
-    "attack": 1.212,
-    "defense": 0.982,
-    "played": 102,
-    "gf": 189,
-    "ga": 120
-  },
   "Inter Club d'Escaldes": {
     "elo": 1489.4,
     "attack": 1.146,
     "defense": 1.604,
     "played": 8,
     "gf": 15,
+    "ga": 19
+  },
+  "Manchester United FC": {
+    "elo": 1489.4,
+    "attack": 1.405,
+    "defense": 1.042,
+    "played": 15,
+    "gf": 35,
     "ga": 19
   },
   "FC Alverca": {
@@ -3383,13 +3359,13 @@
     "gf": null,
     "ga": null
   },
-  "Genoa CFC": {
-    "elo": 1488.0,
-    "attack": 0.697,
-    "defense": 1.091,
+  "Udinese Calcio": {
+    "elo": 1488.2,
+    "attack": 0.762,
+    "defense": 1.133,
     "played": 76,
-    "gf": 78,
-    "ga": 100
+    "gf": 86,
+    "ga": 104
   },
   "Sliema Wanderers": {
     "elo": 1487.9,
@@ -3535,6 +3511,14 @@
     "gf": 53,
     "ga": 58
   },
+  "Getafe CF": {
+    "elo": 1485.9,
+    "attack": 0.599,
+    "defense": 0.855,
+    "played": 76,
+    "gf": 66,
+    "ga": 77
+  },
   "Hamrun Spartans": {
     "elo": 1485.5,
     "attack": 0.754,
@@ -3679,6 +3663,14 @@
     "gf": 7,
     "ga": 8
   },
+  "Elche CF": {
+    "elo": 1482.6,
+    "attack": 0.868,
+    "defense": 1.222,
+    "played": 38,
+    "gf": 49,
+    "ga": 57
+  },
   "PEC Zwolle": {
     "elo": 1482.5,
     "attack": 0.855,
@@ -3750,6 +3742,14 @@
     "played": 76,
     "gf": 55,
     "ga": 108
+  },
+  "Levante UD": {
+    "elo": 1481.6,
+    "attack": 0.837,
+    "defense": 1.299,
+    "played": 38,
+    "gf": 47,
+    "ga": 61
   },
   "Torpedo Zhodino": {
     "elo": 1481.3,
@@ -3959,6 +3959,14 @@
     "gf": 2,
     "ga": 5
   },
+  "RC Celta de Vigo": {
+    "elo": 1479.9,
+    "attack": 0.974,
+    "defense": 1.143,
+    "played": 76,
+    "gf": 112,
+    "ga": 105
+  },
   "Stade Brestois 29": {
     "elo": 1479.9,
     "attack": 0.895,
@@ -4143,14 +4151,6 @@
     "gf": 9,
     "ga": 14
   },
-  "Getafe CF": {
-    "elo": 1477.2,
-    "attack": 0.599,
-    "defense": 0.855,
-    "played": 76,
-    "gf": 66,
-    "ga": 77
-  },
   "Kairat Almaty": {
     "elo": 1477.2,
     "attack": 1.0,
@@ -4175,14 +4175,6 @@
     "gf": null,
     "ga": null
   },
-  "Udinese Calcio": {
-    "elo": 1476.2,
-    "attack": 0.762,
-    "defense": 1.133,
-    "played": 76,
-    "gf": 86,
-    "ga": 104
-  },
   "Dunajska Streda": {
     "elo": 1476.0,
     "attack": 0.775,
@@ -4190,6 +4182,14 @@
     "played": 4,
     "gf": 3,
     "ga": 9
+  },
+  "Genoa CFC": {
+    "elo": 1476.0,
+    "attack": 0.697,
+    "defense": 1.091,
+    "played": 76,
+    "gf": 78,
+    "ga": 100
   },
   "Coventry City FC": {
     "elo": 1475.9,
