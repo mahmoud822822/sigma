@@ -33,7 +33,9 @@ jobs:
       - name: سيجما بناء الكروت
         run: python3 sigma_cards_v2.py
       - name: Sigma corners and cards choices
-        run: python3 scripts/sigma_stats_choices.py
+        run: |
+          python3 scripts/sigma_stats_choices.py
+          python3 scripts/sigma_final_gate.py
       - name: Sigma archive predictions
         run: python3 scripts/sigma_archive_predictions.py || true
       - name: سيجما حفظ البيانات فقط
