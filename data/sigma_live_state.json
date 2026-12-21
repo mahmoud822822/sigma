@@ -1,34 +1,34 @@
 {
-  "history_count": 3653,
+  "history_count": 3654,
   "elo_teams": 617,
   "pending_count": 20,
   "past_no_score_count": 19,
-  "predictions_count": 2175,
+  "predictions_count": 2182,
   "by_year": {
-    "2026": 91,
-    "2027": 2084
+    "2026": 90,
+    "2027": 2092
   },
   "leagues": {
     "الدوري الإسباني": 222,
     "الدوري الإنجليزي": 236,
-    "الدوري البرتغالي": 193,
+    "الدوري البرتغالي": 192,
     "الدوري التركي": 50,
     "الدوري السعودي": 47,
-    "الدوري المصري": 52,
-    "English Championship": 294,
+    "الدوري المصري": 56,
+    "English Championship": 295,
     "الدوري الإيطالي": 247,
     "الدوري الفرنسي": 195,
-    "الدوري الألماني": 374,
-    "الدوري الهولندي": 155,
+    "الدوري الألماني": 377,
+    "الدوري الهولندي": 156,
     "BL1": 28,
     "دوري أبطال أوروبا": 36,
     "الدوري الأوروبي": 36,
-    "Championship": 10
+    "Championship": 9
   },
   "missing_leagues_need_source": [
     "دوري المؤتمر الأوروبي"
   ],
-  "data_hash": "b2ccd5b61fe851b8a1a067155bc1c8fbc1f60d0331ab5882c85f3eed2e56cd93",
-  "updated_at": "2026-12-21T04:51:04",
+  "data_hash": "78d3e2aff89bc78c376dcc4765bbd879480bcf52a69e318336a816c7a6afaf30",
+  "updated_at": "2026-12-21T22:05:07",
   "auto_update": "sigma_auto_update_2027.py every 3 hours by GitHub Actions"
 }
