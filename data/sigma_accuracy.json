@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T04:35:10.773963+00:00",
- "model": "805e93d",
+ "generated_at": "2026-12-22T05:53:50.042561+00:00",
+ "model": "0765319",
  "archive": {
   "snapshots": 1993,
-  "new": 0,
+  "new": 103,
   "settled_matches": 0,
   "unknown_specs": 0,
   "by_kind": {},
@@ -26,7 +26,8 @@
      0.1206,
      0.6458
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-english-womens-super-league": {
     "n": 7,
@@ -37,7 +38,8 @@
      0,
      0.3543
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-german-2-bundesliga": {
     "n": 9,
@@ -48,7 +50,8 @@
      0.1206,
      0.6458
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-german-bundesliga": {
     "n": 9,
@@ -59,7 +62,8 @@
      0.2666,
      0.8112
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-italian-serie-a": {
     "n": 3,
@@ -70,7 +74,8 @@
      0.0615,
      0.7923
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-keuken-kampioen-divisie": {
     "n": 13,
@@ -81,7 +86,8 @@
      0.3552,
      0.8229
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-laliga": {
     "n": 8,
@@ -92,7 +98,8 @@
      0.0715,
      0.5907
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-ligue-1": {
     "n": 6,
@@ -103,7 +110,8 @@
      0.0968,
      0.7
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-ligue-2": {
     "n": 6,
@@ -114,7 +122,8 @@
      0.4365,
      0.9699
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-russian-premier-league": {
     "n": 8,
@@ -125,7 +134,8 @@
      0.0715,
      0.5907
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-saudi-pro-league": {
     "n": 1,
@@ -136,7 +146,8 @@
      0.2065,
      1
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-scottish-championship": {
     "n": 4,
@@ -147,7 +158,8 @@
      0.0456,
      0.6994
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-spanish-liga-f": {
     "n": 8,
@@ -158,7 +170,8 @@
      0.0715,
      0.5907
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-turkish-super-lig": {
     "n": 4,
@@ -169,7 +182,8 @@
      0.0456,
      0.6994
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-27-vrouwen-eredivisie": {
     "n": 5,
@@ -180,7 +194,8 @@
      0,
      0.4345
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-allsvenskan": {
     "n": 8,
@@ -191,7 +206,8 @@
      0.0224,
      0.4709
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-bolivian-liga-profesional": {
     "n": 7,
@@ -202,7 +218,8 @@
      0,
      0.3543
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-brasileiro-serie-a": {
     "n": 12,
@@ -213,7 +230,8 @@
      0.047,
      0.448
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-brasileiro-serie-b": {
     "n": 2,
@@ -224,7 +242,8 @@
      0,
      0.6576
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-club-friendly": {
     "n": 4,
@@ -235,7 +254,8 @@
      0.0456,
      0.6994
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-eliteserien": {
     "n": 6,
@@ -246,7 +266,8 @@
      0.0301,
      0.5635
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-ncaa-division-i-men": {
     "n": 49,
@@ -257,7 +278,8 @@
      0.1621,
      0.4026
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-ncaa-division-i-women": {
     "n": 32,
@@ -268,7 +290,8 @@
      0.5789,
      0.8675
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-primera-division-de-chile": {
     "n": 8,
@@ -279,7 +302,8 @@
      0.0715,
      0.5907
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "2026-swedish-prorel-playoffs": {
     "n": 1,
@@ -290,7 +314,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "4th-round": {
     "n": 16,
@@ -301,7 +326,8 @@
      0.0659,
      0.4301
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "afc.champions": {
     "n": 24,
@@ -312,7 +338,8 @@
      0,
      0.138
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "afc.cup": {
     "n": 26,
@@ -323,7 +350,8 @@
      0,
      0.1287
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "apertura": {
     "n": 5,
@@ -334,7 +362,8 @@
      0.0362,
      0.6245
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "apertura---finals": {
     "n": 1,
@@ -345,7 +374,8 @@
      0.2065,
      1
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "arg.1": {
     "n": 2,
@@ -356,7 +386,8 @@
      0,
      0.6576
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "arg.2": {
     "n": 4,
@@ -367,7 +398,8 @@
      0,
      0.4899
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "arg.copa": {
     "n": 1,
@@ -378,7 +410,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "aus.1": {
     "n": 7,
@@ -389,7 +422,8 @@
      0,
      0.3543
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "aut.1": {
     "n": 30,
@@ -400,7 +434,8 @@
      0,
      0.1135
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "bel.1": {
     "n": 26,
@@ -411,7 +446,8 @@
      0,
      0.1287
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "bol.1": {
     "n": 19,
@@ -422,7 +458,8 @@
      0,
      0.1682
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "bra.1": {
     "n": 21,
@@ -433,7 +470,8 @@
      0,
      0.1546
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "bra.2": {
     "n": 5,
@@ -444,7 +482,8 @@
      0,
      0.4345
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "caf.champions": {
     "n": 21,
@@ -455,7 +494,8 @@
      0,
      0.1546
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "caf.confed": {
     "n": 17,
@@ -466,7 +506,8 @@
      0,
      0.1843
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "chi.1": {
     "n": 18,
@@ -477,7 +518,8 @@
      0,
      0.1759
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "clausura": {
     "n": 3,
@@ -488,7 +530,8 @@
      0.0615,
      0.7923
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "clausura---round-of-16": {
     "n": 7,
@@ -499,7 +542,8 @@
      0,
      0.3543
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "clausura-quadrangular": {
     "n": 4,
@@ -510,7 +554,8 @@
      0.0456,
      0.6994
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "col.1": {
     "n": 7,
@@ -521,7 +566,8 @@
      0,
      0.3543
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "conmebol.libertadores": {
     "n": 2,
@@ -532,7 +578,8 @@
      0,
      0.6576
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "conmebol.sudamericana": {
     "n": 1,
@@ -543,7 +590,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "crc.1": {
     "n": 7,
@@ -554,7 +602,8 @@
      0,
      0.3543
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "den.1": {
     "n": 28,
@@ -565,7 +614,8 @@
      0,
      0.1206
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eastern-conference-playoffs---round-one": {
     "n": 5,
@@ -576,7 +626,8 @@
      0.0362,
      0.6245
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eastern-conference-playoffs---wild-card": {
     "n": 1,
@@ -587,7 +638,8 @@
      0.2065,
      1
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ecu.1": {
     "n": 18,
@@ -598,7 +650,8 @@
      0,
      0.1759
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eng.1": {
     "n": 65,
@@ -609,7 +662,8 @@
      0,
      0.0558
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eng.2": {
     "n": 80,
@@ -620,7 +674,8 @@
      0,
      0.0458
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eng.3": {
     "n": 69,
@@ -631,7 +686,8 @@
      0,
      0.0527
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eng.4": {
     "n": 65,
@@ -642,7 +698,8 @@
      0,
      0.0558
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eng.5": {
     "n": 32,
@@ -653,7 +710,8 @@
      0,
      0.1072
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eng.fa": {
     "n": 38,
@@ -664,7 +722,8 @@
      0,
      0.0918
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "eng.trophy": {
     "n": 4,
@@ -675,7 +734,8 @@
      0,
      0.4899
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "esp.1": {
     "n": 47,
@@ -686,7 +746,8 @@
      0.0,
      0.0756
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "esp.2": {
     "n": 48,
@@ -697,7 +758,8 @@
      0,
      0.0741
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "fall-season": {
     "n": 4,
@@ -708,7 +770,8 @@
      0.15,
      0.85
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "fifa.friendly": {
     "n": 1,
@@ -719,7 +782,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "final": {
     "n": 2,
@@ -730,7 +794,8 @@
      0,
      0.6576
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "final-stage": {
     "n": 6,
@@ -741,7 +806,8 @@
      0.0968,
      0.7
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "finals": {
     "n": 1,
@@ -752,7 +818,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "first-phase": {
     "n": 4,
@@ -763,7 +830,8 @@
      0.3006,
      0.9544
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "first-round": {
     "n": 2,
@@ -774,7 +842,8 @@
      0,
      0.6576
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "fra.1": {
     "n": 40,
@@ -785,7 +854,8 @@
      0,
      0.0876
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "fra.2": {
     "n": 22,
@@ -796,7 +866,8 @@
      0.0081,
      0.218
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "fra.coupe_de_france": {
     "n": 91,
@@ -807,7 +878,8 @@
      0,
      0.0405
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ger.1": {
     "n": 45,
@@ -818,7 +890,8 @@
      0,
      0.0787
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ger.2": {
     "n": 45,
@@ -829,7 +902,8 @@
      0,
      0.0787
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ger.dfb_pokal": {
     "n": 16,
@@ -840,7 +914,8 @@
      0,
      0.1936
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "gre.1": {
     "n": 27,
@@ -851,7 +926,8 @@
      0.0,
      0.1246
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "group-stage": {
     "n": 64,
@@ -862,7 +938,8 @@
      0.1227,
      0.3171
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "gua.1": {
     "n": 7,
@@ -873,7 +950,8 @@
      0,
      0.3543
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "hon.1": {
     "n": 6,
@@ -884,7 +962,8 @@
      0,
      0.3903
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ind.1": {
     "n": 14,
@@ -895,7 +974,8 @@
      0,
      0.2153
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ind.2": {
     "n": 9,
@@ -906,7 +986,8 @@
      0,
      0.2992
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ita.1": {
     "n": 34,
@@ -917,7 +998,8 @@
      0.0305,
      0.2296
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ita.2": {
     "n": 51,
@@ -928,7 +1010,8 @@
      0.0108,
      0.1322
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ita.coppa_italia": {
     "n": 4,
@@ -939,7 +1022,8 @@
      0,
      0.4899
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "jpn.1": {
     "n": 30,
@@ -950,7 +1034,8 @@
      0,
      0.1135
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ksa.1": {
     "n": 27,
@@ -961,7 +1046,8 @@
      0.0,
      0.1246
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "league-phase": {
     "n": 11,
@@ -972,7 +1058,8 @@
      0.0975,
      0.5657
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "league-stage": {
     "n": 6,
@@ -983,7 +1070,8 @@
      0,
      0.3903
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "mex.1": {
     "n": 7,
@@ -994,7 +1082,8 @@
      0.0822,
      0.6411
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "mex.2": {
     "n": 2,
@@ -1005,7 +1094,8 @@
      0,
      0.6576
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ned.1": {
     "n": 44,
@@ -1016,7 +1106,8 @@
      0.0,
      0.0803
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ned.2": {
     "n": 51,
@@ -1027,7 +1118,8 @@
      0,
      0.07
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "nor.1": {
     "n": 35,
@@ -1038,7 +1130,8 @@
      0,
      0.0989
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "par.1": {
     "n": 24,
@@ -1049,7 +1142,8 @@
      0,
      0.138
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "per.1": {
     "n": 1,
@@ -1060,7 +1154,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "playoffs---championship": {
     "n": 1,
@@ -1071,7 +1166,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "playoffs---semifinals": {
     "n": 4,
@@ -1082,7 +1178,8 @@
      0.0456,
      0.6994
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "por.1": {
     "n": 33,
@@ -1093,7 +1190,8 @@
      0,
      0.1043
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "promotion-playoffs---first-round": {
     "n": 4,
@@ -1104,7 +1202,8 @@
      0.15,
      0.85
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "quarterfinals": {
     "n": 1,
@@ -1115,7 +1214,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "regular-season": {
     "n": 127,
@@ -1126,7 +1226,8 @@
      0.2621,
      0.4245
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "round-of-16": {
     "n": 8,
@@ -1137,7 +1238,8 @@
      0,
      0.3244
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "rsa.1": {
     "n": 15,
@@ -1148,7 +1250,8 @@
      0,
      0.2039
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "rus.1": {
     "n": 39,
@@ -1159,7 +1262,8 @@
      0,
      0.0897
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "sco.1": {
     "n": 34,
@@ -1170,7 +1274,8 @@
      0,
      0.1015
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "sco.2": {
     "n": 19,
@@ -1181,7 +1286,8 @@
      0.0094,
      0.2464
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "second-preliminary-round": {
     "n": 1,
@@ -1192,7 +1298,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "swe.1": {
     "n": 24,
@@ -1203,7 +1310,8 @@
      0,
      0.138
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "third-round": {
     "n": 3,
@@ -1214,7 +1322,8 @@
      0.0615,
      0.7923
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "torneo-apertura": {
     "n": 13,
@@ -1225,7 +1334,8 @@
      0.0818,
      0.5026
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "torneo-apertura-2026": {
     "n": 13,
@@ -1236,7 +1346,8 @@
      0.1268,
      0.5763
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "torneo-clausura": {
     "n": 7,
@@ -1247,7 +1358,8 @@
      0.1582,
      0.7495
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "torneo-clausura-2026": {
     "n": 6,
@@ -1258,7 +1370,8 @@
      0.0301,
      0.5635
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "torneo-reducido---quarterfinals": {
     "n": 4,
@@ -1269,7 +1382,8 @@
      0.0456,
      0.6994
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "tur.1": {
     "n": 37,
@@ -1280,7 +1394,8 @@
      0.0048,
      0.1382
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "uefa.champions": {
     "n": 36,
@@ -1291,7 +1406,8 @@
      0,
      0.0964
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "uefa.europa": {
     "n": 34,
@@ -1302,7 +1418,8 @@
      0,
      0.1015
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "uefa.europa.conf": {
     "n": 36,
@@ -1313,7 +1430,8 @@
      0,
      0.0964
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "uru.1": {
     "n": 6,
@@ -1324,7 +1442,8 @@
      0.0301,
      0.5635
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "usa.1": {
     "n": 39,
@@ -1335,7 +1454,8 @@
      0,
      0.0897
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "ven.1": {
     "n": 1,
@@ -1346,7 +1466,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "western-conference-playoffs---round-one": {
     "n": 4,
@@ -1357,7 +1478,8 @@
      0.0456,
      0.6994
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "western-conference-playoffs---wild-card": {
     "n": 1,
@@ -1368,7 +1490,8 @@
      0,
      0.7935
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    }
   },
   "by_grade": {
@@ -1381,7 +1504,8 @@
      0.3263,
      0.6737
     ],
-    "avg_prob": 0.6032
+    "avg_prob": 0.6032,
+    "brier": null
    },
    "A+": {
     "n": 47,
@@ -1392,7 +1516,8 @@
      0.4328,
      0.7049
     ],
-    "avg_prob": 0.7409
+    "avg_prob": 0.7409,
+    "brier": null
    },
    "B": {
     "n": 45,
@@ -1403,7 +1528,8 @@
      0.433,
      0.7103
     ],
-    "avg_prob": 0.5175
+    "avg_prob": 0.5175,
+    "brier": null
    },
    "C": {
     "n": 236,
@@ -1414,7 +1540,8 @@
      0.4284,
      0.5549
     ],
-    "avg_prob": 0.3969
+    "avg_prob": 0.3969,
+    "brier": null
    }
   },
   "by_quality": {
@@ -1427,7 +1554,8 @@
      0.0759,
      0.108
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "prior": {
     "n": 1051,
@@ -1438,7 +1566,8 @@
      0.0539,
      0.0844
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    }
   },
   "by_golden": {
@@ -1451,7 +1580,8 @@
      0.06,
      0.0828
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    },
    "True": {
     "n": 330,
@@ -1462,7 +1592,8 @@
      0.1035,
      0.1776
     ],
-    "avg_prob": 0.0
+    "avg_prob": 0.0,
+    "brier": null
    }
   },
   "by_conf_bucket": {
@@ -1475,7 +1606,8 @@
      0.4193,
      0.5643
     ],
-    "avg_prob": 0.3867
+    "avg_prob": 0.3867,
+    "brier": null
    },
    "40": {
     "n": 70,
@@ -1486,7 +1618,8 @@
      0.386,
      0.614
     ],
-    "avg_prob": 0.4407
+    "avg_prob": 0.4407,
+    "brier": null
    },
    "50": {
     "n": 46,
@@ -1497,7 +1630,8 @@
      0.486,
      0.7548
     ],
-    "avg_prob": 0.5445
+    "avg_prob": 0.5445,
+    "brier": null
    },
    "60": {
     "n": 30,
@@ -1508,7 +1642,8 @@
      0.2459,
      0.5768
     ],
-    "avg_prob": 0.6509
+    "avg_prob": 0.6509,
+    "brier": null
    },
    "70": {
     "n": 20,
@@ -1519,7 +1654,8 @@
      0.3866,
      0.7812
     ],
-    "avg_prob": 0.7449
+    "avg_prob": 0.7449,
+    "brier": null
    },
    "80": {
     "n": 11,
@@ -1530,7 +1666,8 @@
      0.3538,
      0.8483
     ],
-    "avg_prob": 0.8311
+    "avg_prob": 0.8311,
+    "brier": null
    }
   },
   "brier_1x2": 0.6356,
@@ -1554,7 +1691,8 @@
      0.4627,
      0.5811
     ],
-    "avg_prob": 0.4543
+    "avg_prob": 0.4543,
+    "brier": null
    },
    "2": {
     "n": 86,
@@ -1565,7 +1703,8 @@
      0.3855,
      0.5922
     ],
-    "avg_prob": 0.535
+    "avg_prob": 0.535,
+    "brier": null
    }
   },
   "calibration_error_conf_bucket": 0.1108
