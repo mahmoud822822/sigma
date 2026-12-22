@@ -8,7 +8,22 @@ ARCHIVE = 'data/prediction_archive_v2.json'
 ACCURACY = 'data/sigma_accuracy.json'
 STANDINGS = 'data/standings.json'
 RESULTS = 'data/results_updates.json'
-EXTRA = 'data/extra_stats_history.json'
+EXTRA = 'data/sigma_extra_stats_history.json'
+
+
+def match_rows(obj):
+    if isinstance(obj, dict):
+        vals = [v for v in obj.values() if isinstance(v, dict)]
+        if vals and all('date' in v and ('home' in v or 'team1' in v) for v in vals[:20]):
+            return vals
+    return ss.rows_of(obj)
+
+def as_num(v):
+    try:
+        f = float(v)
+    except Exception:
+        return None
+    return int(f) if f.is_integer() else f
 LEGACY = 'data/sigma_prediction_log.json'
 
 def load(path, default):
@@ -179,14 +194,20 @@ def main():
         }
         new_count += 1
     results = {}
-    for r in ss.rows_of(load(RESULTS, [])):
-        k = '|'.join([str(r.get('date')), ss.canon(r.get('home')),
-                      ss.canon(r.get('away'))])
+    for r in match_rows(load(RESULTS, [])):
+        home = r.get('home') or r.get('team1')
+        away = r.get('away') or r.get('team2')
+        if not r.get('date') or not home or not away:
+            continue
+        k = '|'.join([str(r.get('date')), ss.canon(home), ss.canon(away)])
         results[k] = r
     extra = {}
-    for r in ss.rows_of(load(EXTRA, [])):
-        k = '|'.join([str(r.get('date')), ss.canon(r.get('home')),
-                      ss.canon(r.get('away'))])
+    for r in match_rows(load(EXTRA, [])):
+        home = r.get('home') or r.get('team1')
+        away = r.get('away') or r.get('team2')
+        if not r.get('date') or not home or not away:
+            continue
+        k = '|'.join([str(r.get('date')), ss.canon(home), ss.canon(away)])
         extra[k] = r
     settled_matches = 0
     by_kind, by_league, by_bucket, by_kind_bucket = {}, {}, {}, {}
@@ -198,13 +219,13 @@ def main():
                 unknown_specs.append((c.get('kind'), c.get('label')))
         k = '|'.join([str(s['date']), ss.canon(s['home']), ss.canon(s['away'])])
         r, e = results.get(k), extra.get(k)
-        if r:
-            hg = first(r, ('home_goals', 'hg', 'home_score'))
-            ag = first(r, ('away_goals', 'ag', 'away_score'))
-            hc = first(e or {}, ('home_corners', 'hc'))
-            ac = first(e or {}, ('away_corners', 'ac'))
-            hy = first(e or {}, ('home_yellow', 'hy'))
-            ay = first(e or {}, ('away_yellow', 'ay'))
+        hg = as_num(first(r or {}, ('home_goals', 'hg', 'home_score'))) if r else None
+        ag = as_num(first(r or {}, ('away_goals', 'ag', 'away_score'))) if r else None
+        if r and hg is not None and ag is not None and r.get('verified') is not False and r.get('source'):
+            hc = as_num(first(e or {}, ('home_corners', 'hc')))
+            ac = as_num(first(e or {}, ('away_corners', 'ac')))
+            hy = as_num(first(e or {}, ('home_yellow', 'hy')))
+            ay = as_num(first(e or {}, ('away_yellow', 'ay')))
             hits = [settle(c.get('spec'), hg, ag, hc, ac, hy, ay)
                     for c in s['choices']]
             s['settlement'] = {
