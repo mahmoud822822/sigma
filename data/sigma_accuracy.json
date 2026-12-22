@@ -1,0 +1,1573 @@
+{
+ "generated_at": "2026-12-22T02:44:21.155022+00:00",
+ "model": "2aec91b",
+ "archive": {
+  "snapshots": 2096,
+  "new": 0,
+  "settled_matches": 0,
+  "unknown_specs": 0,
+  "by_kind": {},
+  "by_league": {},
+  "by_prob_bucket": {},
+  "by_kind_prob_bucket": {},
+  "main": {}
+ },
+ "legacy_prediction_log": {
+  "n": 356,
+  "hits": 183,
+  "rate": 0.514,
+  "by_league": {
+   "2026-27-english-premier-league": {
+    "n": 9,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.3333,
+    "wilson95": [
+     0.1206,
+     0.6458
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-english-womens-super-league": {
+    "n": 7,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3543
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-german-2-bundesliga": {
+    "n": 9,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.3333,
+    "wilson95": [
+     0.1206,
+     0.6458
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-german-bundesliga": {
+    "n": 9,
+    "hits": 5,
+    "void": 0,
+    "rate": 0.5556,
+    "wilson95": [
+     0.2666,
+     0.8112
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-italian-serie-a": {
+    "n": 3,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-keuken-kampioen-divisie": {
+    "n": 13,
+    "hits": 8,
+    "void": 0,
+    "rate": 0.6154,
+    "wilson95": [
+     0.3552,
+     0.8229
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-laliga": {
+    "n": 8,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-ligue-1": {
+    "n": 6,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.3333,
+    "wilson95": [
+     0.0968,
+     0.7
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-ligue-2": {
+    "n": 6,
+    "hits": 5,
+    "void": 0,
+    "rate": 0.8333,
+    "wilson95": [
+     0.4365,
+     0.9699
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-russian-premier-league": {
+    "n": 8,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-saudi-pro-league": {
+    "n": 1,
+    "hits": 1,
+    "void": 0,
+    "rate": 1.0,
+    "wilson95": [
+     0.2065,
+     1
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-scottish-championship": {
+    "n": 4,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-spanish-liga-f": {
+    "n": 8,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-turkish-super-lig": {
+    "n": 4,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-27-vrouwen-eredivisie": {
+    "n": 5,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.4345
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-allsvenskan": {
+    "n": 8,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.125,
+    "wilson95": [
+     0.0224,
+     0.4709
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-bolivian-liga-profesional": {
+    "n": 7,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3543
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-brasileiro-serie-a": {
+    "n": 12,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.1667,
+    "wilson95": [
+     0.047,
+     0.448
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-brasileiro-serie-b": {
+    "n": 2,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.6576
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-club-friendly": {
+    "n": 4,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-eliteserien": {
+    "n": 6,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.1667,
+    "wilson95": [
+     0.0301,
+     0.5635
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-ncaa-division-i-men": {
+    "n": 49,
+    "hits": 13,
+    "void": 0,
+    "rate": 0.2653,
+    "wilson95": [
+     0.1621,
+     0.4026
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-ncaa-division-i-women": {
+    "n": 32,
+    "hits": 24,
+    "void": 0,
+    "rate": 0.75,
+    "wilson95": [
+     0.5789,
+     0.8675
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-primera-division-de-chile": {
+    "n": 8,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0715,
+     0.5907
+    ],
+    "avg_prob": 0.0
+   },
+   "2026-swedish-prorel-playoffs": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "4th-round": {
+    "n": 16,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.1875,
+    "wilson95": [
+     0.0659,
+     0.4301
+    ],
+    "avg_prob": 0.0
+   },
+   "afc.champions": {
+    "n": 24,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.138
+    ],
+    "avg_prob": 0.0
+   },
+   "afc.cup": {
+    "n": 26,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1287
+    ],
+    "avg_prob": 0.0
+   },
+   "apertura": {
+    "n": 5,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.2,
+    "wilson95": [
+     0.0362,
+     0.6245
+    ],
+    "avg_prob": 0.0
+   },
+   "apertura---finals": {
+    "n": 1,
+    "hits": 1,
+    "void": 0,
+    "rate": 1.0,
+    "wilson95": [
+     0.2065,
+     1
+    ],
+    "avg_prob": 0.0
+   },
+   "arg.1": {
+    "n": 2,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.6576
+    ],
+    "avg_prob": 0.0
+   },
+   "arg.2": {
+    "n": 4,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.4899
+    ],
+    "avg_prob": 0.0
+   },
+   "arg.copa": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "aus.1": {
+    "n": 7,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3543
+    ],
+    "avg_prob": 0.0
+   },
+   "aut.1": {
+    "n": 30,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1135
+    ],
+    "avg_prob": 0.0
+   },
+   "bel.1": {
+    "n": 26,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1287
+    ],
+    "avg_prob": 0.0
+   },
+   "bol.1": {
+    "n": 19,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1682
+    ],
+    "avg_prob": 0.0
+   },
+   "bra.1": {
+    "n": 21,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1546
+    ],
+    "avg_prob": 0.0
+   },
+   "bra.2": {
+    "n": 5,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.4345
+    ],
+    "avg_prob": 0.0
+   },
+   "caf.champions": {
+    "n": 21,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1546
+    ],
+    "avg_prob": 0.0
+   },
+   "caf.confed": {
+    "n": 17,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1843
+    ],
+    "avg_prob": 0.0
+   },
+   "chi.1": {
+    "n": 18,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1759
+    ],
+    "avg_prob": 0.0
+   },
+   "clausura": {
+    "n": 3,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "avg_prob": 0.0
+   },
+   "clausura---round-of-16": {
+    "n": 7,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3543
+    ],
+    "avg_prob": 0.0
+   },
+   "clausura-quadrangular": {
+    "n": 4,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "avg_prob": 0.0
+   },
+   "col.1": {
+    "n": 7,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3543
+    ],
+    "avg_prob": 0.0
+   },
+   "conmebol.libertadores": {
+    "n": 2,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.6576
+    ],
+    "avg_prob": 0.0
+   },
+   "conmebol.sudamericana": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "crc.1": {
+    "n": 7,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3543
+    ],
+    "avg_prob": 0.0
+   },
+   "den.1": {
+    "n": 28,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1206
+    ],
+    "avg_prob": 0.0
+   },
+   "eastern-conference-playoffs---round-one": {
+    "n": 5,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.2,
+    "wilson95": [
+     0.0362,
+     0.6245
+    ],
+    "avg_prob": 0.0
+   },
+   "eastern-conference-playoffs---wild-card": {
+    "n": 1,
+    "hits": 1,
+    "void": 0,
+    "rate": 1.0,
+    "wilson95": [
+     0.2065,
+     1
+    ],
+    "avg_prob": 0.0
+   },
+   "ecu.1": {
+    "n": 18,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1759
+    ],
+    "avg_prob": 0.0
+   },
+   "eng.1": {
+    "n": 65,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0558
+    ],
+    "avg_prob": 0.0
+   },
+   "eng.2": {
+    "n": 80,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0458
+    ],
+    "avg_prob": 0.0
+   },
+   "eng.3": {
+    "n": 69,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0527
+    ],
+    "avg_prob": 0.0
+   },
+   "eng.4": {
+    "n": 65,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0558
+    ],
+    "avg_prob": 0.0
+   },
+   "eng.5": {
+    "n": 32,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1072
+    ],
+    "avg_prob": 0.0
+   },
+   "eng.fa": {
+    "n": 38,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0918
+    ],
+    "avg_prob": 0.0
+   },
+   "eng.trophy": {
+    "n": 4,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.4899
+    ],
+    "avg_prob": 0.0
+   },
+   "esp.1": {
+    "n": 47,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0756
+    ],
+    "avg_prob": 0.0
+   },
+   "esp.2": {
+    "n": 48,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0741
+    ],
+    "avg_prob": 0.0
+   },
+   "fall-season": {
+    "n": 4,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.5,
+    "wilson95": [
+     0.15,
+     0.85
+    ],
+    "avg_prob": 0.0
+   },
+   "fifa.friendly": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "final": {
+    "n": 2,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.6576
+    ],
+    "avg_prob": 0.0
+   },
+   "final-stage": {
+    "n": 6,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.3333,
+    "wilson95": [
+     0.0968,
+     0.7
+    ],
+    "avg_prob": 0.0
+   },
+   "finals": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "first-phase": {
+    "n": 4,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.75,
+    "wilson95": [
+     0.3006,
+     0.9544
+    ],
+    "avg_prob": 0.0
+   },
+   "first-round": {
+    "n": 2,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.6576
+    ],
+    "avg_prob": 0.0
+   },
+   "fra.1": {
+    "n": 40,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0876
+    ],
+    "avg_prob": 0.0
+   },
+   "fra.2": {
+    "n": 22,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.0455,
+    "wilson95": [
+     0.0081,
+     0.218
+    ],
+    "avg_prob": 0.0
+   },
+   "fra.coupe_de_france": {
+    "n": 91,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0405
+    ],
+    "avg_prob": 0.0
+   },
+   "ger.1": {
+    "n": 45,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0787
+    ],
+    "avg_prob": 0.0
+   },
+   "ger.2": {
+    "n": 45,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0787
+    ],
+    "avg_prob": 0.0
+   },
+   "ger.dfb_pokal": {
+    "n": 16,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1936
+    ],
+    "avg_prob": 0.0
+   },
+   "gre.1": {
+    "n": 27,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1246
+    ],
+    "avg_prob": 0.0
+   },
+   "group-stage": {
+    "n": 64,
+    "hits": 13,
+    "void": 0,
+    "rate": 0.2031,
+    "wilson95": [
+     0.1227,
+     0.3171
+    ],
+    "avg_prob": 0.0
+   },
+   "gua.1": {
+    "n": 7,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3543
+    ],
+    "avg_prob": 0.0
+   },
+   "hon.1": {
+    "n": 6,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3903
+    ],
+    "avg_prob": 0.0
+   },
+   "ind.1": {
+    "n": 14,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.2153
+    ],
+    "avg_prob": 0.0
+   },
+   "ind.2": {
+    "n": 9,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.2992
+    ],
+    "avg_prob": 0.0
+   },
+   "ita.1": {
+    "n": 34,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.0882,
+    "wilson95": [
+     0.0305,
+     0.2296
+    ],
+    "avg_prob": 0.0
+   },
+   "ita.2": {
+    "n": 51,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.0392,
+    "wilson95": [
+     0.0108,
+     0.1322
+    ],
+    "avg_prob": 0.0
+   },
+   "ita.coppa_italia": {
+    "n": 4,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.4899
+    ],
+    "avg_prob": 0.0
+   },
+   "jpn.1": {
+    "n": 30,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1135
+    ],
+    "avg_prob": 0.0
+   },
+   "ksa.1": {
+    "n": 27,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1246
+    ],
+    "avg_prob": 0.0
+   },
+   "league-phase": {
+    "n": 11,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.2727,
+    "wilson95": [
+     0.0975,
+     0.5657
+    ],
+    "avg_prob": 0.0
+   },
+   "league-stage": {
+    "n": 6,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3903
+    ],
+    "avg_prob": 0.0
+   },
+   "mex.1": {
+    "n": 7,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.2857,
+    "wilson95": [
+     0.0822,
+     0.6411
+    ],
+    "avg_prob": 0.0
+   },
+   "mex.2": {
+    "n": 2,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.6576
+    ],
+    "avg_prob": 0.0
+   },
+   "ned.1": {
+    "n": 44,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0803
+    ],
+    "avg_prob": 0.0
+   },
+   "ned.2": {
+    "n": 51,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.07
+    ],
+    "avg_prob": 0.0
+   },
+   "nor.1": {
+    "n": 35,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0989
+    ],
+    "avg_prob": 0.0
+   },
+   "par.1": {
+    "n": 24,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.138
+    ],
+    "avg_prob": 0.0
+   },
+   "per.1": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "playoffs---championship": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "playoffs---semifinals": {
+    "n": 4,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "avg_prob": 0.0
+   },
+   "por.1": {
+    "n": 33,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1043
+    ],
+    "avg_prob": 0.0
+   },
+   "promotion-playoffs---first-round": {
+    "n": 4,
+    "hits": 2,
+    "void": 0,
+    "rate": 0.5,
+    "wilson95": [
+     0.15,
+     0.85
+    ],
+    "avg_prob": 0.0
+   },
+   "quarterfinals": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "regular-season": {
+    "n": 127,
+    "hits": 43,
+    "void": 0,
+    "rate": 0.3386,
+    "wilson95": [
+     0.2621,
+     0.4245
+    ],
+    "avg_prob": 0.0
+   },
+   "round-of-16": {
+    "n": 8,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.3244
+    ],
+    "avg_prob": 0.0
+   },
+   "rsa.1": {
+    "n": 15,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.2039
+    ],
+    "avg_prob": 0.0
+   },
+   "rus.1": {
+    "n": 39,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0897
+    ],
+    "avg_prob": 0.0
+   },
+   "sco.1": {
+    "n": 34,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1015
+    ],
+    "avg_prob": 0.0
+   },
+   "sco.2": {
+    "n": 19,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.0526,
+    "wilson95": [
+     0.0094,
+     0.2464
+    ],
+    "avg_prob": 0.0
+   },
+   "second-preliminary-round": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "swe.1": {
+    "n": 24,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.138
+    ],
+    "avg_prob": 0.0
+   },
+   "third-round": {
+    "n": 3,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.3333,
+    "wilson95": [
+     0.0615,
+     0.7923
+    ],
+    "avg_prob": 0.0
+   },
+   "torneo-apertura": {
+    "n": 13,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.2308,
+    "wilson95": [
+     0.0818,
+     0.5026
+    ],
+    "avg_prob": 0.0
+   },
+   "torneo-apertura-2026": {
+    "n": 13,
+    "hits": 4,
+    "void": 0,
+    "rate": 0.3077,
+    "wilson95": [
+     0.1268,
+     0.5763
+    ],
+    "avg_prob": 0.0
+   },
+   "torneo-clausura": {
+    "n": 7,
+    "hits": 3,
+    "void": 0,
+    "rate": 0.4286,
+    "wilson95": [
+     0.1582,
+     0.7495
+    ],
+    "avg_prob": 0.0
+   },
+   "torneo-clausura-2026": {
+    "n": 6,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.1667,
+    "wilson95": [
+     0.0301,
+     0.5635
+    ],
+    "avg_prob": 0.0
+   },
+   "torneo-reducido---quarterfinals": {
+    "n": 4,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "avg_prob": 0.0
+   },
+   "tur.1": {
+    "n": 37,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.027,
+    "wilson95": [
+     0.0048,
+     0.1382
+    ],
+    "avg_prob": 0.0
+   },
+   "uefa.champions": {
+    "n": 36,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0964
+    ],
+    "avg_prob": 0.0
+   },
+   "uefa.europa": {
+    "n": 34,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.1015
+    ],
+    "avg_prob": 0.0
+   },
+   "uefa.europa.conf": {
+    "n": 36,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0964
+    ],
+    "avg_prob": 0.0
+   },
+   "uru.1": {
+    "n": 6,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.1667,
+    "wilson95": [
+     0.0301,
+     0.5635
+    ],
+    "avg_prob": 0.0
+   },
+   "usa.1": {
+    "n": 39,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.0897
+    ],
+    "avg_prob": 0.0
+   },
+   "ven.1": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   },
+   "western-conference-playoffs---round-one": {
+    "n": 4,
+    "hits": 1,
+    "void": 0,
+    "rate": 0.25,
+    "wilson95": [
+     0.0456,
+     0.6994
+    ],
+    "avg_prob": 0.0
+   },
+   "western-conference-playoffs---wild-card": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.0
+   }
+  },
+  "by_grade": {
+   "A": {
+    "n": 28,
+    "hits": 14,
+    "void": 0,
+    "rate": 0.5,
+    "wilson95": [
+     0.3263,
+     0.6737
+    ],
+    "avg_prob": 0.6032
+   },
+   "A+": {
+    "n": 47,
+    "hits": 27,
+    "void": 0,
+    "rate": 0.5745,
+    "wilson95": [
+     0.4328,
+     0.7049
+    ],
+    "avg_prob": 0.7409
+   },
+   "B": {
+    "n": 45,
+    "hits": 26,
+    "void": 0,
+    "rate": 0.5778,
+    "wilson95": [
+     0.433,
+     0.7103
+    ],
+    "avg_prob": 0.5175
+   },
+   "C": {
+    "n": 236,
+    "hits": 116,
+    "void": 0,
+    "rate": 0.4915,
+    "wilson95": [
+     0.4284,
+     0.5549
+    ],
+    "avg_prob": 0.3969
+   }
+  },
+  "by_quality": {
+   "full": {
+    "n": 1235,
+    "hits": 112,
+    "void": 0,
+    "rate": 0.0907,
+    "wilson95": [
+     0.0759,
+     0.108
+    ],
+    "avg_prob": 0.0
+   },
+   "prior": {
+    "n": 1051,
+    "hits": 71,
+    "void": 0,
+    "rate": 0.0676,
+    "wilson95": [
+     0.0539,
+     0.0844
+    ],
+    "avg_prob": 0.0
+   }
+  },
+  "by_golden": {
+   "False": {
+    "n": 1956,
+    "hits": 138,
+    "void": 0,
+    "rate": 0.0706,
+    "wilson95": [
+     0.06,
+     0.0828
+    ],
+    "avg_prob": 0.0
+   },
+   "True": {
+    "n": 330,
+    "hits": 45,
+    "void": 0,
+    "rate": 0.1364,
+    "wilson95": [
+     0.1035,
+     0.1776
+    ],
+    "avg_prob": 0.0
+   }
+  },
+  "by_conf_bucket": {
+   "30": {
+    "n": 179,
+    "hits": 88,
+    "void": 0,
+    "rate": 0.4916,
+    "wilson95": [
+     0.4193,
+     0.5643
+    ],
+    "avg_prob": 0.3867
+   },
+   "40": {
+    "n": 70,
+    "hits": 35,
+    "void": 0,
+    "rate": 0.5,
+    "wilson95": [
+     0.386,
+     0.614
+    ],
+    "avg_prob": 0.4407
+   },
+   "50": {
+    "n": 46,
+    "hits": 29,
+    "void": 0,
+    "rate": 0.6304,
+    "wilson95": [
+     0.486,
+     0.7548
+    ],
+    "avg_prob": 0.5445
+   },
+   "60": {
+    "n": 30,
+    "hits": 12,
+    "void": 0,
+    "rate": 0.4,
+    "wilson95": [
+     0.2459,
+     0.5768
+    ],
+    "avg_prob": 0.6509
+   },
+   "70": {
+    "n": 20,
+    "hits": 12,
+    "void": 0,
+    "rate": 0.6,
+    "wilson95": [
+     0.3866,
+     0.7812
+    ],
+    "avg_prob": 0.7449
+   },
+   "80": {
+    "n": 11,
+    "hits": 7,
+    "void": 0,
+    "rate": 0.6364,
+    "wilson95": [
+     0.3538,
+     0.8483
+    ],
+    "avg_prob": 0.8311
+   }
+  },
+  "brier_1x2": 0.6356,
+  "brier_n": 356,
+  "scope": "legacy_1x2_pick_only",
+  "n_total": 2286,
+  "n_settled": 356,
+  "n_unsettled": 1930,
+  "date_min": "2026-11-19",
+  "date_max": "2026-11-27",
+  "avg_p_pick": 0.4738,
+  "brier_pick": 0.2603,
+  "logloss_pick": 0.7165,
+  "by_pick": {
+   "1": {
+    "n": 270,
+    "hits": 141,
+    "void": 0,
+    "rate": 0.5222,
+    "wilson95": [
+     0.4627,
+     0.5811
+    ],
+    "avg_prob": 0.4543
+   },
+   "2": {
+    "n": 86,
+    "hits": 42,
+    "void": 0,
+    "rate": 0.4884,
+    "wilson95": [
+     0.3855,
+     0.5922
+    ],
+    "avg_prob": 0.535
+   }
+  },
+  "calibration_error_conf_bucket": 0.1108
+ }
+}

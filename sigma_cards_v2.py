@@ -617,7 +617,7 @@ input,select{flex:1;min-width:0;background:#fff;color:#111}
 .card.show{opacity:1;transform:none}
 .meta{display:flex;justify-content:space-between;gap:10px;color:#aeb9d4;font-size:13px}
 .teams{direction:ltr;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin:16px 0;text-align:center}
-.team{min-width:0;overflow-wrap:anywhere;font-weight:850;font-size:18px;line-height:1.35}
+.standing{display:block;font-size:11px;opacity:.75;margin-top:2px}.evidence{font-size:11px;opacity:.85}.team{min-width:0;overflow-wrap:anywhere;font-weight:850;font-size:18px;line-height:1.35}
 .avatar{width:48px;height:48px;margin:0 auto 7px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#243b73;font-weight:900}
 .vs{background:#00a86b;border-radius:999px;padding:6px 10px;font-weight:900;font-size:13px}
 """
@@ -794,22 +794,22 @@ el.innerHTML=h;const fe=document.getElementById("sigmaFinished");if(fe)fe.innerH
 function choiceHtml(c,i){
  return c.choices.map((ch,j)=>{
   const on=((c._pick??0)===j?"on":"")+(sigmaChoicePass(ch)?"":" dimchoice");
-  return `<button class="choice ${on}" onclick="pick(${i},${j})"><span>${esc(ch.label)}<small>${esc(ch.reason)}${ch.ai_score!=null?` • ذكاء ${ch.ai_score}/100 ${esc(String(ch.ai_verdict||""))} • مخاطرة ${esc(String(ch.ai_risk||""))} • أودز عادل ${ch.fair_odds||""}`:""}</small></span><b>${ch.prob}%</b></button>`;
+  return `<button class="choice ${on}" onclick="pick(${i},${j})"><span>${esc(ch.label)}<small>${esc(ch.reason)}${ch.evidence_label?` • ${esc(ch.evidence_label)}`:""}${ch.ai_score!=null?` • ذكاء ${ch.ai_score}/100 ${esc(String(ch.ai_verdict||""))} • مخاطرة ${esc(String(ch.ai_risk||""))} • أودز عادل ${ch.fair_odds||""}`:""}</small></span><b>${ch.prob}%</b></button>`;
  }).join("");
 }
 function cardHtml(c,i){
  return `<article class="card">
  <div class="meta"><span>${esc(c.league)}</span><span>${esc(c.date)} ${esc(c.time||"")}</span></div>
  <div class="teams">
-  <div class="team"><div class="avatar">${esc(initials(c.home))}</div>${esc(c.home)}</div>
+  <div class="team"><div class="avatar">${esc(initials(c.home))}</div>${esc(c.home)}${c.home_rank?`<small class="standing">#${c.home_rank} • فاز ${c.home_wins}</small>`:""}</div>
   <div class="vs">VS</div>
-  <div class="team"><div class="avatar">${esc(initials(c.away))}</div>${esc(c.away)}</div>
+  <div class="team"><div class="avatar">${esc(initials(c.away))}</div>${esc(c.away)}${c.away_rank?`<small class="standing">#${c.away_rank} • فاز ${c.away_wins}</small>`:""}</div>
  </div>
  <div class="betbox ${c.cls}"><div class="meta"><span>${c.cls==="abstain"?"الحالة":"الاختيار"}</span><span>${esc(String(c.status).replace("ABSTAIN - ",""))}</span></div>
- <div class="bet">${esc(c.cls==="abstain"?"لا اختيار":c.bet)}</div><div class="prob">${c.cls!=="abstain"&&c.prob?c.prob+"%":"لا نسبة"}</div>
+ <div class="bet">${esc(c.cls==="abstain"?"لا اختيار":c.bet)}</div><div class="prob">${c.cls!=="abstain"&&(c.confidence||c.prob)?(c.confidence||c.prob)+"%":"لا نسبة"}</div>
  <div class="bar"><div class="fill" data-w="${c.cls==="abstain"?0:c.prob}"></div></div></div>
  <div class="choices">${c.cls==="abstain"?'<div class="alt-note">حسابات للمراجعة، مش رهان</div>':""}${choiceHtml(c,i)}</div>
- <div class="why"><b>ليه؟</b><br>${c.reasons.map(x=>esc(x).replace(/(\\d+(?:\\.\\d+)?%?)/g,'<bdi dir="ltr">$1</bdi>')).join("<br>")}<br><span class="risk"><b>الخطر:</b> ${esc(c.risk)}</span></div>
+ <div class="why">${c.evidence_label?`<span class="evidence">${esc(c.evidence_label)}</span><br>`:""}<b>ليه؟</b><br>${c.reasons.map(x=>esc(x).replace(/(\\d+(?:\\.\\d+)?%?)/g,'<bdi dir="ltr">$1</bdi>')).join("<br>")}<br><span class="risk"><b>الخطر:</b> ${esc(c.risk)}</span></div>
  </article>`;
 }
 """
