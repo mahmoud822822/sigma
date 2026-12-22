@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:18:34",
+  "generated_at": "2026-12-22T02:49:37",
   "count": 2020,
   "duplicate_count": 156,
   "by_league": {
@@ -26,11 +26,11 @@
     "SOURCE_NAMED_ESPN": 7
   },
   "by_source_file": {
-    "data/fixtures_live.json": 209,
+    "data/fixtures_live.json": 247,
     "data/all_matches_v3.json": 1603,
     "data/pending.json": 20,
     "data/sigma_bulk_predictions.json": 20,
-    "data/cards_simple.json": 168
+    "data/cards_simple.json": 130
   },
   "missing_leagues_need_source": [
     "UEFA Conference League"

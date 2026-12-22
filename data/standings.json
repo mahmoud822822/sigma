@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T02:28:13.709790+00:00",
+ "generated_at": "2026-12-22T02:50:48.906040+00:00",
  "season": 2026,
  "leagues": {
   "English Premier League": {
    "source": "espn:eng.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -253,7 +253,7 @@
   "English Championship": {
    "source": "espn:eng.2",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -549,7 +549,7 @@
   "Spanish La Liga": {
    "source": "espn:esp.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -797,7 +797,7 @@
   "Italian Serie A": {
    "source": "espn:ita.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -1045,7 +1045,7 @@
   "German Bundesliga": {
    "source": "espn:ger.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -1269,7 +1269,7 @@
   "German 2. Bundesliga": {
    "source": "espn:ger.2",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -1493,7 +1493,7 @@
   "French Ligue 1": {
    "source": "espn:fra.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -1717,7 +1717,7 @@
   "Dutch Eredivisie": {
    "source": "espn:ned.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -1941,7 +1941,7 @@
   "Portuguese Primeira Liga": {
    "source": "espn:por.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -2165,7 +2165,7 @@
   "Turkish Super Lig": {
    "source": "espn:tur.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -2389,7 +2389,7 @@
   "Saudi Pro League": {
    "source": "espn:ksa.1",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -2610,10 +2610,258 @@
     }
    ]
   },
+  "Egyptian Premier League": {
+   "source": "pitchapi-computed:l_46aZMC",
+   "season": 2026,
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
+   "stale": false,
+   "teams": [
+    {
+     "team": "Pyramids FC",
+     "played": 11,
+     "wins": 11,
+     "draws": 0,
+     "losses": 0,
+     "gf": 25,
+     "ga": 4,
+     "gd": 21,
+     "points": 33,
+     "rank": 1
+    },
+    {
+     "team": "Al Ahly SC",
+     "played": 11,
+     "wins": 8,
+     "draws": 2,
+     "losses": 1,
+     "gf": 21,
+     "ga": 10,
+     "gd": 11,
+     "points": 26,
+     "rank": 2
+    },
+    {
+     "team": "Zamalek SC",
+     "played": 11,
+     "wins": 7,
+     "draws": 2,
+     "losses": 2,
+     "gf": 14,
+     "ga": 7,
+     "gd": 7,
+     "points": 23,
+     "rank": 3
+    },
+    {
+     "team": "Ceramica Cleopatra",
+     "played": 11,
+     "wins": 6,
+     "draws": 2,
+     "losses": 3,
+     "gf": 16,
+     "ga": 10,
+     "gd": 6,
+     "points": 20,
+     "rank": 4
+    },
+    {
+     "team": "Al Ittihad Alexandria",
+     "played": 11,
+     "wins": 5,
+     "draws": 4,
+     "losses": 2,
+     "gf": 14,
+     "ga": 9,
+     "gd": 5,
+     "points": 19,
+     "rank": 5
+    },
+    {
+     "team": "ZED FC",
+     "played": 11,
+     "wins": 5,
+     "draws": 3,
+     "losses": 3,
+     "gf": 16,
+     "ga": 12,
+     "gd": 4,
+     "points": 18,
+     "rank": 6
+    },
+    {
+     "team": "Modern Sport FC",
+     "played": 11,
+     "wins": 5,
+     "draws": 3,
+     "losses": 3,
+     "gf": 15,
+     "ga": 11,
+     "gd": 4,
+     "points": 18,
+     "rank": 7
+    },
+    {
+     "team": "Al Mokawloon Al Arab",
+     "played": 11,
+     "wins": 4,
+     "draws": 3,
+     "losses": 4,
+     "gf": 14,
+     "ga": 12,
+     "gd": 2,
+     "points": 15,
+     "rank": 8
+    },
+    {
+     "team": "National Bank",
+     "played": 11,
+     "wins": 4,
+     "draws": 3,
+     "losses": 4,
+     "gf": 13,
+     "ga": 12,
+     "gd": 1,
+     "points": 15,
+     "rank": 9
+    },
+    {
+     "team": "Smouha SC",
+     "played": 11,
+     "wins": 4,
+     "draws": 3,
+     "losses": 4,
+     "gf": 7,
+     "ga": 7,
+     "gd": 0,
+     "points": 15,
+     "rank": 10
+    },
+    {
+     "team": "Al Masry SC",
+     "played": 11,
+     "wins": 3,
+     "draws": 5,
+     "losses": 3,
+     "gf": 13,
+     "ga": 13,
+     "gd": 0,
+     "points": 14,
+     "rank": 11
+    },
+    {
+     "team": "Al Sharkeyah-ENPPI",
+     "played": 11,
+     "wins": 4,
+     "draws": 2,
+     "losses": 5,
+     "gf": 15,
+     "ga": 18,
+     "gd": -3,
+     "points": 14,
+     "rank": 12
+    },
+    {
+     "team": "Ghazl Al Mahalla",
+     "played": 11,
+     "wins": 3,
+     "draws": 2,
+     "losses": 6,
+     "gf": 9,
+     "ga": 15,
+     "gd": -6,
+     "points": 11,
+     "rank": 13
+    },
+    {
+     "team": "Wadi Degla FC",
+     "played": 11,
+     "wins": 1,
+     "draws": 7,
+     "losses": 3,
+     "gf": 11,
+     "ga": 13,
+     "gd": -2,
+     "points": 10,
+     "rank": 14
+    },
+    {
+     "team": "Tala'ea El Gaish",
+     "played": 11,
+     "wins": 2,
+     "draws": 4,
+     "losses": 5,
+     "gf": 7,
+     "ga": 14,
+     "gd": -7,
+     "points": 10,
+     "rank": 15
+    },
+    {
+     "team": "Olympic El Qanah FC",
+     "played": 11,
+     "wins": 1,
+     "draws": 6,
+     "losses": 4,
+     "gf": 11,
+     "ga": 16,
+     "gd": -5,
+     "points": 9,
+     "rank": 16
+    },
+    {
+     "team": "Abo Qir Semad",
+     "played": 11,
+     "wins": 2,
+     "draws": 3,
+     "losses": 6,
+     "gf": 5,
+     "ga": 13,
+     "gd": -8,
+     "points": 9,
+     "rank": 17
+    },
+    {
+     "team": "Suez Petrojet",
+     "played": 11,
+     "wins": 2,
+     "draws": 3,
+     "losses": 6,
+     "gf": 13,
+     "ga": 22,
+     "gd": -9,
+     "points": 9,
+     "rank": 18
+    },
+    {
+     "team": "Asyut Petroleum",
+     "played": 11,
+     "wins": 1,
+     "draws": 3,
+     "losses": 7,
+     "gf": 5,
+     "ga": 16,
+     "gd": -11,
+     "points": 6,
+     "rank": 19
+    },
+    {
+     "team": "El Gouna FC",
+     "played": 11,
+     "wins": 0,
+     "draws": 4,
+     "losses": 7,
+     "gf": 7,
+     "ga": 17,
+     "gd": -10,
+     "points": 4,
+     "rank": 20
+    }
+   ]
+  },
   "UEFA Champions League": {
    "source": "espn:uefa.champions",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -3053,7 +3301,7 @@
   "UEFA Europa League": {
    "source": "espn:uefa.europa",
    "season": 2026,
-   "fetched_at": "2026-12-22T02:28:13.709790+00:00",
+   "fetched_at": "2026-12-22T02:50:48.906040+00:00",
    "stale": false,
    "teams": [
     {
@@ -3492,7 +3740,6 @@
   }
  },
  "errors": [
-  "Egyptian Premier League espn HTTP Error 400: Bad Request",
-  "Egyptian Premier League pitchapi pitchapi key missing in env"
+  "Egyptian Premier League espn HTTP Error 400: Bad Request"
  ]
 }
