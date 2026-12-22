@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T16:35:22",
-  "count": 2020,
-  "duplicate_count": 157,
+  "generated_at": "2026-12-22T22:10:45",
+  "count": 2023,
+  "duplicate_count": 161,
   "by_league": {
-    "Egyptian Premier League": 56,
-    "Portuguese Primeira Liga": 178,
+    "Portuguese Primeira Liga": 177,
+    "Egyptian Premier League": 60,
     "English Championship": 288,
     "English Premier League": 220,
     "Saudi Pro League": 45,
@@ -19,18 +19,18 @@
     "UEFA Europa League": 36
   },
   "by_source_tier": {
-    "SOURCE_NAMED_PITCHAPI": 164,
-    "SOURCE_NAMED_FOOTBALL_DATA": 44,
+    "SOURCE_NAMED_FOOTBALL_DATA": 43,
+    "SOURCE_NAMED_PITCHAPI": 168,
     "SOURCE_NAMED_OPENFOOTBALL": 1623,
     "SOURCE_NAMED_OPENLIGADB": 182,
     "SOURCE_NAMED_ESPN": 7
   },
   "by_source_file": {
-    "data/fixtures_live.json": 247,
+    "data/fixtures_live.json": 254,
     "data/all_matches_v3.json": 1603,
     "data/pending.json": 20,
     "data/sigma_bulk_predictions.json": 20,
-    "data/cards_simple.json": 130
+    "data/cards_simple.json": 126
   },
   "missing_leagues_need_source": [
     "UEFA Conference League"
@@ -38,8 +38,92 @@
   "matches": [
     {
       "date": "2026-12-22",
+      "league": "الدوري البرتغالي",
+      "league_raw": "الدوري البرتغالي",
+      "home": "Sporting Clube de Portugal",
+      "away": "GD Estoril Praia",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "3-0",
+      "confidence": 83.1,
+      "probabilities": {
+        "home": 83.1,
+        "draw": 10.6,
+        "away": 6.2,
+        "over_1_5": 91.3,
+        "over_2_5": 77.1,
+        "under_3_5": 42.2,
+        "btts": 54.4
+      },
+      "lambda": {
+        "home": 3.235,
+        "away": 0.836
+      },
+      "elo": {
+        "home": 1520.4,
+        "away": 1508.7
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 91.3
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 83.1%",
+          "reason": "Elo Sporting Clube de Portugal 1520 مقابل GD Estoril Praia 1509"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 3.23 - 0.84، Over 2.5 بنسبة 77.1%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.525/0.99، دفاع 0.764/1.325",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.3%"
+        }
+      ],
+      "league_clean": "Portuguese Primeira Liga",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
+      "source_priority": 20
+    },
+    {
+      "date": "2026-12-22",
       "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
+      "league_raw": "الدوري المصري",
       "home": "Abo Qir Semad",
       "away": "Wadi Degla FC",
       "source": "pitchapi league l_46aZMC",
@@ -123,7 +207,7 @@
     {
       "date": "2026-12-22",
       "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
+      "league_raw": "الدوري المصري",
       "home": "Asyut Petroleum",
       "away": "Al Sharkeyah-ENPPI",
       "source": "pitchapi league l_46aZMC",
@@ -207,7 +291,7 @@
     {
       "date": "2026-12-22",
       "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
+      "league_raw": "الدوري المصري",
       "home": "Ghazl Al Mahalla",
       "away": "Al Mokawloon Al Arab",
       "source": "pitchapi league l_46aZMC",
@@ -291,7 +375,7 @@
     {
       "date": "2026-12-22",
       "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
+      "league_raw": "الدوري المصري",
       "home": "National Bank",
       "away": "Olympic El Qanah FC",
       "source": "pitchapi league l_46aZMC",
@@ -370,174 +454,6 @@
       ],
       "league_clean": "Egyptian Premier League",
       "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-22",
-      "league": "الدوري البرتغالي",
-      "league_raw": "Portuguese Primeira Liga",
-      "home": "Sporting Clube de Braga",
-      "away": "Académico de Viseu FC",
-      "source": "football-data.org",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-0",
-      "confidence": 59.0,
-      "probabilities": {
-        "home": 59.0,
-        "draw": 22.6,
-        "away": 18.4,
-        "over_1_5": 75.9,
-        "over_2_5": 51.6,
-        "under_3_5": 70.5,
-        "btts": 50.2
-      },
-      "lambda": {
-        "home": 1.829,
-        "away": 0.911
-      },
-      "elo": {
-        "home": 1500.3,
-        "away": 1490.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.9
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 59.0%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل Académico de Viseu FC 1490"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.83 - 0.91، Over 2.5 بنسبة 51.6%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.144/1.0، دفاع 0.823/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.9%"
-        }
-      ],
-      "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-22",
-      "league": "الدوري البرتغالي",
-      "league_raw": "Portuguese Primeira Liga",
-      "home": "Sporting Clube de Portugal",
-      "away": "GD Estoril Praia",
-      "source": "football-data.org",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "3-0",
-      "confidence": 83.1,
-      "probabilities": {
-        "home": 83.1,
-        "draw": 10.6,
-        "away": 6.2,
-        "over_1_5": 91.3,
-        "over_2_5": 77.1,
-        "under_3_5": 42.2,
-        "btts": 54.4
-      },
-      "lambda": {
-        "home": 3.235,
-        "away": 0.836
-      },
-      "elo": {
-        "home": 1520.4,
-        "away": 1508.7
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 91.3
-      },
-      "decision": "توقع مش رهان آمن",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 83.1%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل GD Estoril Praia 1509"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 3.23 - 0.84، Over 2.5 بنسبة 77.1%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.525/0.99، دفاع 0.764/1.325",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.3%"
-        }
-      ],
-      "league_clean": "Portuguese Primeira Liga",
-      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
       "source_priority": 20
     },
     {
@@ -3158,23 +3074,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 36.9,
+      "confidence": 37.0,
       "probabilities": {
-        "home": 36.9,
+        "home": 36.5,
         "draw": 26.5,
-        "away": 36.6,
+        "away": 37.0,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 52.6
       },
       "lambda": {
-        "home": 1.294,
-        "away": 1.288
+        "home": 1.285,
+        "away": 1.297
       },
       "elo": {
         "home": 1490.3,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -3185,12 +3101,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CS Marítimo بنسبة 36.9%",
-          "reason": "Elo CS Marítimo 1490 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 37.0%",
+          "reason": "Elo CS Marítimo 1490 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.29 - 1.29، Over 2.5 بنسبة 47.7%",
+          "text": "Lambda 1.29 - 1.3، Over 2.5 بنسبة 47.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -3578,23 +3494,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.0,
+      "confidence": 38.6,
       "probabilities": {
-        "home": 34.6,
+        "home": 35.0,
         "draw": 26.5,
-        "away": 39.0,
+        "away": 38.6,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 52.5
       },
       "lambda": {
-        "home": 1.244,
-        "away": 1.338
+        "home": 1.252,
+        "away": 1.329
       },
       "elo": {
         "home": 1492.3,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -3605,12 +3521,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 39.0%",
-          "reason": "Elo Moreirense FC 1492 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 38.6%",
+          "reason": "Elo Moreirense FC 1492 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.24 - 1.34، Over 2.5 بنسبة 47.7%",
+          "text": "Lambda 1.25 - 1.33، Over 2.5 بنسبة 47.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -10718,23 +10634,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.0,
+      "confidence": 38.6,
       "probabilities": {
-        "home": 34.6,
+        "home": 35.0,
         "draw": 26.5,
-        "away": 39.0,
+        "away": 38.6,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 52.5
       },
       "lambda": {
-        "home": 1.244,
-        "away": 1.338
+        "home": 1.252,
+        "away": 1.329
       },
       "elo": {
         "home": 1492.3,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -10745,12 +10661,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 39.0%",
-          "reason": "Elo Moreirense FC 1492 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 38.6%",
+          "reason": "Elo Moreirense FC 1492 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.24 - 1.34، Over 2.5 بنسبة 47.7%",
+          "text": "Lambda 1.25 - 1.33، Over 2.5 بنسبة 47.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -17522,39 +17438,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 64.5,
+      "confidence": 64.1,
       "probabilities": {
-        "home": 64.5,
-        "draw": 21.1,
-        "away": 14.4,
-        "over_1_5": 75.5,
-        "over_2_5": 51.1,
-        "under_3_5": 71.0,
-        "btts": 46.5
+        "home": 64.1,
+        "draw": 21.3,
+        "away": 14.6,
+        "over_1_5": 75.3,
+        "over_2_5": 50.9,
+        "under_3_5": 71.2,
+        "btts": 46.6
       },
       "lambda": {
-        "home": 1.935,
-        "away": 0.784
+        "home": 1.922,
+        "away": 0.789
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1491.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.5
+        "probability": 75.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 64.5%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل Casa Pia AC 1491"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 64.1%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل Casa Pia AC 1491"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.94 - 0.78، Over 2.5 بنسبة 51.1%",
+          "text": "Lambda 1.92 - 0.79، Over 2.5 بنسبة 50.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -17585,7 +17501,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.3%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -18110,22 +18026,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 37.6,
+      "confidence": 38.0,
       "probabilities": {
-        "home": 37.6,
-        "draw": 27.8,
-        "away": 34.6,
+        "home": 38.0,
+        "draw": 27.7,
+        "away": 34.2,
         "over_1_5": 68.8,
         "over_2_5": 42.6,
         "under_3_5": 78.2,
         "btts": 48.5
       },
       "lambda": {
-        "home": 1.223,
-        "away": 1.161
+        "home": 1.231,
+        "away": 1.153
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1533.4
       },
       "best_safe": {
@@ -18137,12 +18053,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 37.6%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل FC Porto 1533"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 38.0%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل FC Porto 1533"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.22 - 1.16، Over 2.5 بنسبة 42.6%",
+          "text": "Lambda 1.23 - 1.15، Over 2.5 بنسبة 42.6%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -27014,39 +26930,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.7,
+      "confidence": 46.1,
       "probabilities": {
-        "home": 29.7,
+        "home": 29.3,
         "draw": 24.6,
-        "away": 45.7,
-        "over_1_5": 77.5,
+        "away": 46.1,
+        "over_1_5": 77.6,
         "over_2_5": 54.0,
         "under_3_5": 68.3,
         "btts": 56.7
       },
       "lambda": {
-        "home": 1.241,
-        "away": 1.597
+        "home": 1.233,
+        "away": 1.608
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1539.7
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.5
+        "probability": 77.6
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 45.7%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل Sport Lisboa e Benfica 1540"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 46.1%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل Sport Lisboa e Benfica 1540"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.24 - 1.6، Over 2.5 بنسبة 54.0%",
+          "text": "Lambda 1.23 - 1.61، Over 2.5 بنسبة 54.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -27077,7 +26993,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.6%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -27602,39 +27518,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 71.2,
+      "confidence": 71.6,
       "probabilities": {
-        "home": 71.2,
-        "draw": 18.0,
-        "away": 10.8,
-        "over_1_5": 78.6,
-        "over_2_5": 55.5,
-        "under_3_5": 66.9,
-        "btts": 45.4
+        "home": 71.6,
+        "draw": 17.9,
+        "away": 10.6,
+        "over_1_5": 78.8,
+        "over_2_5": 55.7,
+        "under_3_5": 66.6,
+        "btts": 45.2
       },
       "lambda": {
-        "home": 2.191,
-        "away": 0.715
+        "home": 2.206,
+        "away": 0.71
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1492.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.6
+        "probability": 78.8
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 71.2%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل Moreirense FC 1492"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 71.6%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل Moreirense FC 1492"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.19 - 0.71، Over 2.5 بنسبة 55.5%",
+          "text": "Lambda 2.21 - 0.71، Over 2.5 بنسبة 55.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -27665,7 +27581,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.8%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -39362,23 +39278,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 37.0,
+      "confidence": 37.3,
       "probabilities": {
-        "home": 37.0,
+        "home": 37.3,
         "draw": 30.0,
-        "away": 33.0,
+        "away": 32.7,
         "over_1_5": 61.8,
         "over_2_5": 34.8,
         "under_3_5": 84.0,
         "btts": 42.0
       },
       "lambda": {
-        "home": 1.084,
-        "away": 1.007
+        "home": 1.091,
+        "away": 1.001
       },
       "elo": {
         "home": 1491.1,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -39389,12 +39305,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CD Santa Clara بنسبة 37.0%",
-          "reason": "Elo CD Santa Clara 1491 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CD Santa Clara بنسبة 37.3%",
+          "reason": "Elo CD Santa Clara 1491 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.08 - 1.01، Over 2.5 بنسبة 34.8%",
+          "text": "Lambda 1.09 - 1.0، Over 2.5 بنسبة 34.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -39782,39 +39698,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 43.8,
+      "confidence": 44.2,
       "probabilities": {
-        "home": 28.8,
-        "draw": 27.4,
-        "away": 43.8,
+        "home": 28.4,
+        "draw": 27.3,
+        "away": 44.2,
         "over_1_5": 68.7,
-        "over_2_5": 42.4,
-        "under_3_5": 78.4,
+        "over_2_5": 42.5,
+        "under_3_5": 78.3,
         "btts": 47.6
       },
       "lambda": {
-        "home": 1.034,
-        "away": 1.343
+        "home": 1.027,
+        "away": 1.352
       },
       "elo": {
         "home": 1487.1,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 78.4
+        "probability": 78.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 43.8%",
-          "reason": "Elo Gil Vicente FC 1487 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 44.2%",
+          "reason": "Elo Gil Vicente FC 1487 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.03 - 1.34، Over 2.5 بنسبة 42.4%",
+          "text": "Lambda 1.03 - 1.35، Over 2.5 بنسبة 42.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -39845,7 +39761,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 78.4%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 78.3%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -53642,39 +53558,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 48.2,
+      "confidence": 47.7,
       "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
+        "home": 47.7,
+        "draw": 25.1,
+        "away": 27.2,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
         "under_3_5": 71.4,
         "btts": 53.5
       },
       "lambda": {
-        "home": 1.585,
-        "away": 1.117
+        "home": 1.574,
+        "away": 1.124
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1490.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.2
+        "probability": 75.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 48.2%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل CS Marítimo 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 47.7%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل CS Marítimo 1490"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+          "text": "Lambda 1.57 - 1.12، Over 2.5 بنسبة 50.6%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -53705,7 +53621,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -54314,39 +54230,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 76.8,
+      "confidence": 77.1,
       "probabilities": {
-        "home": 76.8,
-        "draw": 15.7,
-        "away": 7.5,
-        "over_1_5": 78.6,
-        "over_2_5": 55.4,
-        "under_3_5": 66.9,
-        "btts": 39.6
+        "home": 77.1,
+        "draw": 15.6,
+        "away": 7.4,
+        "over_1_5": 78.8,
+        "over_2_5": 55.7,
+        "under_3_5": 66.7,
+        "btts": 39.4
       },
       "lambda": {
-        "home": 2.326,
-        "away": 0.577
+        "home": 2.341,
+        "away": 0.573
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1498.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.6
+        "probability": 78.8
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 76.8%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل CF Estrela da Amadora 1498"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 77.1%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل CF Estrela da Amadora 1498"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.33 - 0.58، Over 2.5 بنسبة 55.4%",
+          "text": "Lambda 2.34 - 0.57، Over 2.5 بنسبة 55.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -54377,7 +54293,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.8%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -57830,6 +57746,174 @@
     },
     {
       "date": "2027-02-06",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Al Ahly SC",
+      "away": "Al Masry SC",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-0",
+      "confidence": 73.6,
+      "probabilities": {
+        "home": 73.6,
+        "draw": 18.0,
+        "away": 8.5,
+        "over_1_5": 74.0,
+        "over_2_5": 49.2,
+        "under_3_5": 72.7,
+        "btts": 37.0
+      },
+      "lambda": {
+        "home": 2.093,
+        "away": 0.548
+      },
+      "elo": {
+        "home": 1724.4,
+        "away": 1565.6
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 74.0
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al Ahly SC بنسبة 73.6%",
+          "reason": "Elo Al Ahly SC 1724 مقابل Al Masry SC 1566"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.09 - 0.55، Over 2.5 بنسبة 49.2%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.389/0.8، دفاع 0.688/0.847",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.0%"
+        }
+      ],
+      "league_clean": "Egyptian Premier League",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-06",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Al Mokawloon Al Arab",
+      "away": "Asyut Petroleum",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.2,
+      "probabilities": {
+        "home": 48.2,
+        "draw": 25.0,
+        "away": 26.8,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.585,
+        "away": 1.117
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Mokawloon Al Arab بنسبة 48.2%",
+          "reason": "Elo Al Mokawloon Al Arab 1500 مقابل Asyut Petroleum 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+        }
+      ],
+      "league_clean": "Egyptian Premier League",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-06",
       "league": "الدوري الإنجليزي",
       "league_raw": "English Premier League",
       "home": "Arsenal FC",
@@ -58586,6 +58670,90 @@
     },
     {
       "date": "2027-02-06",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Olympic El Qanah FC",
+      "away": "Ghazl Al Mahalla",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.2,
+      "probabilities": {
+        "home": 48.2,
+        "draw": 25.0,
+        "away": 26.8,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.585,
+        "away": 1.117
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Olympic El Qanah FC بنسبة 48.2%",
+          "reason": "Elo Olympic El Qanah FC 1500 مقابل Ghazl Al Mahalla 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+        }
+      ],
+      "league_clean": "Egyptian Premier League",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-06",
       "league": "الدوري الإنجليزي",
       "league_raw": "English Premier League",
       "home": "Sunderland AFC",
@@ -58667,6 +58835,90 @@
       "league_clean": "English Premier League",
       "source_tier": "SOURCE_NAMED_OPENFOOTBALL",
       "source_priority": 120
+    },
+    {
+      "date": "2027-02-06",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Tala'ea El Gaish",
+      "away": "Abo Qir Semad",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.2,
+      "probabilities": {
+        "home": 48.2,
+        "draw": 25.0,
+        "away": 26.8,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.585,
+        "away": 1.117
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Tala'ea El Gaish بنسبة 48.2%",
+          "reason": "Elo Tala'ea El Gaish 1500 مقابل Abo Qir Semad 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+        }
+      ],
+      "league_clean": "Egyptian Premier League",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
     },
     {
       "date": "2027-02-06",
@@ -61958,39 +62210,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 67.2,
+      "confidence": 67.6,
       "probabilities": {
-        "home": 67.2,
-        "draw": 20.0,
-        "away": 12.8,
-        "over_1_5": 76.3,
-        "over_2_5": 52.2,
-        "under_3_5": 70.0,
-        "btts": 45.6
+        "home": 67.6,
+        "draw": 19.8,
+        "away": 12.6,
+        "over_1_5": 76.5,
+        "over_2_5": 52.4,
+        "under_3_5": 69.8,
+        "btts": 45.5
       },
       "lambda": {
-        "home": 2.02,
-        "away": 0.746
+        "home": 2.034,
+        "away": 0.741
       },
       "elo": {
         "home": 1533.4,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 76.3
+        "probability": 76.5
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز FC Porto بنسبة 67.2%",
-          "reason": "Elo FC Porto 1533 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز FC Porto بنسبة 67.6%",
+          "reason": "Elo FC Porto 1533 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.02 - 0.75، Over 2.5 بنسبة 52.2%",
+          "text": "Lambda 2.03 - 0.74، Over 2.5 بنسبة 52.4%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -62021,7 +62273,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.5%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -62378,23 +62630,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.4,
+      "confidence": 39.0,
       "probabilities": {
-        "home": 39.4,
+        "home": 39.0,
         "draw": 26.5,
-        "away": 34.1,
+        "away": 34.5,
         "over_1_5": 72.7,
         "over_2_5": 47.5,
         "under_3_5": 74.2,
         "btts": 52.3
       },
       "lambda": {
-        "home": 1.343,
-        "away": 1.23
+        "home": 1.334,
+        "away": 1.238
       },
       "elo": {
         "home": 1582.8,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -62405,12 +62657,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Vitória Guimarães بنسبة 39.4%",
-          "reason": "Elo Vitória Guimarães 1583 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Vitória Guimarães بنسبة 39.0%",
+          "reason": "Elo Vitória Guimarães 1583 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.34 - 1.23، Over 2.5 بنسبة 47.5%",
+          "text": "Lambda 1.33 - 1.24، Over 2.5 بنسبة 47.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -66819,6 +67071,342 @@
     {
       "date": "2027-02-13",
       "league": "الدوري الألماني",
+      "league_raw": "German 2. Bundesliga",
+      "home": "1. FC Magdeburg",
+      "away": "Hertha BSC",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 45.6,
+      "probabilities": {
+        "home": 45.6,
+        "draw": 25.4,
+        "away": 28.9,
+        "over_1_5": 74.9,
+        "over_2_5": 50.3,
+        "under_3_5": 71.7,
+        "btts": 53.7
+      },
+      "lambda": {
+        "home": 1.525,
+        "away": 1.161
+      },
+      "elo": {
+        "home": 1570.7,
+        "away": 1617.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 74.9
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز 1. FC Magdeburg بنسبة 45.6%",
+          "reason": "Elo 1. FC Magdeburg 1571 مقابل Hertha BSC 1618"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.52 - 1.16، Over 2.5 بنسبة 50.3%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.9%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-13",
+      "league": "الدوري الألماني",
+      "league_raw": "German 2. Bundesliga",
+      "home": "1. FC Nürnberg",
+      "away": "Holstein Kiel",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 75.6,
+      "probabilities": {
+        "home": 75.6,
+        "draw": 13.9,
+        "away": 10.5,
+        "over_1_5": 90.6,
+        "over_2_5": 75.6,
+        "under_3_5": 44.1,
+        "btts": 61.3
+      },
+      "lambda": {
+        "home": 2.924,
+        "away": 1.043
+      },
+      "elo": {
+        "home": 1515.3,
+        "away": 1486.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 90.6
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز 1. FC Nürnberg بنسبة 75.6%",
+          "reason": "Elo 1. FC Nürnberg 1515 مقابل Holstein Kiel 1486"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.92 - 1.04، Over 2.5 بنسبة 75.6%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.957، دفاع 1.0/1.8",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.6%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-13",
+      "league": "الدوري الألماني",
+      "league_raw": "German 2. Bundesliga",
+      "home": "Energie Cottbus",
+      "away": "VfL Wolfsburg",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 61.4,
+      "probabilities": {
+        "home": 61.4,
+        "draw": 19.7,
+        "away": 18.9,
+        "over_1_5": 85.0,
+        "over_2_5": 65.5,
+        "under_3_5": 56.5,
+        "btts": 61.0
+      },
+      "lambda": {
+        "home": 2.217,
+        "away": 1.155
+      },
+      "elo": {
+        "home": 1471.9,
+        "away": 1535.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 85.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Energie Cottbus بنسبة 61.4%",
+          "reason": "Elo Energie Cottbus 1472 مقابل VfL Wolfsburg 1535"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.22 - 1.15، Over 2.5 بنسبة 65.5%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.981، دفاع 1.0/1.474",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.0%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-13",
+      "league": "الدوري الألماني",
+      "league_raw": "German 2. Bundesliga",
+      "home": "FC St. Pauli",
+      "away": "DSC Arminia Bielefeld",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 47.3,
+      "probabilities": {
+        "home": 47.3,
+        "draw": 25.1,
+        "away": 27.5,
+        "over_1_5": 75.1,
+        "over_2_5": 50.5,
+        "under_3_5": 71.5,
+        "btts": 53.6
+      },
+      "lambda": {
+        "home": 1.564,
+        "away": 1.132
+      },
+      "elo": {
+        "home": 1487.3,
+        "away": 1503.3
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC St. Pauli بنسبة 47.3%",
+          "reason": "Elo FC St. Pauli 1487 مقابل DSC Arminia Bielefeld 1503"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.56 - 1.13، Over 2.5 بنسبة 50.5%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-13",
+      "league": "الدوري الألماني",
       "league_raw": "German Bundesliga",
       "home": "1. FC Köln",
       "away": "Hamburger SV",
@@ -67660,174 +68248,6 @@
       "date": "2027-02-14",
       "league": "الدوري الألماني",
       "league_raw": "الدوري الألماني",
-      "home": "1. FC Magdeburg",
-      "away": "Hertha BSC",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 45.6,
-      "probabilities": {
-        "home": 45.6,
-        "draw": 25.4,
-        "away": 28.9,
-        "over_1_5": 74.9,
-        "over_2_5": 50.3,
-        "under_3_5": 71.7,
-        "btts": 53.7
-      },
-      "lambda": {
-        "home": 1.525,
-        "away": 1.161
-      },
-      "elo": {
-        "home": 1570.7,
-        "away": 1617.5
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 74.9
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز 1. FC Magdeburg بنسبة 45.6%",
-          "reason": "Elo 1. FC Magdeburg 1571 مقابل Hertha BSC 1618"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.52 - 1.16، Over 2.5 بنسبة 50.3%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.9%"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-14",
-      "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
-      "home": "1. FC Nürnberg",
-      "away": "Holstein Kiel",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "2-1",
-      "confidence": 75.6,
-      "probabilities": {
-        "home": 75.6,
-        "draw": 13.9,
-        "away": 10.5,
-        "over_1_5": 90.6,
-        "over_2_5": 75.6,
-        "under_3_5": 44.1,
-        "btts": 61.3
-      },
-      "lambda": {
-        "home": 2.924,
-        "away": 1.043
-      },
-      "elo": {
-        "home": 1515.3,
-        "away": 1486.2
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 90.6
-      },
-      "decision": "توقع مش رهان آمن",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز 1. FC Nürnberg بنسبة 75.6%",
-          "reason": "Elo 1. FC Nürnberg 1515 مقابل Holstein Kiel 1486"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.92 - 1.04، Over 2.5 بنسبة 75.6%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.957، دفاع 1.0/1.8",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.6%"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-14",
-      "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
       "home": "Eintracht Braunschweig",
       "away": "VfL Osnabrück",
       "source": "SOURCE_NAMED_OPENLIGADB",
@@ -67902,174 +68322,6 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.3%"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-14",
-      "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
-      "home": "Energie Cottbus",
-      "away": "VfL Wolfsburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "2-1",
-      "confidence": 61.4,
-      "probabilities": {
-        "home": 61.4,
-        "draw": 19.7,
-        "away": 18.9,
-        "over_1_5": 85.0,
-        "over_2_5": 65.5,
-        "under_3_5": 56.5,
-        "btts": 61.0
-      },
-      "lambda": {
-        "home": 2.217,
-        "away": 1.155
-      },
-      "elo": {
-        "home": 1471.9,
-        "away": 1535.1
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 85.0
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Energie Cottbus بنسبة 61.4%",
-          "reason": "Elo Energie Cottbus 1472 مقابل VfL Wolfsburg 1535"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.22 - 1.15، Over 2.5 بنسبة 65.5%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.981، دفاع 1.0/1.474",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.0%"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-14",
-      "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
-      "home": "FC St. Pauli",
-      "away": "DSC Arminia Bielefeld",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 47.3,
-      "probabilities": {
-        "home": 47.3,
-        "draw": 25.1,
-        "away": 27.5,
-        "over_1_5": 75.1,
-        "over_2_5": 50.5,
-        "under_3_5": 71.5,
-        "btts": 53.6
-      },
-      "lambda": {
-        "home": 1.564,
-        "away": 1.132
-      },
-      "elo": {
-        "home": 1487.3,
-        "away": 1503.3
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.1
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC St. Pauli بنسبة 47.3%",
-          "reason": "Elo FC St. Pauli 1487 مقابل DSC Arminia Bielefeld 1503"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.56 - 1.13، Over 2.5 بنسبة 50.5%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
         }
       ],
       "league_clean": "German 2. Bundesliga",
@@ -69098,39 +69350,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 55.3,
+      "confidence": 54.9,
       "probabilities": {
-        "home": 55.3,
-        "draw": 24.5,
-        "away": 20.2,
-        "over_1_5": 72.2,
-        "over_2_5": 46.8,
-        "under_3_5": 74.8,
-        "btts": 47.7
+        "home": 54.9,
+        "draw": 24.6,
+        "away": 20.5,
+        "over_1_5": 72.1,
+        "over_2_5": 46.6,
+        "under_3_5": 74.9,
+        "btts": 47.8
       },
       "lambda": {
-        "home": 1.653,
-        "away": 0.892
+        "home": 1.642,
+        "away": 0.898
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1487.1
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 74.8
+        "probability": 74.9
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 55.3%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل Gil Vicente FC 1487"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 54.9%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل Gil Vicente FC 1487"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.65 - 0.89، Over 2.5 بنسبة 46.8%",
+          "text": "Lambda 1.64 - 0.9، Over 2.5 بنسبة 46.6%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -69161,7 +69413,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.8%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 74.9%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -69770,39 +70022,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 74.0,
+      "confidence": 74.3,
       "probabilities": {
-        "home": 74.0,
-        "draw": 16.9,
-        "away": 9.1,
-        "over_1_5": 78.9,
-        "over_2_5": 56.0,
-        "under_3_5": 66.4,
-        "btts": 43.1
+        "home": 74.3,
+        "draw": 16.7,
+        "away": 9.0,
+        "over_1_5": 79.1,
+        "over_2_5": 56.2,
+        "under_3_5": 66.2,
+        "btts": 43.0
       },
       "lambda": {
-        "home": 2.269,
-        "away": 0.656
+        "home": 2.285,
+        "away": 0.651
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1489.4
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.9
+        "probability": 79.1
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 74.0%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل FC Alverca 1489"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 74.3%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل FC Alverca 1489"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.27 - 0.66، Over 2.5 بنسبة 56.0%",
+          "text": "Lambda 2.28 - 0.65، Over 2.5 بنسبة 56.2%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -69833,7 +70085,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.9%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.1%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -77918,23 +78170,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 46.4,
+      "confidence": 46.8,
       "probabilities": {
-        "home": 29.7,
+        "home": 29.3,
         "draw": 23.9,
-        "away": 46.4,
+        "away": 46.8,
         "over_1_5": 79.8,
         "over_2_5": 57.3,
         "under_3_5": 65.1,
         "btts": 59.2
       },
       "lambda": {
-        "home": 1.301,
-        "away": 1.681
+        "home": 1.292,
+        "away": 1.692
       },
       "elo": {
         "home": 1508.7,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -77945,12 +78197,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 46.4%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 46.8%",
+          "reason": "Elo GD Estoril Praia 1509 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.3 - 1.68، Over 2.5 بنسبة 57.3%",
+          "text": "Lambda 1.29 - 1.69، Over 2.5 بنسبة 57.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -78170,39 +78422,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 50.9,
+      "confidence": 51.3,
       "probabilities": {
-        "home": 50.9,
-        "draw": 24.5,
-        "away": 24.6,
-        "over_1_5": 75.3,
-        "over_2_5": 50.9,
-        "under_3_5": 71.2,
+        "home": 51.3,
+        "draw": 24.4,
+        "away": 24.2,
+        "over_1_5": 75.4,
+        "over_2_5": 51.0,
+        "under_3_5": 71.1,
         "btts": 52.9
       },
       "lambda": {
-        "home": 1.646,
-        "away": 1.066
+        "home": 1.657,
+        "away": 1.059
       },
       "elo": {
         "home": 1582.8,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.3
+        "probability": 75.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Vitória Guimarães بنسبة 50.9%",
-          "reason": "Elo Vitória Guimarães 1583 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Vitória Guimarães بنسبة 51.3%",
+          "reason": "Elo Vitória Guimarães 1583 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.65 - 1.07، Over 2.5 بنسبة 50.9%",
+          "text": "Lambda 1.66 - 1.06، Over 2.5 بنسبة 51.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -78233,7 +78485,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.4%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -84890,39 +85142,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 68.1,
+      "confidence": 67.7,
       "probabilities": {
-        "home": 68.1,
-        "draw": 19.9,
-        "away": 12.1,
-        "over_1_5": 75.5,
-        "over_2_5": 51.2,
-        "under_3_5": 70.9,
-        "btts": 43.9
+        "home": 67.7,
+        "draw": 20.0,
+        "away": 12.3,
+        "over_1_5": 75.4,
+        "over_2_5": 51.0,
+        "under_3_5": 71.1,
+        "btts": 44.1
       },
       "lambda": {
-        "home": 2.016,
-        "away": 0.707
+        "home": 2.002,
+        "away": 0.712
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1498.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.5
+        "probability": 75.4
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 68.1%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل CF Estrela da Amadora 1498"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 67.7%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل CF Estrela da Amadora 1498"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.02 - 0.71، Over 2.5 بنسبة 51.2%",
+          "text": "Lambda 2.0 - 0.71، Over 2.5 بنسبة 51.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -84953,7 +85205,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.4%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -85562,39 +85814,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 62.3,
+      "confidence": 62.7,
       "probabilities": {
-        "home": 62.3,
-        "draw": 23.9,
-        "away": 13.7,
-        "over_1_5": 66.3,
-        "over_2_5": 39.7,
-        "under_3_5": 80.5,
-        "btts": 37.5
+        "home": 62.7,
+        "draw": 23.8,
+        "away": 13.5,
+        "over_1_5": 66.5,
+        "over_2_5": 39.9,
+        "under_3_5": 80.3,
+        "btts": 37.4
       },
       "lambda": {
-        "home": 1.65,
-        "away": 0.623
+        "home": 1.661,
+        "away": 0.619
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1491.1
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 80.5
+        "probability": 80.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 62.3%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل CD Santa Clara 1491"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 62.7%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل CD Santa Clara 1491"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.65 - 0.62، Over 2.5 بنسبة 39.7%",
+          "text": "Lambda 1.66 - 0.62، Over 2.5 بنسبة 39.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -85625,7 +85877,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 80.5%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 80.3%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -95306,23 +95558,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 41.0,
+      "confidence": 41.4,
       "probabilities": {
-        "home": 41.0,
+        "home": 41.4,
         "draw": 24.0,
-        "away": 35.0,
+        "away": 34.6,
         "over_1_5": 80.8,
         "over_2_5": 58.8,
         "under_3_5": 63.6,
         "btts": 61.1
       },
       "lambda": {
-        "home": 1.594,
-        "away": 1.457
+        "home": 1.605,
+        "away": 1.447
       },
       "elo": {
         "home": 1508.7,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -95333,12 +95585,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 41.0%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 41.4%",
+          "reason": "Elo GD Estoril Praia 1509 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.46، Over 2.5 بنسبة 58.8%",
+          "text": "Lambda 1.6 - 1.45، Over 2.5 بنسبة 58.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -95474,39 +95726,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 62.0,
+      "confidence": 61.6,
       "probabilities": {
-        "home": 62.0,
-        "draw": 20.8,
-        "away": 17.1,
-        "over_1_5": 79.8,
-        "over_2_5": 57.3,
-        "under_3_5": 65.1,
-        "btts": 53.5
+        "home": 61.6,
+        "draw": 21.0,
+        "away": 17.4,
+        "over_1_5": 79.7,
+        "over_2_5": 57.1,
+        "under_3_5": 65.3,
+        "btts": 53.6
       },
       "lambda": {
-        "home": 2.023,
-        "away": 0.96
+        "home": 2.01,
+        "away": 0.966
       },
       "elo": {
         "home": 1520.4,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 79.8
+        "probability": 79.7
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 62.0%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 61.6%",
+          "reason": "Elo Sporting Clube de Portugal 1520 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.02 - 0.96، Over 2.5 بنسبة 57.3%",
+          "text": "Lambda 2.01 - 0.97، Over 2.5 بنسبة 57.1%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -95537,7 +95789,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.7%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -102278,22 +102530,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 50.6,
+      "confidence": 51.1,
       "probabilities": {
-        "home": 25.8,
-        "draw": 23.6,
-        "away": 50.6,
+        "home": 25.4,
+        "draw": 23.5,
+        "away": 51.1,
         "over_1_5": 79.0,
-        "over_2_5": 56.0,
-        "under_3_5": 66.4,
+        "over_2_5": 56.1,
+        "under_3_5": 66.3,
         "btts": 57.2
       },
       "lambda": {
-        "home": 1.181,
-        "away": 1.747
+        "home": 1.173,
+        "away": 1.758
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1520.4
       },
       "best_safe": {
@@ -102305,12 +102557,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 50.6%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 51.1%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل Sporting Clube de Portugal 1520"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.18 - 1.75، Over 2.5 بنسبة 56.0%",
+          "text": "Lambda 1.17 - 1.76، Over 2.5 بنسبة 56.1%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -102950,39 +103202,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 71.7,
+      "confidence": 72.0,
       "probabilities": {
-        "home": 71.7,
-        "draw": 18.4,
-        "away": 9.9,
-        "over_1_5": 75.8,
-        "over_2_5": 51.5,
-        "under_3_5": 70.6,
-        "btts": 41.1
+        "home": 72.0,
+        "draw": 18.2,
+        "away": 9.7,
+        "over_1_5": 76.0,
+        "over_2_5": 51.8,
+        "under_3_5": 70.4,
+        "btts": 41.0
       },
       "lambda": {
-        "home": 2.106,
-        "away": 0.632
+        "home": 2.12,
+        "away": 0.628
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1492.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.8
+        "probability": 76.0
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 71.7%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل CD Nacional 1493"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 72.0%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل CD Nacional 1493"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.11 - 0.63، Over 2.5 بنسبة 51.5%",
+          "text": "Lambda 2.12 - 0.63، Over 2.5 بنسبة 51.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -103013,7 +103265,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.0%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -111014,23 +111266,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 35.9,
+      "confidence": 35.5,
       "probabilities": {
-        "home": 35.9,
+        "home": 35.5,
         "draw": 29.3,
-        "away": 34.9,
+        "away": 35.2,
         "over_1_5": 64.1,
         "over_2_5": 37.3,
         "under_3_5": 82.3,
         "btts": 44.1
       },
       "lambda": {
-        "home": 1.102,
-        "away": 1.081
+        "home": 1.095,
+        "away": 1.089
       },
       "elo": {
         "home": 1498.2,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -111041,12 +111293,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Famalicão بنسبة 35.9%",
-          "reason": "Elo FC Famalicão 1498 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Famalicão بنسبة 35.5%",
+          "reason": "Elo FC Famalicão 1498 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.1 - 1.08، Over 2.5 بنسبة 37.3%",
+          "text": "Lambda 1.09 - 1.09، Over 2.5 بنسبة 37.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -111182,23 +111434,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 44.7,
+      "confidence": 44.2,
       "probabilities": {
-        "home": 29.8,
+        "home": 30.1,
         "draw": 25.6,
-        "away": 44.7,
+        "away": 44.2,
         "over_1_5": 74.6,
         "over_2_5": 49.9,
-        "under_3_5": 72.0,
-        "btts": 53.6
+        "under_3_5": 72.1,
+        "btts": 53.7
       },
       "lambda": {
-        "home": 1.174,
-        "away": 1.498
+        "home": 1.182,
+        "away": 1.488
       },
       "elo": {
         "home": 1496.0,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -111209,12 +111461,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 44.7%",
-          "reason": "Elo Rio Ave FC 1496 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 44.2%",
+          "reason": "Elo Rio Ave FC 1496 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.17 - 1.5، Over 2.5 بنسبة 49.9%",
+          "text": "Lambda 1.18 - 1.49، Over 2.5 بنسبة 49.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -117230,39 +117482,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 62.3,
+      "confidence": 61.9,
       "probabilities": {
-        "home": 62.3,
-        "draw": 22.3,
-        "away": 15.4,
-        "over_1_5": 73.3,
-        "over_2_5": 48.1,
-        "under_3_5": 73.6,
-        "btts": 45.2
+        "home": 61.9,
+        "draw": 22.4,
+        "away": 15.6,
+        "over_1_5": 73.1,
+        "over_2_5": 48.0,
+        "under_3_5": 73.8,
+        "btts": 45.3
       },
       "lambda": {
-        "home": 1.825,
-        "away": 0.775
+        "home": 1.813,
+        "away": 0.78
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1492.9
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 73.6
+        "probability": 73.8
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 62.3%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل CD Nacional 1493"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 61.9%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل CD Nacional 1493"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.83 - 0.77، Over 2.5 بنسبة 48.1%",
+          "text": "Lambda 1.81 - 0.78، Over 2.5 بنسبة 48.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -117293,7 +117545,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 73.6%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 73.8%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -117902,39 +118154,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 76.5,
+      "confidence": 76.8,
       "probabilities": {
-        "home": 76.5,
-        "draw": 15.3,
-        "away": 8.3,
-        "over_1_5": 81.9,
-        "over_2_5": 60.5,
-        "under_3_5": 61.9,
-        "btts": 44.9
+        "home": 76.8,
+        "draw": 15.1,
+        "away": 8.1,
+        "over_1_5": 82.1,
+        "over_2_5": 60.7,
+        "under_3_5": 61.6,
+        "btts": 44.7
       },
       "lambda": {
-        "home": 2.454,
-        "away": 0.675
+        "home": 2.47,
+        "away": 0.67
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1496.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 81.9
+        "probability": 82.1
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 76.5%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل Rio Ave FC 1496"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 76.8%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل Rio Ave FC 1496"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.45 - 0.67، Over 2.5 بنسبة 60.5%",
+          "text": "Lambda 2.47 - 0.67، Over 2.5 بنسبة 60.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -117965,7 +118217,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 81.9%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 82.1%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -125882,23 +126134,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 42.5,
+      "confidence": 42.1,
       "probabilities": {
-        "home": 30.9,
+        "home": 31.3,
         "draw": 26.6,
-        "away": 42.5,
+        "away": 42.1,
         "over_1_5": 71.8,
         "over_2_5": 46.3,
         "under_3_5": 75.2,
         "btts": 51.0
       },
       "lambda": {
-        "home": 1.141,
-        "away": 1.385
+        "home": 1.148,
+        "away": 1.376
       },
       "elo": {
         "home": 1489.4,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -125909,12 +126161,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 42.5%",
-          "reason": "Elo FC Alverca 1489 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 42.1%",
+          "reason": "Elo FC Alverca 1489 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.14 - 1.39، Over 2.5 بنسبة 46.3%",
+          "text": "Lambda 1.15 - 1.38، Over 2.5 بنسبة 46.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -126218,39 +126470,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 73.8,
+      "confidence": 74.1,
       "probabilities": {
-        "home": 73.8,
-        "draw": 17.1,
-        "away": 9.1,
-        "over_1_5": 78.1,
-        "over_2_5": 54.7,
-        "under_3_5": 67.6,
-        "btts": 42.2
+        "home": 74.1,
+        "draw": 16.9,
+        "away": 8.9,
+        "over_1_5": 78.3,
+        "over_2_5": 55.0,
+        "under_3_5": 67.4,
+        "btts": 42.0
       },
       "lambda": {
-        "home": 2.233,
-        "away": 0.639
+        "home": 2.248,
+        "away": 0.635
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1491.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.1
+        "probability": 78.3
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 73.8%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل Casa Pia AC 1491"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 74.1%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل Casa Pia AC 1491"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.23 - 0.64، Over 2.5 بنسبة 54.7%",
+          "text": "Lambda 2.25 - 0.64، Over 2.5 بنسبة 55.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -126281,7 +126533,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.3%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -132266,39 +132518,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 45.4,
+      "confidence": 45.0,
       "probabilities": {
-        "home": 45.4,
-        "draw": 27.8,
-        "away": 26.7,
-        "over_1_5": 66.5,
-        "over_2_5": 39.9,
-        "under_3_5": 80.3,
-        "btts": 45.1
+        "home": 45.0,
+        "draw": 27.9,
+        "away": 27.1,
+        "over_1_5": 66.4,
+        "over_2_5": 39.8,
+        "under_3_5": 80.4,
+        "btts": 45.2
       },
       "lambda": {
-        "home": 1.33,
-        "away": 0.951
+        "home": 1.322,
+        "away": 0.958
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1498.2
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 80.3
+        "probability": 80.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 45.4%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل FC Famalicão 1498"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 45.0%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل FC Famalicão 1498"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.33 - 0.95، Over 2.5 بنسبة 39.9%",
+          "text": "Lambda 1.32 - 0.96، Over 2.5 بنسبة 39.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -132329,7 +132581,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 80.3%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 80.4%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -132518,23 +132770,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 43.0,
+      "confidence": 43.4,
       "probabilities": {
-        "home": 32.1,
-        "draw": 25.0,
-        "away": 43.0,
+        "home": 31.7,
+        "draw": 24.9,
+        "away": 43.4,
         "over_1_5": 77.3,
-        "over_2_5": 53.6,
-        "under_3_5": 68.7,
-        "btts": 56.9
+        "over_2_5": 53.7,
+        "under_3_5": 68.6,
+        "btts": 56.8
       },
       "lambda": {
-        "home": 1.291,
-        "away": 1.533
+        "home": 1.283,
+        "away": 1.543
       },
       "elo": {
         "home": 1491.6,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -132545,12 +132797,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 43.0%",
-          "reason": "Elo FC Arouca 1492 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 43.4%",
+          "reason": "Elo FC Arouca 1492 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.29 - 1.53، Over 2.5 بنسبة 53.6%",
+          "text": "Lambda 1.28 - 1.54، Over 2.5 بنسبة 53.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -141842,23 +142094,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 43.4,
+      "confidence": 43.9,
       "probabilities": {
-        "home": 43.4,
+        "home": 43.9,
         "draw": 24.5,
-        "away": 32.1,
+        "away": 31.7,
         "over_1_5": 78.7,
         "over_2_5": 55.7,
         "under_3_5": 66.7,
         "btts": 58.4
       },
       "lambda": {
-        "home": 1.583,
-        "away": 1.328
+        "home": 1.593,
+        "away": 1.319
       },
       "elo": {
         "home": 1491.6,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -141869,12 +142121,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Arouca بنسبة 43.4%",
-          "reason": "Elo FC Arouca 1492 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Arouca بنسبة 43.9%",
+          "reason": "Elo FC Arouca 1492 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.33، Over 2.5 بنسبة 55.7%",
+          "text": "Lambda 1.59 - 1.32، Over 2.5 بنسبة 55.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -142094,22 +142346,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 40.2,
+      "confidence": 40.6,
       "probabilities": {
-        "home": 40.2,
-        "draw": 25.6,
-        "away": 34.3,
+        "home": 40.6,
+        "draw": 25.5,
+        "away": 33.9,
         "over_1_5": 75.8,
         "over_2_5": 51.5,
         "under_3_5": 70.6,
         "btts": 55.4
       },
       "lambda": {
-        "home": 1.432,
-        "away": 1.303
+        "home": 1.442,
+        "away": 1.294
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1539.7
       },
       "best_safe": {
@@ -142121,12 +142373,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 40.2%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل Sport Lisboa e Benfica 1540"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 40.6%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل Sport Lisboa e Benfica 1540"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.43 - 1.3، Over 2.5 بنسبة 51.5%",
+          "text": "Lambda 1.44 - 1.29، Over 2.5 بنسبة 51.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -146462,23 +146714,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 36.9,
+      "confidence": 37.4,
       "probabilities": {
-        "home": 36.9,
+        "home": 36.1,
         "draw": 26.5,
-        "away": 36.6,
+        "away": 37.4,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 52.6
       },
       "lambda": {
-        "home": 1.294,
-        "away": 1.289
+        "home": 1.276,
+        "away": 1.306
       },
       "elo": {
-        "home": 1490.0,
-        "away": 1500.3
+        "home": 1482.0,
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -146489,12 +146741,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 36.9%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 37.4%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.29 - 1.29، Over 2.5 بنسبة 47.7%",
+          "text": "Lambda 1.28 - 1.31، Over 2.5 بنسبة 47.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -152846,39 +153098,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 61.4,
+      "confidence": 61.0,
       "probabilities": {
-        "home": 61.4,
-        "draw": 21.8,
-        "away": 16.8,
-        "over_1_5": 76.5,
-        "over_2_5": 52.4,
-        "under_3_5": 69.8,
-        "btts": 49.6
+        "home": 61.0,
+        "draw": 22.0,
+        "away": 17.1,
+        "over_1_5": 76.3,
+        "over_2_5": 52.3,
+        "under_3_5": 69.9,
+        "btts": 49.7
       },
       "lambda": {
-        "home": 1.899,
-        "away": 0.876
+        "home": 1.886,
+        "away": 0.882
       },
       "elo": {
-        "home": 1490.0,
+        "home": 1482.0,
         "away": 1492.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 76.5
+        "probability": 76.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 61.4%",
-          "reason": "Elo Académico de Viseu FC 1490 مقابل Moreirense FC 1492"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Académico de Viseu FC بنسبة 61.0%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل Moreirense FC 1492"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.9 - 0.88، Over 2.5 بنسبة 52.4%",
+          "text": "Lambda 1.89 - 0.88، Over 2.5 بنسبة 52.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -152909,7 +153161,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.3%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -153434,39 +153686,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 59.0,
+      "confidence": 59.4,
       "probabilities": {
-        "home": 59.0,
-        "draw": 22.6,
-        "away": 18.4,
-        "over_1_5": 75.9,
-        "over_2_5": 51.6,
-        "under_3_5": 70.5,
-        "btts": 50.2
+        "home": 59.4,
+        "draw": 22.5,
+        "away": 18.1,
+        "over_1_5": 76.0,
+        "over_2_5": 51.8,
+        "under_3_5": 70.4,
+        "btts": 50.1
       },
       "lambda": {
-        "home": 1.829,
-        "away": 0.911
+        "home": 1.841,
+        "away": 0.905
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1490.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.9
+        "probability": 76.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 59.0%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل CS Marítimo 1490"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 59.4%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل CS Marítimo 1490"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.83 - 0.91، Over 2.5 بنسبة 51.6%",
+          "text": "Lambda 1.84 - 0.91، Over 2.5 بنسبة 51.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -153497,7 +153749,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.9%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.0%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -159398,23 +159650,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 42.5,
+      "confidence": 42.1,
       "probabilities": {
-        "home": 30.6,
+        "home": 30.9,
         "draw": 26.9,
-        "away": 42.5,
-        "over_1_5": 70.8,
+        "away": 42.1,
+        "over_1_5": 70.7,
         "over_2_5": 45.0,
         "under_3_5": 76.3,
         "btts": 50.0
       },
       "lambda": {
-        "home": 1.113,
-        "away": 1.363
+        "home": 1.12,
+        "away": 1.354
       },
       "elo": {
         "home": 1491.3,
-        "away": 1490.0
+        "away": 1482.0
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -159425,12 +159677,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 42.5%",
-          "reason": "Elo Casa Pia AC 1491 مقابل Académico de Viseu FC 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Académico de Viseu FC بنسبة 42.1%",
+          "reason": "Elo Casa Pia AC 1491 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.11 - 1.36، Over 2.5 بنسبة 45.0%",
+          "text": "Lambda 1.12 - 1.35، Over 2.5 بنسبة 45.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -159482,39 +159734,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 56.0,
+      "confidence": 55.6,
       "probabilities": {
-        "home": 56.0,
-        "draw": 24.5,
-        "away": 19.5,
-        "over_1_5": 71.5,
-        "over_2_5": 45.9,
-        "under_3_5": 75.6,
-        "btts": 46.6
+        "home": 55.6,
+        "draw": 24.6,
+        "away": 19.8,
+        "over_1_5": 71.4,
+        "over_2_5": 45.7,
+        "under_3_5": 75.7,
+        "btts": 46.7
       },
       "lambda": {
-        "home": 1.648,
-        "away": 0.861
+        "home": 1.637,
+        "away": 0.867
       },
       "elo": {
         "home": 1533.4,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 75.6
+        "probability": 75.7
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز FC Porto بنسبة 56.0%",
-          "reason": "Elo FC Porto 1533 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز FC Porto بنسبة 55.6%",
+          "reason": "Elo FC Porto 1533 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.65 - 0.86، Over 2.5 بنسبة 45.9%",
+          "text": "Lambda 1.64 - 0.87، Over 2.5 بنسبة 45.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -159545,7 +159797,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.6%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 75.7%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -170452,23 +170704,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 36.9,
+      "confidence": 37.0,
       "probabilities": {
-        "home": 36.9,
+        "home": 36.5,
         "draw": 26.5,
-        "away": 36.6,
+        "away": 37.0,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 52.6
       },
       "lambda": {
-        "home": 1.294,
-        "away": 1.288
+        "home": 1.285,
+        "away": 1.297
       },
       "elo": {
         "home": 1490.3,
-        "away": 1500.3
+        "away": 1508.3
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -170479,12 +170731,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CS Marítimo بنسبة 36.9%",
-          "reason": "Elo CS Marítimo 1490 مقابل Sporting Clube de Braga 1500"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 37.0%",
+          "reason": "Elo CS Marítimo 1490 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.29 - 1.29، Over 2.5 بنسبة 47.7%",
+          "text": "Lambda 1.29 - 1.3، Over 2.5 بنسبة 47.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -175312,39 +175564,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 71.2,
+      "confidence": 71.6,
       "probabilities": {
-        "home": 71.2,
-        "draw": 18.0,
-        "away": 10.8,
-        "over_1_5": 78.6,
-        "over_2_5": 55.5,
-        "under_3_5": 66.9,
-        "btts": 45.4
+        "home": 71.6,
+        "draw": 17.9,
+        "away": 10.6,
+        "over_1_5": 78.8,
+        "over_2_5": 55.7,
+        "under_3_5": 66.6,
+        "btts": 45.2
       },
       "lambda": {
-        "home": 2.191,
-        "away": 0.715
+        "home": 2.206,
+        "away": 0.71
       },
       "elo": {
-        "home": 1500.3,
+        "home": 1508.3,
         "away": 1492.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.6
+        "probability": 78.8
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 71.2%",
-          "reason": "Elo Sporting Clube de Braga 1500 مقابل Moreirense FC 1492"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Braga بنسبة 71.6%",
+          "reason": "Elo Sporting Clube de Braga 1508 مقابل Moreirense FC 1492"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.19 - 0.71، Over 2.5 بنسبة 55.5%",
+          "text": "Lambda 2.21 - 0.71، Over 2.5 بنسبة 55.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -175375,7 +175627,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.8%"
         }
       ],
       "league_clean": "Portuguese Primeira Liga",
@@ -182946,6 +183198,366 @@
         "source_file": "data/fixtures_live.json",
         "home": "1. FC Heidenheim 1846",
         "away": "SpVgg Greuther Fürth"
+      }
+    },
+    {
+      "date": "2027-02-14",
+      "league": "الدوري الألماني",
+      "league_raw": "الدوري الألماني",
+      "home": "1. FC Magdeburg",
+      "away": "Hertha BSC",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 45.6,
+      "probabilities": {
+        "home": 45.6,
+        "draw": 25.4,
+        "away": 28.9,
+        "over_1_5": 74.9,
+        "over_2_5": 50.3,
+        "under_3_5": 71.7,
+        "btts": 53.7
+      },
+      "lambda": {
+        "home": 1.525,
+        "away": 1.161
+      },
+      "elo": {
+        "home": 1570.7,
+        "away": 1617.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 74.9
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز 1. FC Magdeburg بنسبة 45.6%",
+          "reason": "Elo 1. FC Magdeburg 1571 مقابل Hertha BSC 1618"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.52 - 1.16، Over 2.5 بنسبة 50.3%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 74.9%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-13",
+        "source_file": "data/fixtures_live.json",
+        "home": "1. FC Magdeburg",
+        "away": "Hertha BSC"
+      }
+    },
+    {
+      "date": "2027-02-14",
+      "league": "الدوري الألماني",
+      "league_raw": "الدوري الألماني",
+      "home": "1. FC Nürnberg",
+      "away": "Holstein Kiel",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 75.6,
+      "probabilities": {
+        "home": 75.6,
+        "draw": 13.9,
+        "away": 10.5,
+        "over_1_5": 90.6,
+        "over_2_5": 75.6,
+        "under_3_5": 44.1,
+        "btts": 61.3
+      },
+      "lambda": {
+        "home": 2.924,
+        "away": 1.043
+      },
+      "elo": {
+        "home": 1515.3,
+        "away": 1486.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 90.6
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز 1. FC Nürnberg بنسبة 75.6%",
+          "reason": "Elo 1. FC Nürnberg 1515 مقابل Holstein Kiel 1486"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.92 - 1.04، Over 2.5 بنسبة 75.6%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.957، دفاع 1.0/1.8",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.6%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-13",
+        "source_file": "data/fixtures_live.json",
+        "home": "1. FC Nürnberg",
+        "away": "Holstein Kiel"
+      }
+    },
+    {
+      "date": "2027-02-14",
+      "league": "الدوري الألماني",
+      "league_raw": "الدوري الألماني",
+      "home": "Energie Cottbus",
+      "away": "VfL Wolfsburg",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 61.4,
+      "probabilities": {
+        "home": 61.4,
+        "draw": 19.7,
+        "away": 18.9,
+        "over_1_5": 85.0,
+        "over_2_5": 65.5,
+        "under_3_5": 56.5,
+        "btts": 61.0
+      },
+      "lambda": {
+        "home": 2.217,
+        "away": 1.155
+      },
+      "elo": {
+        "home": 1471.9,
+        "away": 1535.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 85.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Energie Cottbus بنسبة 61.4%",
+          "reason": "Elo Energie Cottbus 1472 مقابل VfL Wolfsburg 1535"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.22 - 1.15، Over 2.5 بنسبة 65.5%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.981، دفاع 1.0/1.474",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.0%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-13",
+        "source_file": "data/fixtures_live.json",
+        "home": "Energie Cottbus",
+        "away": "VfL Wolfsburg"
+      }
+    },
+    {
+      "date": "2027-02-14",
+      "league": "الدوري الألماني",
+      "league_raw": "الدوري الألماني",
+      "home": "FC St. Pauli",
+      "away": "DSC Arminia Bielefeld",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 47.3,
+      "probabilities": {
+        "home": 47.3,
+        "draw": 25.1,
+        "away": 27.5,
+        "over_1_5": 75.1,
+        "over_2_5": 50.5,
+        "under_3_5": 71.5,
+        "btts": 53.6
+      },
+      "lambda": {
+        "home": 1.564,
+        "away": 1.132
+      },
+      "elo": {
+        "home": 1487.3,
+        "away": 1503.3
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC St. Pauli بنسبة 47.3%",
+          "reason": "Elo FC St. Pauli 1487 مقابل DSC Arminia Bielefeld 1503"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.56 - 1.13، Over 2.5 بنسبة 50.5%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-13",
+        "source_file": "data/fixtures_live.json",
+        "home": "FC St. Pauli",
+        "away": "DSC Arminia Bielefeld"
       }
     },
     {
