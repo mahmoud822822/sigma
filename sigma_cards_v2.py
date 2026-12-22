@@ -622,7 +622,7 @@ input,select{flex:1;min-width:0;background:#fff;color:#111}
 .vs{background:#00a86b;border-radius:999px;padding:6px 10px;font-weight:900;font-size:13px}
 """
 
-html += """.betbox{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px}
+html += """.roles{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:13px;opacity:.92}.roles span{border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px 8px}.betbox{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px}
 .betbox.safe{border-color:#00a86b}
 .betbox.review{border-color:#e0a800}
 .betbox.abstain{border-color:#d64545}
@@ -758,7 +758,7 @@ function buttons(id,vals,key){
 function setF(k,v){F[k]=v;LIMIT=60;draw(true)}
 function pick(i,j){
  const c=CARDS[i],ch=c.choices[j];
- c.bet=ch.label;c.prob=ch.prob;c.kind=ch.kind;c._pick=j;
+ if(c._sigmaBet==null)c._sigmaBet=c.bet;c.bet=ch.label;c.prob=ch.prob;c.kind=ch.kind;c.confidence=ch.confidence;c.confidence_source=ch.confidence_source;c.evidence_label=ch.evidence_label;c.evidence_n=ch.evidence_n;c.evidence_rate=ch.evidence_rate;c._manual=ch.label!==c._sigmaBet;c._pick=j;
  draw(false);
 }
 function bind(){
@@ -793,10 +793,11 @@ el.innerHTML=h;const fe=document.getElementById("sigmaFinished");if(fe)fe.innerH
 
 function choiceHtml(c,i){
  return c.choices.map((ch,j)=>{
-  const on=((c._pick??0)===j?"on":"")+(sigmaChoicePass(ch)?"":" dimchoice");
+  const on=((c._pick??c.choices.findIndex(x=>x.label===c.bet))===j?"on":"")+(sigmaChoicePass(ch)?"":" dimchoice");
   return `<button class="choice ${on}" onclick="pick(${i},${j})"><span>${esc(ch.label)}<small>${esc(ch.reason)}${ch.evidence_label?` • ${esc(ch.evidence_label)}`:""}${ch.ai_score!=null?` • ذكاء ${ch.ai_score}/100 ${esc(String(ch.ai_verdict||""))} • مخاطرة ${esc(String(ch.ai_risk||""))} • أودز عادل ${ch.fair_odds||""}`:""}</small></span><b>${ch.prob}%</b></button>`;
  }).join("");
 }
+function rolesHtml(c){if(c.cls==="abstain")return '';const p=[];const main=c._sigmaBet||c.bet;const safe=c.safest_label&&c.safest_label!==main;const opp=c.opportunity_label&&c.opportunity_label!==main;if(safe&&opp&&c.safest_label===c.opportunity_label)p.push(`<span><b>الأأمن والفرصة:</b> ${esc(c.safest_label)} ${c.safest_prob}%</span>`);else{if(safe)p.push(`<span><b>الأأمن:</b> ${esc(c.safest_label)} ${c.safest_prob}%</span>`);if(opp)p.push(`<span><b>فرصة إضافية:</b> ${esc(c.opportunity_label)} ${c.opportunity_prob}%</span>`);}return p.length?`<div class="roles">${p.join('')}</div>`:'';}
 function cardHtml(c,i){
  return `<article class="card">
  <div class="meta"><span>${esc(c.league)}</span><span>${esc(c.date)} ${esc(c.time||"")}</span></div>
@@ -805,11 +806,11 @@ function cardHtml(c,i){
   <div class="vs">VS</div>
   <div class="team"><div class="avatar">${esc(initials(c.away))}</div>${esc(c.away)}${c.away_rank?`<small class="standing">#${c.away_rank} • فاز ${c.away_wins}</small>`:""}</div>
  </div>
- <div class="betbox ${c.cls}"><div class="meta"><span>${c.cls==="abstain"?"الحالة":"الاختيار"}</span><span>${esc(String(c.status).replace("ABSTAIN - ",""))}</span></div>
+ <div class="betbox ${c.cls}"><div class="meta"><span>${c.cls==="abstain"?"الحالة":(c._manual?"اختيارك":"اختيار سيجما")}</span><span>${esc(String(c.status).replace("ABSTAIN - ",""))}</span></div>
  <div class="bet">${esc(c.cls==="abstain"?"لا اختيار":c.bet)}</div><div class="prob">${c.cls!=="abstain"&&(c.confidence||c.prob)?(c.confidence||c.prob)+"%":"لا نسبة"}</div>
  <div class="bar"><div class="fill" data-w="${c.cls==="abstain"?0:c.prob}"></div></div></div>
  <div class="choices">${c.cls==="abstain"?'<div class="alt-note">حسابات للمراجعة، مش رهان</div>':""}${choiceHtml(c,i)}</div>
- <div class="why">${c.evidence_label?`<span class="evidence">${esc(c.evidence_label)}</span><br>`:""}<b>ليه؟</b><br>${c.reasons.map(x=>esc(x).replace(/(\\d+(?:\\.\\d+)?%?)/g,'<bdi dir="ltr">$1</bdi>')).join("<br>")}<br><span class="risk"><b>الخطر:</b> ${esc(c.risk)}</span></div>
+ ${rolesHtml(c)}<div class="why">${c.evidence_label?`<span class="evidence">${esc(c.evidence_label)}</span><br>`:""}<b>ليه؟</b><br>${c.reasons.map(x=>esc(x).replace(/(\\d+(?:\\.\\d+)?%?)/g,'<bdi dir="ltr">$1</bdi>')).join("<br>")}<br><span class="risk"><b>الخطر:</b> ${esc(c.risk)}</span></div>
  </article>`;
 }
 """

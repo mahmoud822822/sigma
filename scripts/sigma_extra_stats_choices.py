@@ -376,6 +376,19 @@ def main():
         data[key] = cards
     else:
         data = cards
+    for _r in cards:
+        _ch = _r.get('choices') or []
+        if not _ch:
+            continue
+        _base = [c for c in _ch if c.get('kind') not in ('corners', 'cards')] or _ch
+        _main = max(_base, key=lambda c: (float(c.get('ai_score') or 0), float(c.get('prob') or 0)))
+        _safe = max(_ch, key=lambda c: float(c.get('prob') or 0))
+        _opp = max(_ch, key=lambda c: (float(c.get('ai_score') or 0), float(c.get('prob') or 0)))
+        _r['bet'], _r['prob'], _r['kind'] = _main.get('label'), _main.get('prob'), _main.get('kind')
+        _r['safest_label'], _r['safest_prob'], _r['safest_kind'] = _safe.get('label'), _safe.get('prob'), _safe.get('kind')
+        _r['opportunity_label'], _r['opportunity_prob'] = _opp.get('label'), _opp.get('prob')
+        _r['opportunity_kind'], _r['opportunity_ai_score'] = _opp.get('kind'), _opp.get('ai_score')
+        _r['selection_version'] = 'roles_v1'
     json.dump(data, open('data/cards_simple.json', 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
     for path in sorted(glob.glob('*.html')):

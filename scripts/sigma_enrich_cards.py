@@ -72,6 +72,14 @@ def main():
             c['evidence_label'] = 'الدقة بتتجمع من النتائج الفعلية'
             c['evidence_n'] = 0
             c['evidence_rate'] = None
+    for c in cards:
+        for _prefix in ('safest', 'opportunity'):
+            _choice = next((ch for ch in c.get('choices') or [] if ch.get('label') == c.get(_prefix + '_label')), None)
+            if _choice:
+                c[_prefix + '_confidence'] = _choice.get('confidence')
+                c[_prefix + '_confidence_source'] = _choice.get('confidence_source')
+                c[_prefix + '_evidence_n'] = _choice.get('evidence_n')
+                c[_prefix + '_evidence_rate'] = _choice.get('evidence_rate')
     out = cards if key is None else data
     with open('data/cards_simple.json', 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':'))

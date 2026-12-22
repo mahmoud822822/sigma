@@ -115,7 +115,7 @@ def finish_buckets(store):
         out[k] = {'n': n, 'hits': hits, 'void': b['void'],
                   'rate': round(hits / n, 4) if n else None,
                   'wilson95': wilson(hits, n),
-                  'avg_prob': round(b['prob_sum'] / n, 4) if n else None}
+                  'avg_prob': round(b['prob_sum'] / n, 4) if n else None, 'brier': round(b['brier_sum'] / b.get('brier_n', n), 4) if b.get('brier_n', n) and 'brier_sum' in b else None}
     return out
 
 
@@ -221,6 +221,14 @@ def main():
                 old_snap['main_label'] = r.get('bet')
                 old_snap['main_prob'] = r.get('prob')
                 old_snap['main_kind'] = r.get('kind')
+                old_snap['safest_label'] = r.get('safest_label')
+                old_snap['safest_prob'] = r.get('safest_prob')
+                old_snap['safest_kind'] = r.get('safest_kind')
+                old_snap['opportunity_label'] = r.get('opportunity_label')
+                old_snap['opportunity_prob'] = r.get('opportunity_prob')
+                old_snap['opportunity_kind'] = r.get('opportunity_kind')
+                old_snap['opportunity_ai_score'] = r.get('opportunity_ai_score')
+                old_snap['selection_version'] = r.get('selection_version')
             continue
         rows = standings.get(league, {}).get('teams', [])
         def standing(team):
@@ -243,6 +251,9 @@ def main():
             'source': r.get('source'), 'status': r.get('status'),
             'cls': r.get('cls'), 'risk': r.get('risk'),
             'main_label': r.get('bet'), 'main_prob': r.get('prob'), 'main_kind': r.get('kind'),
+            'safest_label': r.get('safest_label'), 'safest_prob': r.get('safest_prob'), 'safest_kind': r.get('safest_kind'),
+            'opportunity_label': r.get('opportunity_label'), 'opportunity_prob': r.get('opportunity_prob'), 'opportunity_kind': r.get('opportunity_kind'),
+            'opportunity_ai_score': r.get('opportunity_ai_score'), 'selection_version': r.get('selection_version'),
             'home_standing': standing(home),
             'away_standing': standing(away),
             'choices': choices, 'settlement': None,
@@ -320,6 +331,25 @@ def main():
                 bucket_add(by_kind_bucket, '%s|%s' % (c.get('kind'), bucket), hit, prob)
                 if s.get('main_label') and c.get('label') == s['main_label']:
                     bucket_add(main_bucket, 'main', hit, prob)
+                _choices = s.get('choices') or []
+                _base = [x for x in _choices if x.get('kind') not in ('corners', 'cards')]
+                if _choices:
+                    _main_label = s.get('main_label') if s.get('selection_version') else None
+                    if not _main_label:
+                        _main_label = max(_base or _choices, key=lambda x: (float(x.get('ai_score') or 0), float(x.get('prob') or 0))).get('label')
+                    _safest_label = s.get('safest_label') or max(_choices, key=lambda x: float(x.get('prob') or 0)).get('label')
+                    _opp_label = s.get('opportunity_label') or max(_choices, key=lambda x: (float(x.get('ai_score') or 0), float(x.get('prob') or 0))).get('label')
+                    _roles = [('main_roles_v1', _main_label), ('safest', _safest_label), ('opportunity', _opp_label)]
+                    if _opp_label != _main_label:
+                        _roles += [('opportunity_diff', _opp_label), ('main_on_opportunity_diff', _main_label)]
+                    for _name, _label in _roles:
+                        if _label and c.get('label') == _label:
+                            bucket_add(main_bucket, _name, hit, prob)
+                            if hit in (True, False) and isinstance(prob, (int, float)):
+                                _b = main_bucket.get(_name)
+                                if isinstance(_b, dict):
+                                    _b['brier_sum'] = _b.get('brier_sum', 0.0) + (prob - (1 if hit else 0)) ** 2
+                                    _b['brier_n'] = _b.get('brier_n', 0) + 1
     legacy_rows = find_legacy()
     legacy = {'n': len(legacy_rows)}
     if legacy_rows:
