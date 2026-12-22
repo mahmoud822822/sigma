@@ -30,12 +30,13 @@ def main():
             c[side + '_rank'] = m['rank'] if m else None
             c[side + '_wins'] = m['wins'] if m else None
             c[side + '_played'] = m['played'] if m else None
-            if m:
+            c[side + '_badge'] = m.get('badge') if m else None
+            if m and m.get('badge'):
                 if side == 'home':
                     home_badges += 1
                 else:
                     away_badges += 1
-            else:
+            elif not m:
                 missing[league] += 1
         for ch in c.get('choices') or []:
             prob = ch.get('prob')

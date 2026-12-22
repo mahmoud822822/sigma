@@ -21,7 +21,7 @@ input,select{flex:1;min-width:0;background:#fff;color:#111}
 .meta{display:flex;justify-content:space-between;gap:10px;color:#aeb9d4;font-size:13px}
 .teams{direction:ltr;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin:16px 0;text-align:center}
 .standing{display:block;font-size:11px;opacity:.75;margin-top:2px}.evidence{font-size:11px;opacity:.85}.team{min-width:0;overflow-wrap:anywhere;font-weight:850;font-size:18px;line-height:1.35}
-.avatar{width:48px;height:48px;margin:0 auto 7px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#243b73;font-weight:900}
+.avatar{width:48px;height:48px;margin:0 auto 7px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#243b73;font-weight:900;position:relative;overflow:hidden}.avatar img{position:absolute;inset:2px;width:44px;height:44px;object-fit:contain;background:#243b73;border-radius:50%}
 .vs{background:#00a86b;border-radius:999px;padding:6px 10px;font-weight:900;font-size:13px}
 .roles{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:13px;opacity:.92}.roles span{border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px 8px}.betbox{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px}
 .betbox.safe{border-color:#00a86b}
@@ -121,8 +121,8 @@ body{padding-bottom:96px!important}
 /*سيجما-فلاتر-11C2*/
 #dates button{white-space:nowrap;padding:8px 10px;font-size:14px}
 .daynav>button{padding:8px 10px}
-</style>
-<header><h1>⚽ سيجما</h1><div class="sub">أسهل اختيار لكل ماتش، وليه اخترناه، وايه الخطر</div>
+.sigma-signature{margin-top:4px;font-size:13px;font-weight:800;letter-spacing:.4px;color:#9db8ff;text-align:center;direction:ltr}.sigma-signature-footer{position:fixed;left:0;right:0;bottom:0;z-index:999;padding:5px 10px;background:rgba(8,15,35,.88);color:#9db8ff;font-size:12px;font-weight:800;letter-spacing:.4px;text-align:center;direction:ltr;pointer-events:none}body{padding-bottom:32px}</style>
+<header><h1>⚽ سيجما</h1><div class="sigma-signature">🧠 Mahmoud Emad</div><div class="sub">أسهل اختيار لكل ماتش، وليه اخترناه، وايه الخطر</div>
 <div class="controls">
 <div class="daynav"><button id="prevDay" onclick="moveDay(-1)" aria-label="اليوم اللي قبله">قبله</button><div class="row" id="dates"></div><button id="nextDay" onclick="moveDay(1)" aria-label="اليوم اللي بعده">بعده</button></div>
 <div class="row" id="statuses"></div>
@@ -199,9 +199,9 @@ function cardHtml(c,i){
  return `<article class="card">
  <div class="meta"><span>${esc(c.league)}</span><span>${esc(c.date)} ${esc(c.time||"")}</span></div>
  <div class="teams">
-  <div class="team"><div class="avatar">${esc(initials(c.home))}</div>${esc(c.home)}${c.home_rank?`<small class="standing">#${c.home_rank} • فاز ${c.home_wins}</small>`:""}</div>
+  <div class="team"><div class="avatar">${esc(initials(c.home))}${c.home_badge?`<img src="${esc(c.home_badge)}" alt="" loading="lazy" onerror="this.remove()">`:''}</div>${esc(c.home)}${c.home_rank?`<small class="standing">#${c.home_rank} • فاز ${c.home_wins}</small>`:""}</div>
   <div class="vs">VS</div>
-  <div class="team"><div class="avatar">${esc(initials(c.away))}</div>${esc(c.away)}${c.away_rank?`<small class="standing">#${c.away_rank} • فاز ${c.away_wins}</small>`:""}</div>
+  <div class="team"><div class="avatar">${esc(initials(c.away))}${c.away_badge?`<img src="${esc(c.away_badge)}" alt="" loading="lazy" onerror="this.remove()">`:''}</div>${esc(c.away)}${c.away_rank?`<small class="standing">#${c.away_rank} • فاز ${c.away_wins}</small>`:""}</div>
  </div>
  <div class="betbox ${c.cls}"><div class="meta"><span>${c.cls==="abstain"?"الحالة":(c._manual?"اختيارك":"اختيار سيجما")}</span><span>${esc(String(c.status).replace("ABSTAIN - ",""))}</span></div>
  <div class="bet">${esc(c.cls==="abstain"?"لا اختيار":c.bet)}</div><div class="prob">${c.cls!=="abstain"&&(c.confidence||c.prob)?(c.confidence||c.prob)+"%":"لا نسبة"}</div>
@@ -316,6 +316,6 @@ if(typeof draw==="function")draw(false);
 setTimeout(function(){syncDayNav();addReset();},80);
 })();
 </script>
-</html>
+<div class="sigma-signature-footer">🧠 Mahmoud Emad</div></html>
 
 <script src="sigma_assistant.js?v=1"></script>

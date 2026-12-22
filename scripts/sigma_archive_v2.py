@@ -207,7 +207,15 @@ def main():
     cards = ss.rows_of(load(CARDS, []))
     standings = load(STANDINGS, {}).get('leagues') or {}
     archive = load(ARCHIVE, {'version': 2, 'snapshots': []})
-    snapshots = {s['key']: s for s in archive.get('snapshots') or []}
+    snapshots = {}
+    for s in archive.get('snapshots') or []:
+        fk = '|'.join([str(s.get('date')), str(s.get('league_key')),
+                       ss.canon(s.get('home')), ss.canon(s.get('away'))])
+        old = snapshots.get(fk)
+        if old is None or str(s.get('captured_at') or '') < str(old.get('captured_at') or ''):
+            s = dict(s)
+            s['key'] = fk
+            snapshots[fk] = s
     new_count = 0
     for r in cards:
         league = ss.canonical_league(r.get('league_key') or r.get('league')) \

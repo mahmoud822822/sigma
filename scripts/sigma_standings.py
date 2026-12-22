@@ -153,9 +153,13 @@ def parse_espn(payload):
                 stats[x['name']] = x.get('value', x.get('displayValue'))
         gf = num(stats.get('pointsFor', stats.get('goalsFor')))
         ga = num(stats.get('pointsAgainst', stats.get('goalsAgainst')))
+        logos = team.get('logos') or []
+        badge = next((x.get('href') for x in logos
+                      if isinstance(x, dict) and x.get('href')), None)
         rows.append({
             'rank': num(stats.get('rank', stats.get('position'))) or len(rows) + 1,
             'team': name,
+            'badge': badge,
             'played': num(stats.get('gamesPlayed', stats.get('played'))),
             'wins': num(stats.get('wins', stats.get('won'))),
             'draws': num(stats.get('ties', stats.get('draws'))),
@@ -224,15 +228,28 @@ def pitch_table(league, season):
         if sh is None or sa is None or status in (
                 'scheduled', 'upcoming', 'postponed', 'cancelled', 'live'):
             continue
-        home = (m.get('home_team') or {}).get('name')
-        away = (m.get('away_team') or {}).get('name')
+        home_team = m.get('home_team') or {}
+        away_team = m.get('away_team') or {}
+        home = home_team.get('name')
+        away = away_team.get('name')
         if not home or not away:
             continue
         played += 1
+        badges = {}
+        for team_name, team_obj in ((home, home_team), (away, away_team)):
+            badges[team_name] = next(
+                (team_obj.get(k) for k in
+                 ('image_url', 'logo_url', 'logo', 'badge_url', 'badge',
+                  'crest_url', 'crest', 'image', 'photo', 'emblem', 'icon')
+                 if isinstance(team_obj.get(k), str)
+                 and team_obj.get(k).startswith('http')), None)
         for name, gf, ga in ((home, sh, sa), (away, sa, sh)):
             r = table.setdefault(name, {
                 'team': name, 'played': 0, 'wins': 0, 'draws': 0,
-                'losses': 0, 'gf': 0, 'ga': 0, 'gd': 0, 'points': 0})
+                'losses': 0, 'gf': 0, 'ga': 0, 'gd': 0, 'points': 0,
+                'badge': None})
+            if badges.get(name) and not r.get('badge'):
+                r['badge'] = badges[name]
             r['played'] += 1
             r['gf'] += gf
             r['ga'] += ga
