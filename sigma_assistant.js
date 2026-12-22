@@ -4,10 +4,10 @@
 
   const style = document.createElement('style');
   style.textContent = `
-    .sigma-ai-btn{position:fixed;left:14px;bottom:16px;z-index:99999;border:0;border-radius:999px;
-      padding:13px 18px;background:linear-gradient(135deg,#00b7ff,#0066ff);color:#fff;
-      font-weight:800;font-size:16px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
-    .sigma-ai-panel{position:fixed;left:10px;right:10px;bottom:74px;z-index:99999;display:none;
+    .sigma-ai-btn{position:fixed;left:10px;bottom:10px;z-index:99999;border:0;border-radius:999px;
+      padding:10px 14px;background:linear-gradient(135deg,#00b7ff,#0066ff);color:#fff;
+      font-weight:800;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+    .sigma-ai-panel{position:fixed;left:10px;right:10px;bottom:62px;z-index:99999;display:none;
       max-height:72vh;overflow:auto;background:#07111f;color:#eef6ff;border:1px solid #1d4e79;
       border-radius:20px;padding:14px;box-shadow:0 18px 50px rgba(0,0,0,.6);direction:rtl}
     .sigma-ai-panel h3{margin:0 0 10px;font-size:20px}
