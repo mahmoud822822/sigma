@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:18:58",
+  "generated_at": "2026-12-22T16:35:22",
   "count": 2020,
-  "duplicate_count": 156,
+  "duplicate_count": 157,
   "by_league": {
     "Egyptian Premier League": 56,
     "Portuguese Primeira Liga": 178,
@@ -182226,6 +182226,96 @@
         "source_file": "data/all_matches_v3.json",
         "home": "SV Werder Bremen",
         "away": "1. FC Köln"
+      }
+    },
+    {
+      "date": "2027-02-05",
+      "league": "الدوري الهولندي",
+      "league_raw": "Dutch Eredivisie",
+      "home": "FC Twente '65",
+      "away": "Sparta Rotterdam",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-0",
+      "confidence": 68.8,
+      "probabilities": {
+        "home": 68.8,
+        "draw": 17.8,
+        "away": 13.5,
+        "over_1_5": 84.1,
+        "over_2_5": 63.9,
+        "under_3_5": 58.2,
+        "btts": 55.2
+      },
+      "lambda": {
+        "home": 2.353,
+        "away": 0.942
+      },
+      "elo": {
+        "home": 1505.8,
+        "away": 1497.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 84.1
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز FC Twente '65 بنسبة 68.8%",
+          "reason": "Elo FC Twente '65 1506 مقابل Sparta Rotterdam 1497"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.35 - 0.94، Over 2.5 بنسبة 63.9%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.162/0.783، دفاع 1.085/1.268",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.1%"
+        }
+      ],
+      "league_clean": "Dutch Eredivisie",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "FC Twente '65",
+        "away": "Sparta Rotterdam"
       }
     },
     {
