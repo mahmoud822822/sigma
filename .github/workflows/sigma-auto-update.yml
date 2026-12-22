@@ -41,14 +41,14 @@ jobs:
           python3 scripts/sigma_standings.py || true
           python3 scripts/sigma_enrich_cards.py
           python3 scripts/sigma_final_gate.py
-          python3 scripts/sigma_archive_v2.py || true
+          python3 scripts/sigma_archive_v2.py
       - name: Sigma archive predictions
         run: python3 scripts/sigma_archive_predictions.py || true
       - name: سيجما حفظ البيانات فقط
         run: |
           git config user.name "سيجما تحديث تلقائي"
           git config user.email "actions@users.noreply.github.com"
-          for f in data/sigma_extra_stats_history.json data/elo.json data/team_strength_2027.json data/predictions_next_year.json data/predictions_2027.json data/predictions_2027_summary.json data/predictions_2027_clean.json data/predictions_2027_clean_summary.json data/history.json data/pending.json data/fixtures_live.json data/results_updates.json data/finished_moved.json data/past_no_score.json data/learning_stats.json data/sigma_learning.json data/prediction_archive.json data/sigma_live_state.json data/standings.json data/prediction_archive_v2.json data/sigma_accuracy.json data/cards_simple.json sigma_2027.html sigma_cards.html; do
+          for f in data/sigma_stats_history.csv data/sigma_extra_stats_history.json data/elo.json data/team_strength_2027.json data/predictions_next_year.json data/predictions_2027.json data/predictions_2027_summary.json data/predictions_2027_clean.json data/predictions_2027_clean_summary.json data/history.json data/pending.json data/fixtures_live.json data/results_updates.json data/finished_moved.json data/past_no_score.json data/learning_stats.json data/sigma_learning.json data/prediction_archive.json data/sigma_live_state.json data/standings.json data/prediction_archive_v2.json data/sigma_accuracy.json data/cards_simple.json sigma_2027.html sigma_cards.html; do
             [ -e "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then

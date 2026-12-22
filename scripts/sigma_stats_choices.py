@@ -12,6 +12,24 @@ ALIAS = {
  'ado den haag':'Den Haag','az':'AZ Alkmaar','twente 65':'Twente','feyenoord rotterdam':'Feyenoord','fortuna sittard':'For Sittard','nec':['NEC Nijmegen','Nijmegen','NEC'],'pec zwolle':'Zwolle','psv':'PSV Eindhoven','sbv excelsior':'Excelsior','cambuur leeuwarden':'Cambuur','telstar 1963':'Telstar','willem ii tilburg':'Willem II',
  'cd nacional':'Nacional','cf estrela da amadora':'Estrela','cs maritimo':'Maritimo','casa pia ac':'Casa Pia','gd estoril praia':'Estoril','sport lisboa e benfica':['Benfica','Sp Lisbon'],'sporting clube braga':'Sp Braga','sporting clube portugal':'Sp Lisbon','vitoria guimaraes':'Guimaraes','vitoria':'Guimaraes',
  'amed sfk':'Amedspor','amed sportif':'Amedspor','basaksehir':['Buyuksehyr','Buyuksehir','Buyukseyr','Basaksehir'],'caykur rizespor':'Rizespor','erzurum bb':'Erzurumspor','istanbul basaksehir':['Buyuksehyr','Buyuksehir','Buyukseyr','Basaksehir'],'corum fk':'Corum','gaziantep fk':'Gaziantep','erzurumspor fk':'Erzurumspor','bayern munchen':'Bayern Munich','karlsruher':'Karlsruhe','kasimpasa':'Kasimpasa','goztepe':['Goztepe','Goztep']}
+ALIAS.update({
+    'sl benfica': 'Benfica',
+    'besiktas jk': 'Besiktas',
+    '1 magdeburg': 'Magdeburg',
+    '1 nurnberg': 'Nurnberg',
+    '1 kaiserslautern': 'Kaiserslautern',
+    '1 union berlin': 'Union Berlin',
+    'paderborn 07': 'Paderborn',
+    'sv werder bremen': 'Werder Bremen',
+    'cd santa clara': 'Santa Clara',
+    'estrela da amadora': 'Estrela',
+    'rayo vallecano madrid': 'Vallecano',
+    'rayo vallecano': 'Vallecano',
+    'nec': 'Nijmegen',
+    'nec nijmegen': 'Nijmegen',
+    'goztepe': 'Goztep',
+})
+
 def norm(x):
     x = unicodedata.normalize('NFKD', str(x or '').replace('ı','i').replace('İ','i')).encode('ascii','ignore').decode().lower()
     toks = [t for t in re.sub(r'[^a-z0-9 ]', ' ', x).split() if t not in ('fc','cf','sc','afc','club','de','la','the','calcio','balompie')]

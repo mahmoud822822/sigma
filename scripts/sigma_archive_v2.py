@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import collections, datetime, glob, json, math, os, re, subprocess, sys
+import collections, csv, datetime, glob, json, math, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sigma_standings as ss
 
@@ -9,6 +9,7 @@ ACCURACY = 'data/sigma_accuracy.json'
 STANDINGS = 'data/standings.json'
 RESULTS = 'data/results_updates.json'
 EXTRA = 'data/sigma_extra_stats_history.json'
+STATS_CSV = 'data/sigma_stats_history.csv'
 
 
 def match_rows(obj):
@@ -142,6 +143,60 @@ def find_legacy():
             return rows
     print('BUILD79_LEGACY_PATH NOT_FOUND')
     return []
+def _stats_name_funcs():
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                        'sigma_stats_choices.py')
+    lines = open(path, encoding='utf-8').read().splitlines()
+    cut = next(i for i, line in enumerate(lines)
+               if line.startswith('def parse_date'))
+    ns = {}
+    exec('\n'.join(lines[:cut]), ns)
+    return ns['canon'], ns['norm']
+
+def _token_subset(a, b):
+    ta, tb = set(a.split()), set(b.split())
+    return bool(ta and tb and (ta <= tb or tb <= ta))
+
+def load_stats_csv():
+    canon, _norm = _stats_name_funcs()
+    exact, by_day = {}, collections.defaultdict(list)
+    try:
+        rows = list(csv.DictReader(
+            open(STATS_CSV, encoding='utf-8', newline='')))
+    except Exception:
+        return canon, exact, by_day
+    for row in rows:
+        home, away = row.get('home'), row.get('away')
+        if not row.get('date') or not home or not away:
+            continue
+        item = {
+            'home_corners': as_num(first(row, ('home_corners', 'hc', 'HC', 'corners_home'))),
+            'away_corners': as_num(first(row, ('away_corners', 'ac', 'AC', 'corners_away'))),
+            'home_yellow': as_num(first(row, ('home_yellow', 'hy', 'HY', 'yellow_home'))),
+            'away_yellow': as_num(first(row, ('away_yellow', 'ay', 'AY', 'yellow_away'))),
+            '_home_canon': canon(home),
+            '_away_canon': canon(away),
+        }
+        league = row.get('league_key') or row.get('league')
+        key = '|'.join([str(row.get('date')), str(league),
+                        item['_home_canon'], item['_away_canon']])
+        exact[key] = item
+        by_day[(str(row.get('date')), str(league))].append(item)
+    return canon, exact, by_day
+
+def stats_csv_lookup(canon, exact, by_day, snap):
+    league = snap.get('league_key')
+    home_c, away_c = canon(snap.get('home')), canon(snap.get('away'))
+    key = '|'.join([str(snap.get('date')), str(league), home_c, away_c])
+    if key in exact:
+        return exact[key], 'football_data_csv'
+    cands = [r for r in by_day.get((str(snap.get('date')), str(league)), [])
+             if _token_subset(home_c, r['_home_canon'])
+             and _token_subset(away_c, r['_away_canon'])]
+    if len(cands) == 1:
+        return cands[0], 'football_data_csv_subset'
+    return None, None
+
 def main():
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
     try:
@@ -193,6 +248,20 @@ def main():
             'choices': choices, 'settlement': None,
         }
         new_count += 1
+    fixture_groups = {}
+    for snap in snapshots.values():
+        fk = '|'.join([str(snap.get('date')), str(snap.get('league_key')),
+                       ss.canon(snap.get('home')), ss.canon(snap.get('away'))])
+        fixture_groups.setdefault(fk, []).append(snap)
+    if len(fixture_groups) < len(snapshots):
+        deduped = {}
+        for group in fixture_groups.values():
+            labelled = [s for s in group if s.get('main_label')] or group
+            chosen = min(labelled,
+                         key=lambda s: str(s.get('captured_at') or '9999'))
+            deduped[chosen['key']] = chosen
+        print('SIGMA_ARCHIVE_DEDUPE dropped', len(snapshots) - len(deduped))
+        snapshots = deduped
     results = {}
     for r in match_rows(load(RESULTS, [])):
         home = r.get('home') or r.get('team1')
@@ -209,6 +278,7 @@ def main():
             continue
         k = '|'.join([str(r.get('date')), ss.canon(home), ss.canon(away)])
         extra[k] = r
+    stats_canon, stats_exact, stats_by_day = load_stats_csv()
     settled_matches = 0
     by_kind, by_league, by_bucket, by_kind_bucket = {}, {}, {}, {}
     main_bucket = {}
@@ -219,6 +289,10 @@ def main():
                 unknown_specs.append((c.get('kind'), c.get('label')))
         k = '|'.join([str(s['date']), ss.canon(s['home']), ss.canon(s['away'])])
         r, e = results.get(k), extra.get(k)
+        stats_source = 'extra' if e else None
+        if not e:
+            e, stats_source = stats_csv_lookup(
+                stats_canon, stats_exact, stats_by_day, s)
         hg = as_num(first(r or {}, ('home_goals', 'hg', 'home_score'))) if r else None
         ag = as_num(first(r or {}, ('away_goals', 'ag', 'away_score'))) if r else None
         if r and hg is not None and ag is not None and r.get('verified') is not False and r.get('source'):
@@ -233,7 +307,7 @@ def main():
                 'result': {'home_goals': hg, 'away_goals': ag,
                            'home_corners': hc, 'away_corners': ac,
                            'home_yellow': hy, 'away_yellow': ay},
-                'hits': hits,
+                'hits': hits, 'stats_source': stats_source,
             }
             settled_matches += 1
             for c, hit in zip(s['choices'], hits):
