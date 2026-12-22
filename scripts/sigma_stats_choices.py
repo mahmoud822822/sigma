@@ -147,15 +147,47 @@ for _r in cards:
     _ch = _r.get('choices') or []
     if not _ch:
         continue
+    try:
+        _acc = globals().setdefault('_sigma_accuracy_cache', json.load(open('data/sigma_accuracy.json', encoding='utf-8')))
+        _evidence_store = ((_acc.get('archive') or {}).get('by_kind_prob_bucket') or {})
+    except Exception:
+        _evidence_store = {}
+    for _choice in _ch:
+        _prob = float(_choice.get('prob') or 0)
+        _bucket = min(90, int(_prob // 10 * 10))
+        _ev = _evidence_store.get('%s|%s' % (_choice.get('kind'), _bucket)) or {}
+        _n = max(0, int(_ev.get('n') or 0))
+        _hits = int(_ev.get('hits') or 0)
+        _choice['evidence_n'] = _n
+        _choice['evidence_hits'] = _hits
+        _choice['evidence_rate'] = round(_hits / _n, 4) if _n else None
+        _choice['evidence_label'] = None
+        if _n >= 30:
+            _choice['confidence'] = round(((_hits + 30 * (_prob / 100)) / (_n + 30)) * 100, 1)
+            _choice['confidence_source'] = 'archive_kind_bucket_shrunk'
+            _choice['rank_score'] = round(0.65 * float(_choice.get('ai_score') or _prob) + 0.35 * _choice['confidence'], 1)
+        else:
+            _choice['confidence'] = _prob
+            _choice['confidence_source'] = 'model_probability'
+            _choice['rank_score'] = float(_choice.get('ai_score') or _prob)
     _base = [c for c in _ch if c.get('kind') not in ('corners', 'cards')] or _ch
-    _main = max(_base, key=lambda c: (float(c.get('ai_score') or 0), float(c.get('prob') or 0)))
-    _safe = max(_ch, key=lambda c: float(c.get('prob') or 0))
-    _opp = max(_ch, key=lambda c: (float(c.get('ai_score') or 0), float(c.get('prob') or 0)))
+    _main = max(_base, key=lambda c: (float(c.get('rank_score') or c.get('ai_score') or 0), float(c.get('confidence') or c.get('prob') or 0)))
+    _safe = max(_ch, key=lambda c: (float(c.get('confidence') or c.get('prob') or 0), float(c.get('prob') or 0)))
+    _opp = max(_ch, key=lambda c: (float(c.get('rank_score') or c.get('ai_score') or 0), float(c.get('confidence') or c.get('prob') or 0)))
     _r['bet'], _r['prob'], _r['kind'] = _main.get('label'), _main.get('prob'), _main.get('kind')
     _r['safest_label'], _r['safest_prob'], _r['safest_kind'] = _safe.get('label'), _safe.get('prob'), _safe.get('kind')
     _r['opportunity_label'], _r['opportunity_prob'] = _opp.get('label'), _opp.get('prob')
     _r['opportunity_kind'], _r['opportunity_ai_score'] = _opp.get('kind'), _opp.get('ai_score')
     _r['selection_version'] = 'roles_v1'
+    for _prefix, _label_field in (('', 'bet'), ('safest_', 'safest_label'), ('opportunity_', 'opportunity_label')):
+        _selected = next((x for x in _ch if x.get('label') == _r.get(_label_field)), None)
+        if _selected:
+            _r[_prefix + 'confidence'] = _selected.get('confidence')
+            _r[_prefix + 'confidence_source'] = _selected.get('confidence_source')
+            _r[_prefix + 'evidence_n'] = _selected.get('evidence_n')
+            _r[_prefix + 'evidence_hits'] = _selected.get('evidence_hits')
+            _r[_prefix + 'evidence_rate'] = _selected.get('evidence_rate')
+            _r[_prefix + 'evidence_label'] = None
 json.dump(data, open('data/cards_simple.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 for path in sorted(glob.glob('*.html')):
     text = open(path, encoding='utf-8').read(); marker = 'const CARDS='; idx = text.find(marker)

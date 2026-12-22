@@ -299,6 +299,8 @@ def main():
     settled_matches = 0
     by_kind, by_league, by_bucket, by_kind_bucket = {}, {}, {}, {}
     main_bucket = {}
+    role_by_kind, role_by_league, role_by_prob_bucket = {}, {}, {}
+    role_by_selection_version, role_by_model = {}, {}
     unknown_specs = []
     for s in snapshots.values():
         for c in s['choices']:
@@ -331,12 +333,20 @@ def main():
                 prob = c.get('prob')
                 prob = prob / 100 if isinstance(prob, (int, float)) and prob > 1 else prob
                 bucket = min(90, int(prob * 100 // 10 * 10)) if isinstance(prob, (int, float)) else 'na'
-                bucket_add(by_kind, c.get('kind'), hit, prob)
-                bucket_add(by_league, s['league_key'], hit, prob)
-                bucket_add(by_bucket, bucket, hit, prob)
-                bucket_add(by_kind_bucket, '%s|%s' % (c.get('kind'), bucket), hit, prob)
+                for _store, _key in ((by_kind, c.get('kind')), (by_league, s['league_key']), (by_bucket, bucket), (by_kind_bucket, '%s|%s' % (c.get('kind'), bucket))):
+                    bucket_add(_store, _key, hit, prob)
+                    if hit in (True, False) and isinstance(prob, (int, float)):
+                        _bb = _store.get(_key) or _store.get(str(_key))
+                        if isinstance(_bb, dict):
+                            _bb['brier_sum'] = _bb.get('brier_sum', 0.0) + (prob - (1 if hit else 0)) ** 2
+                            _bb['brier_n'] = _bb.get('brier_n', 0) + 1
                 if s.get('main_label') and c.get('label') == s['main_label']:
                     bucket_add(main_bucket, 'main', hit, prob)
+                    if hit in (True, False) and isinstance(prob, (int, float)):
+                        _bb = main_bucket.get('main')
+                        if isinstance(_bb, dict):
+                            _bb['brier_sum'] = _bb.get('brier_sum', 0.0) + (prob - (1 if hit else 0)) ** 2
+                            _bb['brier_n'] = _bb.get('brier_n', 0) + 1
                 _choices = s.get('choices') or []
                 _base = [x for x in _choices if x.get('kind') not in ('corners', 'cards')]
                 if _choices:
@@ -348,9 +358,23 @@ def main():
                     _roles = [('main_roles_v1', _main_label), ('safest', _safest_label), ('opportunity', _opp_label)]
                     if _opp_label != _main_label:
                         _roles += [('opportunity_diff', _opp_label), ('main_on_opportunity_diff', _main_label)]
+                    if _safest_label != _main_label:
+                        _roles += [('safest_diff', _safest_label), ('main_on_safest_diff', _main_label)]
                     for _name, _label in _roles:
                         if _label and c.get('label') == _label:
                             bucket_add(main_bucket, _name, hit, prob)
+                            for _store, _key in (
+                                    (role_by_kind, '%s|%s' % (_name, c.get('kind'))),
+                                    (role_by_league, '%s|%s' % (_name, s.get('league_key'))),
+                                    (role_by_prob_bucket, '%s|%s' % (_name, bucket)),
+                                    (role_by_selection_version, '%s|%s' % (_name, s.get('selection_version'))),
+                                    (role_by_model, '%s|%s' % (_name, s.get('model')))):
+                                bucket_add(_store, _key, hit, prob)
+                                if hit in (True, False) and isinstance(prob, (int, float)):
+                                    _bb = _store.get(_key)
+                                    if isinstance(_bb, dict):
+                                        _bb['brier_sum'] = _bb.get('brier_sum', 0.0) + (prob - (1 if hit else 0)) ** 2
+                                        _bb['brier_n'] = _bb.get('brier_n', 0) + 1
                             if hit in (True, False) and isinstance(prob, (int, float)):
                                 _b = main_bucket.get(_name)
                                 if isinstance(_b, dict):
@@ -362,10 +386,17 @@ def main():
         hits = [r for r in legacy_rows if r.get('hit') is True]
         legacy['hits'] = len(hits)
         legacy['rate'] = round(len(hits) / len(legacy_rows), 4)
+        _settled_legacy_rows = [r for r in legacy_rows if r.get('hit') in (True, False)]
         for field in ('league', 'grade', 'quality', 'golden'):
             store = {}
-            for r in legacy_rows:
-                bucket_add(store, r.get(field), r.get('hit') is True)
+            for r in _settled_legacy_rows:
+                _prob = float(r.get('conf')) / 100 if isinstance(r.get('conf'), (int, float)) else None
+                bucket_add(store, r.get(field), r.get('hit') is True, _prob)
+                if _prob is not None:
+                    _bb = store.get(r.get(field)) or store.get(str(r.get(field)))
+                    if isinstance(_bb, dict):
+                        _bb['brier_sum'] = _bb.get('brier_sum', 0.0) + (_prob - (1 if r.get('hit') else 0)) ** 2
+                        _bb['brier_n'] = _bb.get('brier_n', 0) + 1
             legacy['by_' + field] = finish_buckets(store)
         conf_store, brier, brier_n = {}, 0.0, 0
         for r in legacy_rows:
@@ -444,6 +475,12 @@ def main():
             'by_prob_bucket': finish_buckets(by_bucket),
             'by_kind_prob_bucket': finish_buckets(by_kind_bucket),
             'main': finish_buckets(main_bucket),
+            'roles_by_kind': finish_buckets(role_by_kind),
+            'roles_by_league': finish_buckets(role_by_league),
+            'roles_by_prob_bucket': finish_buckets(role_by_prob_bucket),
+            'roles_by_selection_version': finish_buckets(role_by_selection_version),
+            'roles_by_model': finish_buckets(role_by_model),
+            'confidence_policy': {'source': 'archive_by_kind_prob_bucket', 'min_evidence_n': 30, 'prior_strength': 30, 'fallback': 'model_probability'},
         },
         'legacy_prediction_log': legacy,
     }
