@@ -221,14 +221,6 @@ def main():
                 old_snap['main_label'] = r.get('bet')
                 old_snap['main_prob'] = r.get('prob')
                 old_snap['main_kind'] = r.get('kind')
-                old_snap['safest_label'] = r.get('safest_label')
-                old_snap['safest_prob'] = r.get('safest_prob')
-                old_snap['safest_kind'] = r.get('safest_kind')
-                old_snap['opportunity_label'] = r.get('opportunity_label')
-                old_snap['opportunity_prob'] = r.get('opportunity_prob')
-                old_snap['opportunity_kind'] = r.get('opportunity_kind')
-                old_snap['opportunity_ai_score'] = r.get('opportunity_ai_score')
-                old_snap['selection_version'] = r.get('selection_version')
             continue
         rows = standings.get(league, {}).get('teams', [])
         def standing(team):
@@ -273,6 +265,20 @@ def main():
             deduped[chosen['key']] = chosen
         print('SIGMA_ARCHIVE_DEDUPE dropped', len(snapshots) - len(deduped))
         snapshots = deduped
+    for snap in snapshots.values():
+        if not snap.get('selection_version') and not snap.get('settlement'):
+            old_choices = snap.get('choices') or []
+            if old_choices:
+                safest = max(old_choices, key=lambda c: float(c.get('prob') or 0))
+                opportunity = max(old_choices, key=lambda c: (float(c.get('ai_score') or 0), float(c.get('prob') or 0)))
+                snap['safest_label'] = safest.get('label')
+                snap['safest_prob'] = safest.get('prob')
+                snap['safest_kind'] = safest.get('kind')
+                snap['opportunity_label'] = opportunity.get('label')
+                snap['opportunity_prob'] = opportunity.get('prob')
+                snap['opportunity_kind'] = opportunity.get('kind')
+                snap['opportunity_ai_score'] = opportunity.get('ai_score')
+                snap['selection_version'] = 'pre_roles_v1'
     results = {}
     for r in match_rows(load(RESULTS, [])):
         home = r.get('home') or r.get('team1')
@@ -334,7 +340,7 @@ def main():
                 _choices = s.get('choices') or []
                 _base = [x for x in _choices if x.get('kind') not in ('corners', 'cards')]
                 if _choices:
-                    _main_label = s.get('main_label') if s.get('selection_version') else None
+                    _main_label = s.get('main_label') if s.get('selection_version') == 'roles_v1' else None
                     if not _main_label:
                         _main_label = max(_base or _choices, key=lambda x: (float(x.get('ai_score') or 0), float(x.get('prob') or 0))).get('label')
                     _safest_label = s.get('safest_label') or max(_choices, key=lambda x: float(x.get('prob') or 0)).get('label')
