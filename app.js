@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 let lang=localStorage.getItem('sigma-lang')||'ar';
-let matches=[],history=[];
+let matches=[],history=[],accuracyData=null,accuracyLoading=false;
 const T={
  ar:{title:'سيجما',sub:'تحليل وتوقعات ذكية',golden:'الورقة الذهبية التلقائية',history:'سجل النتائج والتعلم الذاتي',search:'ابحث عن فريق...',allLeagues:'كل البطولات',allDates:'كل الأيام',matches:'ماتشات',strong:'اختيارات 65%+',goals:'متوسط فوق 2.5',accuracy:'دقة الفائز',noHistory:'لسه مفيش نتائج منتهية متسجلة للتعلم.',evidence:'الاستنتاج من الداتا والأخبار',cards:'بطاقات كل شيء',pick:'الاقتراح التلقائي',updated:'آخر تحديث',foot:'النسب تقديرية وليست ضماناً',correct:'صح',wrong:'غلط',yesterday:'أمس',today:'اليوم',tomorrow:'غداً',afterTomorrow:'بعد غداً',allTypes:'كل أنواع التوقع',typeWin:'فوز قوي',typeGoals:'أهداف',typeBtts:'BTTS',typeCorners:'ركنيات',typeStrong:'ثقة 65%+'},
  en:{title:'Sigma',sub:'Smart analysis & predictions',golden:'Automatic Golden Sheet',history:'Results & Self-Learning',search:'Search a team...',allLeagues:'All leagues',allDates:'All dates',matches:'Matches',strong:'65%+ picks',goals:'Avg Over 2.5',accuracy:'Winner accuracy',noHistory:'No finished results recorded for learning yet.',evidence:'Inference from data & news',cards:'Cards for everything',pick:'Automatic pick',updated:'Last update',foot:'Probabilities are estimates, not guarantees',correct:'Correct',wrong:'Wrong',yesterday:'Yesterday',today:'Today',tomorrow:'Tomorrow',afterTomorrow:'Day after',allTypes:'All prediction types',typeWin:'Strong win',typeGoals:'Goals',typeBtts:'BTTS',typeCorners:'Corners',typeStrong:'65%+ confidence'}
@@ -50,9 +50,12 @@ function render(){
  $('#langBtn').textContent=lang==='ar'?'EN':'عربي';
  const strong=matches.filter(m=>bestPick(m).p>=65).length;
  const avgGoals=matches.length?Math.round(matches.reduce((s,m)=>s+m.over25,0)/matches.length):0;
- const done=history.filter(h=>h.correct!==undefined);
- const acc=done.length?Math.round(done.filter(h=>h.correct).length/done.length*100)+'%':'—';
- $('#stats').innerHTML=[[matches.length,t.matches],[strong,t.strong],[avgGoals+'%',t.goals],[acc,t.accuracy]]
+ if(!accuracyData&&!accuracyLoading){accuracyLoading=true;fetch('data/sigma_accuracy.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(d=>{accuracyData=d;render();}).catch(()=>{});}
+const legacy=accuracyData&&accuracyData.legacy_prediction_log;
+const winAcc=accuracyData&&accuracyData.archive&&accuracyData.archive.by_kind&&accuracyData.archive.by_kind.win;
+const acc=legacy&&legacy.n?Math.round(legacy.rate*100)+'%':'—';
+const accLabel=legacy&&legacy.n?t.accuracy+' '+legacy.hits+'/'+legacy.n+(winAcc&&winAcc.n?' · '+(lang==='ar'?'\u062d\u062f\u064a\u062b ':'recent ')+winAcc.hits+'/'+winAcc.n:''):t.accuracy;
+ $('#stats').innerHTML=[[matches.length,t.matches],[strong,t.strong],[avgGoals+'%',t.goals],[acc,accLabel]]
   .map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
  const golden=[...matches].map(m=>({m,p:bestPick(m)})).filter(x=>x.p.p>=60).sort((a,b)=>b.p.p-a.p.p).slice(0,8);
  $('#golden').innerHTML=golden.map(({m,p})=>`<div class="gold-card"><div>${name(m,'home')} × ${name(m,'away')}</div><div>${p.label}</div><b>${p.p}%</b></div>`).join('');
@@ -164,7 +167,7 @@ load();setInterval(load,5*60*1000);
       ['tomorrow', counts[dayString(1)] || 0],
       ['after', counts[dayString(2)] || 0]
     ].filter((x, i) => i === 0 || x[1] > 0);
-    Object.keys(counts).sort().forEach(date => items.push([date, counts[date]]));
+    Object.keys(counts).sort().filter(date => ![dayString(0),dayString(1),dayString(2)].includes(date)).forEach(date => items.push([date, counts[date]]));
     box.innerHTML = '';
     items.forEach(([value, count]) => {
       const btn = document.createElement('button');
