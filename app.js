@@ -57,6 +57,19 @@ const acc=legacy&&legacy.n?Math.round(legacy.rate*100)+'%':'—';
 const accLabel=legacy&&legacy.n?t.accuracy+' '+legacy.hits+'/'+legacy.n+(winAcc&&winAcc.n?' · '+(lang==='ar'?'\u062d\u062f\u064a\u062b ':'recent ')+winAcc.hits+'/'+winAcc.n:''):t.accuracy;
  $('#stats').innerHTML=[[matches.length,t.matches],[strong,t.strong],[avgGoals+'%',t.goals],[acc,accLabel]]
   .map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
+const bkAcc=accuracyData&&accuracyData.archive&&accuracyData.archive.by_kind;
+let accBox=document.getElementById('accBreakdown');
+if(!accBox){accBox=document.createElement('div');accBox.id='accBreakdown';const statsEl=$('#stats');if(statsEl&&statsEl.after)statsEl.after(accBox);}
+if(bkAcc){
+const accOrder=['goals','btts','win','dc','corners','cards','handicap','team_goals','parity'];
+const accLabels={goals:lang==='ar'?'أكثر/أقل أهداف':'Over/Under goals',btts:lang==='ar'?'كلا الفريقين يسجلا':'BTTS',win:lang==='ar'?'الفائز':'Winner',dc:lang==='ar'?'فرصة مزدوجة':'Double chance',corners:lang==='ar'?'ركنيات':'Corners',cards:lang==='ar'?'كروت':'Cards',handicap:lang==='ar'?'هانديكاب':'Handicap',team_goals:lang==='ar'?'أهداف فريق':'Team goals',parity:lang==='ar'?'زوجي/فردي':'Odd/Even'};
+let thAcc=0,tnAcc=0;Object.values(bkAcc).forEach(v=>{thAcc+=v.hits||0;tnAcc+=v.n||0;});
+const chipsAcc=accOrder.filter(k=>bkAcc[k]&&bkAcc[k].n).map(k=>{const v=bkAcc[k];const pct=Math.round((v.rate||0)*100);const col=pct>=65?'#7CFC9A':pct>=50?'#FFD166':'#FF8A8A';const extra=k==='win'&&legacy&&legacy.n?'<small style="display:block;opacity:.65">'+(lang==='ar'?'أقدم ':'legacy ')+Math.round(legacy.rate*100)+'% '+legacy.hits+'/'+legacy.n+'</small>':'';return '<div style="background:rgba(255,255,255,.05);border-radius:12px;padding:10px 4px;text-align:center"><b style="display:block;font-size:20px;color:'+col+'">'+pct+'%</b><span style="display:block;font-size:12px;line-height:1.5">'+accLabels[k]+'</span><small style="opacity:.65">'+v.hits+'/'+v.n+'</small>'+extra+'</div>';}).join('');
+const mainAcc=accuracyData.archive.main&&accuracyData.archive.main.main;
+const mainLine=mainAcc&&mainAcc.n?'<div style="font-size:12px;opacity:.75;margin-top:4px">'+(lang==='ar'?'التوقع الرئيسي ':'Main pick ')+Math.round(mainAcc.rate*100)+'% '+mainAcc.hits+'/'+mainAcc.n+'</div>':'';
+accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px;margin:10px 0"><div style="display:flex;justify-content:space-between;align-items:center"><b>🎯 '+(lang==='ar'?'دقة التوقعات إجمالي':'Prediction accuracy total')+'</b><b style="font-size:20px">'+(tnAcc?Math.round(thAcc/tnAcc*100):0)+'% <small style="font-size:12px;opacity:.65">'+thAcc+'/'+tnAcc+'</small></b></div>'+mainLine+'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">'+chipsAcc+'</div></div>';
+}else{accBox.innerHTML='';}
+
  const golden=[...matches].map(m=>({m,p:bestPick(m)})).filter(x=>x.p.p>=60).sort((a,b)=>b.p.p-a.p.p).slice(0,8);
  $('#golden').innerHTML=golden.map(({m,p})=>`<div class="gold-card"><div>${name(m,'home')} × ${name(m,'away')}</div><div>${p.label}</div><b>${p.p}%</b></div>`).join('');
  const q=$('#search').value.trim().toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
