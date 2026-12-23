@@ -46,7 +46,7 @@ function render(){
  const t=T[lang];
  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
  $('#appTitle').textContent=t.title;$('#appSub').textContent=t.sub;$('#goldenTitle').textContent=t.golden;
- $('#historyTitle').textContent=t.history;$('#search').placeholder=t.search;$('#footNote').textContent=t.foot+' | \u{1F9E0} Mahmoud Emad';
+ $('#historyTitle').textContent=t.history;$('#search').placeholder=t.search;$('#footNote').textContent=t.foot;
  $('#langBtn').textContent=lang==='ar'?'EN':'عربي';
  const strong=matches.filter(m=>bestPick(m).p>=65).length;
  const avgGoals=matches.length?Math.round(matches.reduce((s,m)=>s+m.over25,0)/matches.length):0;

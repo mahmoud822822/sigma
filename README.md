@@ -61,3 +61,10 @@ python3 updater.py
 3. للتشغيل الفوري: Actions → Sigma Auto Update → Run workflow.
 
 النسب تقديرات احتمالية من الداتا والأخبار، وليست ضماناً.
+
+## Ownership
+
+🧠 Mahmoud Emad
+
+Sigma was created by Mahmoud Emad.
+Copyright © 2026 Mahmoud Emad. All rights reserved.
