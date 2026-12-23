@@ -52,11 +52,24 @@ jobs:
         run: python3 scripts/sigma_archive_predictions.py || true
       - name: Sigma dashboard predictions
         run: python3 scripts/sigma_daily_rollover.py dashboard
+      - name: Sigma ledger lock
+        run: |
+          python3 scripts/sigma_ledger.py
+          python3 scripts/sigma_ledger.py --verify
+          for f in data/ledger/predictions.jsonl data/ledger/results.jsonl; do
+            if git cat-file -e "HEAD:$f" 2>/dev/null; then
+              old_bytes=$(git cat-file -s "HEAD:$f")
+              git show "HEAD:$f" > /tmp/ledger_old.txt
+              head -c "$old_bytes" "$f" > /tmp/ledger_prefix.txt
+              cmp /tmp/ledger_old.txt /tmp/ledger_prefix.txt
+            fi
+          done
+          echo SIGMA_LEDGER_PREFIX_OK
       - name: سيجما حفظ البيانات فقط
         run: |
           git config user.name "سيجما تحديث تلقائي"
           git config user.email "actions@users.noreply.github.com"
-          for f in data/sigma_stats_history.csv data/sigma_extra_stats_history.json data/elo.json data/team_strength_2027.json data/predictions_next_year.json data/predictions_2027.json data/predictions_2027_summary.json data/predictions_2027_clean.json data/predictions_2027_clean_summary.json data/history.json data/pending.json data/fixtures_live.json data/results_updates.json data/finished_moved.json data/past_no_score.json data/learning_stats.json data/sigma_learning.json data/prediction_archive.json data/sigma_live_state.json data/standings.json data/prediction_archive_v2.json data/sigma_accuracy.json data/cards_simple.json sigma_2027.html sigma_cards.html predictions.json matches.json data/matches.json data/all_matches.json data/sigma_site.json data/daily_archive.json; do
+          for f in data/sigma_stats_history.csv data/sigma_extra_stats_history.json data/elo.json data/team_strength_2027.json data/predictions_next_year.json data/predictions_2027.json data/predictions_2027_summary.json data/predictions_2027_clean.json data/predictions_2027_clean_summary.json data/history.json data/pending.json data/fixtures_live.json data/results_updates.json data/finished_moved.json data/past_no_score.json data/learning_stats.json data/sigma_learning.json data/prediction_archive.json data/sigma_live_state.json data/standings.json data/prediction_archive_v2.json data/sigma_accuracy.json data/cards_simple.json sigma_2027.html sigma_cards.html predictions.json matches.json data/matches.json data/all_matches.json data/sigma_site.json data/daily_archive.json data/ledger/predictions.jsonl data/ledger/results.jsonl data/ledger/calibration.json; do
             [ -e "$f" ] && git add "$f"
           done
           if git diff --cached --quiet; then
