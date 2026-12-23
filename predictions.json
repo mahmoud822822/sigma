@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:05:35+02:00",
+ "generated_at": "2026-12-23T04:54:31+02:00",
  "today": "2026-12-23",
  "window_end": "2027-01-22",
  "count": 384,
@@ -220,12 +220,12 @@
     1531.4,
     1724.4
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.8%)",
    "evidenceEn": "Elo 1531.4 vs 1724.4; xG 0.925 vs 1.924; Over 2.5 54.2%.",
    "status": "آمن",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.9,
+    "prob": 93.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -322,7 +322,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Bolton Wanderers FC +1.5",
-    "prob": 87.5,
+    "prob": 87.4,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -542,12 +542,12 @@
     1500.2,
     1486.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.2%)",
    "evidenceEn": "Elo 1500.2 vs 1486.9; xG 1.461 vs 0.986; Over 2.5 44.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.3,
+    "prob": 92.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -828,7 +828,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Norwich City FC +1.5",
-    "prob": 83.6,
+    "prob": 83.7,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -864,12 +864,12 @@
     1510.7,
     1499.3
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.7%)",
    "evidenceEn": "Elo 1510.7 vs 1499.3; xG 1.202 vs 1.28; Over 2.5 45.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.8,
+    "prob": 92.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -1094,12 +1094,12 @@
     1510.6,
     1486.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.2%)",
    "evidenceEn": "Elo 1510.6 vs 1486.1; xG 1.328 vs 1.847; Over 2.5 61.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.3,
+    "prob": 94.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -1150,7 +1150,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Manchester City FC",
-    "prob": 80.3,
+    "prob": 80.2,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -1175,7 +1175,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 81.2,
+   "cornersProb": 81.5,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -1186,18 +1186,18 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.1%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 94.1,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "ركنيات أقل من 11.5",
-    "prob": 81.2,
-    "kind": "corners"
+    "label": "هانديكاب Al Sharkeyah-ENPPI +1.5",
+    "prob": 86.9,
+    "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -1260,26 +1260,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
    "probs": [
-    58.9,
-    21.5,
-    19.6
+    58.5,
+    21.6,
+    19.9
    ],
-   "over25": 58.3,
+   "over25": 58.1,
    "btts": 56.0,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 75.5,
    "score": "1-1",
-   "confidence": 58.9,
+   "confidence": 58.5,
    "expectedGoals": [
-    1.978,
-    1.048
+    1.965,
+    1.055
    ],
    "elo": [
-    1508.7,
+    1500.8,
     1489.4
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
-   "evidenceEn": "Elo 1508.7 vs 1489.4; xG 1.978 vs 1.048; Over 2.5 58.3%.",
+   "evidenceEn": "Elo 1500.8 vs 1489.4; xG 1.965 vs 1.055; Over 2.5 58.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -1288,7 +1288,7 @@
    },
    "opportunity": {
     "label": "هانديكاب GD Estoril Praia +1.5",
-    "prob": 88.7,
+    "prob": 88.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_OPENFOOTBALL"
@@ -1306,36 +1306,36 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
    "probs": [
-    34.6,
+    35.0,
     26.5,
-    39.0
+    38.6
    ],
    "over25": 47.7,
    "btts": 52.5,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 82.9,
    "score": "1-1",
-   "confidence": 39.0,
+   "confidence": 38.6,
    "expectedGoals": [
-    1.244,
-    1.338
+    1.252,
+    1.329
    ],
    "elo": [
     1492.3,
-    1490.0
+    1482.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1492.3 vs 1490.0; xG 1.244 vs 1.338; Over 2.5 47.7%.",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.8%)",
+   "evidenceEn": "Elo 1492.3 vs 1482.0; xG 1.252 vs 1.329; Over 2.5 47.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 94.8,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Moreirense FC +1.5",
-    "prob": 86.9,
-    "kind": "handicap"
+    "label": "ركنيات أقل من 11.5",
+    "prob": 82.9,
+    "kind": "corners"
    },
    "source": "SOURCE_NAMED_OPENFOOTBALL"
   },
@@ -1370,12 +1370,12 @@
     1582.8,
     1496.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.2%)",
    "evidenceEn": "Elo 1582.8 vs 1496.0; xG 2.208 vs 0.789; Over 2.5 57.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.3,
+    "prob": 94.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -1554,17 +1554,17 @@
     1501.7,
     1508.2
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.3%)",
    "evidenceEn": "Elo 1501.7 vs 1508.2; xG 0.853 vs 1.588; Over 2.5 44.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.2,
+    "prob": 93.3,
     "kind": "goals"
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 86.4,
+    "prob": 86.3,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -1635,7 +1635,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 68.6,
+   "cornersProb": 70.2,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -1646,17 +1646,17 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.5%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "label": "أقل من 4.5 هدف",
+    "prob": 93.5,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Al Mokawloon Al Arab +1.5",
-    "prob": 85.4,
+    "label": "هانديكاب Abo Qir Semad +1.5",
+    "prob": 87.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1681,7 +1681,7 @@
    "over25": 33.0,
    "btts": 40.3,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 79.4,
+   "cornersProb": 79.3,
    "score": "0-1",
    "confidence": 38.3,
    "expectedGoals": [
@@ -1692,17 +1692,17 @@
     1463.1,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.4%)",
    "evidenceEn": "Elo 1463.1 vs 1500.0; xG 0.944 vs 1.08; Over 2.5 33.0%.",
    "status": "مراجعة",
    "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "label": "أقل من 4.5 هدف",
+    "prob": 91.4,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب El Gouna FC +1.5",
-    "prob": 84.0,
+    "prob": 85.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1727,7 +1727,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 76.2,
+   "cornersProb": 76.5,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -1748,7 +1748,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Olympic El Qanah FC +1.5",
-    "prob": 87.8,
+    "prob": 87.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1766,26 +1766,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
    "probs": [
-    36.9,
+    36.5,
     26.5,
-    36.6
+    37.0
    ],
    "over25": 47.7,
    "btts": 52.6,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 76.4,
    "score": "1-1",
-   "confidence": 36.9,
+   "confidence": 37.0,
    "expectedGoals": [
-    1.294,
-    1.288
+    1.285,
+    1.297
    ],
    "elo": [
     1490.3,
-    1500.3
+    1508.3
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1490.3 vs 1500.3; xG 1.294 vs 1.288; Over 2.5 47.7%.",
+   "evidenceEn": "Elo 1490.3 vs 1508.3; xG 1.285 vs 1.297; Over 2.5 47.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -1794,7 +1794,7 @@
    },
    "opportunity": {
     "label": "هانديكاب CS Marítimo +1.5",
-    "prob": 86.0,
+    "prob": 85.3,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -1886,7 +1886,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من FC Porto",
-    "prob": 85.9,
+    "prob": 85.8,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -2003,7 +2003,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 74.2,
+   "cornersProb": 75.2,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -2014,18 +2014,18 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.3%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 92.3,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Wadi Degla FC +1.5",
-    "prob": 87.8,
-    "kind": "handicap"
+    "label": "أقل من 4.5 هدف",
+    "prob": 88.2,
+    "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -2152,12 +2152,12 @@
     1491.3,
     1498.2
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.7%)",
    "evidenceEn": "Elo 1491.3 vs 1498.2; xG 0.934 vs 1.161; Over 2.5 34.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 90.8,
+    "prob": 90.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -2198,12 +2198,12 @@
     1510.6,
     1518.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.2%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
    "evidenceEn": "Elo 1510.6 vs 1518.8; xG 1.125 vs 1.31; Over 2.5 43.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.2,
+    "prob": 92.1,
     "kind": "goals"
    },
    "opportunity": {
@@ -2392,7 +2392,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 89.7,
+    "prob": 89.8,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -2428,12 +2428,12 @@
     1528.6,
     1518.5
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.7%)",
    "evidenceEn": "Elo 1528.6 vs 1518.5; xG 1.525 vs 1.034; Over 2.5 47.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.8,
+    "prob": 93.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -2658,12 +2658,12 @@
     1509.9,
     1480.8
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.8%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.9%)",
    "evidenceEn": "Elo 1509.9 vs 1480.8; xG 1.359 vs 0.782; Over 2.5 36.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.8,
+    "prob": 91.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -2704,12 +2704,12 @@
     1490.0,
     1532.6
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
    "evidenceEn": "Elo 1490.0 vs 1532.6; xG 1.651 vs 0.844; Over 2.5 45.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.0,
+    "prob": 92.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -2796,12 +2796,12 @@
     1482.1,
     1501.5
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.8%)",
    "evidenceEn": "Elo 1482.1 vs 1501.5; xG 1.191 vs 1.489; Over 2.5 50.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.9,
+    "prob": 93.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -2824,26 +2824,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
    "probs": [
-    45.1,
-    23.7,
-    31.2
+    44.7,
+    23.8,
+    31.6
    ],
    "over25": 58.9,
    "btts": 60.8,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 72.5,
    "score": "1-1",
-   "confidence": 45.1,
+   "confidence": 44.7,
    "expectedGoals": [
-    1.689,
-    1.368
+    1.678,
+    1.377
    ],
    "elo": [
     1539.7,
-    1520.4
+    1528.3
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.1%)",
-   "evidenceEn": "Elo 1539.7 vs 1520.4; xG 1.689 vs 1.368; Over 2.5 58.9%.",
+   "evidenceEn": "Elo 1539.7 vs 1528.3; xG 1.678 vs 1.377; Over 2.5 58.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -2852,7 +2852,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Sport Lisboa e Benfica +1.5",
-    "prob": 82.2,
+    "prob": 82.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -2870,26 +2870,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
    "probs": [
-    58.9,
-    21.5,
-    19.6
+    58.5,
+    21.6,
+    19.9
    ],
-   "over25": 58.3,
+   "over25": 58.1,
    "btts": 56.0,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 75.5,
    "score": "1-1",
-   "confidence": 58.9,
+   "confidence": 58.5,
    "expectedGoals": [
-    1.978,
-    1.048
+    1.965,
+    1.055
    ],
    "elo": [
-    1508.7,
+    1500.8,
     1489.4
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
-   "evidenceEn": "Elo 1508.7 vs 1489.4; xG 1.978 vs 1.048; Over 2.5 58.3%.",
+   "evidenceEn": "Elo 1500.8 vs 1489.4; xG 1.965 vs 1.055; Over 2.5 58.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -2898,7 +2898,7 @@
    },
    "opportunity": {
     "label": "هانديكاب GD Estoril Praia +1.5",
-    "prob": 88.7,
+    "prob": 88.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -2934,12 +2934,12 @@
     1475.9,
     1495.2
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.5%)",
    "evidenceEn": "Elo 1475.9 vs 1495.2; xG 2.097 vs 1.106; Over 2.5 62.0%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.6,
+    "prob": 95.5,
     "kind": "goals"
    },
    "opportunity": {
@@ -3210,12 +3210,12 @@
     1465.9,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.7%)",
    "evidenceEn": "Elo 1465.9 vs 1500.0; xG 1.047 vs 2.532; Over 2.5 69.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.8,
+    "prob": 95.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -3256,17 +3256,17 @@
     1500.2,
     1463.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.2%)",
    "evidenceEn": "Elo 1500.2 vs 1463.8; xG 1.707 vs 0.747; Over 2.5 44.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.1,
+    "prob": 92.2,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Al-Ettifaq +1.5",
-    "prob": 91.0,
+    "prob": 90.7,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -3302,18 +3302,18 @@
     1478.5,
     1488.6
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (98.1%)",
    "evidenceEn": "Elo 1478.5 vs 1488.6; xG 1.319 vs 1.686; Over 2.5 57.8%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 98.1,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Al Kholood +1.5",
-    "prob": 85.9,
-    "kind": "handicap"
+    "label": "هدف على الأقل من Al Hazem",
+    "prob": 86.2,
+    "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -3394,12 +3394,12 @@
     1509.6,
     1510.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.5%)",
    "evidenceEn": "Elo 1509.6 vs 1510.7; xG 1.842 vs 0.721; Over 2.5 47.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.6,
+    "prob": 92.5,
     "kind": "goals"
    },
    "opportunity": {
@@ -3450,7 +3450,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Al Fateh FC",
-    "prob": 87.1,
+    "prob": 87.0,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -3532,17 +3532,17 @@
     1490.0,
     1481.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.0%)",
    "evidenceEn": "Elo 1490.0 vs 1481.0; xG 1.616 vs 0.876; Over 2.5 45.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.1,
+    "prob": 92.0,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Birmingham City FC +1.5",
-    "prob": 89.2,
+    "prob": 89.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -3624,12 +3624,12 @@
     1520.3,
     1470.8
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.8%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.9%)",
    "evidenceEn": "Elo 1520.3 vs 1470.8; xG 1.303 vs 0.778; Over 2.5 34.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.8,
+    "prob": 91.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -3680,7 +3680,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 89.1,
+    "prob": 89.2,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -3772,7 +3772,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Southampton FC +1.5",
-    "prob": 84.7,
+    "prob": 84.8,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -3808,12 +3808,12 @@
     1499.3,
     1500.2
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.8%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.9%)",
    "evidenceEn": "Elo 1499.3 vs 1500.2; xG 1.304 vs 0.775; Over 2.5 34.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.8,
+    "prob": 91.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -3900,12 +3900,12 @@
     1509.9,
     1509.3
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.4%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.5%)",
    "evidenceEn": "Elo 1509.9 vs 1509.3; xG 1.295 vs 0.751; Over 2.5 33.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 92.4,
+    "prob": 92.5,
     "kind": "goals"
    },
    "opportunity": {
@@ -4084,12 +4084,12 @@
     1518.8,
     1482.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.7%)",
    "evidenceEn": "Elo 1518.8 vs 1482.1; xG 1.883 vs 0.741; Over 2.5 48.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.8,
+    "prob": 92.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -4112,26 +4112,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
    "probs": [
-    75.5,
-    16.6,
-    7.9
+    75.9,
+    16.4,
+    7.7
    ],
-   "over25": 53.2,
-   "btts": 38.7,
+   "over25": 53.4,
+   "btts": 38.6,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 74.9,
    "score": "2-0",
-   "confidence": 75.5,
+   "confidence": 75.9,
    "expectedGoals": [
-    2.237,
-    0.569
+    2.252,
+    0.565
    ],
    "elo": [
-    1520.4,
+    1528.3,
     1491.1
    ],
    "evidenceAr": "الأأمن: هانديكاب Sporting Clube de Portugal +1.5 (95.2%)",
-   "evidenceEn": "Elo 1520.4 vs 1491.1; xG 2.237 vs 0.569; Over 2.5 53.2%.",
+   "evidenceEn": "Elo 1528.3 vs 1491.1; xG 2.252 vs 0.565; Over 2.5 53.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "هانديكاب Sporting Clube de Portugal +1.5",
@@ -4186,7 +4186,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Cagliari Calcio +1.5",
-    "prob": 86.9,
+    "prob": 87.0,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -4268,12 +4268,12 @@
     1492.3,
     1501.4
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.1%)",
    "evidenceEn": "Elo 1492.3 vs 1501.4; xG 1.128 vs 1.334; Over 2.5 44.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.2,
+    "prob": 93.1,
     "kind": "goals"
    },
    "opportunity": {
@@ -4360,12 +4360,12 @@
     1487.6,
     1525.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
    "evidenceEn": "Elo 1487.6 vs 1525.8; xG 1.328 vs 1.028; Over 2.5 41.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.3,
+    "prob": 93.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -4508,7 +4508,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Arsenal FC",
-    "prob": 88.8,
+    "prob": 88.7,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -4544,12 +4544,12 @@
     1495.2,
     1501.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
    "evidenceEn": "Elo 1495.2 vs 1501.7; xG 1.84 vs 1.072; Over 2.5 55.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.6,
+    "prob": 94.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -4590,12 +4590,12 @@
     1486.1,
     1475.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.7%)",
    "evidenceEn": "Elo 1486.1 vs 1475.9; xG 2.403 vs 1.262; Over 2.5 70.8%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.8,
+    "prob": 95.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -4784,7 +4784,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Olympique de Marseille",
-    "prob": 86.2,
+    "prob": 86.1,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -4922,7 +4922,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Aston Villa FC +1.5",
-    "prob": 82.0,
+    "prob": 82.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -5244,7 +5244,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من FC Barcelona",
-    "prob": 88.3,
+    "prob": 88.2,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -5262,36 +5262,36 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
    "probs": [
-    34.6,
+    35.0,
     26.5,
-    39.0
+    38.6
    ],
    "over25": 47.7,
    "btts": 52.5,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 82.9,
    "score": "1-1",
-   "confidence": 39.0,
+   "confidence": 38.6,
    "expectedGoals": [
-    1.244,
-    1.338
+    1.252,
+    1.329
    ],
    "elo": [
     1492.3,
-    1490.0
+    1482.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1492.3 vs 1490.0; xG 1.244 vs 1.338; Over 2.5 47.7%.",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.8%)",
+   "evidenceEn": "Elo 1492.3 vs 1482.0; xG 1.252 vs 1.329; Over 2.5 47.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 94.8,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Moreirense FC +1.5",
-    "prob": 86.9,
-    "kind": "handicap"
+    "label": "ركنيات أقل من 11.5",
+    "prob": 82.9,
+    "kind": "corners"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
@@ -5326,12 +5326,12 @@
     1582.8,
     1496.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.2%)",
    "evidenceEn": "Elo 1582.8 vs 1496.0; xG 2.208 vs 0.789; Over 2.5 57.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.3,
+    "prob": 94.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -5372,12 +5372,12 @@
     1510.1,
     1514.2
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.2%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.1%)",
    "evidenceEn": "Elo 1510.1 vs 1514.2; xG 2.335 vs 0.753; Over 2.5 59.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.2,
+    "prob": 95.1,
     "kind": "goals"
    },
    "opportunity": {
@@ -5602,12 +5602,12 @@
     1488.2,
     1509.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.1%)",
    "evidenceEn": "Elo 1488.2 vs 1509.9; xG 1.086 vs 1.44; Over 2.5 46.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.2,
+    "prob": 93.1,
     "kind": "goals"
    },
    "opportunity": {
@@ -5648,12 +5648,12 @@
     1540.8,
     1485.9
    ],
-   "evidenceAr": "الأأمن: هانديكاب Real Madrid CF +1.5 (93.7%)",
+   "evidenceAr": "الأأمن: هانديكاب Real Madrid CF +1.5 (93.6%)",
    "evidenceEn": "Elo 1540.8 vs 1485.9; xG 1.964 vs 0.601; Over 2.5 47.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "هانديكاب Real Madrid CF +1.5",
-    "prob": 93.7,
+    "prob": 93.6,
     "kind": "handicap"
    },
    "opportunity": {
@@ -5934,7 +5934,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Athletic Club +1.5",
-    "prob": 88.3,
+    "prob": 88.2,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -6016,17 +6016,17 @@
     1503.5,
     1516.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
    "evidenceEn": "Elo 1503.5 vs 1516.8; xG 1.163 vs 1.176; Over 2.5 41.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.0,
+    "prob": 92.1,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Juventus FC +1.5",
-    "prob": 86.5,
+    "prob": 86.7,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -6097,7 +6097,7 @@
    "over25": 50.3,
    "btts": 45.7,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 73.7,
+   "cornersProb": 74.4,
    "score": "1-0",
    "confidence": 64.6,
    "expectedGoals": [
@@ -6108,18 +6108,18 @@
     1508.5,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: هانديكاب Pyramids FC +1.5 (95.1%)",
    "evidenceEn": "Elo 1508.5 vs 1500.0; xG 1.919 vs 0.766; Over 2.5 50.3%.",
    "status": "مراجعة",
    "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
-    "kind": "goals"
+    "label": "هانديكاب Pyramids FC +1.5",
+    "prob": 95.1,
+    "kind": "handicap"
    },
    "opportunity": {
-    "label": "هانديكاب Pyramids FC +1.5",
-    "prob": 88.0,
-    "kind": "handicap"
+    "label": "هدف على الأقل من Pyramids FC",
+    "prob": 84.0,
+    "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -6189,7 +6189,7 @@
    "over25": 52.1,
    "btts": 48.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 77.6,
+   "cornersProb": 78.1,
    "score": "1-0",
    "confidence": 62.5,
    "expectedGoals": [
@@ -6200,18 +6200,18 @@
     1617.8,
     1500.0
    ],
-   "evidenceAr": "الأأمن: هانديكاب Zamalek SC +1.5 (93.9%)",
+   "evidenceAr": "الأأمن: هانديكاب Zamalek SC +1.5 (91.7%)",
    "evidenceEn": "Elo 1617.8 vs 1500.0; xG 1.915 vs 0.844; Over 2.5 52.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "هانديكاب Zamalek SC +1.5",
-    "prob": 93.9,
+    "prob": 91.7,
     "kind": "handicap"
    },
    "opportunity": {
-    "label": "هدف على الأقل من Zamalek SC",
-    "prob": 84.0,
-    "kind": "team_goals"
+    "label": "هانديكاب Zamalek SC +1.5",
+    "prob": 91.7,
+    "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -6228,26 +6228,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
    "probs": [
-    41.0,
+    40.5,
     24.0,
-    35.0
+    35.4
    ],
    "over25": 58.8,
    "btts": 61.1,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 70.0,
    "score": "1-1",
-   "confidence": 41.0,
+   "confidence": 40.5,
    "expectedGoals": [
-    1.594,
-    1.457
+    1.583,
+    1.467
    ],
    "elo": [
-    1508.7,
+    1500.8,
     1490.3
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1508.7 vs 1490.3; xG 1.594 vs 1.457; Over 2.5 58.8%.",
+   "evidenceEn": "Elo 1500.8 vs 1490.3; xG 1.583 vs 1.467; Over 2.5 58.8%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -6256,7 +6256,7 @@
    },
    "opportunity": {
     "label": "هانديكاب GD Estoril Praia +1.5",
-    "prob": 88.1,
+    "prob": 87.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -6292,12 +6292,12 @@
     1500.1,
     1509.5
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.5%)",
    "evidenceEn": "Elo 1500.1 vs 1509.5; xG 1.795 vs 0.88; Over 2.5 50.0%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 93.5,
     "kind": "goals"
    },
    "opportunity": {
@@ -6348,7 +6348,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 90.2,
+    "prob": 90.3,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -6373,7 +6373,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 87.1,
+   "cornersProb": 87.0,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -6394,7 +6394,7 @@
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 87.1,
+    "prob": 87.0,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -6419,7 +6419,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 76.6,
+   "cornersProb": 76.5,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -6578,7 +6578,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Arsenal FC",
-    "prob": 86.9,
+    "prob": 86.8,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -6716,7 +6716,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Nottingham Forest FC +1.5",
-    "prob": 87.5,
+    "prob": 87.6,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -6833,7 +6833,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 78.0,
+   "cornersProb": 79.1,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -6844,18 +6844,18 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.0%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "label": "أقل من 4.5 هدف",
+    "prob": 93.0,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Abo Qir Semad +1.5",
-    "prob": 88.1,
-    "kind": "handicap"
+    "label": "أكثر من 0.5 هدف",
+    "prob": 88.6,
+    "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -6925,7 +6925,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 75.2,
+   "cornersProb": 75.6,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -6946,7 +6946,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Asyut Petroleum +1.5",
-    "prob": 86.4,
+    "prob": 85.6,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -6971,7 +6971,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 76.6,
+   "cornersProb": 77.1,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -7028,17 +7028,17 @@
     1516.8,
     1511.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.4%)",
    "evidenceEn": "Elo 1516.8 vs 1511.1; xG 1.924 vs 0.698; Over 2.5 48.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.2,
+    "prob": 93.4,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هدف على الأقل من Juventus FC",
-    "prob": 82.6,
+    "prob": 83.0,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -7166,12 +7166,12 @@
     1509.9,
     1504.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.8%)",
    "evidenceEn": "Elo 1509.9 vs 1504.8; xG 1.595 vs 1.007; Over 2.5 48.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.9,
+    "prob": 92.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -7212,17 +7212,17 @@
     1501.7,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
    "evidenceEn": "Elo 1501.7 vs 1500.0; xG 0.963 vs 2.165; Over 2.5 60.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.6,
+    "prob": 94.7,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Chelsea FC +1.5",
-    "prob": 86.2,
+    "prob": 86.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -7672,12 +7672,12 @@
     1489.4,
     1517.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.8%)",
    "evidenceEn": "Elo 1489.4 vs 1517.9; xG 2.451 vs 1.335; Over 2.5 72.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.9,
+    "prob": 95.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -7866,7 +7866,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من FC Twente '65",
-    "prob": 88.3,
+    "prob": 88.2,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -7902,12 +7902,12 @@
     1518.1,
     1496.3
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.9%)",
    "evidenceEn": "Elo 1518.1 vs 1496.3; xG 2.579 vs 1.189; Over 2.5 72.5%.",
    "status": "آمن",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 97.0,
+    "prob": 96.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -7948,17 +7948,17 @@
     1482.6,
     1485.9
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.9%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.8%)",
    "evidenceEn": "Elo 1482.6 vs 1485.9; xG 1.173 vs 0.82; Over 2.5 32.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 92.9,
+    "prob": 92.8,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Elche CF +1.5",
-    "prob": 87.3,
+    "prob": 87.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -7994,18 +7994,18 @@
     1488.6,
     1404.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (98.7%)",
    "evidenceEn": "Elo 1488.6 vs 1404.1; xG 3.062 vs 0.802; Over 2.5 74.0%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 98.7,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هدف على الأقل من Al Hazem",
-    "prob": 82.4,
-    "kind": "team_goals"
+    "label": "هانديكاب Al Hazem +1.5",
+    "prob": 92.4,
+    "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -8096,7 +8096,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Frosinone Calcio",
-    "prob": 86.6,
+    "prob": 86.5,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -8142,7 +8142,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من SC Freiburg",
-    "prob": 82.8,
+    "prob": 82.9,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -8362,17 +8362,17 @@
     1410.0,
     1500.2
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.7%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.0%)",
    "evidenceEn": "Elo 1410.0 vs 1500.2; xG 1.001 vs 1.353; Over 2.5 41.8%.",
    "status": "آمن",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 91.7,
+    "prob": 92.0,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Al-Ettifaq +1.5",
-    "prob": 88.4,
+    "prob": 88.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -8408,12 +8408,12 @@
     1497.1,
     1492.3
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.4%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.5%)",
    "evidenceEn": "Elo 1497.1 vs 1492.3; xG 1.557 vs 0.812; Over 2.5 42.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 91.4,
+    "prob": 91.5,
     "kind": "goals"
    },
    "opportunity": {
@@ -8546,12 +8546,12 @@
     1529.4,
     1523.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.9%)",
    "evidenceEn": "Elo 1529.4 vs 1523.0; xG 1.456 vs 0.854; Over 2.5 40.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 91.0,
+    "prob": 90.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -8878,7 +8878,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Real Madrid CF",
-    "prob": 91.0,
+    "prob": 90.9,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -8896,26 +8896,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
    "probs": [
-    75.5,
-    16.6,
-    7.9
+    75.9,
+    16.4,
+    7.7
    ],
-   "over25": 53.2,
-   "btts": 38.7,
+   "over25": 53.4,
+   "btts": 38.6,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 74.9,
    "score": "2-0",
-   "confidence": 75.5,
+   "confidence": 75.9,
    "expectedGoals": [
-    2.237,
-    0.569
+    2.252,
+    0.565
    ],
    "elo": [
-    1520.4,
+    1528.3,
     1491.1
    ],
    "evidenceAr": "الأأمن: هانديكاب Sporting Clube de Portugal +1.5 (95.2%)",
-   "evidenceEn": "Elo 1520.4 vs 1491.1; xG 2.237 vs 0.569; Over 2.5 53.2%.",
+   "evidenceEn": "Elo 1528.3 vs 1491.1; xG 2.252 vs 0.565; Over 2.5 53.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "هانديكاب Sporting Clube de Portugal +1.5",
@@ -8942,35 +8942,35 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
    "probs": [
-    64.5,
-    21.1,
-    14.4
+    64.1,
+    21.3,
+    14.6
    ],
-   "over25": 51.1,
-   "btts": 46.5,
+   "over25": 50.9,
+   "btts": 46.6,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 72.3,
    "score": "1-0",
-   "confidence": 64.5,
+   "confidence": 64.1,
    "expectedGoals": [
-    1.935,
-    0.784
+    1.922,
+    0.789
    ],
    "elo": [
-    1490.0,
+    1482.0,
     1491.3
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1490.0 vs 1491.3; xG 1.935 vs 0.784; Over 2.5 51.1%.",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.0%)",
+   "evidenceEn": "Elo 1482.0 vs 1491.3; xG 1.922 vs 0.789; Over 2.5 50.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 94.0,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Académico de Viseu FC +1.5",
-    "prob": 86.6,
+    "prob": 86.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9016,7 +9016,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Sport Lisboa e Benfica",
-    "prob": 87.7,
+    "prob": 87.6,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9062,7 +9062,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 85.7,
+    "prob": 85.8,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9080,30 +9080,30 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
    "probs": [
-    37.6,
-    27.8,
-    34.6
+    38.0,
+    27.7,
+    34.2
    ],
    "over25": 42.6,
    "btts": 48.5,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 81.3,
    "score": "1-1",
-   "confidence": 37.6,
+   "confidence": 38.0,
    "expectedGoals": [
-    1.223,
-    1.161
+    1.231,
+    1.153
    ],
    "elo": [
-    1500.3,
+    1508.3,
     1533.4
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
-   "evidenceEn": "Elo 1500.3 vs 1533.4; xG 1.223 vs 1.161; Over 2.5 42.6%.",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+   "evidenceEn": "Elo 1508.3 vs 1533.4; xG 1.231 vs 1.153; Over 2.5 42.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.9,
+    "prob": 93.0,
     "kind": "goals"
    },
    "opportunity": {
@@ -9154,7 +9154,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من NEC",
-    "prob": 88.4,
+    "prob": 88.3,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9190,12 +9190,12 @@
     1504.8,
     1525.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.0%)",
    "evidenceEn": "Elo 1504.8 vs 1525.8; xG 1.508 vs 0.909; Over 2.5 43.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.1,
+    "prob": 92.0,
     "kind": "goals"
    },
    "opportunity": {
@@ -9338,7 +9338,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من PSV",
-    "prob": 89.5,
+    "prob": 89.4,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9384,7 +9384,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 88.8,
+    "prob": 88.9,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9512,17 +9512,17 @@
     1510.2,
     1500.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.1%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
    "evidenceEn": "Elo 1510.2 vs 1500.1; xG 1.264 vs 1.286; Over 2.5 46.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.1,
+    "prob": 93.0,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Real Betis Balompié +1.5",
-    "prob": 85.5,
+    "prob": 85.6,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9558,17 +9558,17 @@
     1492.9,
     1487.1
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.2%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.3%)",
    "evidenceEn": "Elo 1492.9 vs 1487.1; xG 1.146 vs 1.027; Over 2.5 37.0%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.2,
+    "prob": 91.3,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Gil Vicente FC +1.5",
-    "prob": 85.4,
+    "prob": 85.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9742,12 +9742,12 @@
     1511.1,
     1509.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
    "evidenceEn": "Elo 1511.1 vs 1509.9; xG 1.072 vs 1.464; Over 2.5 46.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.3,
+    "prob": 93.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -9788,17 +9788,17 @@
     1561.3,
     1525.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.4%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.3%)",
    "evidenceEn": "Elo 1561.3 vs 1525.1; xG 1.64 vs 1.081; Over 2.5 51.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.4,
+    "prob": 94.3,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Athletic Club +1.5",
-    "prob": 83.2,
+    "prob": 83.3,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9834,17 +9834,17 @@
     1510.1,
     1516.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.2%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.3%)",
    "evidenceEn": "Elo 1510.1 vs 1516.8; xG 1.826 vs 0.945; Over 2.5 52.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.2,
+    "prob": 94.3,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب FC Internazionale Milano +1.5",
-    "prob": 88.6,
+    "prob": 88.4,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9890,7 +9890,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من FC Barcelona",
-    "prob": 88.6,
+    "prob": 88.5,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -9908,26 +9908,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
    "probs": [
-    34.5,
+    34.9,
     25.6,
-    39.9
+    39.5
    ],
    "over25": 51.5,
    "btts": 55.5,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 75.9,
    "score": "1-1",
-   "confidence": 39.9,
+   "confidence": 39.5,
    "expectedGoals": [
-    1.31,
-    1.428
+    1.318,
+    1.418
    ],
    "elo": [
     1498.1,
-    1508.7
+    1500.8
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1498.1 vs 1508.7; xG 1.31 vs 1.428; Over 2.5 51.5%.",
+   "evidenceEn": "Elo 1498.1 vs 1500.8; xG 1.318 vs 1.418; Over 2.5 51.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -9936,7 +9936,7 @@
    },
    "opportunity": {
     "label": "هانديكاب GD Estoril Praia +1.5",
-    "prob": 86.2,
+    "prob": 85.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -10028,7 +10028,7 @@
    },
    "opportunity": {
     "label": "هانديكاب US Sassuolo Calcio +1.5",
-    "prob": 85.6,
+    "prob": 85.7,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -10166,7 +10166,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من RB Leipzig",
-    "prob": 85.3,
+    "prob": 85.2,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -10304,7 +10304,7 @@
    },
    "opportunity": {
     "label": "هانديكاب FC Augsburg +1.5",
-    "prob": 82.3,
+    "prob": 82.4,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -10350,7 +10350,7 @@
    },
    "opportunity": {
     "label": "هانديكاب SV 07 Elversberg +1.5",
-    "prob": 89.0,
+    "prob": 88.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -10488,7 +10488,7 @@
    },
    "opportunity": {
     "label": "هانديكاب SC Freiburg +1.5",
-    "prob": 88.9,
+    "prob": 89.2,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -10626,7 +10626,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Al-Ettifaq +1.5",
-    "prob": 87.9,
+    "prob": 88.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -10846,17 +10846,17 @@
     1522.1,
     1410.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.7%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.9%)",
    "evidenceEn": "Elo 1522.1 vs 1410.0; xG 3.8 vs 0.717; Over 2.5 82.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 97.7,
+    "prob": 97.9,
     "kind": "goals"
    },
    "opportunity": {
     "label": "أكثر من 1.5 هدف",
-    "prob": 89.1,
+    "prob": 89.8,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -10938,18 +10938,18 @@
     1480.3,
     1519.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.1%)",
    "evidenceEn": "Elo 1480.3 vs 1519.9; xG 2.558 vs 1.504; Over 2.5 77.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 97.1,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Gaziantep FK +1.5",
-    "prob": 83.6,
-    "kind": "handicap"
+    "label": "هدف على الأقل من Galatasaray",
+    "prob": 85.5,
+    "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -10994,7 +10994,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من FC Internazionale Milano",
-    "prob": 83.3,
+    "prob": 83.2,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -11224,7 +11224,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 87.6,
+    "prob": 87.7,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -11270,7 +11270,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من FC Porto",
-    "prob": 83.2,
+    "prob": 83.1,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -11316,7 +11316,7 @@
    },
    "opportunity": {
     "label": "أكثر من 1.5 هدف",
-    "prob": 90.1,
+    "prob": 90.0,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_OPENLIGADB"
@@ -11472,30 +11472,30 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
    "probs": [
-    71.2,
-    18.0,
-    10.8
+    71.6,
+    17.9,
+    10.6
    ],
-   "over25": 55.5,
-   "btts": 45.4,
+   "over25": 55.7,
+   "btts": 45.2,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 86.0,
    "score": "2-0",
-   "confidence": 71.2,
+   "confidence": 71.6,
    "expectedGoals": [
-    2.191,
-    0.715
+    2.206,
+    0.71
    ],
    "elo": [
-    1500.3,
+    1508.3,
     1492.3
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.5%)",
-   "evidenceEn": "Elo 1500.3 vs 1492.3; xG 2.191 vs 0.715; Over 2.5 55.5%.",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.6%)",
+   "evidenceEn": "Elo 1508.3 vs 1492.3; xG 2.206 vs 0.71; Over 2.5 55.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.5,
+    "prob": 94.6,
     "kind": "goals"
    },
    "opportunity": {
@@ -11592,7 +11592,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 87.9,
+    "prob": 88.0,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -11720,12 +11720,12 @@
     1475.9,
     1482.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.4%)",
    "evidenceEn": "Elo 1475.9 vs 1482.1; xG 1.863 vs 0.823; Over 2.5 50.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.5,
+    "prob": 93.4,
     "kind": "goals"
    },
    "opportunity": {
@@ -11812,12 +11812,12 @@
     1472.5,
     1507.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.2%)",
    "evidenceEn": "Elo 1472.5 vs 1507.7; xG 1.539 vs 1.15; Over 2.5 50.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 94.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -11904,17 +11904,17 @@
     1518.1,
     1568.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.4%)",
    "evidenceEn": "Elo 1518.1 vs 1568.8; xG 2.721 vs 1.341; Over 2.5 77.0%.",
    "status": "آمن",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 97.5,
+    "prob": 97.4,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هدف على الأقل من Borussia Dortmund",
-    "prob": 89.4,
+    "prob": 89.1,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -12098,7 +12098,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من TSG 1899 Hoffenheim",
-    "prob": 83.6,
+    "prob": 83.5,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -12190,7 +12190,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Bolton Wanderers FC",
-    "prob": 86.9,
+    "prob": 86.8,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -12374,7 +12374,7 @@
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 87.6,
+    "prob": 87.7,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -12456,12 +12456,12 @@
     1500.0,
     1490.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.4%)",
    "evidenceEn": "Elo 1500.0 vs 1490.1; xG 2.563 vs 0.67; Over 2.5 62.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.5,
+    "prob": 93.4,
     "kind": "goals"
    },
    "opportunity": {
@@ -12732,17 +12732,17 @@
     1498.7,
     1535.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.7%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.6%)",
    "evidenceEn": "Elo 1498.7 vs 1535.1; xG 1.753 vs 1.823; Over 2.5 69.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 96.7,
+    "prob": 96.6,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هدف على الأقل من NEC",
-    "prob": 84.1,
+    "prob": 84.0,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -12824,17 +12824,17 @@
     1572.7,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.4%)",
    "evidenceEn": "Elo 1572.7 vs 1500.0; xG 2.174 vs 1.036; Over 2.5 62.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.6,
+    "prob": 94.4,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Fenerbahçe +1.5",
-    "prob": 83.0,
+    "prob": 82.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -12926,7 +12926,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Al Hilal",
-    "prob": 85.3,
+    "prob": 85.2,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -13008,12 +13008,12 @@
     1525.6,
     1489.4
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.4%)",
    "evidenceEn": "Elo 1525.6 vs 1489.4; xG 2.162 vs 1.471; Over 2.5 70.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.5,
+    "prob": 95.4,
     "kind": "goals"
    },
    "opportunity": {
@@ -13100,12 +13100,12 @@
     1499.1,
     1461.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.8%)",
    "evidenceEn": "Elo 1499.1 vs 1461.7; xG 1.567 vs 1.945; Over 2.5 68.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 96.9,
+    "prob": 96.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -13238,12 +13238,12 @@
     1480.3,
     1519.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.8%)",
    "evidenceEn": "Elo 1480.3 vs 1519.7; xG 2.118 vs 1.014; Over 2.5 60.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.9,
+    "prob": 94.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -13330,12 +13330,12 @@
     1516.6,
     1512.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.9%)",
    "evidenceEn": "Elo 1516.6 vs 1512.7; xG 1.545 vs 1.409; Over 2.5 56.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.0,
+    "prob": 94.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -13432,7 +13432,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من PSV",
-    "prob": 92.1,
+    "prob": 92.0,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -13450,26 +13450,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
    "probs": [
-    87.6,
-    8.9,
-    3.5
+    87.9,
+    8.7,
+    3.4
    ],
-   "over25": 71.0,
-   "btts": 39.2,
+   "over25": 71.2,
+   "btts": 39.0,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 78.3,
    "score": "3-0",
-   "confidence": 87.6,
+   "confidence": 87.9,
    "expectedGoals": [
-    3.153,
-    0.527
+    3.173,
+    0.523
    ],
    "elo": [
-    1520.4,
+    1528.3,
     1498.1
    ],
    "evidenceAr": "الأأمن: هانديكاب Sporting Clube de Portugal +1.5 (97.1%)",
-   "evidenceEn": "Elo 1520.4 vs 1498.1; xG 3.153 vs 0.527; Over 2.5 71.0%.",
+   "evidenceEn": "Elo 1528.3 vs 1498.1; xG 3.173 vs 0.523; Over 2.5 71.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "هانديكاب Sporting Clube de Portugal +1.5",
@@ -13570,7 +13570,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Dynamo Dresden",
-    "prob": 85.8,
+    "prob": 85.7,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_OPENLIGADB"
@@ -13744,17 +13744,17 @@
     1485.9,
     1561.3
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.7%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.6%)",
    "evidenceEn": "Elo 1485.9 vs 1561.3; xG 0.895 vs 0.884; Over 2.5 26.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 93.7,
+    "prob": 93.6,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Athletic Club +1.5",
-    "prob": 86.8,
+    "prob": 86.6,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -13928,12 +13928,12 @@
     1492.3,
     1525.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.5%)",
    "evidenceEn": "Elo 1492.3 vs 1525.0; xG 1.403 vs 0.874; Over 2.5 39.8%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 91.6,
+    "prob": 91.5,
     "kind": "goals"
    },
    "opportunity": {
@@ -14066,17 +14066,17 @@
     1525.1,
     1509.5
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
    "evidenceEn": "Elo 1525.1 vs 1509.5; xG 1.809 vs 0.929; Over 2.5 51.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.8,
+    "prob": 94.7,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هدف على الأقل من Villarreal CF",
-    "prob": 83.8,
+    "prob": 83.7,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -14204,12 +14204,12 @@
     1500.2,
     1491.2
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.1%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.2%)",
    "evidenceEn": "Elo 1500.2 vs 1491.2; xG 1.209 vs 0.897; Over 2.5 35.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.1,
+    "prob": 91.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -14250,12 +14250,12 @@
     1521.2,
     1518.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.7%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.6%)",
    "evidenceEn": "Elo 1521.2 vs 1518.9; xG 2.074 vs 1.086; Over 2.5 61.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.7,
+    "prob": 95.6,
     "kind": "goals"
    },
    "opportunity": {
@@ -14296,17 +14296,17 @@
     1490.2,
     1490.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.1%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.0%)",
    "evidenceEn": "Elo 1490.2 vs 1490.0; xG 1.378 vs 1.189; Over 2.5 47.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 96.1,
+    "prob": 96.0,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هدف على الأقل من AZ",
-    "prob": 80.8,
+    "prob": 80.7,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -14628,7 +14628,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من AS Monaco FC",
-    "prob": 88.6,
+    "prob": 88.5,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -14756,12 +14756,12 @@
     1523.0,
     1511.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
    "evidenceEn": "Elo 1523.0 vs 1511.1; xG 1.912 vs 0.743; Over 2.5 49.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.0,
+    "prob": 92.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -14784,36 +14784,36 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
    "probs": [
-    29.7,
+    29.3,
     24.6,
-    45.7
+    46.1
    ],
    "over25": 54.0,
    "btts": 56.7,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 72.5,
    "score": "1-1",
-   "confidence": 45.7,
+   "confidence": 46.1,
    "expectedGoals": [
-    1.241,
-    1.597
+    1.233,
+    1.608
    ],
    "elo": [
-    1490.0,
+    1482.0,
     1539.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1490.0 vs 1539.7; xG 1.241 vs 1.597; Over 2.5 54.0%.",
-   "status": "مراجعة",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.5%)",
+   "evidenceEn": "Elo 1482.0 vs 1539.7; xG 1.233 vs 1.608; Over 2.5 54.0%.",
+   "status": "آمن",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 96.5,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Sport Lisboa e Benfica +1.5",
-    "prob": 83.2,
-    "kind": "handicap"
+    "label": "هدف على الأقل من Sport Lisboa e Benfica",
+    "prob": 88.6,
+    "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
@@ -14848,12 +14848,12 @@
     1492.2,
     1536.5
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
    "evidenceEn": "Elo 1492.2 vs 1536.5; xG 1.424 vs 1.421; Over 2.5 54.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.5,
+    "prob": 93.2,
     "kind": "goals"
    },
    "opportunity": {
@@ -14894,17 +14894,17 @@
     1500.0,
     1503.1
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.1%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.7%)",
    "evidenceEn": "Elo 1500.0 vs 1503.1; xG 1.199 vs 0.777; Over 2.5 31.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 92.1,
+    "prob": 91.7,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Erzurumspor FK +1.5",
-    "prob": 85.9,
+    "prob": 86.4,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -14940,12 +14940,12 @@
     1500.0,
     1499.7
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.7%)",
    "evidenceEn": "Elo 1500.0 vs 1499.7; xG 1.586 vs 1.116; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 93.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -14986,17 +14986,17 @@
     1500.0,
     1514.2
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.5%)",
    "evidenceEn": "Elo 1500.0 vs 1514.2; xG 1.567 vs 1.13; Over 2.5 50.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 96.8,
+    "prob": 96.5,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هدف على الأقل من Beşiktaş",
-    "prob": 82.1,
+    "prob": 83.7,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -15032,17 +15032,17 @@
     1509.9,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.9%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (90.9%)",
    "evidenceEn": "Elo 1509.9 vs 1500.0; xG 1.598 vs 1.108; Over 2.5 50.8%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.9,
+    "prob": 90.9,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Kocaelispor +1.5",
-    "prob": 88.2,
+    "prob": 87.6,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -15124,17 +15124,17 @@
     1516.8,
     1476.0
    ],
-   "evidenceAr": "الأأمن: هانديكاب Juventus FC +1.5 (93.5%)",
+   "evidenceAr": "الأأمن: هانديكاب Juventus FC +1.5 (93.6%)",
    "evidenceEn": "Elo 1516.8 vs 1476.0; xG 1.841 vs 0.64; Over 2.5 45.1%.",
    "status": "مراجعة",
    "safest": {
     "label": "هانديكاب Juventus FC +1.5",
-    "prob": 93.5,
+    "prob": 93.6,
     "kind": "handicap"
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 88.1,
+    "prob": 87.8,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -15170,17 +15170,17 @@
     1496.0,
     1487.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.4%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.3%)",
    "evidenceEn": "Elo 1496.0 vs 1487.1; xG 1.224 vs 1.197; Over 2.5 43.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.4,
+    "prob": 92.3,
     "kind": "goals"
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 88.1,
+    "prob": 88.2,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -15198,26 +15198,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
    "probs": [
-    56.7,
-    23.4,
-    20.0
+    57.1,
+    23.2,
+    19.7
    ],
-   "over25": 50.7,
+   "over25": 50.9,
    "btts": 50.5,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 71.3,
    "score": "1-0",
-   "confidence": 56.7,
+   "confidence": 57.1,
    "expectedGoals": [
-    1.762,
-    0.942
+    1.773,
+    0.936
    ],
    "elo": [
     1498.2,
-    1508.7
+    1500.8
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.7%)",
-   "evidenceEn": "Elo 1498.2 vs 1508.7; xG 1.762 vs 0.942; Over 2.5 50.7%.",
+   "evidenceEn": "Elo 1498.2 vs 1500.8; xG 1.773 vs 0.936; Over 2.5 50.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -15226,7 +15226,7 @@
    },
    "opportunity": {
     "label": "هانديكاب FC Famalicão +1.5",
-    "prob": 89.1,
+    "prob": 89.3,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -15318,7 +15318,7 @@
    },
    "opportunity": {
     "label": "هانديكاب Brentford FC +1.5",
-    "prob": 83.8,
+    "prob": 83.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -15354,12 +15354,12 @@
     1491.6,
     1582.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.9%)",
    "evidenceEn": "Elo 1491.6 vs 1582.8; xG 1.51 vs 1.379; Over 2.5 55.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.0,
+    "prob": 93.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -15502,7 +15502,7 @@
    },
    "opportunity": {
     "label": "أكثر من 1.5 هدف",
-    "prob": 87.4,
+    "prob": 87.3,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -15768,12 +15768,12 @@
     1480.5,
     1584.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.7%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.6%)",
    "evidenceEn": "Elo 1480.5 vs 1584.9; xG 2.184 vs 1.875; Over 2.5 77.0%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 97.7,
+    "prob": 97.6,
     "kind": "goals"
    },
    "opportunity": {
@@ -15814,12 +15814,12 @@
     1504.8,
     1509.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.8%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
    "evidenceEn": "Elo 1504.8 vs 1509.9; xG 1.364 vs 1.64; Over 2.5 57.8%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 94.8,
+    "prob": 94.7,
     "kind": "goals"
    },
    "opportunity": {
@@ -15906,12 +15906,12 @@
     1489.4,
     1488.6
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.8%)",
    "evidenceEn": "Elo 1489.4 vs 1488.6; xG 2.062 vs 2.093; Over 2.5 78.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 97.9,
+    "prob": 97.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -15962,7 +15962,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من RB Leipzig",
-    "prob": 85.9,
+    "prob": 85.8,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -16118,26 +16118,26 @@
    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
    "probs": [
-    55.7,
-    19.8,
-    24.5
+    56.2,
+    19.6,
+    24.1
    ],
-   "over25": 73.2,
-   "btts": 70.0,
+   "over25": 73.3,
+   "btts": 69.9,
    "corners": "ركنيات أقل من 11.5",
    "cornersProb": 83.2,
    "score": "2-1",
-   "confidence": 55.7,
+   "confidence": 56.2,
    "expectedGoals": [
-    2.309,
-    1.5
+    2.325,
+    1.49
    ],
    "elo": [
-    1520.4,
+    1528.3,
     1543.8
    ],
    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.0%)",
-   "evidenceEn": "Elo 1520.4 vs 1543.8; xG 2.309 vs 1.5; Over 2.5 73.2%.",
+   "evidenceEn": "Elo 1528.3 vs 1543.8; xG 2.325 vs 1.49; Over 2.5 73.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
@@ -16780,17 +16780,17 @@
     1525.8,
     1509.4
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.3%)",
    "evidenceEn": "Elo 1525.8 vs 1509.4; xG 1.803 vs 1.439; Over 2.5 62.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.5,
+    "prob": 95.3,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب AZ Alkmaar +1.5",
-    "prob": 83.9,
+    "prob": 85.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -16826,12 +16826,12 @@
     1509.4,
     1490.1
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.8%)",
    "evidenceEn": "Elo 1509.4 vs 1490.1; xG 1.478 vs 0.999; Over 2.5 45.0%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 92.9,
+    "prob": 92.8,
     "kind": "goals"
    },
    "opportunity": {
@@ -16927,7 +16927,7 @@
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هدف على الأقل من Marseille",
+    "label": "هدف على الأقل من Celtic",
     "prob": 82.6,
     "kind": "team_goals"
    },
@@ -17102,12 +17102,12 @@
     1515.8,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
    "evidenceEn": "Elo 1515.8 vs 1500.0; xG 1.308 vs 0.835; Over 2.5 36.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 91.5,
+    "prob": 92.9,
     "kind": "goals"
    },
    "opportunity": {
@@ -17194,12 +17194,12 @@
     1508.9,
     1515.3
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.1%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.0%)",
    "evidenceEn": "Elo 1508.9 vs 1515.3; xG 1.577 vs 1.123; Over 2.5 50.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 97.1,
+    "prob": 97.0,
     "kind": "goals"
    },
    "opportunity": {
@@ -17332,18 +17332,18 @@
     1488.6,
     1464.4
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.3%)",
    "evidenceEn": "Elo 1488.6 vs 1464.4; xG 1.755 vs 1.48; Over 2.5 62.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 97.3,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب Al Hazem +1.5",
-    "prob": 88.5,
-    "kind": "handicap"
+    "label": "هدف على الأقل من Al Ittihad",
+    "prob": 84.9,
+    "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -17424,17 +17424,17 @@
     1503.1,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (95.0%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (94.7%)",
    "evidenceEn": "Elo 1503.1 vs 1500.0; xG 1.103 vs 0.844; Over 2.5 30.9%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 95.0,
+    "prob": 94.7,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Trabzonspor +1.5",
-    "prob": 88.4,
+    "prob": 87.7,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -17526,7 +17526,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من SC Freiburg",
-    "prob": 81.9,
+    "prob": 82.1,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -17608,12 +17608,12 @@
     1503.5,
     1509.9
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
    "evidenceEn": "Elo 1503.5 vs 1509.9; xG 1.258 vs 1.27; Over 2.5 46.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.0,
+    "prob": 92.9,
     "kind": "goals"
    },
    "opportunity": {
