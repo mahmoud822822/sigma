@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:28:32+02:00",
+ "generated_at": "2026-12-23T22:32:39+02:00",
  "today": "2026-12-23",
  "window_end": "2027-01-22",
  "count": 384,
@@ -25,7 +25,7 @@
    "over25": 27.7,
    "btts": 30.0,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 82.9,
+   "cornersProb": 84.9,
    "score": "1-0",
    "confidence": 55.5,
    "expectedGoals": [
@@ -36,17 +36,17 @@
     1565.6,
     1463.1
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (94.2%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.3%)",
    "evidenceEn": "Elo 1565.6 vs 1463.1; xG 1.296 vs 0.533; Over 2.5 27.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 94.2,
+    "prob": 93.3,
     "kind": "goals"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 82.9,
+    "prob": 84.9,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -71,7 +71,7 @@
    "over25": 30.2,
    "btts": 34.9,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 85.3,
+   "cornersProb": 81.9,
    "score": "0-1",
    "confidence": 50.1,
    "expectedGoals": [
@@ -82,18 +82,18 @@
     1469.5,
     1508.5
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.2%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.6%)",
    "evidenceEn": "Elo 1469.5 vs 1508.5; xG 0.673 vs 1.247; Over 2.5 30.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 93.2,
+    "prob": 93.6,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "ركنيات أقل من 11.5",
-    "prob": 85.3,
-    "kind": "corners"
+    "label": "أكثر من 0.5 هدف",
+    "prob": 88.0,
+    "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -117,7 +117,7 @@
    "over25": 52.1,
    "btts": 48.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 78.5,
+   "cornersProb": 77.0,
    "score": "1-0",
    "confidence": 62.5,
    "expectedGoals": [
@@ -1221,7 +1221,7 @@
    "over25": 42.4,
    "btts": 46.2,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 79.9,
+   "cornersProb": 77.4,
    "score": "1-0",
    "confidence": 49.3,
    "expectedGoals": [
@@ -1232,17 +1232,17 @@
     1508.5,
     1617.8
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.7%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.5%)",
    "evidenceEn": "Elo 1508.5 vs 1617.8; xG 1.451 vs 0.926; Over 2.5 42.4%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 91.7,
+    "prob": 91.5,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Pyramids FC +1.5",
-    "prob": 90.3,
+    "prob": 90.4,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1681,7 +1681,7 @@
    "over25": 33.0,
    "btts": 40.3,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 79.3,
+   "cornersProb": 80.7,
    "score": "0-1",
    "confidence": 38.3,
    "expectedGoals": [
@@ -1692,17 +1692,17 @@
     1463.1,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.4%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (90.8%)",
    "evidenceEn": "Elo 1463.1 vs 1500.0; xG 0.944 vs 1.08; Over 2.5 33.0%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.4,
+    "prob": 90.8,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب El Gouna FC +1.5",
-    "prob": 85.5,
+    "label": "هانديكاب Ghazl Al Mahalla +1.5",
+    "prob": 84.8,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1911,7 +1911,7 @@
    "over25": 38.1,
    "btts": 43.9,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 80.7,
+   "cornersProb": 81.5,
    "score": "1-0",
    "confidence": 43.9,
    "expectedGoals": [
@@ -1932,7 +1932,7 @@
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 80.7,
+    "prob": 81.5,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1957,7 +1957,7 @@
    "over25": 52.4,
    "btts": 54.7,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 88.5,
+   "cornersProb": 87.9,
    "score": "1-1",
    "confidence": 48.7,
    "expectedGoals": [
@@ -1978,7 +1978,7 @@
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 88.5,
+    "prob": 87.9,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -2049,7 +2049,7 @@
    "over25": 36.5,
    "btts": 38.3,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 89.1,
+   "cornersProb": 87.7,
    "score": "1-0",
    "confidence": 55.7,
    "expectedGoals": [
@@ -2070,7 +2070,7 @@
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 89.1,
+    "prob": 87.7,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -6097,7 +6097,7 @@
    "over25": 50.3,
    "btts": 45.7,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 74.4,
+   "cornersProb": 72.5,
    "score": "1-0",
    "confidence": 64.6,
    "expectedGoals": [
@@ -6118,7 +6118,7 @@
    },
    "opportunity": {
     "label": "هدف على الأقل من Pyramids FC",
-    "prob": 84.0,
+    "prob": 83.7,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -6143,7 +6143,7 @@
    "over25": 32.6,
    "btts": 40.2,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 79.9,
+   "cornersProb": 77.8,
    "score": "0-1",
    "confidence": 35.9,
    "expectedGoals": [
@@ -6163,9 +6163,9 @@
     "kind": "goals"
    },
    "opportunity": {
-    "label": "ركنيات أقل من 11.5",
-    "prob": 79.9,
-    "kind": "corners"
+    "label": "أقل من 4.5 هدف",
+    "prob": 85.5,
+    "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -6189,7 +6189,7 @@
    "over25": 52.1,
    "btts": 48.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 78.1,
+   "cornersProb": 77.4,
    "score": "1-0",
    "confidence": 62.5,
    "expectedGoals": [
@@ -6327,7 +6327,7 @@
    "over25": 41.5,
    "btts": 34.9,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 71.7,
+   "cornersProb": 73.3,
    "score": "0-1",
    "confidence": 68.0,
    "expectedGoals": [
@@ -6338,18 +6338,18 @@
     1463.1,
     1724.4
    ],
-   "evidenceAr": "الأأمن: هانديكاب Al Ahly SC +1.5 (93.8%)",
+   "evidenceAr": "الأأمن: هانديكاب Al Ahly SC +1.5 (94.0%)",
    "evidenceEn": "Elo 1463.1 vs 1724.4; xG 0.541 vs 1.8; Over 2.5 41.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "هانديكاب Al Ahly SC +1.5",
-    "prob": 93.8,
+    "prob": 94.0,
     "kind": "handicap"
    },
    "opportunity": {
-    "label": "أقل من 4.5 هدف",
-    "prob": 90.3,
-    "kind": "goals"
+    "label": "هدف على الأقل من Al Ahly SC",
+    "prob": 80.6,
+    "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -6879,7 +6879,7 @@
    "over25": 40.2,
    "btts": 44.9,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 91.8,
+   "cornersProb": 92.3,
    "score": "1-0",
    "confidence": 47.6,
    "expectedGoals": [
@@ -6890,17 +6890,17 @@
     1565.6,
     1531.4
    ],
-   "evidenceAr": "الأأمن: ركنيات أقل من 11.5 (91.8%)",
+   "evidenceAr": "الأأمن: ركنيات أقل من 11.5 (92.3%)",
    "evidenceEn": "Elo 1565.6 vs 1531.4; xG 1.378 vs 0.916; Over 2.5 40.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 91.8,
+    "prob": 92.3,
     "kind": "corners"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 91.8,
+    "prob": 92.3,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -6925,7 +6925,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 75.6,
+   "cornersProb": 74.8,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [

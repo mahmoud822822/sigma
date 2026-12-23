@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T13:27:06",
+  "generated_at": "2026-12-23T20:31:13",
   "count": 2018,
-  "duplicate_count": 161,
+  "duplicate_count": 163,
   "by_league": {
     "Egyptian Premier League": 56,
     "English Championship": 288,
@@ -177294,6 +177294,96 @@
       "date": "2027-01-23",
       "league": "الدوري الإيطالي",
       "league_raw": "Italian Serie A",
+      "home": "ACF Fiorentina",
+      "away": "US Sassuolo Calcio",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 50.0,
+      "probabilities": {
+        "home": 50.0,
+        "draw": 26.2,
+        "away": 23.8,
+        "over_1_5": 69.7,
+        "over_2_5": 43.7,
+        "under_3_5": 77.3,
+        "btts": 47.1
+      },
+      "lambda": {
+        "home": 1.489,
+        "away": 0.938
+      },
+      "elo": {
+        "home": 1487.6,
+        "away": 1514.2
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 77.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز ACF Fiorentina بنسبة 50.0%",
+          "reason": "Elo ACF Fiorentina 1488 مقابل US Sassuolo Calcio 1514"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.49 - 0.94، Over 2.5 بنسبة 43.7%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.884/0.822، دفاع 0.999/1.086",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 77.3%"
+        }
+      ],
+      "league_clean": "Italian Serie A",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-01-24",
+        "source_file": "data/all_matches_v3.json",
+        "home": "ACF Fiorentina",
+        "away": "US Sassuolo Calcio"
+      }
+    },
+    {
+      "date": "2027-01-23",
+      "league": "الدوري الإيطالي",
+      "league_raw": "Italian Serie A",
       "home": "AS Roma",
       "away": "Udinese Calcio",
       "source": "football-data.org",
@@ -182058,6 +182148,96 @@
         "source_file": "data/all_matches_v3.json",
         "home": "SV Werder Bremen",
         "away": "1. FC Köln"
+      }
+    },
+    {
+      "date": "2027-02-05",
+      "league": "الدوري الإنجليزي",
+      "league_raw": "English Premier League",
+      "home": "Leeds United FC",
+      "away": "AFC Bournemouth",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 62.1,
+      "probabilities": {
+        "home": 62.1,
+        "draw": 21.1,
+        "away": 16.8,
+        "over_1_5": 78.7,
+        "over_2_5": 55.6,
+        "under_3_5": 66.8,
+        "btts": 52.0
+      },
+      "lambda": {
+        "home": 1.985,
+        "away": 0.925
+      },
+      "elo": {
+        "home": 1518.8,
+        "away": 1465.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 78.7
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Leeds United FC بنسبة 62.1%",
+          "reason": "Elo Leeds United FC 1519 مقابل AFC Bournemouth 1466"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.98 - 0.92، Over 2.5 بنسبة 55.6%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.111/0.994، دفاع 0.871/1.078",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.7%"
+        }
+      ],
+      "league_clean": "English Premier League",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "Leeds United FC",
+        "away": "AFC Bournemouth"
       }
     },
     {
