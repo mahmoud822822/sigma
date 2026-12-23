@@ -92,18 +92,18 @@ async function load(){
  try{
   const r=await fetch('predictions.json?v='+Date.now());if(!r.ok)throw 0;
   const data=await r.json();
-  matches=Array.isArray(data)?data:[STRIPPED]
+  matches=Array.isArray(data)?data:(data.matches||[]);
   generatedAt=data.generated_at||'';
  }catch(e){
   const r=await fetch('data/matches.json?v='+Date.now());
   const data=await r.json().catch(()=>[]);
-  matches=Array.isArray(data)?data:[STRIPPED]
+  matches=Array.isArray(data)?data:(data.matches||[]);
  }
  matches=matches.filter(m=>m&&m.date>=today)
   .sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
  try{history=await(await fetch('data/history.json?v='+Date.now())).json()}
  catch(e){history=[]}
- if(!Array.isArray(history))history=history.matches||history.history||[];
+ if(!Array.isArray(history))history=history.matches||history.history||[];history=history.map(h=>({...h,home:h.home||h.team1||h.home_team||'',away:h.away||h.team2||h.away_team||'',actual:h.actual||(h.home_goals!=null&&h.away_goals!=null?h.home_goals+'-'+h.away_goals:'')}));
  fillFilters();
  $('#dateFilter').value=matches.some(m=>m.date===today)?'today':'';
  render();
