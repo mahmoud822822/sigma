@@ -13,11 +13,16 @@ import math
 import os
 import sys
 from collections import Counter, defaultdict
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from sigma_archive_v2 import settle as archive_settle, spec_for
+from sigma_standings import canon, canonical_league
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "data" / "prediction_archive_v2.json"
+CARDS = ROOT / "data" / "cards_simple.json"
 LEDGER_DIR = ROOT / "data" / "ledger"
 PREDICTIONS = LEDGER_DIR / "predictions.jsonl"
 RESULTS = LEDGER_DIR / "results.jsonl"
@@ -206,27 +211,184 @@ def calibration_section(predictions, results_by_snapshot):
     }
 
 
+def card_match_key(card):
+    league = canonical_league(card.get("league_key") or card.get("league")) or card.get("league_key") or card.get("league")
+    return "|".join([
+        str(card.get("date")),
+        str(league),
+        canon(card.get("home")),
+        canon(card.get("away")),
+    ])
+
+def checkpoint_snapshot(card, match_key, lead_days, captured_at):
+    home = card.get("home")
+    away = card.get("away")
+    choices = []
+    for choice in card.get("choices") or []:
+        if not isinstance(choice, dict):
+            continue
+        choices.append({
+            "kind": choice.get("kind"),
+            "label": choice.get("label"),
+            "prob": choice.get("prob"),
+            "ai_score": choice.get("ai_score"),
+            "spec": spec_for(choice, home, away),
+        })
+    snapshot = {
+        "key": match_key,
+        "captured_at": captured_at,
+        "checkpoint_policy": "t2",
+        "lead_days": lead_days,
+        "model": card.get("model"),
+        "date": card.get("date"),
+        "time": card.get("time"),
+        "league_key": card.get("league_key") or card.get("league"),
+        "league": card.get("league"),
+        "home": home,
+        "away": away,
+        "source": card.get("source"),
+        "status": card.get("status"),
+        "cls": card.get("cls"),
+        "risk": card.get("risk"),
+        "main_label": card.get("bet"),
+        "main_prob": card.get("prob"),
+        "main_kind": card.get("kind"),
+        "main_confidence": card.get("confidence"),
+        "safest_label": card.get("safest_label"),
+        "safest_prob": card.get("safest_prob"),
+        "safest_kind": card.get("safest_kind"),
+        "safest_confidence": card.get("safest_confidence"),
+        "opportunity_label": card.get("opportunity_label"),
+        "opportunity_prob": card.get("opportunity_prob"),
+        "opportunity_kind": card.get("opportunity_kind"),
+        "opportunity_ai_score": card.get("opportunity_ai_score"),
+        "selection_version": card.get("selection_version"),
+        "choices": choices,
+    }
+    for field in ("home_rank", "home_played", "home_wins", "away_rank", "away_played", "away_wins"):
+        if field in card:
+            snapshot[field] = card.get(field)
+    return snapshot
+
+def build_checkpoint_records(existing_predictions, snapshots, now):
+    if not CARDS.exists():
+        print("SIGMA_CHECKPOINT cards_missing=1")
+        return []
+    try:
+        cards_obj = json.loads(CARDS.read_text(encoding="utf-8"))
+    except Exception as exc:
+        print(f"SIGMA_CHECKPOINT cards_bad_json={exc}")
+        return []
+    cards = cards_obj.get("cards") if isinstance(cards_obj, dict) else cards_obj
+    if not isinstance(cards, list):
+        print("SIGMA_CHECKPOINT cards_bad_shape=1")
+        return []
+    try:
+        now_dt = datetime.fromisoformat(str(now))
+    except Exception:
+        now_dt = datetime.now(timezone.utc)
+    if now_dt.tzinfo is None:
+        now_dt = now_dt.replace(tzinfo=timezone.utc)
+    try:
+        from zoneinfo import ZoneInfo
+        local_date = now_dt.astimezone(ZoneInfo("Africa/Cairo")).date()
+    except Exception:
+        local_date = (now_dt.astimezone(timezone.utc) + timedelta(hours=2)).date()
+    existing_keys = {
+        p.get("match_key")
+        for p in existing_predictions
+        if p.get("record_type") == "prediction_checkpoint"
+    }
+    existing_ids = {p.get("record_id") for p in existing_predictions}
+    settled_keys = {
+        s.get("key") for s in snapshots if isinstance(s, dict) and s.get("settlement")
+    }
+    candidates = []
+    for card in cards:
+        if not isinstance(card, dict) or not card.get("bet") or not card.get("choices"):
+            continue
+        try:
+            match_date = date.fromisoformat(str(card.get("date")))
+        except Exception:
+            continue
+        lead_days = (match_date - local_date).days
+        if lead_days not in (1, 2):
+            continue
+        match_key = card_match_key(card)
+        if match_key in existing_keys or match_key in settled_keys:
+            continue
+        candidates.append((str(card.get("date")), str(card.get("home")), lead_days, match_key, card))
+    records = []
+    for _, _, lead_days, match_key, card in sorted(candidates, key=lambda x: (x[0], x[1], x[3])):
+        if match_key in existing_keys:
+            continue
+        snapshot = checkpoint_snapshot(card, match_key, lead_days, now)
+        identity_snapshot = dict(snapshot)
+        identity_snapshot.pop("captured_at", None)
+        identity_snapshot.pop("lead_days", None)
+        record_id = sha_obj({
+            "record_type": "prediction_checkpoint",
+            "checkpoint_policy": "t2",
+            "match_key": match_key,
+            "snapshot": identity_snapshot,
+        })
+        if record_id in existing_ids:
+            continue
+        records.append({
+            "schema_version": 1,
+            "record_type": "prediction_checkpoint",
+            "record_id": record_id,
+            "match_key": match_key,
+            "date": card.get("date"),
+            "league_key": card.get("league_key") or card.get("league"),
+            "home": card.get("home"),
+            "away": card.get("away"),
+            "captured_at": now,
+            "recorded_at": now,
+            "legacy_import": False,
+            "calibration_eligible": True,
+            "revision": 1,
+            "checkpoint_policy": "t2",
+            "lead_days": lead_days,
+            "owner": OWNER,
+            "snapshot": snapshot,
+        })
+        existing_keys.add(match_key)
+        existing_ids.add(record_id)
+    return records
+
 def write_calibration(predictions, results, now):
     results_by_snapshot = {}
     for result in results:
         results_by_snapshot[result.get("snapshot_record_id")] = result
 
     legacy = [p for p in predictions if p.get("legacy_import")]
-    locked = [p for p in predictions if not p.get("legacy_import")]
+    locked_all = [p for p in predictions if not p.get("legacy_import")]
+    checkpoints = [p for p in locked_all if p.get("record_type") == "prediction_checkpoint"]
+    checkpoint_keys = {p.get("match_key") for p in checkpoints}
+    locked = [
+        p for p in locked_all
+        if p.get("record_type") == "prediction_checkpoint"
+        or p.get("match_key") not in checkpoint_keys
+    ]
     payload = {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_at": now,
         "owner": OWNER,
-        "source": "data/prediction_archive_v2.json",
+        "source": "data/prediction_archive_v2.json + data/cards_simple.json",
         "policy": {
             "legacy_import_separate": True,
             "official": "archive_snapshot_revision_linked_to_settlement",
             "post_settlement_import_excluded": True,
+            "checkpoint_policy": "t2_lead_1_2_days_once",
+            "checkpoint_preferred_over_archive_locked": True,
         },
         "counts": {
             "prediction_records": len(predictions),
             "legacy_records": len(legacy),
             "locked_records": len(locked),
+            "locked_all_records": len(locked_all),
+            "checkpoint_records": len(checkpoints),
             "result_records": len(results),
         },
         "legacy": calibration_section(legacy, results_by_snapshot),
@@ -308,6 +470,11 @@ def main():
         })
         existing_ids.add(record_id)
 
+    checkpoint_records = build_checkpoint_records(
+        predictions + new_predictions, snapshots, now
+    )
+    new_predictions.extend(checkpoint_records)
+    new_checkpoints = len(checkpoint_records)
     predictions = append_records(PREDICTIONS, predictions, new_predictions)
 
     existing_result_ids = {r.get("record_id") for r in results}
@@ -348,13 +515,69 @@ def main():
         existing_result_ids.add(result_id)
         existing_result_keys.add(result_id)
 
+    archive_by_key = {
+        s.get("key"): s for s in snapshots if isinstance(s, dict) and s.get("key")
+    }
+    for pred in predictions:
+        if pred.get("record_type") != "prediction_checkpoint":
+            continue
+        if not pred.get("calibration_eligible"):
+            continue
+        archive_snapshot = archive_by_key.get(pred.get("match_key")) or {}
+        archive_settlement = archive_snapshot.get("settlement") or {}
+        result = archive_settlement.get("result") or {}
+        if result.get("home_goals") is None or result.get("away_goals") is None:
+            continue
+        snapshot = pred.get("snapshot") or {}
+        hits = [
+            archive_settle(
+                choice.get("spec"),
+                result.get("home_goals"),
+                result.get("away_goals"),
+                result.get("home_corners"),
+                result.get("away_corners"),
+                result.get("home_yellow"),
+                result.get("away_yellow"),
+            )
+            for choice in (snapshot.get("choices") or [])
+            if isinstance(choice, dict)
+        ]
+        settlement = {
+            "settled_at": archive_settlement.get("settled_at") or now,
+            "result": result,
+            "hits": hits,
+            "stats_source": archive_settlement.get("stats_source"),
+            "checkpoint_policy": "t2",
+        }
+        result_id = sha_obj({
+            "match_key": pred.get("match_key"),
+            "snapshot_record_id": pred.get("record_id"),
+            "settlement": settlement_identity(settlement),
+        })
+        if result_id in existing_result_ids or result_id in existing_result_keys:
+            continue
+        new_results.append({
+            "schema_version": 1,
+            "record_type": "settlement",
+            "record_id": result_id,
+            "snapshot_record_id": pred.get("record_id"),
+            "match_key": pred.get("match_key"),
+            "date": pred.get("date"),
+            "league_key": pred.get("league_key"),
+            "home": pred.get("home"),
+            "away": pred.get("away"),
+            "recorded_at": now,
+            "settlement": settlement,
+        })
+        existing_result_ids.add(result_id)
+        existing_result_keys.add(result_id)
     results = append_records(RESULTS, results, new_results)
     calibration, calibration_written = write_calibration(predictions, results, now)
 
     print(
         "SIGMA_LEDGER "
         f"snapshots={len(snapshots)} "
-        f"predictions={len(predictions)} new_predictions={len(new_predictions)} "
+        f"predictions={len(predictions)} new_predictions={len(new_predictions)} new_checkpoints={new_checkpoints} "
         f"results={len(results)} new_results={len(new_results)} "
         f"legacy_settled_matches={calibration['legacy']['settled_matches']} "
         f"locked_settled_matches={calibration['locked']['settled_matches']} "
