@@ -1,17 +1,21 @@
 {
- "schema_version": 1,
- "generated_at": "2026-12-23T11:21:38.208677+00:00",
+ "schema_version": 2,
+ "generated_at": "2026-12-23T12:30:30.211042+00:00",
  "owner": "🧠 Mahmoud Emad",
- "source": "data/prediction_archive_v2.json",
+ "source": "data/prediction_archive_v2.json + data/cards_simple.json",
  "policy": {
   "legacy_import_separate": true,
   "official": "archive_snapshot_revision_linked_to_settlement",
-  "post_settlement_import_excluded": true
+  "post_settlement_import_excluded": true,
+  "checkpoint_policy": "t2_lead_1_2_days_once",
+  "checkpoint_preferred_over_archive_locked": true
  },
  "counts": {
-  "prediction_records": 2004,
+  "prediction_records": 2007,
   "legacy_records": 2004,
-  "locked_records": 0,
+  "locked_records": 3,
+  "locked_all_records": 3,
+  "checkpoint_records": 3,
   "result_records": 12
  },
  "legacy": {
