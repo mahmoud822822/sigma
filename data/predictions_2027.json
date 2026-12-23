@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T22:10:44",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T01:15:08",
+  "today": "2026-12-23",
   "target_end": "2027-12-31",
-  "count": 2184,
+  "count": 2179,
   "by_year": {
-    "2026": 83,
+    "2026": 78,
     "2027": 2101
   },
   "leagues": {
-    "الدوري البرتغالي": 190,
-    "الدوري المصري": 60,
+    "الدوري المصري": 56,
     "English Championship": 295,
     "الدوري الإنجليزي": 235,
+    "الدوري البرتغالي": 189,
     "الدوري السعودي": 45,
     "الدوري الإسباني": 221,
     "الدوري الإيطالي": 247,
@@ -27,414 +27,9 @@
   "missing_leagues_need_source": [
     "دوري المؤتمر الأوروبي"
   ],
-  "verified_count": 2147,
+  "verified_count": 2142,
   "need_source_count": 37,
   "matches": [
-    {
-      "date": "2026-12-22",
-      "league": "الدوري البرتغالي",
-      "league_raw": "الدوري البرتغالي",
-      "home": "Sporting Clube de Portugal",
-      "away": "GD Estoril Praia",
-      "source": "football-data.org",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "3-0",
-      "confidence": 83.1,
-      "probabilities": {
-        "home": 83.1,
-        "draw": 10.6,
-        "away": 6.2,
-        "over_1_5": 91.3,
-        "over_2_5": 77.1,
-        "under_3_5": 42.2,
-        "btts": 54.4
-      },
-      "lambda": {
-        "home": 3.235,
-        "away": 0.836
-      },
-      "elo": {
-        "home": 1520.4,
-        "away": 1508.7
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 91.3
-      },
-      "decision": "توقع مش رهان آمن",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 83.1%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل GD Estoril Praia 1509"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 3.23 - 0.84، Over 2.5 بنسبة 77.1%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.525/0.99، دفاع 0.764/1.325",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.3%"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "Abo Qir Semad",
-      "away": "Wadi Degla FC",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 48.2,
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.585,
-        "away": 1.117
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Abo Qir Semad بنسبة 48.2%",
-          "reason": "Elo Abo Qir Semad 1500 مقابل Wadi Degla FC 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "Asyut Petroleum",
-      "away": "Al Sharkeyah-ENPPI",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 48.2,
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.585,
-        "away": 1.117
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Asyut Petroleum بنسبة 48.2%",
-          "reason": "Elo Asyut Petroleum 1500 مقابل Al Sharkeyah-ENPPI 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "Ghazl Al Mahalla",
-      "away": "Al Mokawloon Al Arab",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 48.2,
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.585,
-        "away": 1.117
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Ghazl Al Mahalla بنسبة 48.2%",
-          "reason": "Elo Ghazl Al Mahalla 1500 مقابل Al Mokawloon Al Arab 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "National Bank",
-      "away": "Olympic El Qanah FC",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-1",
-      "confidence": 48.2,
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.585,
-        "away": 1.117
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز National Bank بنسبة 48.2%",
-          "reason": "Elo National Bank 1500 مقابل Olympic El Qanah FC 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
-        }
-      ]
-    },
     {
       "date": "2026-12-23",
       "league": "الدوري المصري",
@@ -3041,39 +2636,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 58.9,
+      "confidence": 58.5,
       "probabilities": {
-        "home": 58.9,
-        "draw": 21.5,
-        "away": 19.6,
-        "over_1_5": 80.5,
-        "over_2_5": 58.3,
-        "under_3_5": 64.2,
+        "home": 58.5,
+        "draw": 21.6,
+        "away": 19.9,
+        "over_1_5": 80.4,
+        "over_2_5": 58.1,
+        "under_3_5": 64.3,
         "btts": 56.0
       },
       "lambda": {
-        "home": 1.978,
-        "away": 1.048
+        "home": 1.965,
+        "away": 1.055
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1489.4
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.5
+        "probability": 80.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 58.9%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل FC Alverca 1489"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 58.5%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل FC Alverca 1489"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.98 - 1.05، Over 2.5 بنسبة 58.3%",
+          "text": "Lambda 1.96 - 1.06، Over 2.5 بنسبة 58.1%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -3104,7 +2699,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.4%"
         }
       ]
     },
@@ -3284,23 +2879,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.1,
+      "confidence": 44.7,
       "probabilities": {
-        "home": 45.1,
-        "draw": 23.7,
-        "away": 31.2,
+        "home": 44.7,
+        "draw": 23.8,
+        "away": 31.6,
         "over_1_5": 80.9,
         "over_2_5": 58.9,
         "under_3_5": 63.5,
         "btts": 60.8
       },
       "lambda": {
-        "home": 1.689,
-        "away": 1.368
+        "home": 1.678,
+        "away": 1.377
       },
       "elo": {
         "home": 1539.7,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -3311,12 +2906,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 45.1%",
-          "reason": "Elo Sport Lisboa e Benfica 1540 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 44.7%",
+          "reason": "Elo Sport Lisboa e Benfica 1540 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.69 - 1.37، Over 2.5 بنسبة 58.9%",
+          "text": "Lambda 1.68 - 1.38، Over 2.5 بنسبة 58.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -5471,23 +5066,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 45.1,
+      "confidence": 44.7,
       "probabilities": {
-        "home": 45.1,
-        "draw": 23.7,
-        "away": 31.2,
+        "home": 44.7,
+        "draw": 23.8,
+        "away": 31.6,
         "over_1_5": 80.9,
         "over_2_5": 58.9,
         "under_3_5": 63.5,
         "btts": 60.8
       },
       "lambda": {
-        "home": 1.689,
-        "away": 1.368
+        "home": 1.678,
+        "away": 1.377
       },
       "elo": {
         "home": 1539.7,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -5498,12 +5093,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 45.1%",
-          "reason": "Elo Sport Lisboa e Benfica 1540 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 44.7%",
+          "reason": "Elo Sport Lisboa e Benfica 1540 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.69 - 1.37، Over 2.5 بنسبة 58.9%",
+          "text": "Lambda 1.68 - 1.38، Over 2.5 بنسبة 58.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -6443,39 +6038,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 58.9,
+      "confidence": 58.5,
       "probabilities": {
-        "home": 58.9,
-        "draw": 21.5,
-        "away": 19.6,
-        "over_1_5": 80.5,
-        "over_2_5": 58.3,
-        "under_3_5": 64.2,
+        "home": 58.5,
+        "draw": 21.6,
+        "away": 19.9,
+        "over_1_5": 80.4,
+        "over_2_5": 58.1,
+        "under_3_5": 64.3,
         "btts": 56.0
       },
       "lambda": {
-        "home": 1.978,
-        "away": 1.048
+        "home": 1.965,
+        "away": 1.055
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1489.4
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.5
+        "probability": 80.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 58.9%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل FC Alverca 1489"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 58.5%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل FC Alverca 1489"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.98 - 1.05، Over 2.5 بنسبة 58.3%",
+          "text": "Lambda 1.96 - 1.06، Over 2.5 بنسبة 58.1%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -6506,7 +6101,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.4%"
         }
       ]
     },
@@ -9359,39 +8954,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 75.5,
+      "confidence": 75.9,
       "probabilities": {
-        "home": 75.5,
-        "draw": 16.6,
-        "away": 7.9,
-        "over_1_5": 77.0,
-        "over_2_5": 53.2,
-        "under_3_5": 69.1,
-        "btts": 38.7
+        "home": 75.9,
+        "draw": 16.4,
+        "away": 7.7,
+        "over_1_5": 77.2,
+        "over_2_5": 53.4,
+        "under_3_5": 68.9,
+        "btts": 38.6
       },
       "lambda": {
-        "home": 2.237,
-        "away": 0.569
+        "home": 2.252,
+        "away": 0.565
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1491.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.0
+        "probability": 77.2
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 75.5%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل CD Santa Clara 1491"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 75.9%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل CD Santa Clara 1491"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.24 - 0.57، Over 2.5 بنسبة 53.2%",
+          "text": "Lambda 2.25 - 0.56، Over 2.5 بنسبة 53.4%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -9422,7 +9017,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.2%"
         }
       ]
     },
@@ -12680,22 +12275,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 41.0,
+      "confidence": 40.5,
       "probabilities": {
-        "home": 41.0,
+        "home": 40.5,
         "draw": 24.0,
-        "away": 35.0,
+        "away": 35.4,
         "over_1_5": 80.8,
         "over_2_5": 58.8,
         "under_3_5": 63.6,
         "btts": 61.1
       },
       "lambda": {
-        "home": 1.594,
-        "away": 1.457
+        "home": 1.583,
+        "away": 1.467
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1490.3
       },
       "best_safe": {
@@ -12707,12 +12302,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 41.0%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل CS Marítimo 1490"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 40.5%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل CS Marítimo 1490"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.46، Over 2.5 بنسبة 58.8%",
+          "text": "Lambda 1.58 - 1.47، Over 2.5 بنسبة 58.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -20213,23 +19808,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.9,
+      "confidence": 39.5,
       "probabilities": {
-        "home": 34.5,
+        "home": 34.9,
         "draw": 25.6,
-        "away": 39.9,
+        "away": 39.5,
         "over_1_5": 75.8,
         "over_2_5": 51.5,
         "under_3_5": 70.6,
         "btts": 55.5
       },
       "lambda": {
-        "home": 1.31,
-        "away": 1.428
+        "home": 1.318,
+        "away": 1.418
       },
       "elo": {
         "home": 1498.1,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -20240,12 +19835,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 39.9%",
-          "reason": "Elo CF Estrela da Amadora 1498 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 39.5%",
+          "reason": "Elo CF Estrela da Amadora 1498 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.31 - 1.43، Over 2.5 بنسبة 51.5%",
+          "text": "Lambda 1.32 - 1.42، Over 2.5 بنسبة 51.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -20699,39 +20294,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 75.5,
+      "confidence": 75.9,
       "probabilities": {
-        "home": 75.5,
-        "draw": 16.6,
-        "away": 7.9,
-        "over_1_5": 77.0,
-        "over_2_5": 53.2,
-        "under_3_5": 69.1,
-        "btts": 38.7
+        "home": 75.9,
+        "draw": 16.4,
+        "away": 7.7,
+        "over_1_5": 77.2,
+        "over_2_5": 53.4,
+        "under_3_5": 68.9,
+        "btts": 38.6
       },
       "lambda": {
-        "home": 2.237,
-        "away": 0.569
+        "home": 2.252,
+        "away": 0.565
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1491.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.0
+        "probability": 77.2
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 75.5%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل CD Santa Clara 1491"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 75.9%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل CD Santa Clara 1491"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.24 - 0.57، Over 2.5 بنسبة 53.2%",
+          "text": "Lambda 2.25 - 0.56، Over 2.5 بنسبة 53.4%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -20762,7 +20357,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.2%"
         }
       ]
     },
@@ -21347,23 +20942,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.9,
+      "confidence": 39.5,
       "probabilities": {
-        "home": 34.5,
+        "home": 34.9,
         "draw": 25.6,
-        "away": 39.9,
+        "away": 39.5,
         "over_1_5": 75.8,
         "over_2_5": 51.5,
         "under_3_5": 70.6,
         "btts": 55.5
       },
       "lambda": {
-        "home": 1.31,
-        "away": 1.428
+        "home": 1.318,
+        "away": 1.418
       },
       "elo": {
         "home": 1498.1,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -21374,12 +20969,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 39.9%",
-          "reason": "Elo CF Estrela da Amadora 1498 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 39.5%",
+          "reason": "Elo CF Estrela da Amadora 1498 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.31 - 1.43، Over 2.5 بنسبة 51.5%",
+          "text": "Lambda 1.32 - 1.42، Over 2.5 بنسبة 51.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -27341,39 +26936,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 87.6,
+      "confidence": 87.9,
       "probabilities": {
-        "home": 87.6,
-        "draw": 8.9,
-        "away": 3.5,
-        "over_1_5": 88.1,
-        "over_2_5": 71.0,
-        "under_3_5": 50.1,
-        "btts": 39.2
+        "home": 87.9,
+        "draw": 8.7,
+        "away": 3.4,
+        "over_1_5": 88.3,
+        "over_2_5": 71.2,
+        "under_3_5": 49.8,
+        "btts": 39.0
       },
       "lambda": {
-        "home": 3.153,
-        "away": 0.527
+        "home": 3.173,
+        "away": 0.523
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1498.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 88.1
+        "probability": 88.3
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 87.6%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل CF Estrela da Amadora 1498"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 87.9%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل CF Estrela da Amadora 1498"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.15 - 0.53، Over 2.5 بنسبة 71.0%",
+          "text": "Lambda 3.17 - 0.52، Over 2.5 بنسبة 71.2%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -27404,7 +26999,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.3%"
         }
       ]
     },
@@ -31877,39 +31472,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 56.7,
+      "confidence": 57.1,
       "probabilities": {
-        "home": 56.7,
-        "draw": 23.4,
-        "away": 20.0,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.3,
+        "home": 57.1,
+        "draw": 23.2,
+        "away": 19.7,
+        "over_1_5": 75.3,
+        "over_2_5": 50.9,
+        "under_3_5": 71.2,
         "btts": 50.5
       },
       "lambda": {
-        "home": 1.762,
-        "away": 0.942
+        "home": 1.773,
+        "away": 0.936
       },
       "elo": {
         "home": 1498.2,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.2
+        "probability": 75.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز FC Famalicão بنسبة 56.7%",
-          "reason": "Elo FC Famalicão 1498 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز FC Famalicão بنسبة 57.1%",
+          "reason": "Elo FC Famalicão 1498 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.76 - 0.94، Over 2.5 بنسبة 50.7%",
+          "text": "Lambda 1.77 - 0.94، Over 2.5 بنسبة 50.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -31940,7 +31535,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.3%"
         }
       ]
     },
@@ -32120,39 +31715,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 87.6,
+      "confidence": 87.9,
       "probabilities": {
-        "home": 87.6,
-        "draw": 8.9,
-        "away": 3.5,
-        "over_1_5": 88.1,
-        "over_2_5": 71.0,
-        "under_3_5": 50.1,
-        "btts": 39.2
+        "home": 87.9,
+        "draw": 8.7,
+        "away": 3.4,
+        "over_1_5": 88.3,
+        "over_2_5": 71.2,
+        "under_3_5": 49.8,
+        "btts": 39.0
       },
       "lambda": {
-        "home": 3.153,
-        "away": 0.527
+        "home": 3.173,
+        "away": 0.523
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1498.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 88.1
+        "probability": 88.3
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 87.6%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل CF Estrela da Amadora 1498"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 87.9%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل CF Estrela da Amadora 1498"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.15 - 0.53، Over 2.5 بنسبة 71.0%",
+          "text": "Lambda 3.17 - 0.52، Over 2.5 بنسبة 71.2%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -32183,7 +31778,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 88.3%"
         }
       ]
     },
@@ -34064,39 +33659,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-0",
-      "confidence": 56.7,
+      "confidence": 57.1,
       "probabilities": {
-        "home": 56.7,
-        "draw": 23.4,
-        "away": 20.0,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.3,
+        "home": 57.1,
+        "draw": 23.2,
+        "away": 19.7,
+        "over_1_5": 75.3,
+        "over_2_5": 50.9,
+        "under_3_5": 71.2,
         "btts": 50.5
       },
       "lambda": {
-        "home": 1.762,
-        "away": 0.942
+        "home": 1.773,
+        "away": 0.936
       },
       "elo": {
         "home": 1498.2,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.2
+        "probability": 75.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز FC Famalicão بنسبة 56.7%",
-          "reason": "Elo FC Famalicão 1498 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز FC Famalicão بنسبة 57.1%",
+          "reason": "Elo FC Famalicão 1498 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.76 - 0.94، Over 2.5 بنسبة 50.7%",
+          "text": "Lambda 1.77 - 0.94، Over 2.5 بنسبة 50.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -34127,7 +33722,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.3%"
         }
       ]
     },
@@ -35603,39 +35198,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 55.7,
+      "confidence": 56.2,
       "probabilities": {
-        "home": 55.7,
-        "draw": 19.8,
-        "away": 24.5,
-        "over_1_5": 89.3,
-        "over_2_5": 73.2,
-        "under_3_5": 47.2,
-        "btts": 70.0
+        "home": 56.2,
+        "draw": 19.6,
+        "away": 24.1,
+        "over_1_5": 89.4,
+        "over_2_5": 73.3,
+        "under_3_5": 47.1,
+        "btts": 69.9
       },
       "lambda": {
-        "home": 2.309,
-        "away": 1.5
+        "home": 2.325,
+        "away": 1.49
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1543.8
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 89.3
+        "probability": 89.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 55.7%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل FC Barcelona 1544"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 56.2%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل FC Barcelona 1544"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.31 - 1.5، Over 2.5 بنسبة 73.2%",
+          "text": "Lambda 2.32 - 1.49، Over 2.5 بنسبة 73.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -35666,7 +35261,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 89.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 89.4%"
         }
       ]
     },
@@ -46133,39 +45728,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 56.7,
+      "confidence": 56.3,
       "probabilities": {
-        "home": 56.7,
-        "draw": 22.7,
-        "away": 20.6,
-        "over_1_5": 77.7,
-        "over_2_5": 54.1,
-        "under_3_5": 68.2,
-        "btts": 53.4
+        "home": 56.3,
+        "draw": 22.9,
+        "away": 20.9,
+        "over_1_5": 77.6,
+        "over_2_5": 54.0,
+        "under_3_5": 68.3,
+        "btts": 53.5
       },
       "lambda": {
-        "home": 1.835,
-        "away": 1.011
+        "home": 1.823,
+        "away": 1.017
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1492.9
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.7
+        "probability": 77.6
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 56.7%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل CD Nacional 1493"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 56.3%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل CD Nacional 1493"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.84 - 1.01، Over 2.5 بنسبة 54.1%",
+          "text": "Lambda 1.82 - 1.02، Over 2.5 بنسبة 54.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -46196,7 +45791,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.7%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.6%"
         }
       ]
     },
@@ -46457,39 +46052,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 47.7,
+      "confidence": 48.1,
       "probabilities": {
-        "home": 28.2,
-        "draw": 24.2,
-        "away": 47.7,
-        "over_1_5": 78.4,
-        "over_2_5": 55.2,
+        "home": 27.8,
+        "draw": 24.1,
+        "away": 48.1,
+        "over_1_5": 78.5,
+        "over_2_5": 55.3,
         "under_3_5": 67.1,
         "btts": 57.3
       },
       "lambda": {
-        "home": 1.226,
-        "away": 1.667
+        "home": 1.218,
+        "away": 1.678
       },
       "elo": {
         "home": 1582.8,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.4
+        "probability": 78.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 47.7%",
-          "reason": "Elo Vitória Guimarães 1583 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 48.1%",
+          "reason": "Elo Vitória Guimarães 1583 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.23 - 1.67، Over 2.5 بنسبة 55.2%",
+          "text": "Lambda 1.22 - 1.68، Over 2.5 بنسبة 55.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -46520,7 +46115,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.4%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.5%"
         }
       ]
     },
@@ -50588,23 +50183,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 42.1,
+      "confidence": 42.5,
       "probabilities": {
-        "home": 34.6,
-        "draw": 23.4,
-        "away": 42.1,
+        "home": 34.1,
+        "draw": 23.3,
+        "away": 42.5,
         "over_1_5": 82.8,
-        "over_2_5": 61.8,
+        "over_2_5": 61.9,
         "under_3_5": 60.4,
         "btts": 63.4
       },
       "lambda": {
-        "home": 1.508,
-        "away": 1.683
+        "home": 1.498,
+        "away": 1.694
       },
       "elo": {
         "home": 1501.5,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -50615,12 +50210,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 42.1%",
-          "reason": "Elo Manchester City FC 1502 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 42.5%",
+          "reason": "Elo Manchester City FC 1502 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.51 - 1.68، Over 2.5 بنسبة 61.8%",
+          "text": "Lambda 1.5 - 1.69، Over 2.5 بنسبة 61.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -61766,39 +61361,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-2",
-      "confidence": 67.5,
+      "confidence": 67.9,
       "probabilities": {
-        "home": 13.5,
-        "draw": 19.0,
-        "away": 67.5,
-        "over_1_5": 80.3,
-        "over_2_5": 58.0,
-        "under_3_5": 64.4,
-        "btts": 50.7
+        "home": 13.2,
+        "draw": 18.9,
+        "away": 67.9,
+        "over_1_5": 80.5,
+        "over_2_5": 58.2,
+        "under_3_5": 64.2,
+        "btts": 50.6
       },
       "lambda": {
-        "home": 0.85,
-        "away": 2.167
+        "home": 0.844,
+        "away": 2.181
       },
       "elo": {
         "home": 1489.4,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.3
+        "probability": 80.5
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 67.5%",
-          "reason": "Elo FC Alverca 1489 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 67.9%",
+          "reason": "Elo FC Alverca 1489 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.85 - 2.17، Over 2.5 بنسبة 58.0%",
+          "text": "Lambda 0.84 - 2.18، Over 2.5 بنسبة 58.2%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -61829,7 +61424,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.5%"
         }
       ]
     },
@@ -62009,23 +61604,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 38.5,
+      "confidence": 38.9,
       "probabilities": {
-        "home": 38.5,
+        "home": 38.9,
         "draw": 24.1,
-        "away": 37.4,
+        "away": 36.9,
         "over_1_5": 80.6,
         "over_2_5": 58.5,
         "under_3_5": 63.9,
         "btts": 61.0
       },
       "lambda": {
-        "home": 1.532,
-        "away": 1.506
+        "home": 1.542,
+        "away": 1.496
       },
       "elo": {
         "home": 1496.0,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -62036,12 +61631,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Rio Ave FC بنسبة 38.5%",
-          "reason": "Elo Rio Ave FC 1496 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Rio Ave FC بنسبة 38.9%",
+          "reason": "Elo Rio Ave FC 1496 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.53 - 1.51، Over 2.5 بنسبة 58.5%",
+          "text": "Lambda 1.54 - 1.5، Over 2.5 بنسبة 58.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -72053,39 +71648,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 56.6,
+      "confidence": 57.1,
       "probabilities": {
-        "home": 22.4,
-        "draw": 21.0,
-        "away": 56.6,
-        "over_1_5": 84.5,
-        "over_2_5": 64.7,
-        "under_3_5": 57.4,
-        "btts": 62.4
+        "home": 22.1,
+        "draw": 20.9,
+        "away": 57.1,
+        "over_1_5": 84.6,
+        "over_2_5": 64.8,
+        "under_3_5": 57.2,
+        "btts": 62.3
       },
       "lambda": {
-        "home": 1.248,
-        "away": 2.083
+        "home": 1.24,
+        "away": 2.097
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1539.7
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 84.5
+        "probability": 84.6
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 56.6%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل Sport Lisboa e Benfica 1540"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 57.1%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل Sport Lisboa e Benfica 1540"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.25 - 2.08، Over 2.5 بنسبة 64.7%",
+          "text": "Lambda 1.24 - 2.1، Over 2.5 بنسبة 64.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -72116,7 +71711,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.6%"
         }
       ]
     },
@@ -72296,39 +71891,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 87.7,
+      "confidence": 87.9,
       "probabilities": {
-        "home": 87.7,
-        "draw": 8.5,
-        "away": 3.8,
-        "over_1_5": 90.3,
-        "over_2_5": 75.1,
-        "under_3_5": 44.8,
-        "btts": 44.3
+        "home": 87.9,
+        "draw": 8.4,
+        "away": 3.7,
+        "over_1_5": 90.5,
+        "over_2_5": 75.4,
+        "under_3_5": 44.5,
+        "btts": 44.2
       },
       "lambda": {
-        "home": 3.326,
-        "away": 0.616
+        "home": 3.348,
+        "away": 0.612
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1496.0
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 90.3
+        "probability": 90.5
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 87.7%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل Rio Ave FC 1496"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 87.9%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل Rio Ave FC 1496"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.33 - 0.62، Over 2.5 بنسبة 75.1%",
+          "text": "Lambda 3.35 - 0.61، Over 2.5 بنسبة 75.4%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -72359,7 +71954,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 90.5%"
         }
       ]
     },
@@ -79667,39 +79262,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-2",
-      "confidence": 65.2,
+      "confidence": 65.6,
       "probabilities": {
-        "home": 14.4,
-        "draw": 20.4,
-        "away": 65.2,
-        "over_1_5": 77.4,
-        "over_2_5": 53.8,
-        "under_3_5": 68.5,
-        "btts": 48.4
+        "home": 14.1,
+        "draw": 20.3,
+        "away": 65.6,
+        "over_1_5": 77.5,
+        "over_2_5": 53.9,
+        "under_3_5": 68.4,
+        "btts": 48.3
       },
       "lambda": {
-        "home": 0.819,
-        "away": 2.011
+        "home": 0.814,
+        "away": 2.024
       },
       "elo": {
         "home": 1492.9,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 77.4
+        "probability": 77.5
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 65.2%",
-          "reason": "Elo CD Nacional 1493 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 65.6%",
+          "reason": "Elo CD Nacional 1493 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.82 - 2.01، Over 2.5 بنسبة 53.8%",
+          "text": "Lambda 0.81 - 2.02، Over 2.5 بنسبة 53.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -79730,7 +79325,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.4%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.5%"
         }
       ]
     },
@@ -79829,39 +79424,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 54.3,
+      "confidence": 54.7,
       "probabilities": {
-        "home": 54.3,
-        "draw": 21.2,
-        "away": 24.5,
-        "over_1_5": 85.3,
-        "over_2_5": 66.0,
-        "under_3_5": 55.8,
+        "home": 54.7,
+        "draw": 21.1,
+        "away": 24.2,
+        "over_1_5": 85.4,
+        "over_2_5": 66.1,
+        "under_3_5": 55.7,
         "btts": 64.3
       },
       "lambda": {
-        "home": 2.065,
-        "away": 1.336
+        "home": 2.078,
+        "away": 1.327
       },
       "elo": {
         "home": 1491.6,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 85.3
+        "probability": 85.4
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز FC Arouca بنسبة 54.3%",
-          "reason": "Elo FC Arouca 1492 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز FC Arouca بنسبة 54.7%",
+          "reason": "Elo FC Arouca 1492 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.06 - 1.34، Over 2.5 بنسبة 66.0%",
+          "text": "Lambda 2.08 - 1.33، Over 2.5 بنسبة 66.1%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -79892,7 +79487,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.4%"
         }
       ]
     },
@@ -88415,39 +88010,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 46.8,
+      "confidence": 47.3,
       "probabilities": {
-        "home": 29.3,
-        "draw": 23.9,
-        "away": 46.8,
-        "over_1_5": 79.8,
-        "over_2_5": 57.3,
-        "under_3_5": 65.1,
-        "btts": 59.2
+        "home": 28.9,
+        "draw": 23.8,
+        "away": 47.3,
+        "over_1_5": 79.9,
+        "over_2_5": 57.4,
+        "under_3_5": 65.0,
+        "btts": 59.1
       },
       "lambda": {
-        "home": 1.292,
-        "away": 1.692
+        "home": 1.284,
+        "away": 1.703
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1508.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 79.8
+        "probability": 79.9
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 46.8%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل Sporting Clube de Braga 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Braga بنسبة 47.3%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.29 - 1.69، Over 2.5 بنسبة 57.3%",
+          "text": "Lambda 1.28 - 1.7، Over 2.5 بنسبة 57.4%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -88478,7 +88073,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.8%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.9%"
         }
       ]
     },
@@ -88577,39 +88172,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 69.3,
+      "confidence": 69.7,
       "probabilities": {
-        "home": 69.3,
-        "draw": 19.2,
-        "away": 11.5,
-        "over_1_5": 76.7,
-        "over_2_5": 52.8,
-        "under_3_5": 69.4,
-        "btts": 44.4
+        "home": 69.7,
+        "draw": 19.0,
+        "away": 11.3,
+        "over_1_5": 76.9,
+        "over_2_5": 53.0,
+        "under_3_5": 69.2,
+        "btts": 44.3
       },
       "lambda": {
-        "home": 2.081,
-        "away": 0.709
+        "home": 2.095,
+        "away": 0.704
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1498.2
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 76.7
+        "probability": 76.9
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 69.3%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل FC Famalicão 1498"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 69.7%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل FC Famalicão 1498"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.08 - 0.71، Over 2.5 بنسبة 52.8%",
+          "text": "Lambda 2.09 - 0.7، Over 2.5 بنسبة 53.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -88640,7 +88235,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.7%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.9%"
         }
       ]
     },
@@ -95381,23 +94976,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.2,
+      "confidence": 39.7,
       "probabilities": {
-        "home": 39.2,
+        "home": 39.7,
         "draw": 25.1,
-        "away": 35.6,
+        "away": 35.2,
         "over_1_5": 77.3,
         "over_2_5": 53.6,
         "under_3_5": 68.7,
         "btts": 57.1
       },
       "lambda": {
-        "home": 1.451,
-        "away": 1.371
+        "home": 1.461,
+        "away": 1.362
       },
       "elo": {
         "home": 1491.3,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -95408,12 +95003,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Casa Pia AC بنسبة 39.2%",
-          "reason": "Elo Casa Pia AC 1491 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Casa Pia AC بنسبة 39.7%",
+          "reason": "Elo Casa Pia AC 1491 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.45 - 1.37، Over 2.5 بنسبة 53.6%",
+          "text": "Lambda 1.46 - 1.36، Over 2.5 بنسبة 53.6%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -95462,39 +95057,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 58.0,
+      "confidence": 58.5,
       "probabilities": {
-        "home": 21.1,
-        "draw": 20.9,
-        "away": 58.0,
-        "over_1_5": 83.6,
-        "over_2_5": 63.2,
-        "under_3_5": 59.0,
-        "btts": 60.6
+        "home": 20.7,
+        "draw": 20.8,
+        "away": 58.5,
+        "over_1_5": 83.7,
+        "over_2_5": 63.3,
+        "under_3_5": 58.9,
+        "btts": 60.5
       },
       "lambda": {
-        "home": 1.179,
-        "away": 2.078
+        "home": 1.171,
+        "away": 2.091
       },
       "elo": {
         "home": 1491.6,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 83.6
+        "probability": 83.7
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 58.0%",
-          "reason": "Elo FC Arouca 1492 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 58.5%",
+          "reason": "Elo FC Arouca 1492 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.18 - 2.08، Over 2.5 بنسبة 63.2%",
+          "text": "Lambda 1.17 - 2.09، Over 2.5 بنسبة 63.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -95525,7 +95120,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.6%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.7%"
         }
       ]
     },
@@ -105992,22 +105587,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 41.4,
+      "confidence": 41.0,
       "probabilities": {
-        "home": 41.4,
+        "home": 41.0,
         "draw": 24.0,
-        "away": 34.6,
+        "away": 35.0,
         "over_1_5": 80.8,
         "over_2_5": 58.8,
         "under_3_5": 63.6,
         "btts": 61.1
       },
       "lambda": {
-        "home": 1.605,
-        "away": 1.447
+        "home": 1.594,
+        "away": 1.457
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1482.0
       },
       "best_safe": {
@@ -106019,12 +105614,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 41.4%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل Académico de Viseu FC 1482"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 41.0%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل Académico de Viseu FC 1482"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.6 - 1.45، Over 2.5 بنسبة 58.8%",
+          "text": "Lambda 1.59 - 1.46، Over 2.5 بنسبة 58.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -106154,39 +105749,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 61.6,
+      "confidence": 62.0,
       "probabilities": {
-        "home": 61.6,
-        "draw": 21.0,
-        "away": 17.4,
-        "over_1_5": 79.7,
-        "over_2_5": 57.1,
-        "under_3_5": 65.3,
-        "btts": 53.6
+        "home": 62.0,
+        "draw": 20.8,
+        "away": 17.2,
+        "over_1_5": 79.8,
+        "over_2_5": 57.3,
+        "under_3_5": 65.1,
+        "btts": 53.5
       },
       "lambda": {
-        "home": 2.01,
-        "away": 0.966
+        "home": 2.023,
+        "away": 0.96
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1508.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 79.7
+        "probability": 79.8
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 61.6%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل Sporting Clube de Braga 1508"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 62.0%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل Sporting Clube de Braga 1508"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.01 - 0.97، Over 2.5 بنسبة 57.1%",
+          "text": "Lambda 2.02 - 0.96، Over 2.5 بنسبة 57.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -106217,7 +105812,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.7%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.8%"
         }
       ]
     },
@@ -112715,39 +112310,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 51.1,
+      "confidence": 51.5,
       "probabilities": {
-        "home": 25.4,
-        "draw": 23.5,
-        "away": 51.1,
-        "over_1_5": 79.0,
-        "over_2_5": 56.1,
-        "under_3_5": 66.3,
-        "btts": 57.2
+        "home": 25.1,
+        "draw": 23.4,
+        "away": 51.5,
+        "over_1_5": 79.1,
+        "over_2_5": 56.2,
+        "under_3_5": 66.2,
+        "btts": 57.1
       },
       "lambda": {
-        "home": 1.173,
-        "away": 1.758
+        "home": 1.165,
+        "away": 1.77
       },
       "elo": {
         "home": 1482.0,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 79.0
+        "probability": 79.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 51.1%",
-          "reason": "Elo Académico de Viseu FC 1482 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 51.5%",
+          "reason": "Elo Académico de Viseu FC 1482 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.17 - 1.76، Over 2.5 بنسبة 56.1%",
+          "text": "Lambda 1.17 - 1.77، Over 2.5 بنسبة 56.2%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -112778,7 +112373,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.1%"
         }
       ]
     },
@@ -113201,23 +112796,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 44.0,
+      "confidence": 44.5,
       "probabilities": {
-        "home": 44.0,
+        "home": 44.5,
         "draw": 24.2,
-        "away": 31.8,
+        "away": 31.4,
         "over_1_5": 79.6,
-        "over_2_5": 56.9,
-        "under_3_5": 65.5,
+        "over_2_5": 57.0,
+        "under_3_5": 65.4,
         "btts": 59.3
       },
       "lambda": {
-        "home": 1.622,
-        "away": 1.345
+        "home": 1.633,
+        "away": 1.336
       },
       "elo": {
         "home": 1492.3,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -113228,12 +112823,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Moreirense FC بنسبة 44.0%",
-          "reason": "Elo Moreirense FC 1492 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Moreirense FC بنسبة 44.5%",
+          "reason": "Elo Moreirense FC 1492 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.62 - 1.34، Over 2.5 بنسبة 56.9%",
+          "text": "Lambda 1.63 - 1.34، Over 2.5 بنسبة 57.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -121139,39 +120734,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 55.9,
+      "confidence": 56.3,
       "probabilities": {
-        "home": 21.5,
-        "draw": 22.6,
-        "away": 55.9,
-        "over_1_5": 78.9,
-        "over_2_5": 55.9,
-        "under_3_5": 66.5,
-        "btts": 55.3
+        "home": 21.2,
+        "draw": 22.5,
+        "away": 56.3,
+        "over_1_5": 79.0,
+        "over_2_5": 56.0,
+        "under_3_5": 66.4,
+        "btts": 55.2
       },
       "lambda": {
-        "home": 1.065,
-        "away": 1.856
+        "home": 1.058,
+        "away": 1.869
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1533.4
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.9
+        "probability": 79.0
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Porto بنسبة 55.9%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل FC Porto 1533"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Porto بنسبة 56.3%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل FC Porto 1533"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.07 - 1.86، Over 2.5 بنسبة 55.9%",
+          "text": "Lambda 1.06 - 1.87، Over 2.5 بنسبة 56.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -121202,7 +120797,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.9%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.0%"
         }
       ]
     },
@@ -121301,39 +120896,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "3-0",
-      "confidence": 85.5,
+      "confidence": 85.7,
       "probabilities": {
-        "home": 85.5,
-        "draw": 10.1,
-        "away": 4.4,
-        "over_1_5": 87.5,
-        "over_2_5": 69.8,
-        "under_3_5": 51.5,
-        "btts": 42.1
+        "home": 85.7,
+        "draw": 9.9,
+        "away": 4.3,
+        "over_1_5": 87.6,
+        "over_2_5": 70.1,
+        "under_3_5": 51.2,
+        "btts": 41.9
       },
       "lambda": {
-        "home": 3.027,
-        "away": 0.584
+        "home": 3.047,
+        "away": 0.58
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1491.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 87.5
+        "probability": 87.6
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 85.5%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل Casa Pia AC 1491"
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 85.7%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل Casa Pia AC 1491"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 3.03 - 0.58، Over 2.5 بنسبة 69.8%",
+          "text": "Lambda 3.05 - 0.58، Over 2.5 بنسبة 70.1%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -121364,7 +120959,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 87.6%"
         }
       ]
     },
@@ -127214,23 +126809,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 59.1,
+      "confidence": 59.6,
       "probabilities": {
-        "home": 59.1,
-        "draw": 20.9,
-        "away": 20.0,
+        "home": 59.6,
+        "draw": 20.7,
+        "away": 19.7,
         "over_1_5": 82.8,
-        "over_2_5": 61.8,
-        "under_3_5": 60.5,
-        "btts": 58.9
+        "over_2_5": 61.9,
+        "under_3_5": 60.3,
+        "btts": 58.8
       },
       "lambda": {
-        "home": 2.069,
-        "away": 1.123
+        "home": 2.082,
+        "away": 1.115
       },
       "elo": {
         "home": 1490.3,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -127241,12 +126836,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز CS Marítimo بنسبة 59.1%",
-          "reason": "Elo CS Marítimo 1490 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز CS Marítimo بنسبة 59.6%",
+          "reason": "Elo CS Marítimo 1490 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.07 - 1.12، Over 2.5 بنسبة 61.8%",
+          "text": "Lambda 2.08 - 1.12، Over 2.5 بنسبة 61.9%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -127619,39 +127214,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-2",
-      "confidence": 64.2,
+      "confidence": 64.6,
       "probabilities": {
-        "home": 15.7,
-        "draw": 20.1,
-        "away": 64.2,
-        "over_1_5": 80.4,
-        "over_2_5": 58.1,
-        "under_3_5": 64.3,
-        "btts": 52.9
+        "home": 15.4,
+        "draw": 19.9,
+        "away": 64.6,
+        "over_1_5": 80.5,
+        "over_2_5": 58.3,
+        "under_3_5": 64.2,
+        "btts": 52.8
       },
       "lambda": {
-        "home": 0.926,
-        "away": 2.092
+        "home": 0.92,
+        "away": 2.106
       },
       "elo": {
         "home": 1492.3,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 80.4
+        "probability": 80.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 64.2%",
-          "reason": "Elo Moreirense FC 1492 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 0-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 64.6%",
+          "reason": "Elo Moreirense FC 1492 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.93 - 2.09، Over 2.5 بنسبة 58.1%",
+          "text": "Lambda 0.92 - 2.11، Over 2.5 بنسبة 58.3%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -127682,7 +127277,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.4%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 80.5%"
         }
       ]
     },
@@ -135638,22 +135233,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 49.0,
+      "confidence": 48.5,
       "probabilities": {
-        "home": 49.0,
-        "draw": 24.3,
-        "away": 26.7,
+        "home": 48.5,
+        "draw": 24.4,
+        "away": 27.1,
         "over_1_5": 77.3,
-        "over_2_5": 53.7,
-        "under_3_5": 68.6,
-        "btts": 55.7
+        "over_2_5": 53.6,
+        "under_3_5": 68.7,
+        "btts": 55.8
       },
       "lambda": {
-        "home": 1.662,
-        "away": 1.164
+        "home": 1.651,
+        "away": 1.172
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1487.1
       },
       "best_safe": {
@@ -135665,12 +135260,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 49.0%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل Gil Vicente FC 1487"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز GD Estoril Praia بنسبة 48.5%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل Gil Vicente FC 1487"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.66 - 1.16، Over 2.5 بنسبة 53.7%",
+          "text": "Lambda 1.65 - 1.17، Over 2.5 بنسبة 53.6%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -135881,39 +135476,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 51.3,
+      "confidence": 51.7,
       "probabilities": {
-        "home": 51.3,
-        "draw": 24.4,
-        "away": 24.3,
-        "over_1_5": 75.4,
-        "over_2_5": 51.1,
-        "under_3_5": 71.0,
-        "btts": 52.9
+        "home": 51.7,
+        "draw": 24.3,
+        "away": 23.9,
+        "over_1_5": 75.5,
+        "over_2_5": 51.2,
+        "under_3_5": 70.9,
+        "btts": 52.8
       },
       "lambda": {
-        "home": 1.657,
-        "away": 1.06
+        "home": 1.668,
+        "away": 1.053
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1533.4
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 75.4
+        "probability": 75.5
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 51.3%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل FC Porto 1533"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 51.7%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل FC Porto 1533"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.66 - 1.06، Over 2.5 بنسبة 51.1%",
+          "text": "Lambda 1.67 - 1.05، Over 2.5 بنسبة 51.2%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -135944,7 +135539,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.4%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.5%"
         }
       ]
     },
@@ -141713,23 +141308,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 50.6,
+      "confidence": 51.1,
       "probabilities": {
-        "home": 25.8,
-        "draw": 23.6,
-        "away": 50.6,
+        "home": 25.4,
+        "draw": 23.5,
+        "away": 51.1,
         "over_1_5": 79.0,
-        "over_2_5": 56.0,
-        "under_3_5": 66.4,
+        "over_2_5": 56.1,
+        "under_3_5": 66.3,
         "btts": 57.2
       },
       "lambda": {
-        "home": 1.181,
-        "away": 1.746
+        "home": 1.173,
+        "away": 1.758
       },
       "elo": {
         "home": 1490.3,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
@@ -141740,12 +141335,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 50.6%",
-          "reason": "Elo CS Marítimo 1490 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 51.1%",
+          "reason": "Elo CS Marítimo 1490 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.18 - 1.75، Over 2.5 بنسبة 56.0%",
+          "text": "Lambda 1.17 - 1.76، Over 2.5 بنسبة 56.1%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -142280,39 +141875,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-1",
-      "confidence": 61.9,
+      "confidence": 62.4,
       "probabilities": {
-        "home": 61.9,
-        "draw": 20.1,
-        "away": 18.0,
-        "over_1_5": 83.1,
-        "over_2_5": 62.4,
-        "under_3_5": 59.9,
-        "btts": 58.1
+        "home": 62.4,
+        "draw": 19.9,
+        "away": 17.7,
+        "over_1_5": 83.2,
+        "over_2_5": 62.5,
+        "under_3_5": 59.7,
+        "btts": 58.0
       },
       "lambda": {
-        "home": 2.147,
-        "away": 1.072
+        "home": 2.161,
+        "away": 1.065
       },
       "elo": {
         "home": 1582.8,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 83.1
+        "probability": 83.2
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Vitória Guimarães بنسبة 61.9%",
-          "reason": "Elo Vitória Guimarães 1583 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Vitória Guimarães بنسبة 62.4%",
+          "reason": "Elo Vitória Guimarães 1583 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.15 - 1.07، Over 2.5 بنسبة 62.4%",
+          "text": "Lambda 2.16 - 1.06، Over 2.5 بنسبة 62.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -142343,7 +141938,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.1%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.2%"
         }
       ]
     },
@@ -149813,23 +149408,23 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 46.2,
+      "confidence": 46.6,
       "probabilities": {
-        "home": 46.2,
-        "draw": 26.8,
-        "away": 27.0,
-        "over_1_5": 69.7,
-        "over_2_5": 43.7,
+        "home": 46.6,
+        "draw": 26.7,
+        "away": 26.7,
+        "over_1_5": 69.8,
+        "over_2_5": 43.8,
         "under_3_5": 77.3,
         "btts": 48.2
       },
       "lambda": {
-        "home": 1.414,
-        "away": 1.013
+        "home": 1.423,
+        "away": 1.006
       },
       "elo": {
         "home": 1491.1,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Under 3.5",
@@ -149840,12 +149435,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CD Santa Clara بنسبة 46.2%",
-          "reason": "Elo CD Santa Clara 1491 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز CD Santa Clara بنسبة 46.6%",
+          "reason": "Elo CD Santa Clara 1491 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.41 - 1.01، Over 2.5 بنسبة 43.7%",
+          "text": "Lambda 1.42 - 1.01، Over 2.5 بنسبة 43.8%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -150380,39 +149975,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 78.6,
+      "confidence": 79.0,
       "probabilities": {
-        "home": 78.6,
-        "draw": 14.0,
-        "away": 7.3,
-        "over_1_5": 83.5,
-        "over_2_5": 63.0,
-        "under_3_5": 59.2,
-        "btts": 44.9
+        "home": 79.0,
+        "draw": 13.9,
+        "away": 7.2,
+        "over_1_5": 83.7,
+        "over_2_5": 63.2,
+        "under_3_5": 59.0,
+        "btts": 44.7
       },
       "lambda": {
-        "home": 2.585,
-        "away": 0.665
+        "home": 2.602,
+        "away": 0.66
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1487.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 83.5
+        "probability": 83.7
       },
       "decision": "توقع مش رهان آمن",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 78.6%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل Gil Vicente FC 1487"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 79.0%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل Gil Vicente FC 1487"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.59 - 0.66، Over 2.5 بنسبة 63.0%",
+          "text": "Lambda 2.6 - 0.66، Over 2.5 بنسبة 63.2%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -150443,7 +150038,7 @@
         {
           "agent": "البرنامج",
           "text": "توقع مش رهان آمن",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.5%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.7%"
         }
       ]
     },
@@ -155645,39 +155240,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-2",
-      "confidence": 61.9,
+      "confidence": 62.8,
       "probabilities": {
-        "home": 18.8,
-        "draw": 19.3,
-        "away": 61.9,
-        "over_1_5": 86.0,
-        "over_2_5": 67.3,
-        "under_3_5": 54.4,
-        "btts": 62.4
+        "home": 18.1,
+        "draw": 19.1,
+        "away": 62.8,
+        "over_1_5": 86.2,
+        "over_2_5": 67.5,
+        "under_3_5": 54.1,
+        "btts": 62.2
       },
       "lambda": {
-        "home": 1.187,
-        "away": 2.279
+        "home": 1.172,
+        "away": 2.309
       },
       "elo": {
-        "home": 1508.7,
-        "away": 1520.4
+        "home": 1500.8,
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 86.0
+        "probability": 86.2
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 61.9%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 62.8%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.19 - 2.28، Over 2.5 بنسبة 67.3%",
+          "text": "Lambda 1.17 - 2.31، Over 2.5 بنسبة 67.5%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -155708,7 +155303,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.0%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 86.2%"
         }
       ]
     },
@@ -161639,39 +161234,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 39.7,
+      "confidence": 40.1,
       "probabilities": {
-        "home": 39.7,
+        "home": 40.1,
         "draw": 24.8,
-        "away": 35.5,
-        "over_1_5": 78.2,
+        "away": 35.0,
+        "over_1_5": 78.3,
         "over_2_5": 55.0,
         "under_3_5": 67.4,
         "btts": 58.2
       },
       "lambda": {
-        "home": 1.488,
-        "away": 1.393
+        "home": 1.498,
+        "away": 1.384
       },
       "elo": {
         "home": 1489.4,
-        "away": 1508.7
+        "away": 1500.8
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 78.2
+        "probability": 78.3
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Alverca بنسبة 39.7%",
-          "reason": "Elo FC Alverca 1489 مقابل GD Estoril Praia 1509"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز FC Alverca بنسبة 40.1%",
+          "reason": "Elo FC Alverca 1489 مقابل GD Estoril Praia 1501"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.49 - 1.39، Over 2.5 بنسبة 55.0%",
+          "text": "Lambda 1.5 - 1.38، Over 2.5 بنسبة 55.0%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -161702,7 +161297,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.2%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 78.3%"
         }
       ]
     },
@@ -162044,22 +161639,22 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "1-1",
-      "confidence": 54.9,
+      "confidence": 55.3,
       "probabilities": {
-        "home": 54.9,
-        "draw": 22.0,
-        "away": 23.1,
+        "home": 55.3,
+        "draw": 21.9,
+        "away": 22.8,
         "over_1_5": 82.0,
-        "over_2_5": 60.5,
-        "under_3_5": 61.8,
-        "btts": 59.6
+        "over_2_5": 60.6,
+        "under_3_5": 61.7,
+        "btts": 59.5
       },
       "lambda": {
-        "home": 1.941,
-        "away": 1.19
+        "home": 1.954,
+        "away": 1.182
       },
       "elo": {
-        "home": 1520.4,
+        "home": 1528.3,
         "away": 1539.7
       },
       "best_safe": {
@@ -162071,12 +161666,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 54.9%",
-          "reason": "Elo Sporting Clube de Portugal 1520 مقابل Sport Lisboa e Benfica 1540"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 55.3%",
+          "reason": "Elo Sporting Clube de Portugal 1528 مقابل Sport Lisboa e Benfica 1540"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.94 - 1.19، Over 2.5 بنسبة 60.5%",
+          "text": "Lambda 1.95 - 1.18، Over 2.5 بنسبة 60.6%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -166175,39 +165770,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "0-1",
-      "confidence": 55.6,
+      "confidence": 56.0,
       "probabilities": {
-        "home": 19.2,
-        "draw": 25.3,
-        "away": 55.6,
-        "over_1_5": 68.8,
-        "over_2_5": 42.6,
-        "under_3_5": 78.2,
+        "home": 18.9,
+        "draw": 25.1,
+        "away": 56.0,
+        "over_1_5": 68.9,
+        "over_2_5": 42.7,
+        "under_3_5": 78.1,
         "btts": 43.9
       },
       "lambda": {
-        "home": 0.807,
-        "away": 1.576
+        "home": 0.802,
+        "away": 1.586
       },
       "elo": {
         "home": 1491.1,
-        "away": 1520.4
+        "away": 1528.3
       },
       "best_safe": {
         "label": "Under 3.5",
-        "probability": 78.2
+        "probability": 78.1
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 55.6%",
-          "reason": "Elo CD Santa Clara 1491 مقابل Sporting Clube de Portugal 1520"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Sporting Clube de Portugal بنسبة 56.0%",
+          "reason": "Elo CD Santa Clara 1491 مقابل Sporting Clube de Portugal 1528"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.81 - 1.58، Over 2.5 بنسبة 42.6%",
+          "text": "Lambda 0.8 - 1.59، Over 2.5 بنسبة 42.7%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -166238,7 +165833,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 78.2%"
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 78.1%"
         }
       ]
     },
@@ -166499,39 +166094,39 @@
       "lineups": "NEED_SOURCE",
       "corners": "NEED_SOURCE",
       "prediction": "2-0",
-      "confidence": 63.0,
+      "confidence": 62.6,
       "probabilities": {
-        "home": 63.0,
-        "draw": 20.7,
-        "away": 16.3,
-        "over_1_5": 79.3,
-        "over_2_5": 56.5,
-        "under_3_5": 65.9,
-        "btts": 52.3
+        "home": 62.6,
+        "draw": 20.8,
+        "away": 16.6,
+        "over_1_5": 79.2,
+        "over_2_5": 56.4,
+        "under_3_5": 66.0,
+        "btts": 52.4
       },
       "lambda": {
-        "home": 2.027,
-        "away": 0.923
+        "home": 2.013,
+        "away": 0.929
       },
       "elo": {
-        "home": 1508.7,
+        "home": 1500.8,
         "away": 1498.1
       },
       "best_safe": {
         "label": "Over 1.5",
-        "probability": 79.3
+        "probability": 79.2
       },
       "decision": "ABSTAIN",
       "news": [],
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز GD Estoril Praia بنسبة 63.0%",
-          "reason": "Elo GD Estoril Praia 1509 مقابل CF Estrela da Amadora 1498"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز GD Estoril Praia بنسبة 62.6%",
+          "reason": "Elo GD Estoril Praia 1501 مقابل CF Estrela da Amadora 1498"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.03 - 0.92، Over 2.5 بنسبة 56.5%",
+          "text": "Lambda 2.01 - 0.93، Over 2.5 بنسبة 56.4%",
           "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
         },
         {
@@ -166562,7 +166157,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.3%"
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.2%"
         }
       ]
     },
