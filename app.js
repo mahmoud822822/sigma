@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s);
 let lang=localStorage.getItem('sigma-lang')||'ar';
-let matches=[],history=[],accuracyData=null,accuracyLoading=false;
+let matches=[],history=[],accuracyData=null,accuracyLoading=false,calibrationData=null,calibrationLoading=false;
 const T={
  ar:{title:'سيجما',sub:'تحليل وتوقعات ذكية',golden:'الورقة الذهبية التلقائية',history:'سجل النتائج والتعلم الذاتي',search:'ابحث عن فريق...',allLeagues:'كل البطولات',allDates:'كل الأيام',matches:'ماتشات',strong:'اختيارات 65%+',goals:'متوسط فوق 2.5',accuracy:'دقة الفائز',noHistory:'لسه مفيش نتائج منتهية متسجلة للتعلم.',evidence:'الاستنتاج من الداتا والأخبار',cards:'بطاقات كل شيء',pick:'الاقتراح التلقائي',updated:'آخر تحديث',foot:'النسب تقديرية وليست ضماناً',correct:'صح',wrong:'غلط',yesterday:'أمس',today:'اليوم',tomorrow:'غداً',afterTomorrow:'بعد غداً',allTypes:'كل أنواع التوقع',typeWin:'فوز قوي',typeGoals:'أهداف',typeBtts:'BTTS',typeCorners:'ركنيات',typeStrong:'ثقة 65%+'},
  en:{title:'Sigma',sub:'Smart analysis & predictions',golden:'Automatic Golden Sheet',history:'Results & Self-Learning',search:'Search a team...',allLeagues:'All leagues',allDates:'All dates',matches:'Matches',strong:'65%+ picks',goals:'Avg Over 2.5',accuracy:'Winner accuracy',noHistory:'No finished results recorded for learning yet.',evidence:'Inference from data & news',cards:'Cards for everything',pick:'Automatic pick',updated:'Last update',foot:'Probabilities are estimates, not guarantees',correct:'Correct',wrong:'Wrong',yesterday:'Yesterday',today:'Today',tomorrow:'Tomorrow',afterTomorrow:'Day after',allTypes:'All prediction types',typeWin:'Strong win',typeGoals:'Goals',typeBtts:'BTTS',typeCorners:'Corners',typeStrong:'65%+ confidence'}
@@ -42,6 +42,74 @@ function bar(label,p){
  const cls=p>=65?'green':p>=50?'yellow':'red';
  return `<div class="bar-row"><span>${label}</span><div class="track"><div class="fill ${cls}" style="width:${p}%"></div></div><b>${p}%</b></div>`;
 }
+const escHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function bucketPct(b){
+  if(!b||!b.n)return null;
+  const r=Number(b.rate||0);
+  return Math.round(r>1?r:r*100);
+}
+function bucketText(b){
+  const pct=bucketPct(b);
+  return pct===null?'0/0':pct+'% '+b.hits+'/'+b.n;
+}
+function ensureCalibration(){
+  if(calibrationData||calibrationLoading)return;
+  calibrationLoading=true;
+  fetch('data/ledger/calibration.json?v='+Date.now())
+    .then(r=>r.ok?r.json():null)
+    .then(d=>{calibrationData=d||{error:true};calibrationLoading=false;render();})
+    .catch(()=>{calibrationData={error:true};calibrationLoading=false;});
+}
+function renderCalibration(){
+  let box=document.getElementById('calibrationBox');
+  if(!box){
+    box=document.createElement('div');
+    box.id='calibrationBox';
+    const acc=document.getElementById('accBreakdown');
+    const stats=$('#stats');
+    if(acc&&acc.after)acc.after(box);
+    else if(stats&&stats.after)stats.after(box);
+  }
+  if(!calibrationData){box.innerHTML='';return;}
+  const L=lang==='ar';
+  if(calibrationData.error){
+    box.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px;margin:10px 0">'+(L?'المعايرة المقفولة غير متاحة حاليًا':'Locked calibration unavailable')+'</div>';
+    return;
+  }
+  const counts=calibrationData.counts||{};
+  const locked=calibrationData.locked||{};
+  const legacySec=calibrationData.legacy||{};
+  const lockedOverall=locked.overall||{};
+  const legacyOverall=legacySec.overall||{};
+  const lockedPct=bucketPct(lockedOverall);
+  const chip=(label,b)=>'<div style="background:rgba(255,255,255,.05);border-radius:12px;padding:10px 4px;text-align:center"><b style="display:block;font-size:18px">'+bucketText(b)+'</b><span style="display:block;font-size:12px;line-height:1.5">'+escHtml(label)+'</span></div>';
+  const marketLabels={goals:L?'أهداف أكثر/أقل':'Over/Under goals',btts:'BTTS',win:L?'الفائز':'Winner',dc:L?'فرصة مزدوجة':'Double chance',corners:L?'ركنيات':'Corners',cards:L?'كروت':'Cards',handicap:L?'هانديكاب':'Handicap',team_goals:L?'أهداف فريق':'Team goals',parity:L?'زوجي/فردي':'Odd/Even'};
+  const markets=Object.keys(marketLabels)
+    .filter(k=>locked.by_kind&&locked.by_kind[k]&&locked.by_kind[k].n)
+    .map(k=>chip(marketLabels[k],locked.by_kind[k])).join('');
+  const roles=locked.roles||locked.by_role||locked.main||{};
+  const roleLabels={main:L?'الأساسي':'Main',safest:L?'الأأمن':'Safest',opportunity:L?'الفرصة':'Opportunity'};
+  const roleChips=Object.keys(roleLabels)
+    .filter(k=>roles[k]&&roles[k].n)
+    .map(k=>chip(roleLabels[k],roles[k])).join('');
+  const sampleNote=lockedOverall.n&&lockedOverall.n<30
+    ? '<div style="font-size:12px;opacity:.75;margin-top:8px">'+(L?'عينة صغيرة، النسبة للمتابعة فقط لحد ما العينة تكبر':'Small sample, treat the rate as provisional')+'</div>'
+    : '';
+  box.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px;margin:10px 0">'
+    +'<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><b>🔒 '+(L?'المعايرة المقفولة T2':'Locked calibration T2')+'</b><b style="font-size:18px;text-align:end">'
+    +(lockedPct===null?(L?'بانتظار أول تسوية':'Waiting for first settlement'):lockedPct+'% <small style="font-size:12px;opacity:.65">'+lockedOverall.hits+'/'+lockedOverall.n+'</small>')
+    +'</b></div>'
+    +'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">'
+    +'<div style="background:rgba(255,255,255,.05);border-radius:12px;padding:10px 4px;text-align:center"><b style="display:block;font-size:20px">'+(counts.checkpoint_records||0)+'</b><span style="font-size:12px">'+(L?'توقع مقفول':'Locked picks')+'</span></div>'
+    +'<div style="background:rgba(255,255,255,.05);border-radius:12px;padding:10px 4px;text-align:center"><b style="display:block;font-size:20px">'+(locked.settled_matches||0)+'</b><span style="font-size:12px">'+(L?'ماتش متسوي':'Settled matches')+'</span></div>'
+    +'<div style="background:rgba(255,255,255,.05);border-radius:12px;padding:10px 4px;text-align:center"><b style="display:block;font-size:20px">'+bucketText(legacyOverall)+'</b><span style="font-size:12px">Legacy · '+(legacySec.settled_matches||0)+' '+(L?'ماتش':'matches')+'</span></div>'
+    +'</div>'
+    +sampleNote
+    +(markets?'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">'+markets+'</div>'
+      :'<div style="font-size:12px;opacity:.75;margin-top:10px">'+(L?'أسواق وأدوار Locked هتظهر بعد أول تسوية حقيقية، من غير نسبة مضللة قبلها':'Locked markets and roles appear after the first real settlement')+'</div>')
+    +(roleChips?'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px">'+roleChips+'</div>':'')
+    +'</div>';
+}
 function render(){
  const t=T[lang];
  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
@@ -51,7 +119,8 @@ function render(){
  const strong=matches.filter(m=>bestPick(m).p>=65).length;
  const avgGoals=matches.length?Math.round(matches.reduce((s,m)=>s+m.over25,0)/matches.length):0;
  if(!accuracyData&&!accuracyLoading){accuracyLoading=true;fetch('data/sigma_accuracy.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(d=>{accuracyData=d;render();}).catch(()=>{});}
-const legacy=accuracyData&&accuracyData.legacy_prediction_log;
+ensureCalibration();
+ const legacy=accuracyData&&accuracyData.legacy_prediction_log;
 const winAcc=accuracyData&&accuracyData.archive&&accuracyData.archive.by_kind&&accuracyData.archive.by_kind.win;
 const acc=legacy&&legacy.n?Math.round(legacy.rate*100)+'%':'—';
 const accLabel=legacy&&legacy.n?t.accuracy+' '+legacy.hits+'/'+legacy.n+(winAcc&&winAcc.n?' · '+(lang==='ar'?'\u062d\u062f\u064a\u062b ':'recent ')+winAcc.hits+'/'+winAcc.n:''):t.accuracy;
@@ -70,8 +139,59 @@ const mainLine=mainAcc&&mainAcc.n?'<div style="font-size:12px;opacity:.75;margin
 accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px;margin:10px 0"><div style="display:flex;justify-content:space-between;align-items:center"><b>🎯 '+(lang==='ar'?'دقة التوقعات إجمالي':'Prediction accuracy total')+'</b><b style="font-size:20px">'+(tnAcc?Math.round(thAcc/tnAcc*100):0)+'% <small style="font-size:12px;opacity:.65">'+thAcc+'/'+tnAcc+'</small></b></div>'+mainLine+'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">'+chipsAcc+'</div></div>';
 }else{accBox.innerHTML='';}
 
- const golden=[...matches].map(m=>({m,p:bestPick(m)})).filter(x=>x.p.p>=60).sort((a,b)=>b.p.p-a.p.p).slice(0,8);
- $('#golden').innerHTML=golden.map(({m,p})=>`<div class="gold-card"><div>${name(m,'home')} × ${name(m,'away')}</div><div>${p.label}</div><b>${p.p}%</b></div>`).join('');
+ renderCalibration();
+ const goldenDay=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toLocaleDateString('en-CA');};
+ const goldenToday=goldenDay(0),goldenLimit=goldenDay(2);
+ let goldenPool=matches.filter(m=>m.date>=goldenToday&&m.date<=goldenLimit);
+ if(goldenPool.length<3)goldenPool=matches.filter(m=>m.date>=goldenToday);
+ const goldenKind=p=>p.label.includes('BTTS')?'btts':p.label.includes('2.5')?'goals':'win';
+ let goldenCand=goldenPool.map(m=>({m,p:bestPick(m)})).filter(x=>x.p.p>=65)
+   .sort((a,b)=>b.p.p-a.p.p||a.m.date.localeCompare(b.m.date));
+ if(goldenCand.length<3){
+   goldenCand=goldenPool.map(m=>({m,p:bestPick(m)})).filter(x=>x.p.p>=60)
+     .sort((a,b)=>b.p.p-a.p.p||a.m.date.localeCompare(b.m.date));
+ }
+ const golden=[],goldenLeagueCount={},goldenKindCount={};
+ for(const x of goldenCand){
+   const lg=x.m.league||'',kd=goldenKind(x.p);
+   if((goldenLeagueCount[lg]||0)>=2||(goldenKindCount[kd]||0)>=3)continue;
+   golden.push(x);
+   goldenLeagueCount[lg]=(goldenLeagueCount[lg]||0)+1;
+   goldenKindCount[kd]=(goldenKindCount[kd]||0)+1;
+   if(golden.length>=6)break;
+ }
+ if(golden.length<3){
+   for(const x of goldenCand){
+     if(!golden.includes(x))golden.push(x);
+     if(golden.length>=Math.min(3,goldenCand.length))break;
+   }
+ }
+ const goldenCombined=golden.slice(0,3).reduce((s,x)=>s*x.p.p/100,1);
+ const goldenReason=(m,p)=>{
+   const L=lang==='ar';
+   const ev=(L?(m.evidenceAr||''):(m.evidenceEn||m.evidenceAr||'')).trim();
+   if(p.label.includes('BTTS')){
+     const no=p.label.includes('No')||p.label.includes('لا');
+     return L?(no?'النموذج شايف فرصة فريق على الأقل يخرج من غير تسجيل أعلى':'النموذج شايف الفريقين عندهم فرصة تسجيل قوية')
+              :(no?'Model sees a stronger chance at least one team blanks':'Model sees both teams with a strong scoring chance');
+   }
+   if(p.label.includes('2.5')){
+     const under=p.label.includes('Under')||p.label.includes('تحت');
+     return L?(under?'إيقاع الأهداف المتوقع منخفض مقارنة بخط 2.5':'إيقاع الأهداف المتوقع أعلى من خط 2.5')
+              :(under?'Expected goal pace is below the 2.5 line':'Expected goal pace is above the 2.5 line');
+   }
+   return ev?ev.slice(0,140):(L?'النموذج مرجح الطرف ده في نتيجة الماتش':'Model favors this side in the match result');
+ };
+ const goldenRisk=p=>lang==='ar'?(p>=75?'مخاطرة أقل':p>=68?'مخاطرة متوسطة':'مخاطرة أعلى'):(p>=75?'Lower risk':p>=68?'Medium risk':'Higher risk');
+ $('#golden').innerHTML=((golden.length
+   ? '<div class="gold-card" style="grid-column:1/-1"><div><b>'+(lang==='ar'?'ورقة ذهبية: أقوى 3 اختيارات خلال 48 ساعة':'Golden sheet: top 3 picks in 48 hours')+'</b></div><div>'+(lang==='ar'?'احتمال نجاح الثلاثة معًا حسب النموذج':'Combined model chance for all three')+': <b>'+(goldenCombined*100).toFixed(1)+'%</b></div><div><small>'+(lang==='ar'?'اختيارات متنوعة حسب الدوري ونوع السوق، والنسب تقديرات مش ضمان':'Diversified by league and market; probabilities are estimates, not guarantees')+'</small></div></div>'
+   : '')
+   + golden.map(({m,p})=>'<div class="gold-card"><div><b>'+escHtml(name(m,'home'))+' × '+escHtml(name(m,'away'))+'</b></div>'
+      +'<div><small>'+escHtml(m.date)+' '+escHtml(m.time||'')+' · '+escHtml(league(m))+'</small></div>'
+      +'<div>'+escHtml(p.label)+'</div><b>'+p.p+'%</b>'
+      +'<div><small>'+escHtml(goldenReason(m,p))+'</small></div>'
+      +'<div><small>'+escHtml(goldenRisk(p.p))+'</small></div></div>').join('')
+ ) || '<div class="gold-card">'+(lang==='ar'?'لا توجد اختيارات ذهبية قوية خلال 48 ساعة':'No strong golden picks in the next 48 hours')+'</div>';
  const q=$('#search').value.trim().toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
  const dayStr=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toLocaleDateString('en-CA');};
  const dateOk=m=>!df||(df==='yesterday'&&m.date===dayStr(-1))||(df==='today'&&m.date===dayStr(0))||(df==='tomorrow'&&m.date===dayStr(1))||(df==='after'&&m.date===dayStr(2))||m.date===df;

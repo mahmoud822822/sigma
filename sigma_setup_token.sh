@@ -1,12 +1,22 @@
-#!/bin/bash
-# Sigma setup token - يحفظ التوكين من غير ما يظهر، ومن غير ما يتحفظ في الهيستوري
-# Run: bash sigma_setup_token.sh
-echo "هتلصق التوكين دلوقتي - مش هيبان وانت بتلصقه، ده طبيعي."
-echo "متحطش التوكين في الشات. هنا بس في Termux."
-read -s -p "Paste GitHub token (ghp_...): " TOK
-echo ""
-if [ -z "$TOK" ]; then echo "مكتبتش حاجة - ملغاة."; exit 1; fi
-printf "%s" "$TOK" > ~/token.txt
-chmod 600 ~/token.txt
-echo "اتحفظ في ~/token.txt - طوله: $(wc -c < ~/token.txt) حرف"
-echo "دلوقتي شغل: bash sigma_termux_rescue.sh"
+#!/usr/bin/env bash
+# Sigma token setup - 🧠 Mahmoud Emad
+# Reads the token hidden, sends it only to gh, and never stores or echoes it.
+set -euo pipefail
+
+if ! command -v gh >/dev/null 2>&1; then
+  echo "gh is not installed" >&2
+  exit 1
+fi
+
+printf 'Paste GitHub token (hidden): ' >&2
+IFS= read -rsp '' TOK
+printf '\n' >&2
+
+if [ -z "${TOK}" ]; then
+  echo "Empty token" >&2
+  exit 1
+fi
+
+printf '%s' "${TOK}" | gh auth login --hostname github.com --git-protocol https --with-token
+unset TOK
+gh auth status
