@@ -124,3 +124,87 @@ if(localStorage.getItem('sigma-theme')==='light')document.body.classList.add('li
 $('#notifyBtn').onclick=async()=>{if('Notification'in window){await Notification.requestPermission();notifyNew();}};
 ['search','leagueFilter','dateFilter','typeFilter','sortFilter'].forEach(id=>$('#'+id).addEventListener('input',render));
 load();setInterval(load,5*60*1000);
+
+/* BUILD225_DATE_CHIPS */
+(function(){
+  const byId = id => document.getElementById(id);
+  const dayString = off => {
+    const d = new Date();
+    d.setDate(d.getDate() + off);
+    return d.toLocaleDateString('en-CA');
+  };
+  function optionLabel(value){
+    const df = byId('dateFilter');
+    const option = df ? [...df.options].find(x => x.value === value) : null;
+    return option ? option.textContent.trim() : value;
+  }
+  function updateStatus(){
+    const df = byId('dateFilter');
+    if(!df) return;
+    document.querySelectorAll('.date-chip').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.value === df.value);
+    });
+    const vc = byId('visibleCount');
+    if(vc && Array.isArray(matches)){
+      const shown = document.querySelectorAll('.match-head').length;
+      const text = (lang === 'ar' ? 'عرض ' : 'Showing ') +
+        shown + ' / ' + matches.length;
+      if(vc.textContent !== text) vc.textContent = text;
+    }
+  }
+  function buildDateChips(){
+    const box = byId('dateChips');
+    const df = byId('dateFilter');
+    if(!box || !df || !Array.isArray(matches)) return;
+    const counts = {};
+    matches.forEach(m => { counts[m.date] = (counts[m.date] || 0) + 1; });
+    const items = [
+      ['', matches.length],
+      ['today', counts[dayString(0)] || 0],
+      ['tomorrow', counts[dayString(1)] || 0],
+      ['after', counts[dayString(2)] || 0]
+    ].filter((x, i) => i === 0 || x[1] > 0);
+    Object.keys(counts).sort().forEach(date => items.push([date, counts[date]]));
+    box.innerHTML = '';
+    items.forEach(([value, count]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'date-chip';
+      btn.dataset.value = value;
+      const label = ['', 'today', 'tomorrow', 'after'].includes(value)
+        ? optionLabel(value)
+        : new Date(value + 'T12:00:00').toLocaleDateString(
+            lang === 'ar' ? 'ar-EG' : 'en-GB',
+            {day:'numeric', month:'short'});
+      btn.textContent = label + ' · ' + count;
+      btn.onclick = () => {
+        df.value = value;
+        df.dispatchEvent(new Event('input', {bubbles:true}));
+        updateStatus();
+      };
+      box.appendChild(btn);
+    });
+    updateStatus();
+  }
+  const originalFillFilters = fillFilters;
+  fillFilters = function(){
+    originalFillFilters();
+    buildDateChips();
+  };
+  const reset = byId('resetFilters');
+  if(reset){
+    reset.onclick = () => {
+      ['search','leagueFilter','dateFilter','typeFilter'].forEach(id => {
+        const el = byId(id);
+        if(el) el.value = '';
+      });
+      const sort = byId('sortFilter');
+      if(sort) sort.value = 'time';
+      render();
+      updateStatus();
+    };
+  }
+  new MutationObserver(updateStatus).observe(
+    document.body, {childList:true, subtree:true});
+})();
+
