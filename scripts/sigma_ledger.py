@@ -100,6 +100,11 @@ def lead_days(snapshot):
     except Exception:
         return None
 
+def settlement_identity(settlement):
+    if not isinstance(settlement, dict):
+        return settlement
+    return {k: v for k, v in settlement.items() if k != "settled_at"}
+
 
 def wilson(hits, n):
     if not n:
@@ -306,6 +311,14 @@ def main():
     predictions = append_records(PREDICTIONS, predictions, new_predictions)
 
     existing_result_ids = {r.get("record_id") for r in results}
+    existing_result_keys = {
+        sha_obj({
+            "match_key": r.get("match_key"),
+            "snapshot_record_id": r.get("snapshot_record_id"),
+            "settlement": settlement_identity(r.get("settlement")),
+        })
+        for r in results
+    }
     new_results = []
     for snapshot in snapshots:
         settlement = snapshot.get("settlement")
@@ -315,9 +328,9 @@ def main():
         result_id = sha_obj({
             "match_key": snapshot.get("key"),
             "snapshot_record_id": snapshot_id,
-            "settlement": settlement,
+            "settlement": settlement_identity(settlement),
         })
-        if result_id in existing_result_ids:
+        if result_id in existing_result_ids or result_id in existing_result_keys:
             continue
         new_results.append({
             "schema_version": 1,
@@ -333,6 +346,7 @@ def main():
             "settlement": settlement,
         })
         existing_result_ids.add(result_id)
+        existing_result_keys.add(result_id)
 
     results = append_records(RESULTS, results, new_results)
     calibration, calibration_written = write_calibration(predictions, results, now)
