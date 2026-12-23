@@ -46,7 +46,7 @@ function render(){
  const t=T[lang];
  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
  $('#appTitle').textContent=t.title;$('#appSub').textContent=t.sub;$('#goldenTitle').textContent=t.golden;
- $('#historyTitle').textContent=t.history;$('#search').placeholder=t.search;$('#footNote').textContent=t.foot;
+ $('#historyTitle').textContent=t.history;$('#search').placeholder=t.search;$('#footNote').textContent=t.foot+' | \u{1F9E0} Mahmoud Emad';
  $('#langBtn').textContent=lang==='ar'?'EN':'عربي';
  const strong=matches.filter(m=>bestPick(m).p>=65).length;
  const avgGoals=matches.length?Math.round(matches.reduce((s,m)=>s+m.over25,0)/matches.length):0;
@@ -57,9 +57,9 @@ function render(){
  const golden=[...matches].map(m=>({m,p:bestPick(m)})).filter(x=>x.p.p>=60).sort((a,b)=>b.p.p-a.p.p).slice(0,8);
  $('#golden').innerHTML=golden.map(({m,p})=>`<div class="gold-card"><div>${name(m,'home')} × ${name(m,'away')}</div><div>${p.label}</div><b>${p.p}%</b></div>`).join('');
  const q=$('#search').value.trim().toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
- const dayStr=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toISOString().slice(0,10);};
+ const dayStr=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toLocaleDateString('en-CA');};
  const dateOk=m=>!df||(df==='yesterday'&&m.date===dayStr(-1))||(df==='today'&&m.date===dayStr(0))||(df==='tomorrow'&&m.date===dayStr(1))||(df==='after'&&m.date===dayStr(2))||m.date===df;
- const cornerP=m=>({'8-10':55,'8-11':58,'9-11':62,'9-12':65,'10-12':68,'10-13':72}[m.corners]||60);
+ const cornerP=m=>Number.isFinite(+m.cornersProb)&&+m.cornersProb>0?+m.cornersProb:({'8-10':55,'8-11':58,'9-11':62,'9-12':65,'10-12':68,'10-13':72}[m.corners]||0);
  const typeOk=m=>!tf||(tf==='win'&&Math.max(m.probs[0],m.probs[2])>=55)||(tf==='goals'&&Math.max(m.over25,100-m.over25)>=60)||(tf==='btts'&&Math.max(m.btts,100-m.btts)>=60)||(tf==='corners'&&cornerP(m)>=60)||(tf==='strong'&&bestPick(m).p>=65);
  let list=matches.filter(m=>(!lf||league(m)===lf)&&dateOk(m)&&typeOk(m)&&(!q||`${m.home} ${m.away} ${m.homeAr||''} ${m.awayAr||''}`.toLowerCase().includes(q)));
  if(sf==='confidence')list.sort((a,b)=>bestPick(b).p-bestPick(a).p);
@@ -83,19 +83,33 @@ function fillFilters(){
  const t=T[lang];
  const leagues=[...new Set(matches.map(league))],dates=[...new Set(matches.map(m=>m.date))].sort();
  $('#leagueFilter').innerHTML=`<option value="">${t.allLeagues}</option>`+leagues.map(x=>`<option>${x}</option>`).join('');
- $('#dateFilter').innerHTML=`<option value="">${t.allDates}</option><option value="yesterday">${t.yesterday}</option><option value="today">${t.today}</option><option value="tomorrow">${t.tomorrow}</option><option value="after">${t.afterTomorrow}</option>`+dates.map(x=>`<option>${x}</option>`).join('');
+ $('#dateFilter').innerHTML=`<option value="">${t.allDates}</option><option value="today">${t.today}</option><option value="tomorrow">${t.tomorrow}</option><option value="after">${t.afterTomorrow}</option>`+dates.map(x=>`<option>${x}</option>`).join('');
  $('#typeFilter').innerHTML=`<option value="">${t.allTypes}</option><option value="win">${t.typeWin}</option><option value="goals">${t.typeGoals}</option><option value="btts">${t.typeBtts}</option><option value="corners">${t.typeCorners}</option><option value="strong">${t.typeStrong}</option>`;
 }
 async function load(){
+ const today=new Date().toLocaleDateString('en-CA');
+ let generatedAt='';
  try{
-  const bust='?v='+Date.now();
-  matches=await(await fetch('predictions.json'+bust)).json()
-    .catch(async()=>await(await fetch('data/matches.json'+bust)).json());
-  history=await(await fetch('history.json'+bust)).json()
-    .catch(async()=>await(await fetch('data/history.json'+bust)).json().catch(()=>[]));
- }catch(e){matches=[];history=[];}
- $('#updatedAt').textContent=T[lang].updated+': '+new Date().toLocaleString(lang==='ar'?'ar-EG':'en-GB');
- fillFilters();render();notifyNew();
+  const r=await fetch('predictions.json?v='+Date.now());if(!r.ok)throw 0;
+  const data=await r.json();
+  matches=Array.isArray(data)?data:[STRIPPED]
+  generatedAt=data.generated_at||'';
+ }catch(e){
+  const r=await fetch('data/matches.json?v='+Date.now());
+  const data=await r.json().catch(()=>[]);
+  matches=Array.isArray(data)?data:[STRIPPED]
+ }
+ matches=matches.filter(m=>m&&m.date>=today)
+  .sort((a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||'')));
+ try{history=await(await fetch('data/history.json?v='+Date.now())).json()}
+ catch(e){history=[]}
+ if(!Array.isArray(history))history=history.matches||history.history||[];
+ fillFilters();
+ $('#dateFilter').value=matches.some(m=>m.date===today)?'today':'';
+ render();
+ $('#updatedAt').textContent=generatedAt
+  ?new Date(generatedAt).toLocaleString(lang==='ar'?'ar-EG':'en-GB'):'—';
+ notifyNew();
 }
 function notifyNew(){
  if(!('Notification'in window)||Notification.permission!=='granted')return;
