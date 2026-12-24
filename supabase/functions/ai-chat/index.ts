@@ -25,7 +25,7 @@ async function openAICompatible(url: string, key: string, model: string, message
 }
 async function gemini(message: string, context: unknown) {
   const key=env("GEMINI_API_KEY"); if(!key) throw new Error("not configured");
-  const model=env("GEMINI_MODEL")||"gemini-2.5-flash-lite";
+  const model=env("GEMINI_MODEL")||"gemini-3.5-flash-lite";
   const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,{
     method:"POST",headers:{"Content-Type":"application/json"},
     body:JSON.stringify({systemInstruction:{parts:[{text:SYSTEM}]},contents:[{role:"user",parts:[{text:`${message}\n\nسياق سيجما:\n${JSON.stringify(context).slice(0,30000)}`}]}],generationConfig:{temperature:0.2}})});
@@ -92,7 +92,7 @@ Deno.serve(async (req) => {
   for(const name of order){
     try{
       const answer=await providers[name](message,body.context||{});
-      if(answer.trim()) return json({answer,provider:name,build:"BUILD237"});
+      if(answer.trim()) return json({answer,provider:name,build:"BUILD238"});
       errors.push(`${name}: empty`);
     }catch(e){ errors.push(`${name}: ${String(e).slice(0,160)}`); }
   }
