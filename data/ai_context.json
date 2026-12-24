@@ -1,6 +1,6 @@
 {
-  "build": "BUILD241",
-  "generated_at": "2026-12-24T01:47:13.275317+00:00",
+  "build": "BUILD243",
+  "generated_at": "2026-12-24T01:58:10.373825+00:00",
   "matches": [
     {
       "match": "Aston Villa × Leeds United FC",
@@ -1443,29 +1443,211 @@
       "probability_saturated": true
     }
   ],
-  "strong_picks": [],
+  "strong_picks": [
+    {
+      "match": "FC Porto × CD Nacional",
+      "market": "فوز الأرض",
+      "family": "winner",
+      "probability": 78.2,
+      "kickoff": "2026-12-27",
+      "kickoff_iso": "2026-12-27",
+      "league": "Portuguese Primeira Liga",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Ahly SC × Al Ittihad Alexandria",
+      "market": "فوز الأرض",
+      "family": "winner",
+      "probability": 76.5,
+      "kickoff": "2026-12-28",
+      "kickoff_iso": "2026-12-28",
+      "league": "Egyptian Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Aston Villa FC × Liverpool FC",
+      "market": "فوق 2.5 أهداف",
+      "family": "over25",
+      "probability": 72.5,
+      "kickoff": "2026-12-30",
+      "kickoff_iso": "2026-12-30",
+      "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Aston Villa FC × Liverpool FC",
+      "market": "BTTS نعم",
+      "family": "btts_yes",
+      "probability": 71.2,
+      "kickoff": "2026-12-30",
+      "kickoff_iso": "2026-12-30",
+      "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Vitória Guimarães × Rio Ave FC",
+      "market": "فوز الأرض",
+      "family": "winner",
+      "probability": 69.7,
+      "kickoff": "2026-12-27",
+      "kickoff_iso": "2026-12-27",
+      "league": "Portuguese Primeira Liga",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Ipswich Town FC × Chelsea FC",
+      "market": "فوز الضيف",
+      "family": "winner",
+      "probability": 69.5,
+      "kickoff": "2026-12-30",
+      "kickoff_iso": "2026-12-30",
+      "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Ipswich Town FC × Chelsea FC",
+      "market": "فوق 2.5 أهداف",
+      "family": "over25",
+      "probability": 69.3,
+      "kickoff": "2026-12-30",
+      "kickoff_iso": "2026-12-30",
+      "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Blackburn Rovers FC × Birmingham City FC",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 67.7,
+      "kickoff": "2026-12-26",
+      "kickoff_iso": "2026-12-26",
+      "league": "English Championship",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "CD Santa Clara × CF Estrela da Amadora",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 67.2,
+      "kickoff": "2026-12-27",
+      "kickoff_iso": "2026-12-27",
+      "league": "Portuguese Primeira Liga",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "El Gouna FC × Ghazl Al Mahalla",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 67.0,
+      "kickoff": "2026-12-28",
+      "kickoff_iso": "2026-12-28",
+      "league": "Egyptian Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Manchester United FC × Nottingham Forest FC",
+      "market": "فوق 2.5 أهداف",
+      "family": "over25",
+      "probability": 66.2,
+      "kickoff": "2026-12-27",
+      "kickoff_iso": "2026-12-27",
+      "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Everton FC × Sunderland AFC",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 65.5,
+      "kickoff": "2026-12-26",
+      "kickoff_iso": "2026-12-26",
+      "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Newcastle United FC × Manchester City FC",
+      "market": "BTTS نعم",
+      "family": "btts_yes",
+      "probability": 65.5,
+      "kickoff": "2026-12-26",
+      "kickoff_iso": "2026-12-26",
+      "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Casa Pia AC × FC Famalicão",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 65.1,
+      "kickoff": "2026-12-27",
+      "kickoff_iso": "2026-12-27",
+      "league": "Portuguese Primeira Liga",
+      "source_file": "predictions_2027_clean.json"
+    }
+  ],
   "golden": {
-    "window_hours": 48,
-    "picks": [],
-    "combined_probability": 0,
-    "status": "no_eligible"
+    "window_hours": 72,
+    "window_label": "next_round",
+    "selection_days": 2,
+    "picks": [
+      {
+        "match": "Blackburn Rovers FC × Birmingham City FC",
+        "market": "تحت 2.5 أهداف",
+        "family": "under25",
+        "probability": 67.7,
+        "kickoff": "2026-12-26",
+        "kickoff_iso": "2026-12-26",
+        "league": "English Championship",
+        "source_file": "predictions_2027_clean.json"
+      },
+      {
+        "match": "Everton FC × Sunderland AFC",
+        "market": "تحت 2.5 أهداف",
+        "family": "under25",
+        "probability": 65.5,
+        "kickoff": "2026-12-26",
+        "kickoff_iso": "2026-12-26",
+        "league": "English Premier League",
+        "source_file": "predictions_2027_clean.json"
+      },
+      {
+        "match": "Newcastle United FC × Manchester City FC",
+        "market": "BTTS نعم",
+        "family": "btts_yes",
+        "probability": 65.5,
+        "kickoff": "2026-12-26",
+        "kickoff_iso": "2026-12-26",
+        "league": "English Premier League",
+        "source_file": "predictions_2027_clean.json"
+      }
+    ],
+    "combined_probability": 29.0,
+    "status": "eligible"
   },
   "owner": "🧠 Mahmoud Emad",
+  "canonical243": {
+    "source": "data/predictions_2027_clean.json",
+    "today_cairo": "2026-12-24",
+    "matches_total": 2026,
+    "upcoming": 2026,
+    "candidates_7d": 14,
+    "strong_matches_7d": 12
+  },
   "truth_rules": [
     "Use only fixtures and fields present in this Sigma context.",
     "If the exact fixture or market breakdown is absent, say unavailable or ABSTAIN; do not invent probabilities.",
     "Probabilities above 90 are saturated and must not be presented as safe picks.",
     "Value is ABSTAIN when real odds are absent."
   ],
-  "quality241": {
-    "generated_at": "2026-12-24T01:47:13.275317+00:00",
-    "raw_matches": 14825,
-    "contaminated_excluded": 2096,
+  "quality243": {
+    "generated_at": "2026-12-24T01:58:10.373825+00:00",
+    "raw_matches": 14830,
+    "contaminated_excluded": 2101,
     "upcoming_raw": 621,
     "upcoming_deduped": 492,
     "context_matches": 160,
-    "strong_eligible": 0,
-    "golden_eligible": 0,
-    "guard": "BUILD241"
+    "strong_eligible": 14,
+    "golden_eligible": 3,
+    "guard": "BUILD243"
   }
 }

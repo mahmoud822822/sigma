@@ -3,7 +3,7 @@
   const cfg = window.SIGMA_AI_CONFIG || {};
 const sigma240Time=v=>{const m=String(v||"").match(/\d{4}-\d\d-\d\d(?:[ T]\d\d:\d\d)?/);return m?Date.parse(m[0].replace(" ","T")):NaN;};
 const sigma240Eligible=(p,hours)=>{const t=sigma240Time(p.kickoff_iso||p.kickoff);const pr=Number(p.probability);const now=Date.now();return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+hours*3600e3&&pr>=65&&pr<=90;};
-const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,48)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD241"}};};
+const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,72)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD243"}};};
 
   const state = {health:null, context:null, model:null, value:null, agents:null};
   const $ = (s,r=document)=>r.querySelector(s);
@@ -43,9 +43,9 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
       return `حالة البيانات: ${h.status||"غير معروفة"}\nآخر فحص: ${h.generated_at_cairo||h.generated_at||"غير معروف"}\nماتشات مكتشفة: ${h.matches_detected ?? "غير معروف"}\nLocked settled: ${h.locked_settled ?? "غير معروف"}\nتحذيرات: ${(h.warnings||[]).join("، ")||"لا يوجد تحذير مسجل"}`;
     }
     if(/ذهب|golden|48/.test(s)){
-      const g=c.golden||{};g.picks=(g.picks||[]).filter(x=>sigma240Eligible(x,48));
-      if(!g.picks || !g.picks.length) return "الورقة الذهبية: ABSTAIN. لا توجد اختيارات مؤهلة داخل 48 ساعة فعليًا حسب آخر فحص، ومش هخترع ورقة.";
-      return "الورقة الذهبية داخل 48 ساعة فعليًا:\n"+g.picks.map((p,i)=>`${i+1}) ${p.match} — ${p.market||"اختيار"} ${p.probability}%`).join("\n")+`\nاحتمال نجاحهم معًا: ${g.combined_probability}%\nده احتمال نموذج، مش ضمان ولا قيمة من غير أودز.`;
+      const g=c.golden||{};g.picks=(g.picks||[]).filter(x=>sigma240Eligible(x,72));
+      if(!g.picks || !g.picks.length) return "الورقة الذهبية: ABSTAIN. لا توجد اختيارات مؤهلة داخل الجولة القادمة فعليًا حسب آخر فحص، ومش هخترع ورقة.";
+      return "الورقة الذهبية داخل الجولة القادمة فعليًا:\n"+g.picks.map((p,i)=>`${i+1}) ${p.match} — ${p.market||"اختيار"} ${p.probability}%`).join("\n")+`\nاحتمال نجاحهم معًا: ${g.combined_probability}%\nده احتمال نموذج، مش ضمان ولا قيمة من غير أودز.`;
     }
     if(/دق|معاير|brier|نموذج|model/.test(s)){
       if(m.status!=="ok") return `مختبر النموذج: ${m.status||"غير جاهز"}. ${m.reason||"محتاج بيانات تاريخية بصيغة مفهومة."} ومش هعرض دقة وهمية.`;
@@ -76,7 +76,7 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
     const local=localAnswer(q);
     if(local){ addMsg(local+"
 
-— Sigma local · BUILD241"); return; }
+— Sigma local · BUILD243"); return; }
     if(!cfg.endpoint){ addMsg("العقل المحلي شغال، لكن AI Gateway لسه مش مربوط."); return; }
     addMsg("بفكر وبراجع بيانات سيجما…");
     const visible=(document.body.innerText||"").slice(0,6000);

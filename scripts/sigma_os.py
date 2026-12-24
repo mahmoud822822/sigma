@@ -346,14 +346,14 @@ def main():
         warnings.append("locked_settled غير معلن في البيانات الحالية")
     status = "degraded" if source_status=="degraded" or not matches else "ok"
     health = {
-        "build":"BUILD241","status":status,"source_status":source_status,
+        "build":"BUILD243","status":status,"source_status":source_status,
         "generated_at":NOW.isoformat(),"generated_at_cairo":cairo_time(NOW),
         "matches_detected":len(matches),"data_files":files,
         "locked_settled":locked_settled,"warnings":warnings,
         "golden_status":golden["status"],"model_status":model["status"],"value_status":value["status"],
         "owner":"🧠 Mahmoud Emad"
     }
-    context = {"build":"BUILD241","generated_at":NOW.isoformat(),"matches":matches[:500],
+    context = {"build":"BUILD243","generated_at":NOW.isoformat(),"matches":matches[:500],
                "strong_picks":strong,"golden":golden,"owner":"🧠 Mahmoud Emad"}
     agents = {"generated_at":NOW.isoformat(),"agents":[
         {"name":"حارس البيانات","status":status,"note":f"{len(matches)} ماتش مكتشف، المصدر {source_status}"},
@@ -363,7 +363,7 @@ def main():
         {"name":"الورقة الذهبية","status":golden["status"],"note":f"{len(golden['picks'])} اختيار داخل 48 ساعة، المشترك {golden['combined_probability']}"},
         {"name":"المخاطر","status":"ok","note":"ABSTAIN لأي اقتراح أقل من 60%، ولا VALUE من غير أودز"},
     ]}
-    # BUILD241 truth guard
+    # BUILD243 truth guard
     import re as _re241
     from datetime import datetime as _dt241, timezone as _tz241, timedelta as _td241
     def _parse241(v):
@@ -469,7 +469,142 @@ def main():
         "combined_probability": round(_combined241 * 100, 1) if _golden_picks241 else 0,
         "status": "eligible" if _golden_picks241 else "no_eligible",
     }
-    context["build"] = "BUILD241"
+
+    def canonical_picks243(now=None):
+        import json, re
+        from pathlib import Path
+        from datetime import datetime, timezone, timedelta
+        now = now or datetime.now(timezone.utc)
+        today = (now + timedelta(hours=2)).date()
+        path = Path("data/predictions_2027_clean.json")
+        stats = {"source": str(path), "today_cairo": str(today)}
+        if not path.exists():
+            stats["missing"] = True
+            return [], stats
+        try:
+            obj = json.loads(path.read_text(errors="ignore"))
+        except Exception as e:
+            stats["error"] = str(e)
+            return [], stats
+        matches = obj.get("matches", []) if isinstance(obj, dict) else obj
+        if not isinstance(matches, list):
+            matches = []
+        picks = []
+        upcoming_count = 0
+        for m in matches:
+            if not isinstance(m, dict):
+                continue
+            dm = re.search(r"\d{4}-\d\d-\d\d", str(m.get("date") or m.get("kickoff") or m.get("kickoff_iso") or ""))
+            if not dm:
+                continue
+            try:
+                d = datetime.fromisoformat(dm.group(0)).date()
+            except Exception:
+                continue
+            if d < today:
+                continue
+            upcoming_count += 1
+            if d > today + timedelta(days=7):
+                continue
+            p = m.get("probabilities") or {}
+            if not isinstance(p, dict):
+                continue
+            match = f"{m.get('home')} × {m.get('away')}"
+            league = m.get("league_clean") or m.get("league")
+            def add(market, prob, family):
+                if isinstance(prob, bool) or not isinstance(prob, (int, float)):
+                    return
+                prob = float(prob)
+                if 0 < prob <= 1:
+                    prob *= 100
+                if 65 <= prob <= 90:
+                    picks.append({
+                        "match": match,
+                        "market": market,
+                        "family": family,
+                        "probability": round(prob, 1),
+                        "kickoff": str(d),
+                        "kickoff_iso": str(d),
+                        "league": league,
+                        "source_file": "predictions_2027_clean.json",
+                    })
+            add("فوز الأرض", p.get("home"), "winner")
+            add("تعادل", p.get("draw"), "winner")
+            add("فوز الضيف", p.get("away"), "winner")
+            over25 = p.get("over_2_5")
+            if isinstance(over25, (int, float)):
+                add("فوق 2.5 أهداف", over25, "over25")
+                add("تحت 2.5 أهداف", 100 - float(over25), "under25")
+            btts = p.get("btts")
+            if isinstance(btts, (int, float)):
+                add("BTTS نعم", btts, "btts_yes")
+                add("BTTS لا", 100 - float(btts), "btts_no")
+        picks = sorted(picks, key=lambda x: (-x["probability"], x["kickoff"], x["match"]))
+        stats.update({
+            "matches_total": len(matches),
+            "upcoming": upcoming_count,
+            "candidates_7d": len(picks),
+            "strong_matches_7d": len({(p["match"].lower(), p["kickoff"]) for p in picks}),
+        })
+        return picks, stats
+
+    def select_golden243(picks, now=None):
+        import re
+        from datetime import datetime, timezone, timedelta
+        now = now or datetime.now(timezone.utc)
+        today = (now + timedelta(hours=2)).date()
+        pool = []
+        for p in picks:
+            dm = re.search(r"\d{4}-\d\d-\d\d", str(p.get("kickoff_iso") or p.get("kickoff") or ""))
+            if not dm:
+                continue
+            try:
+                d = datetime.fromisoformat(dm.group(0)).date()
+            except Exception:
+                continue
+            if today <= d <= today + timedelta(days=2):
+                pool.append(p)
+        selected, used, families = [], set(), {}
+        for p in pool:
+            key = p["match"].lower()
+            family = p.get("family") or "unknown"
+            if key in used or families.get(family, 0) >= 2:
+                continue
+            selected.append(p)
+            used.add(key)
+            families[family] = families.get(family, 0) + 1
+            if len(selected) == 3:
+                break
+        if len(selected) < 3:
+            for p in pool:
+                if p["match"].lower() in used:
+                    continue
+                selected.append(p)
+                used.add(p["match"].lower())
+                if len(selected) == 3:
+                    break
+        return selected
+
+    _canonical243, _canonical_stats243 = canonical_picks243(_now241)
+    if _canonical243:
+        _strong241 = _canonical243[:20]
+        _selected243 = select_golden243(_canonical243, _now241)
+        if _selected243:
+            _golden_picks241 = _selected243
+            _combined243 = 1.0
+            for _p in _selected243:
+                _combined243 *= float(_p.get("probability", 0)) / 100.0
+            _golden241 = {
+                "window_hours": 72,
+                "window_label": "next_round",
+                "selection_days": 2,
+                "picks": _selected243,
+                "combined_probability": round(_combined243 * 100, 1),
+                "status": "eligible",
+            }
+    context["canonical243"] = _canonical_stats243
+
+    context["build"] = "BUILD243"
     context["matches"] = _context_matches241
     context["strong_picks"] = _strong241
     context["golden"] = _golden241
@@ -479,7 +614,7 @@ def main():
         "Probabilities above 90 are saturated and must not be presented as safe picks.",
         "Value is ABSTAIN when real odds are absent.",
     ]
-    context["quality241"] = {
+    context["quality243"] = {
         "generated_at": context.get("generated_at"),
         "raw_matches": len(_source241),
         "contaminated_excluded": _contaminated241,
@@ -488,14 +623,14 @@ def main():
         "context_matches": len(_context_matches241),
         "strong_eligible": len(_strong241),
         "golden_eligible": len(_golden_picks241),
-        "guard": "BUILD241",
+        "guard": "BUILD243",
     }
-    health["build"] = "BUILD241"
-    health["ui_build"] = "BUILD241"
+    health["build"] = "BUILD243"
+    health["ui_build"] = "BUILD243"
     health["strong_status"] = "eligible" if _strong241 else "no_eligible"
     health["golden_status"] = _golden241["status"]
     health["prediction_status"] = "model_only" if _strong241 and _golden_picks241 else "ABSTAIN"
-    health["context_guard"] = "BUILD241"
+    health["context_guard"] = "BUILD243"
     if not _strong241 or health.get("value_status") == "no_odds" or health.get("locked_settled") == 0:
         health["status"] = "degraded"
     for name,obj in [("health.json",health),("ai_context.json",context),("model_lab.json",model),

@@ -184,14 +184,14 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
  };
  const goldenRisk=p=>lang==='ar'?(p>=75?'مخاطرة أقل':p>=68?'مخاطرة متوسطة':'مخاطرة أعلى'):(p>=75?'Lower risk':p>=68?'Medium risk':'Higher risk');
  $('#golden').innerHTML=((golden.length
-   ? '<div class="gold-card" style="grid-column:1/-1"><div><b>'+(lang==='ar'?'ورقة ذهبية: أقوى 3 اختيارات خلال 48 ساعة':'Golden sheet: top 3 picks in 48 hours')+'</b></div><div>'+(lang==='ar'?'احتمال نجاح الثلاثة معًا حسب النموذج':'Combined model chance for all three')+': <b>'+(goldenCombined*100).toFixed(1)+'%</b></div><div><small>'+(lang==='ar'?'اختيارات متنوعة حسب الدوري ونوع السوق، والنسب تقديرات مش ضمان':'Diversified by league and market; probabilities are estimates, not guarantees')+'</small></div></div>'
+   ? '<div class="gold-card" style="grid-column:1/-1"><div><b>'+(lang==='ar'?'ورقة ذهبية: أقوى 3 اختيارات في الجولة القادمة':'Golden sheet: top 3 picks in the next round')+'</b></div><div>'+(lang==='ar'?'احتمال نجاح الثلاثة معًا حسب النموذج':'Combined model chance for all three')+': <b>'+(goldenCombined*100).toFixed(1)+'%</b></div><div><small>'+(lang==='ar'?'اختيارات متنوعة حسب الدوري ونوع السوق، والنسب تقديرات مش ضمان':'Diversified by league and market; probabilities are estimates, not guarantees')+'</small></div></div>'
    : '')
    + golden.map(({m,p})=>'<div class="gold-card"><div><b>'+escHtml(name(m,'home'))+' × '+escHtml(name(m,'away'))+'</b></div>'
       +'<div><small>'+escHtml(m.date)+' '+escHtml(m.time||'')+' · '+escHtml(league(m))+'</small></div>'
       +'<div>'+escHtml(p.label)+'</div><b>'+p.p+'%</b>'
       +'<div><small>'+escHtml(goldenReason(m,p))+'</small></div>'
       +'<div><small>'+escHtml(goldenRisk(p.p))+'</small></div></div>').join('')
- ) || '<div class="gold-card">'+(lang==='ar'?'لا توجد اختيارات ذهبية قوية خلال 48 ساعة':'No strong golden picks in the next 48 hours')+'</div>';
+ ) || '<div class="gold-card">'+(lang==='ar'?'لا توجد اختيارات ذهبية قوية في الجولة القادمة':'No strong golden picks in the next the next round')+'</div>';
  const q=$('#search').value.trim().toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
  const dayStr=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toLocaleDateString('en-CA');};
  const dateOk=m=>!df||(df==='yesterday'&&m.date===dayStr(-1))||(df==='today'&&m.date===dayStr(0))||(df==='tomorrow'&&m.date===dayStr(1))||(df==='after'&&m.date===dayStr(2))||m.date===df;
