@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T20:31:13",
-  "count": 2018,
-  "duplicate_count": 163,
+  "generated_at": "2026-12-24T00:36:22",
+  "count": 2026,
+  "duplicate_count": 168,
   "by_league": {
-    "Egyptian Premier League": 56,
+    "Egyptian Premier League": 53,
     "English Championship": 288,
     "English Premier League": 220,
     "Portuguese Primeira Liga": 176,
@@ -11,283 +11,31 @@
     "French Ligue 1": 180,
     "Italian Serie A": 220,
     "Spanish La Liga": 210,
-    "Dutch Eredivisie": 155,
+    "Dutch Eredivisie": 157,
     "German Bundesliga": 200,
     "German 2. Bundesliga": 162,
-    "Turkish Super Lig": 34,
+    "Turkish Super Lig": 43,
     "UEFA Champions League": 36,
     "UEFA Europa League": 36
   },
   "by_source_tier": {
-    "SOURCE_NAMED_PITCHAPI": 164,
+    "SOURCE_NAMED_PITCHAPI": 170,
     "SOURCE_NAMED_OPENFOOTBALL": 1623,
-    "SOURCE_NAMED_FOOTBALL_DATA": 42,
+    "SOURCE_NAMED_FOOTBALL_DATA": 44,
     "SOURCE_NAMED_OPENLIGADB": 182,
     "SOURCE_NAMED_ESPN": 7
   },
   "by_source_file": {
-    "data/fixtures_live.json": 249,
+    "data/fixtures_live.json": 260,
     "data/all_matches_v3.json": 1603,
     "data/pending.json": 20,
     "data/sigma_bulk_predictions.json": 20,
-    "data/cards_simple.json": 126
+    "data/cards_simple.json": 123
   },
   "missing_leagues_need_source": [
     "UEFA Conference League"
   ],
   "matches": [
-    {
-      "date": "2026-12-23",
-      "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
-      "home": "Al Masry SC",
-      "away": "El Gouna FC",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-0",
-      "confidence": 55.5,
-      "probabilities": {
-        "home": 55.5,
-        "draw": 29.2,
-        "away": 15.3,
-        "over_1_5": 54.6,
-        "over_2_5": 27.7,
-        "under_3_5": 88.7,
-        "btts": 30.0
-      },
-      "lambda": {
-        "home": 1.296,
-        "away": 0.533
-      },
-      "elo": {
-        "home": 1565.6,
-        "away": 1463.1
-      },
-      "best_safe": {
-        "label": "Under 3.5",
-        "probability": 88.7
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Al Masry SC بنسبة 55.5%",
-          "reason": "Elo Al Masry SC 1566 مقابل El Gouna FC 1463"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.3 - 0.53، Over 2.5 بنسبة 27.7%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.8/0.614، دفاع 0.847/0.938",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 88.7%"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-23",
-      "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
-      "home": "Smouha SC",
-      "away": "Pyramids FC",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "0-1",
-      "confidence": 50.1,
-      "probabilities": {
-        "home": 20.1,
-        "draw": 29.8,
-        "away": 50.1,
-        "over_1_5": 57.2,
-        "over_2_5": 30.2,
-        "under_3_5": 87.1,
-        "btts": 34.9
-      },
-      "lambda": {
-        "home": 0.673,
-        "away": 1.247
-      },
-      "elo": {
-        "home": 1469.5,
-        "away": 1508.5
-      },
-      "best_safe": {
-        "label": "Under 3.5",
-        "probability": 87.1
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Pyramids FC بنسبة 50.1%",
-          "reason": "Elo Smouha SC 1470 مقابل Pyramids FC 1508"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.67 - 1.25، Over 2.5 بنسبة 30.2%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.635/1.202، دفاع 0.899/0.691",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 87.1%"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-23",
-      "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
-      "home": "Zamalek SC",
-      "away": "Tala'ea El Gaish",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "1-0",
-      "confidence": 62.5,
-      "probabilities": {
-        "home": 62.5,
-        "draw": 21.5,
-        "away": 15.9,
-        "over_1_5": 76.2,
-        "over_2_5": 52.1,
-        "under_3_5": 70.1,
-        "btts": 48.6
-      },
-      "lambda": {
-        "home": 1.915,
-        "away": 0.844
-      },
-      "elo": {
-        "home": 1617.8,
-        "away": 1500.0
-      },
-      "best_safe": {
-        "label": "Over 1.5",
-        "probability": 76.2
-      },
-      "decision": "ABSTAIN",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Zamalek SC بنسبة 62.5%",
-          "reason": "Elo Zamalek SC 1618 مقابل Tala'ea El Gaish 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.91 - 0.84، Over 2.5 بنسبة 52.1%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.095/1.0، دفاع 0.834/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "الأضمن حسابيا Over 1.5 بنسبة 76.2%"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
     {
       "date": "2026-12-24",
       "league": "الدوري المصري",
@@ -60350,6 +60098,174 @@
     },
     {
       "date": "2027-02-07",
+      "league": "الدوري الهولندي",
+      "league_raw": "Dutch Eredivisie",
+      "home": "AZ",
+      "away": "FC Utrecht",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 49.6,
+      "probabilities": {
+        "home": 49.6,
+        "draw": 22.5,
+        "away": 27.9,
+        "over_1_5": 83.3,
+        "over_2_5": 62.6,
+        "under_3_5": 59.6,
+        "btts": 62.8
+      },
+      "lambda": {
+        "home": 1.873,
+        "away": 1.356
+      },
+      "elo": {
+        "home": 1490.0,
+        "away": 1495.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 83.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز AZ بنسبة 49.6%",
+          "reason": "Elo AZ 1490 مقابل FC Utrecht 1495"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.87 - 1.36، Over 2.5 بنسبة 62.6%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.117/1.126، دفاع 1.074/1.062",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.3%"
+        }
+      ],
+      "league_clean": "Dutch Eredivisie",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري الهولندي",
+      "league_raw": "Dutch Eredivisie",
+      "home": "Feyenoord Rotterdam",
+      "away": "PEC Zwolle",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "3-1",
+      "confidence": 76.9,
+      "probabilities": {
+        "home": 76.9,
+        "draw": 13.1,
+        "away": 10.0,
+        "over_1_5": 92.0,
+        "over_2_5": 78.5,
+        "under_3_5": 40.2,
+        "btts": 63.2
+      },
+      "lambda": {
+        "home": 3.087,
+        "away": 1.087
+      },
+      "elo": {
+        "home": 1461.7,
+        "away": 1482.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 92.0
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 3-1، أعلى احتمال فوز Feyenoord Rotterdam بنسبة 76.9%",
+          "reason": "Elo Feyenoord Rotterdam 1462 مقابل PEC Zwolle 1482"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 3.09 - 1.09، Over 2.5 بنسبة 78.5%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.355/0.855، دفاع 1.119/1.462",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 92.0%"
+        }
+      ],
+      "league_clean": "Dutch Eredivisie",
+      "source_tier": "SOURCE_NAMED_FOOTBALL_DATA",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
       "league": "الدوري الفرنسي",
       "league_raw": "French Ligue 1",
       "home": "Paris Saint-Germain FC",
@@ -63119,6 +63035,762 @@
       "league_clean": "Spanish La Liga",
       "source_tier": "SOURCE_NAMED_OPENFOOTBALL",
       "source_priority": 120
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Alanyaspor",
+      "away": "Eyüpspor",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 47.8,
+      "probabilities": {
+        "home": 47.8,
+        "draw": 25.1,
+        "away": 27.2,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.575,
+        "away": 1.124
+      },
+      "elo": {
+        "home": 1492.2,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Alanyaspor بنسبة 47.8%",
+          "reason": "Elo Alanyaspor 1492 مقابل Eyüpspor 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Erzurumspor FK",
+      "away": "Gençlerbirliği",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.2,
+      "probabilities": {
+        "home": 48.2,
+        "draw": 25.0,
+        "away": 26.8,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.585,
+        "away": 1.117
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Erzurumspor FK بنسبة 48.2%",
+          "reason": "Elo Erzurumspor FK 1500 مقابل Gençlerbirliği 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.12، Over 2.5 بنسبة 50.7%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Fenerbahçe",
+      "away": "Samsunspor",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 63.3,
+      "probabilities": {
+        "home": 63.3,
+        "draw": 19.7,
+        "away": 17.0,
+        "over_1_5": 83.0,
+        "over_2_5": 62.2,
+        "under_3_5": 60.0,
+        "btts": 57.2
+      },
+      "lambda": {
+        "home": 2.175,
+        "away": 1.036
+      },
+      "elo": {
+        "home": 1572.7,
+        "away": 1499.7
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 83.0
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Fenerbahçe بنسبة 63.3%",
+          "reason": "Elo Fenerbahçe 1573 مقابل Samsunspor 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.18 - 1.04، Over 2.5 بنسبة 62.2%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.291/1.0، دفاع 0.986/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.0%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Göztepe",
+      "away": "Galatasaray",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 61.6,
+      "probabilities": {
+        "home": 61.6,
+        "draw": 17.9,
+        "away": 20.5,
+        "over_1_5": 91.4,
+        "over_2_5": 77.3,
+        "under_3_5": 41.9,
+        "btts": 71.5
+      },
+      "lambda": {
+        "home": 2.601,
+        "away": 1.479
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1519.9
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 91.4
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Göztepe بنسبة 61.6%",
+          "reason": "Elo Göztepe 1500 مقابل Galatasaray 1520"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.6 - 1.48، Over 2.5 بنسبة 77.3%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.303، دفاع 1.0/1.668",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 91.4%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Kasımpaşa",
+      "away": "Başakşehir",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 38.0,
+      "probabilities": {
+        "home": 38.0,
+        "draw": 25.1,
+        "away": 37.0,
+        "over_1_5": 77.6,
+        "over_2_5": 54.1,
+        "under_3_5": 68.2,
+        "btts": 57.6
+      },
+      "lambda": {
+        "home": 1.433,
+        "away": 1.411
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1536.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 77.6
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Kasımpaşa بنسبة 38.0%",
+          "reason": "Elo Kasımpaşa 1500 مقابل Başakşehir 1536"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.43 - 1.41، Over 2.5 بنسبة 54.1%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.226، دفاع 1.0/0.932",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 77.6%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Kocaelispor",
+      "away": "Konyaspor",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 48.3,
+      "probabilities": {
+        "home": 48.3,
+        "draw": 25.0,
+        "away": 26.7,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.3,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.588,
+        "away": 1.115
+      },
+      "elo": {
+        "home": 1509.9,
+        "away": 1507.7
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Kocaelispor بنسبة 48.3%",
+          "reason": "Elo Kocaelispor 1510 مقابل Konyaspor 1508"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.59 - 1.11، Over 2.5 بنسبة 50.7%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.2%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Rizespor",
+      "away": "Gaziantep FK",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 49.3,
+      "probabilities": {
+        "home": 49.3,
+        "draw": 24.8,
+        "away": 25.9,
+        "over_1_5": 75.3,
+        "over_2_5": 50.9,
+        "under_3_5": 71.2,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.612,
+        "away": 1.099
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1480.3
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Rizespor بنسبة 49.3%",
+          "reason": "Elo Rizespor 1500 مقابل Gaziantep FK 1480"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.61 - 1.1، Over 2.5 بنسبة 50.9%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.3%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Trabzonspor",
+      "away": "Amed Sportif",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-0",
+      "confidence": 41.3,
+      "probabilities": {
+        "home": 41.3,
+        "draw": 31.0,
+        "away": 27.7,
+        "over_1_5": 58.0,
+        "over_2_5": 30.9,
+        "under_3_5": 86.6,
+        "btts": 38.1
+      },
+      "lambda": {
+        "home": 1.103,
+        "away": 0.844
+      },
+      "elo": {
+        "home": 1503.1,
+        "away": 1500.0
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 86.6
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Trabzonspor بنسبة 41.3%",
+          "reason": "Elo Trabzonspor 1503 مقابل Amed Sportif 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.1 - 0.84، Over 2.5 بنسبة 30.9%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.694/1.0، دفاع 0.758/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 86.6%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري التركي",
+      "league_raw": "Turkish Super Lig",
+      "home": "Çorum FK",
+      "away": "Beşiktaş",
+      "source": "pitchapi league l_0S1uaf",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 55.3,
+      "probabilities": {
+        "home": 55.3,
+        "draw": 21.0,
+        "away": 23.7,
+        "over_1_5": 85.3,
+        "over_2_5": 66.0,
+        "under_3_5": 55.9,
+        "btts": 64.0
+      },
+      "lambda": {
+        "home": 2.088,
+        "away": 1.311
+      },
+      "elo": {
+        "home": 1472.5,
+        "away": 1510.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 85.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Çorum FK بنسبة 55.3%",
+          "reason": "Elo Çorum FK 1472 مقابل Beşiktaş 1510"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.09 - 1.31، Over 2.5 بنسبة 66.0%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.138، دفاع 1.0/1.359",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 85.3%"
+        }
+      ],
+      "league_clean": "الدوري التركي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
     },
     {
       "date": "2027-02-10",
@@ -67827,11 +68499,11 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
+      "league_raw": "German 2. Bundesliga",
       "home": "Eintracht Braunschweig",
       "away": "VfL Osnabrück",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -67880,7 +68552,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -67911,11 +68583,11 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
+      "league_raw": "German 2. Bundesliga",
       "home": "SV Darmstadt 98",
       "away": "1. FC Kaiserslautern",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -67964,7 +68636,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -67995,11 +68667,11 @@
     {
       "date": "2027-02-14",
       "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
+      "league_raw": "German 2. Bundesliga",
       "home": "VfL Bochum",
       "away": "Dynamo Dresden",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
+      "source": "openligadb",
+      "source_file": "data/fixtures_live.json",
       "verified": true,
       "evidence": "",
       "lineup_confirmed": false,
@@ -68048,7 +68720,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
+          "text": "المصدر data/fixtures_live.json، موثق",
           "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
         },
         {
@@ -182332,6 +183004,96 @@
     },
     {
       "date": "2027-02-07",
+      "league": "English Championship",
+      "league_raw": "English Championship",
+      "home": "Blackburn Rovers FC",
+      "away": "Burnley FC",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "0-0",
+      "confidence": 36.3,
+      "probabilities": {
+        "home": 36.3,
+        "draw": 31.8,
+        "away": 31.9,
+        "over_1_5": 56.7,
+        "over_2_5": 29.7,
+        "under_3_5": 87.4,
+        "btts": 37.6
+      },
+      "lambda": {
+        "home": 0.991,
+        "away": 0.91
+      },
+      "elo": {
+        "home": 1470.8,
+        "away": 1488.3
+      },
+      "best_safe": {
+        "label": "Under 3.5",
+        "probability": 87.4
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 0-0، أعلى احتمال فوز Blackburn Rovers FC بنسبة 36.3%",
+          "reason": "Elo Blackburn Rovers FC 1471 مقابل Burnley FC 1488"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 0.99 - 0.91، Over 2.5 بنسبة 29.7%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.698/0.849، دفاع 0.946/0.909",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Under 3.5 بنسبة 87.4%"
+        }
+      ],
+      "league_clean": "English Championship",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "Blackburn Rovers FC",
+        "away": "Burnley FC"
+      }
+    },
+    {
+      "date": "2027-02-07",
       "league": "الدوري الألماني",
       "league_raw": "الدوري الألماني",
       "home": "1. FC Kaiserslautern",
@@ -182508,6 +183270,96 @@
         "source_file": "data/fixtures_live.json",
         "home": "DSC Arminia Bielefeld",
         "away": "1. FC Nürnberg"
+      }
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري الألماني",
+      "league_raw": "German Bundesliga",
+      "home": "FC Bayern München",
+      "away": "SV 07 Elversberg",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 73.0,
+      "probabilities": {
+        "home": 73.0,
+        "draw": 15.1,
+        "away": 11.9,
+        "over_1_5": 89.5,
+        "over_2_5": 73.6,
+        "under_3_5": 46.7,
+        "btts": 61.3
+      },
+      "lambda": {
+        "home": 2.775,
+        "away": 1.062
+      },
+      "elo": {
+        "home": 1488.6,
+        "away": 1522.2
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 89.5
+      },
+      "decision": "توقع مش رهان آمن",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز FC Bayern München بنسبة 73.0%",
+          "reason": "Elo FC Bayern München 1489 مقابل SV 07 Elversberg 1522"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.77 - 1.06، Over 2.5 بنسبة 73.6%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.8/1.0، دفاع 0.925/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "توقع مش رهان آمن",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 89.5%"
+        }
+      ],
+      "league_clean": "German Bundesliga",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "FC Bayern München",
+        "away": "SV 07 Elversberg"
       }
     },
     {
@@ -182783,6 +183635,96 @@
     {
       "date": "2027-02-07",
       "league": "الدوري الألماني",
+      "league_raw": "German Bundesliga",
+      "home": "SC Paderborn 07",
+      "away": "Borussia Dortmund",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 41.5,
+      "probabilities": {
+        "home": 41.5,
+        "draw": 22.9,
+        "away": 35.5,
+        "over_1_5": 84.3,
+        "over_2_5": 64.2,
+        "under_3_5": 57.8,
+        "btts": 65.3
+      },
+      "lambda": {
+        "home": 1.726,
+        "away": 1.583
+      },
+      "elo": {
+        "home": 1477.8,
+        "away": 1518.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 84.3
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز SC Paderborn 07 بنسبة 41.5%",
+          "reason": "Elo SC Paderborn 07 1478 مقابل Borussia Dortmund 1518"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.73 - 1.58، Over 2.5 بنسبة 64.2%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.371، دفاع 1.0/1.126",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 84.3%"
+        }
+      ],
+      "league_clean": "German Bundesliga",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "SC Paderborn 07",
+        "away": "Borussia Dortmund"
+      }
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري الألماني",
       "league_raw": "الدوري الألماني",
       "home": "VfL Wolfsburg",
       "away": "Karlsruher SC",
@@ -182868,6 +183810,276 @@
         "source_file": "data/fixtures_live.json",
         "home": "VfL Wolfsburg",
         "away": "Karlsruher SC"
+      }
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري الإنجليزي",
+      "league_raw": "English Premier League",
+      "home": "Arsenal FC",
+      "away": "Liverpool FC",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "2-1",
+      "confidence": 57.3,
+      "probabilities": {
+        "home": 57.3,
+        "draw": 21.2,
+        "away": 21.5,
+        "over_1_5": 83.2,
+        "over_2_5": 62.5,
+        "under_3_5": 59.8,
+        "btts": 60.3
+      },
+      "lambda": {
+        "home": 2.043,
+        "away": 1.18
+      },
+      "elo": {
+        "home": 1508.2,
+        "away": 1486.1
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 83.2
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal FC بنسبة 57.3%",
+          "reason": "Elo Arsenal FC 1508 مقابل Liverpool FC 1486"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.04 - 1.18، Over 2.5 بنسبة 62.5%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.264/1.609، دفاع 0.669/1.001",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 83.2%"
+        }
+      ],
+      "league_clean": "English Premier League",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "Arsenal FC",
+        "away": "Liverpool FC"
+      }
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري الإنجليزي",
+      "league_raw": "English Premier League",
+      "home": "Everton FC",
+      "away": "Newcastle United FC",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 37.7,
+      "probabilities": {
+        "home": 37.7,
+        "draw": 25.8,
+        "away": 36.5,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 54.8
+      },
+      "lambda": {
+        "home": 1.361,
+        "away": 1.336
+      },
+      "elo": {
+        "home": 1482.1,
+        "away": 1517.9
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Everton FC بنسبة 37.7%",
+          "reason": "Elo Everton FC 1482 مقابل Newcastle United FC 1518"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.36 - 1.34، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.785/1.12، دفاع 1.037/1.127",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 75.1%"
+        }
+      ],
+      "league_clean": "English Premier League",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "Everton FC",
+        "away": "Newcastle United FC"
+      }
+    },
+    {
+      "date": "2027-02-07",
+      "league": "الدوري الإنجليزي",
+      "league_raw": "English Premier League",
+      "home": "Fulham FC",
+      "away": "Manchester City FC",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "NEED_SOURCE",
+      "corners": "NEED_SOURCE",
+      "prediction": "1-1",
+      "confidence": 44.6,
+      "probabilities": {
+        "home": 31.3,
+        "draw": 24.1,
+        "away": 44.6,
+        "over_1_5": 79.7,
+        "over_2_5": 57.1,
+        "under_3_5": 65.3,
+        "btts": 59.4
+      },
+      "lambda": {
+        "home": 1.337,
+        "away": 1.638
+      },
+      "elo": {
+        "home": 1480.2,
+        "away": 1501.5
+      },
+      "best_safe": {
+        "label": "Over 1.5",
+        "probability": 79.7
+      },
+      "decision": "ABSTAIN",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Manchester City FC بنسبة 44.6%",
+          "reason": "Elo Fulham FC 1480 مقابل Manchester City FC 1502"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.34 - 1.64، Over 2.5 بنسبة 57.1%",
+          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.882/1.265، دفاع 1.139/0.973",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "NEED_SOURCE",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "NEED_SOURCE",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "الذهب",
+          "text": "NO GOLD",
+          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "الأضمن حسابيا Over 1.5 بنسبة 79.7%"
+        }
+      ],
+      "league_clean": "English Premier League",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-06",
+        "source_file": "data/all_matches_v3.json",
+        "home": "Fulham FC",
+        "away": "Manchester City FC"
       }
     },
     {
@@ -183408,96 +184620,6 @@
         "source_file": "data/fixtures_live.json",
         "home": "Karlsruher SC",
         "away": "Hannover 96"
-      }
-    },
-    {
-      "date": "2027-02-07",
-      "league": "Championship",
-      "league_raw": "Championship",
-      "home": "Blackburn Rovers FC",
-      "away": "Burnley FC",
-      "source": "",
-      "source_file": "data/sigma_all_13_matches.json",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "NEED_SOURCE",
-      "corners": "NEED_SOURCE",
-      "prediction": "0-0",
-      "confidence": 36.3,
-      "probabilities": {
-        "home": 36.3,
-        "draw": 31.8,
-        "away": 31.9,
-        "over_1_5": 56.7,
-        "over_2_5": 29.7,
-        "under_3_5": 87.4,
-        "btts": 37.6
-      },
-      "lambda": {
-        "home": 0.991,
-        "away": 0.91
-      },
-      "elo": {
-        "home": 1470.8,
-        "away": 1488.3
-      },
-      "best_safe": {
-        "label": "Under 3.5",
-        "probability": 87.4
-      },
-      "decision": "NEED_SOURCE - توقع مش رهان",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-0، أعلى احتمال فوز Blackburn Rovers FC بنسبة 36.3%",
-          "reason": "Elo Blackburn Rovers FC 1471 مقابل Burnley FC 1488"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.99 - 0.91، Over 2.5 بنسبة 29.7%",
-          "reason": "متوسط أهداف التاريخ 1.508 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.698/0.849، دفاع 0.946/0.909",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_all_13_matches.json، غير موثق NEED_SOURCE",
-          "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "NEED_SOURCE",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "NEED_SOURCE",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "الذهب",
-          "text": "NO GOLD",
-          "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "NEED_SOURCE - توقع مش رهان",
-          "reason": "الأضمن حسابيا Under 3.5 بنسبة 87.4%"
-        }
-      ],
-      "league_clean": "English Championship",
-      "source_tier": "NEED_SOURCE",
-      "source_priority": 0,
-      "duplicate_of": {
-        "date": "2027-02-06",
-        "source_file": "data/all_matches_v3.json",
-        "home": "Blackburn Rovers FC",
-        "away": "Burnley FC"
       }
     },
     {

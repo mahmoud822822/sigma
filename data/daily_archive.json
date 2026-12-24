@@ -1,6 +1,154 @@
 {
  "files": {
-  "predictions.json": [],
+  "predictions.json": [
+   {
+    "id": "2026-12-23-almasrysc-elgounafc",
+    "date": "2026-12-23",
+    "time": "",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Al Masry SC",
+    "away": "El Gouna FC",
+    "homeAr": "Al Masry SC",
+    "awayAr": "El Gouna FC",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/8b65cc2fda19f1662b7ec2a92ad232daa37c0a155747f7a51133041b3eb4efda.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/42a1f4eaaa2684ef16155c09d1f252ed9f6cd4e2a873004386e9b73464afff93.webp",
+    "probs": [
+     55.5,
+     29.2,
+     15.3
+    ],
+    "over25": 27.7,
+    "btts": 30.0,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 84.9,
+    "score": "1-0",
+    "confidence": 55.5,
+    "expectedGoals": [
+     1.296,
+     0.533
+    ],
+    "elo": [
+     1565.6,
+     1463.1
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.3%)",
+    "evidenceEn": "Elo 1565.6 vs 1463.1; xG 1.296 vs 0.533; Over 2.5 27.7%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 93.3,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "ركنيات أقل من 11.5",
+     "prob": 84.9,
+     "kind": "corners"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-24T02:36:25+02:00",
+    "_archive_hash": "41839a33a399471c6aad6f09b40ecc595f22c949"
+   },
+   {
+    "id": "2026-12-23-smouhasc-pyramidsfc",
+    "date": "2026-12-23",
+    "time": "",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Smouha SC",
+    "away": "Pyramids FC",
+    "homeAr": "Smouha SC",
+    "awayAr": "Pyramids FC",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/9c9fbf8e0acd874bbbcbf213e97468966def00ca75c9c90776c4b0b8279cb173.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/a7d679bf6107e5e4e7497168ffe6919f0d0280776701b8c7235e4642d513ecd4.webp",
+    "probs": [
+     20.1,
+     29.8,
+     50.1
+    ],
+    "over25": 30.2,
+    "btts": 34.9,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 81.9,
+    "score": "0-1",
+    "confidence": 50.1,
+    "expectedGoals": [
+     0.673,
+     1.247
+    ],
+    "elo": [
+     1469.5,
+     1508.5
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.6%)",
+    "evidenceEn": "Elo 1469.5 vs 1508.5; xG 0.673 vs 1.247; Over 2.5 30.2%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 93.6,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 88.0,
+     "kind": "goals"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-24T02:36:25+02:00",
+    "_archive_hash": "e185dd2f941629b19af9b19011dd5c2ed0de8e8b"
+   },
+   {
+    "id": "2026-12-23-zamaleksc-talaeaelgaish",
+    "date": "2026-12-23",
+    "time": "",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Zamalek SC",
+    "away": "Tala'ea El Gaish",
+    "homeAr": "Zamalek SC",
+    "awayAr": "Tala'ea El Gaish",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/090834c7460f4608a24d739bfbfd647199571752d42b8a8948add33534817552.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/21024b2897c1b5eea80737903b7f7b8501523453d653f7841c5a71aa9fed99c3.webp",
+    "probs": [
+     62.5,
+     21.5,
+     15.9
+    ],
+    "over25": 52.1,
+    "btts": 48.6,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 77.0,
+    "score": "1-0",
+    "confidence": 62.5,
+    "expectedGoals": [
+     1.915,
+     0.844
+    ],
+    "elo": [
+     1617.8,
+     1500.0
+    ],
+    "evidenceAr": "الأأمن: هانديكاب Zamalek SC +1.5 (94.4%)",
+    "evidenceEn": "Elo 1617.8 vs 1500.0; xG 1.915 vs 0.844; Over 2.5 52.1%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "هانديكاب Zamalek SC +1.5",
+     "prob": 94.4,
+     "kind": "handicap"
+    },
+    "opportunity": {
+     "label": "هدف على الأقل من Zamalek SC",
+     "prob": 84.5,
+     "kind": "team_goals"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-24T02:36:25+02:00",
+    "_archive_hash": "c98f578ece473b5c86e61255f30ff59513f15918"
+   }
+  ],
   "matches.json": [
    {
     "date": "2026-12-02",
@@ -13625,7 +13773,7 @@
    }
   ]
  },
- "updated_at": "2026-12-23T22:31:18+02:00",
- "today": "2026-12-23",
- "total_rows": 469
+ "updated_at": "2026-12-24T02:36:25+02:00",
+ "today": "2026-12-24",
+ "total_rows": 472
 }
