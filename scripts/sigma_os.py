@@ -346,14 +346,14 @@ def main():
         warnings.append("locked_settled غير معلن في البيانات الحالية")
     status = "degraded" if source_status=="degraded" or not matches else "ok"
     health = {
-        "build":"BUILD240","status":status,"source_status":source_status,
+        "build":"BUILD241","status":status,"source_status":source_status,
         "generated_at":NOW.isoformat(),"generated_at_cairo":cairo_time(NOW),
         "matches_detected":len(matches),"data_files":files,
         "locked_settled":locked_settled,"warnings":warnings,
         "golden_status":golden["status"],"model_status":model["status"],"value_status":value["status"],
         "owner":"🧠 Mahmoud Emad"
     }
-    context = {"build":"BUILD240","generated_at":NOW.isoformat(),"matches":matches[:500],
+    context = {"build":"BUILD241","generated_at":NOW.isoformat(),"matches":matches[:500],
                "strong_picks":strong,"golden":golden,"owner":"🧠 Mahmoud Emad"}
     agents = {"generated_at":NOW.isoformat(),"agents":[
         {"name":"حارس البيانات","status":status,"note":f"{len(matches)} ماتش مكتشف، المصدر {source_status}"},
@@ -363,52 +363,141 @@ def main():
         {"name":"الورقة الذهبية","status":golden["status"],"note":f"{len(golden['picks'])} اختيار داخل 48 ساعة، المشترك {golden['combined_probability']}"},
         {"name":"المخاطر","status":"ok","note":"ABSTAIN لأي اقتراح أقل من 60%، ولا VALUE من غير أودز"},
     ]}
-    # BUILD240 truth guard
-    import re as _re240
-    from datetime import datetime as _dt240, timezone as _tz240, timedelta as _td240
-    def _parse240(v):
-        _m=_re240.search(r"\d{4}-\d\d-\d\d(?:[ T]\d\d:\d\d(?::\d\d)?)?",str(v or ""))
-        if not _m: return None
-        try: _d=_dt240.fromisoformat(_m.group(0).replace(" ","T"))
-        except Exception: return None
-        return _d.replace(tzinfo=_tz240.utc) if _d.tzinfo is None else _d
-    def _eligible240(item,hours):
-        _t=_parse240(item.get("kickoff_iso") or item.get("kickoff"))
-        try: _pr=float(item.get("probability"))
-        except Exception: return False
-        _now=_dt240.now(_tz240.utc)
-        return bool(_t and _now-_td240(hours=3)<=_t<=_now+_td240(hours=hours) and 65<=_pr<=90)
-    _now240=_dt240.now(_tz240.utc)
-    _matches240=[]
-    for _m in context.get("matches",[]):
-        _t=_parse240(_m.get("kickoff_iso") or _m.get("kickoff"))
-        if _t and _now240-_td240(hours=3)<=_t<=_now240+_td240(days=30):
-            _mm=dict(_m)
-            try: _sat=float(_mm.get("max_probability"))>90
-            except Exception: _sat=False
-            if _sat: _mm["max_probability"]=None
-            _mm["probability_saturated"]=_sat
-            _matches240.append((_t,_mm))
-    context["build"]="BUILD240"
-    context["matches"]=[_m for _,_m in sorted(_matches240,key=lambda x:x[0])[:160]]
-    context["strong_picks"]=[_x for _x in context.get("strong_picks",[]) if _eligible240(_x,168)][:20]
-    _golden240=dict(context.get("golden") or {})
-    _golden240["picks"]=[_x for _x in _golden240.get("picks",[]) if _eligible240(_x,48)][:10]
-    _golden240["status"]="eligible" if _golden240["picks"] else "no_eligible"
-    _combined240=1.0
-    for _p in _golden240["picks"]: _combined240*=float(_p.get("probability",0))/100.0
-    _golden240["combined_probability"]=round(_combined240*100,1) if _golden240["picks"] else 0
-    context["golden"]=_golden240
-    context["quality240"]={"generated_at":context.get("generated_at"),"upcoming_matches":len(context["matches"]),"strong_eligible":len(context["strong_picks"]),"golden_eligible":len(_golden240["picks"]),"guard":"BUILD240"}
-    health["build"]="BUILD240"
-    health["ui_build"]="BUILD240"
-    health["strong_status"]="eligible" if context["strong_picks"] else "no_eligible"
-    health["golden_status"]=_golden240["status"]
-    health["prediction_status"]="eligible" if context["strong_picks"] and _golden240["picks"] else "ABSTAIN"
-    health["context_guard"]="BUILD240"
-    if not context["strong_picks"] or health.get("value_status")=="no_odds" or health.get("locked_settled")==0:
-        health["status"]="degraded"
-
+    # BUILD241 truth guard
+    import re as _re241
+    from datetime import datetime as _dt241, timezone as _tz241, timedelta as _td241
+    def _parse241(v):
+        _m = _re241.search(r"\d{4}-\d\d-\d\d(?:[ T]\d\d:\d\d(?::\d\d)?)?", str(v or ""))
+        if not _m:
+            return None
+        try:
+            _d = _dt241.fromisoformat(_m.group(0).replace(" ", "T"))
+        except Exception:
+            return None
+        return _d.replace(tzinfo=_tz241.utc) if _d.tzinfo is None else _d
+    def _norm241(s):
+        s = str(s or "").lower().replace("manchester city", "man city").replace("manchester united", "man united")
+        s = _re241.sub(r"[^a-z0-9]+", " ", s)
+        _drop = {"fc", "sc", "afc", "united", "city", "town", "rovers", "wanderers", "athletic", "hotspur", "albion", "county"}
+        return " ".join(_t for _t in s.split() if _t not in _drop)
+    _bad241 = _re241.compile(r"test|backup|broken|archive|history|past|finished|old|before|suspect|unverified|basket")
+    _priority241 = {"fixtures_live.json", "predictions_2027_clean.json", "matches_december_v3.json", "bsa_december.json", "cl_december.json", "cli_december.json", "all_matches_v3.json"}
+    def _score241(m):
+        _p = m.get("max_probability")
+        _score = 0
+        if m.get("market"):
+            _score += 2
+        if isinstance(_p, (int, float)):
+            _score += 3 if 65 <= _p <= 90 else 1
+        if m.get("source_file") in _priority241:
+            _score += 1
+        return _score
+    _now241 = _dt241.now(_tz241.utc)
+    _source241 = matches if "matches" in locals() else context.get("matches", [])
+    _upcoming241 = []
+    _contaminated241 = 0
+    for _m in _source241:
+        if _bad241.search(str(_m.get("source_file") or "").lower()):
+            _contaminated241 += 1
+            continue
+        _t = _parse241(_m.get("kickoff_iso") or _m.get("kickoff"))
+        if _t and _now241 - _td241(hours=3) <= _t <= _now241 + _td241(days=30):
+            _upcoming241.append((_t, _m))
+    _dedup241 = {}
+    for _t, _m in _upcoming241:
+        _key = (_norm241(_m.get("match")), _t.date().isoformat())
+        if _key not in _dedup241 or _score241(_m) > _score241(_dedup241[_key][1]):
+            _dedup241[_key] = (_t, _m)
+    _deduped241 = sorted(_dedup241.values(), key=lambda x: (x[0], str(x[1].get("match") or "")))
+    _context_matches241 = []
+    for _t, _m in _deduped241[:160]:
+        _mm = dict(_m)
+        try:
+            _sat = float(_mm.get("max_probability")) > 90
+        except Exception:
+            _sat = False
+        if _sat:
+            _mm["max_probability"] = None
+        _mm["probability_saturated"] = _sat
+        _context_matches241.append(_mm)
+    _strong241 = []
+    _seen_strong241 = set()
+    for _t, _m in _deduped241:
+        _p = _m.get("max_probability")
+        _market = _m.get("market")
+        if not _market or not isinstance(_p, (int, float)) or not (65 <= _p <= 90):
+            continue
+        if _t > _now241 + _td241(days=7):
+            continue
+        _family = _re241.sub(r"[^a-z0-9]+", " ", str(_market).lower()).strip().split(" ")[0]
+        _key = (_norm241(_m.get("match")), _family)
+        if _key in _seen_strong241:
+            continue
+        _seen_strong241.add(_key)
+        _strong241.append({
+            "match": _m.get("match"),
+            "market": _market,
+            "probability": _p,
+            "kickoff": _m.get("kickoff"),
+            "kickoff_iso": _m.get("kickoff_iso"),
+            "source_file": _m.get("source_file"),
+        })
+    _strong241.sort(key=lambda x: x["probability"], reverse=True)
+    _strong241 = _strong241[:20]
+    _golden_picks241 = []
+    _used_matches241 = set()
+    _used_families241 = set()
+    for _p in _strong241:
+        _t = _parse241(_p.get("kickoff_iso") or _p.get("kickoff"))
+        if not _t or _t > _now241 + _td241(hours=48):
+            continue
+        _family = _re241.sub(r"[^a-z0-9]+", " ", str(_p.get("market") or "unknown").lower()).strip().split(" ")[0]
+        _match_key = _norm241(_p.get("match"))
+        if _match_key in _used_matches241 or _family in _used_families241:
+            continue
+        _golden_picks241.append(_p)
+        _used_matches241.add(_match_key)
+        _used_families241.add(_family)
+        if len(_golden_picks241) == 3:
+            break
+    _combined241 = 1.0
+    for _p in _golden_picks241:
+        _combined241 *= float(_p.get("probability", 0)) / 100.0
+    _golden241 = {
+        "window_hours": 48,
+        "picks": _golden_picks241,
+        "combined_probability": round(_combined241 * 100, 1) if _golden_picks241 else 0,
+        "status": "eligible" if _golden_picks241 else "no_eligible",
+    }
+    context["build"] = "BUILD241"
+    context["matches"] = _context_matches241
+    context["strong_picks"] = _strong241
+    context["golden"] = _golden241
+    context["truth_rules"] = [
+        "Use only fixtures and fields present in this Sigma context.",
+        "If the exact fixture or market breakdown is absent, say unavailable or ABSTAIN; do not invent probabilities.",
+        "Probabilities above 90 are saturated and must not be presented as safe picks.",
+        "Value is ABSTAIN when real odds are absent.",
+    ]
+    context["quality241"] = {
+        "generated_at": context.get("generated_at"),
+        "raw_matches": len(_source241),
+        "contaminated_excluded": _contaminated241,
+        "upcoming_raw": len(_upcoming241),
+        "upcoming_deduped": len(_deduped241),
+        "context_matches": len(_context_matches241),
+        "strong_eligible": len(_strong241),
+        "golden_eligible": len(_golden_picks241),
+        "guard": "BUILD241",
+    }
+    health["build"] = "BUILD241"
+    health["ui_build"] = "BUILD241"
+    health["strong_status"] = "eligible" if _strong241 else "no_eligible"
+    health["golden_status"] = _golden241["status"]
+    health["prediction_status"] = "model_only" if _strong241 and _golden_picks241 else "ABSTAIN"
+    health["context_guard"] = "BUILD241"
+    if not _strong241 or health.get("value_status") == "no_odds" or health.get("locked_settled") == 0:
+        health["status"] = "degraded"
     for name,obj in [("health.json",health),("ai_context.json",context),("model_lab.json",model),
                      ("value.json",value),("sigma_agents.json",agents)]:
         (DATA/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding="utf-8")
