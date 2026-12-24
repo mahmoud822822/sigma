@@ -17,7 +17,7 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=260">
+  <link rel="stylesheet" href="sigma_ai.css?v=261">
 
 <style>
 /* BUILD260_PANEL_UI_CSS */
@@ -213,9 +213,12 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
 
 
-<style id="sigma-router-style-260">
+<style id="sigma-router-style-261">
 .s253-msg{overflow-wrap:break-word!important;word-break:normal!important;hyphens:none!important;line-height:1.65}
 #sigma-control-center-253 input[type="range"]{direction:ltr!important}
+.s261-count-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:6px 0 10px;padding:8px 10px;border:1px solid rgba(56,189,248,.28);border-radius:12px;background:#07192f;color:#cfe3ff;font-size:13px}
+.s261-disambig{margin:6px 0 10px;padding:8px 12px;border:1px solid rgba(245,179,1,.45);border-radius:12px;background:rgba(245,179,1,.12);color:#fde68a;font-size:13px;line-height:1.6}
+.s261-id-badge{display:inline-block;margin-inline-start:6px;padding:2px 8px;border-radius:999px;background:#173253;border:1px solid rgba(56,189,248,.45);color:#bae6fd;font-size:12px;font-weight:700;vertical-align:middle}
 </style>
 
 </head>
@@ -258,9 +261,9 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   </section>
 </main>
 <footer>Sigma Engine · Poisson + Form + News · <span id="footNote">النسب تقديرية وليست ضماناً</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
-<script src="app.js?v=260"></script>
-  <script src="sigma_ai_config.js?v=260"></script>
-  <script src="sigma_ai.js?v=260"></script>
+<script src="app.js?v=261"></script>
+  <script src="sigma_ai_config.js?v=261"></script>
+  <script src="sigma_ai.js?v=261"></script>
 
 <script>
 /* BUILD245_INLINE_ASK */
@@ -350,8 +353,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
   function formatPicks246(picks) {
     return (picks || []).map(function (p, i) {
-      return (i + 1) + '. ' + p.match + '
-' + p.market + ' | ' + '\u2066' + p.probability + '%\u2069' | ' + (p.kickoff_iso || p.kickoff || '');
+      return (i + 1) + '. ' + p.match + '\n' + p.market + ' | ' + '\u2066' + p.probability + '%\u2069 | ' + (p.kickoff_iso || p.kickoff || '');
     }).join('\n');
   }
 
@@ -360,16 +362,19 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     if (!q) return;
     addMsg246(q, 'me');
     try {
-      var res = await fetch('data/ai_context.json?v=260&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/ai_context.json?v=261', { cache: 'no-cache' });
       var ctx = await res.json();
       var lower = q.toLowerCase();
       var answer = '';
 
-      if (/دقة|accuracy/.test(lower)) {
-        var ar250 = await fetch('data/accuracy_card.json?v=260&x=' + Date.now(), { cache: 'no-store' });
+      if (/رهان\s*آمن|مضمون|\bvalue\b|\bedge\b|\bclv\b/i.test(q)) {
+        answer = 'ABSTAIN / NO SAFE BET\nلا يوجد رهان آمن أو قيمة مؤكدة حالياً: locked_settled=0 ولا توجد أودز حقيقية.';
+      } else if (/دقة|accuracy/.test(lower)) {
+        var ar250 = await fetch('data/accuracy_card.json?v=261', { cache: 'no-cache' });
         var acc250 = await ar250.json();
         answer = 'دقة سيجما حسب السوق:\n' + (acc250.markets || []).map(function (m) {
-          return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | ' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ' | ' + m.sample_status;
+          var sm = m.total > 0 && m.total < 30 ? 'عينة صغيرة' : (m.sample_status || '');
+          return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | n=' + m.total + ' (' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ') | ' + sm;
         }).join('\n') + '\nLocked settled: ' + acc250.locked_settled + '\nالدقة القديمة منفصلة عن دفتر التوقعات المقفول.';
       } else if (/ذهبية|golden/.test(lower)) {
         var golden = (ctx.golden || {}).picks || [];
@@ -407,18 +412,18 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           var under25 = (100 - Number(p.over_2_5 || 0)).toFixed(1);
           var bttsNo = (100 - Number(p.btts || 0)).toFixed(1);
           answer = m.match + ' — ' + m.date + ' — ' + (m.league || '') + '\n' +
-            'فوز الأرض: ' + '\u2066' + p.home + '%\u2069'\n' +
-            'تعادل: ' + '\u2066' + p.draw + '%\u2069'\n' +
-            'فوز الضيف: ' + '\u2066' + p.away + '%\u2069'\n' +
-            'فرصة مزدوجة 1X: ' + '\u2066' + dc1x + '%\u2069'\n' +
-            'فرصة مزدوجة 12: ' + '\u2066' + dc12 + '%\u2069'\n' +
-            'فرصة مزدوجة X2: ' + '\u2066' + dcx2 + '%\u2069'\n' +
-            'فوق 1.5: ' + '\u2066' + p.over_1_5 + '%\u2069'\n' +
-            'فوق 2.5: ' + '\u2066' + p.over_2_5 + '%\u2069'\n' +
-            'تحت 2.5: ' + '\u2066' + under25 + '%\u2069'\n' +
-            'تحت 3.5: ' + '\u2066' + p.under_3_5 + '%\u2069'\n' +
-            'BTTS نعم: ' + '\u2066' + p.btts + '%\u2069'\n' +
-            'BTTS لا: ' + '\u2066' + bttsNo + '%\u2069'\n' +
+            'فوز الأرض: ' + '\u2066' + p.home + '%\u2069\n' +
+            'تعادل: ' + '\u2066' + p.draw + '%\u2069\n' +
+            'فوز الضيف: ' + '\u2066' + p.away + '%\u2069\n' +
+            'فرصة مزدوجة 1X: ' + '\u2066' + dc1x + '%\u2069\n' +
+            'فرصة مزدوجة 12: ' + '\u2066' + dc12 + '%\u2069\n' +
+            'فرصة مزدوجة X2: ' + '\u2066' + dcx2 + '%\u2069\n' +
+            'فوق 1.5: ' + '\u2066' + p.over_1_5 + '%\u2069\n' +
+            'فوق 2.5: ' + '\u2066' + p.over_2_5 + '%\u2069\n' +
+            'تحت 2.5: ' + '\u2066' + under25 + '%\u2069\n' +
+            'تحت 3.5: ' + '\u2066' + p.under_3_5 + '%\u2069\n' +
+            'BTTS نعم: ' + '\u2066' + p.btts + '%\u2069\n' +
+            'BTTS لا: ' + '\u2066' + bttsNo + '%\u2069\n' +
             'Lambda: ' + JSON.stringify(m.lambda || {}) + '\n' +
             'Confidence: ' + m.confidence + '%\n' +
             'Decision: ' + (m.decision || 'ABSTAIN') + '\n' +
@@ -472,7 +477,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           answer = gj248.answer || gj248.reply || gj248.text || gj248.message || gj248.content ||
             (gj248.choices && gj248.choices[0] && gj248.choices[0].message && gj248.choices[0].message.content) || '';
           if (answer) {
-            answer += '\n\nGemini Gateway • BUILD260';
+            answer += '\n\nGemini Gateway • BUILD261';
           } else {
             answer = 'Gateway رد من غير نص مفهوم: ' + JSON.stringify(gj248).slice(0, 500);
           }
@@ -481,7 +486,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
         }
       }
 
-      addMsg246(answer + '\n\nSigma local • BUILD260', 'bot');
+      addMsg246(answer + '\n\nSigma local BUILD261', 'bot');
     } catch (e) {
       var fallback251 = 'Gateway مش متاح دلوقتي (' + e.message + '). اسألني عن أقوى الاختيارات أو الورقة الذهبية أو الدقة أو سيراميكا والأهلي.';
       try {
@@ -494,7 +499,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           fallback251 = 'الأهلي مرشح أكتر لأن نموذج سيجما مديله ' + pp251.away + '% للفوز مقابل ' + pp251.home + '% لسيراميكا و' + pp251.draw + '% للتعادل. الفرصة المزدوجة X2 نسبتها ' + (Number(pp251.draw || 0) + Number(pp251.away || 0)).toFixed(1) + '%، وفوق 1.5 نسبتها ' + pp251.over_1_5 + '%، وBTTS نعم ' + pp251.btts + '%. دي احتمالات نموذج من canonical_matches، والقرار ABSTAIN من غير أودز حقيقية.';
         }
       } catch (e2) {}
-      addMsg246(fallback251 + '\n\nSigma local fallback • BUILD260', 'bot');
+      addMsg246(fallback251 + '\n\nSigma local fallback BUILD261', 'bot');
     }
   }
 
@@ -507,7 +512,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     var panel = document.createElement('section');
     panel.id = 'sigma-ai-panel';
     panel.innerHTML =
-      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD260 • ABSTAIN من غير أودز</small></div>' +
+      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local BUILD261 • ABSTAIN من غير أودز</small></div>' +
       '<button id="sigma-ai-close" type="button">×</button></div>' +
       '<div id="sigma-ai-log"></div>' +
       '<div class="sigma-quick">' +
@@ -558,7 +563,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   async function renderAccuracy250() {
     if (document.getElementById('sigma-accuracy-card250')) return;
     try {
-      var res = await fetch('data/accuracy_card.json?v=260&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/accuracy_card.json?v=261', { cache: 'no-cache' });
       var data = await res.json();
       var card = document.createElement('section');
       card.id = 'sigma-accuracy-card250';
@@ -576,7 +581,8 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
         var label = document.createElement('span');
         label.textContent = m.label;
         var sample = document.createElement('small');
-        sample.textContent = (m.correct === null ? 0 : m.correct) + '/' + m.total + ' • ' + m.sample_status;
+        var sm261 = m.total > 0 && m.total < 30 ? 'عينة صغيرة' : m.sample_status;
+        sample.textContent = 'n=' + m.total + ' • ' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ' • ' + sm261;
         item.append(pct, label, sample);
         grid.appendChild(item);
       });
@@ -596,7 +602,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 <script id="sigma-control-script-253">
 (function () {
   if (document.getElementById('sigma-control-center-253')) return;
-  var state = { ctx: null, acc: null };
+  var state = { ctx: null, acc: null, preds: null };
 
   var nav = document.createElement('nav');
   nav.id = 'sigma-sticky-nav-253';
@@ -648,13 +654,15 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     '<option value="all">كل الأسواق</option><option value="winner">الفائز</option><option value="goals">الأهداف</option>' +
     '<option value="btts">BTTS</option><option value="dc">فرصة مزدوجة</option><option value="corners">ركنيات</option>' +
     '<option value="cards">كروت</option><option value="handicap">هانديكاب</option></select>' +
-    '<label>الحد الأدنى <span id="sigma-strong-min-label-253">60%</span></label>' +
+    '<label>الحد الأدنى <span id="sigma-strong-min-label-253" dir="ltr">60%</span></label>' +
     '<input id="sigma-strong-min-253" type="range" min="50" max="95" value="60"></div>' +
     '<div class="s253-list" id="sigma-strong-list-253"></div></div>' +
 
     '<div class="s253-panel" data-panel253="matches">' +
     '<div class="s253-tools"><input id="sigma-match-search-253" placeholder="ابحث عن فريق أو دوري...">' +
     '<select id="sigma-match-date-253"><option value="">كل التواريخ</option></select></div>' +
+    '<div class="s261-count-bar" id="sigma-match-count-bar-261"><span id="sigma-match-count-261" aria-live="polite">الكروت الظاهرة: 0</span><span id="sigma-match-filter-summary-261"></span></div>' +
+    '<div id="sigma-match-disambig-261" class="s261-disambig" style="display:none"></div>' +
     '<div class="s253-list" id="sigma-match-list-253"></div></div>' +
 
     '<div class="s253-panel" data-panel253="filters">' +
@@ -662,7 +670,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     '<select id="sigma-filter-market-253"><option value="all">كل الأسواق</option><option value="winner">الفائز</option>' +
     '<option value="goals">الأهداف</option><option value="btts">BTTS</option><option value="dc">فرصة مزدوجة</option>' +
     '<option value="corners">ركنيات</option><option value="cards">كروت</option><option value="handicap">هانديكاب</option></select>' +
-    '<label>الحد الأدنى <span id="sigma-filter-min-label-253">60%</span></label>' +
+    '<label>الحد الأدنى <span id="sigma-filter-min-label-253" dir="ltr">60%</span></label>' +
     '<input id="sigma-filter-min-253" type="range" min="50" max="95" value="60"></div>' +
     '<div class="s253-tools"><button type="button" id="sigma-apply-match-filter-253">طبق وافتح الماتشات</button>' +
     '<button type="button" id="sigma-apply-strong-filter-253">طبق وافتح الأقوى</button>' +
@@ -716,9 +724,12 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       var ctx = state.ctx;
       var lower = q.toLowerCase();
       var answer = '';
-      if (/دقة|accuracy/.test(lower)) {
+      if (/رهان\s*آمن|مضمون|\bvalue\b|\bedge\b|\bclv\b/i.test(q)) {
+        answer = 'ABSTAIN / NO SAFE BET\nلا يوجد رهان آمن أو قيمة مؤكدة حالياً: locked_settled=' + ((state.health && state.health.locked_settled != null) ? state.health.locked_settled : 0) + ' ولا توجد أودز حقيقية.';
+      } else if (/دقة|accuracy/.test(lower)) {
         answer = 'دقة سيجما حسب السوق:\n' + (state.acc.markets || []).map(function (m) {
-          return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | ' + (m.correct === null ? 0 : m.correct) + '/' + m.total;
+          var sm = m.total > 0 && m.total < 30 ? 'عينة صغيرة' : (m.sample_status || '');
+          return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | n=' + m.total + ' (' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ')' + (sm ? ' | ' + sm : '');
         }).join('\n') + '\nLocked settled: ' + state.acc.locked_settled;
       } else if (/ذهبية|golden/.test(lower)) {
         answer = 'الورقة الذهبية:\n' + formatPicks((ctx.golden || {}).picks || []) + '\nالاحتمال المشترك: \u2066' + ((ctx.golden || {}).combined_probability || 'غير متاح') + '%\u2069';
@@ -733,10 +744,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
         var m = findCeramicaAhly(ctx);
         if (m) {
           var p = m.probabilities || {};
-          answer = '\u2066' + m.match + ' | ' + m.date + '\u2069\nفوز سيراميكا: \u2066' + p.home + '%\u2069\nتعادل: \u2066' + p.draw + '%\u2069\nفوز الأهلي: \u2066' + p.away + '%\u2069\nفرصة مزدوجة X2: \u2066' + (Number(p.draw || 0) + Number(p.away || 0)).toFixed(1) + '%\u2069\nفوق 1.5 أهداف: \u2066' + p.over_1_5 + '%\u2069\nفوق 2.5 أهداف: \u2066' + p.over_2_5 + '%\u2069\nتحت 3.5 أهداف: \u2066' + p.under_3_5 + '%\u2069\nكلا الفريقين يسجلا: \u2066' + p.btts + '%\u2069\nالثقة: \u2066' + m.confidence + '%\u2069\nالقرار: ' + ((m.decision || 'ABSTAIN') === 'ABSTAIN' ? 'امتناع ABSTAIN بدون أودز حقيقية' : m.decision);
-        } else answer = 'الماتش مش موجود في canonical_matches الحالية.';
+          answer = '\u2066' + m.match + ' | ' + m.date + '\u2069 [الأهلي المصري]\nفوز سيراميكا: \u2066' + p.home + '%\u2069\nتعادل: \u2066' + p.draw + '%\u2069\nفوز الأهلي المصري: \u2066' + p.away + '%\u2069\nفرصة مزدوجة X2: \u2066' + (Number(p.draw || 0) + Number(p.away || 0)).toFixed(1) + '%\u2069\nفوق 1.5 أهداف: \u2066' + p.over_1_5 + '%\u2069\nفوق 2.5 أهداف: \u2066' + p.over_2_5 + '%\u2069\nتحت 3.5 أهداف: \u2066' + p.under_3_5 + '%\u2069\nكلا الفريقين يسجلا: \u2066' + p.btts + '%\u2069\nالثقة: \u2066' + m.confidence + '%\u2069\nالقرار: امتناع ABSTAIN / NO SAFE BET بدون أودز حقيقية';
+        } else answer = 'الماتش مش موجود في البيانات الحالية.';
       } else if (/حالة|status/.test(lower)) {
-        answer = 'الإصدار: \u2066' + ctx.build + '\u2069\nالاختيارات القوية: ' + (ctx.strong_picks || []).length + '\nالورقة الذهبية: ' + ((ctx.golden || {}).picks || []).length + '\nالماتشات المعتمدة: ' + (ctx.canonical_matches || []).length + '\nالحالة: نموذج فقط / بدون أودز حقيقية / امتناع ABSTAIN';
+        answer = 'الإصدار: BUILD261 (بيانات: \u2066' + ctx.build + '\u2069)\nالاختيارات القوية: ' + (ctx.strong_picks || []).length + '\nالورقة الذهبية: ' + ((ctx.golden || {}).picks || []).length + '\nالماتشات المعتمدة: ' + (ctx.canonical_matches || []).length + '\nماتشات الشهر المتاحة: ' + allSearchMatches261().length + '\nالحالة: نموذج فقط / بدون أودز حقيقية / امتناع ABSTAIN';
       } else {
         var cfg = window.SIGMA_AI_CONFIG || {};
         var gateway = cfg.endpoint || cfg.gatewayUrl || cfg.gateway_url || '';
@@ -755,10 +766,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
         var gj = await gr.json();
         answer = gj.answer || gj.reply || gj.text || '';
         if (!answer) throw new Error('Gateway empty answer');
-        addMsg(answer + '\n\n' + (gj.provider || 'Gemini Gateway') + ' • ' + 'BUILD260', 'bot');
+        addMsg(answer + '\n\n' + (gj.provider || 'Gemini Gateway') + ' • BUILD261', 'bot');
         return;
       }
-      addMsg(answer + '\n\nSigma local • BUILD260', 'bot');
+      addMsg(answer + '\n\nSigma local BUILD261', 'bot');
     } catch (e) {
       var fallback = 'Gateway مش متاح دلوقتي (' + e.message + '). اسألني عن أقوى الاختيارات أو الورقة الذهبية أو الدقة أو سيراميكا والأهلي.';
       if (state.ctx && /أهلي|اهلي|سيراميكا/.test(q)) {
@@ -768,7 +779,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           fallback = 'الأهلي مرشح أكتر لأن نموذج سيجما مديله ' + pp.away + '% للفوز مقابل ' + pp.home + '% لسيراميكا و' + pp.draw + '% للتعادل. X2 نسبتها ' + (Number(pp.draw || 0) + Number(pp.away || 0)).toFixed(1) + '%، وفوق 1.5 نسبتها ' + pp.over_1_5 + '%، وBTTS نعم ' + pp.btts + '%. القرار ABSTAIN من غير أودز حقيقية.';
         }
       }
-      addMsg(fallback + '\n\nSigma local fallback • BUILD260', 'bot');
+      addMsg(fallback + '\n\nSigma local fallback BUILD261', 'bot');
     }
   }
 
@@ -786,60 +797,192 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     e.preventDefault();
     var q = byId('sigma-search-253').value.trim();
     if (!q) return;
-    if (/دقة|ذهبية|أقوى|ليه|لماذا|حالة|اسأل/.test(q)) ask(q);
+    if (/دقة|ذهبية|أقوى|ليه|لماذا|حالة|اسأل|رهان/.test(q)) ask(q);
     else {
+      uiState.search = q;
       byId('sigma-match-search-253').value = q;
-      renderMatches();
+      syncAllViews261();
       openTab('matches', false, true);
     }
   });
 
+  var uiState = window.SIGMA_UI_STATE_261 = {
+    date: '',
+    market: 'all',
+    minConf: 60,
+    search: '',
+    filterMatchesByMin: false
+  };
+  var MARKET_LABELS_261 = {
+    all: 'كل الأسواق',
+    winner: 'الفائز',
+    goals: 'الأهداف',
+    btts: 'BTTS',
+    dc: 'فرصة مزدوجة',
+    corners: 'ركنيات',
+    cards: 'كروت',
+    handicap: 'هانديكاب'
+  };
+
   function pickMatchesMarket(pick, market) {
-    if (market === 'all') return true;
+    if (!market || market === 'all') return true;
     var family = String(pick.family || '').toLowerCase();
     var label = String(pick.market || '');
-    if (market === 'winner') return family === 'win' || label.indexOf('فوز') >= 0;
-    if (market === 'goals') return family.indexOf('goal') >= 0 || family.indexOf('over') >= 0 || family.indexOf('under') >= 0 || label.indexOf('فوق') >= 0 || label.indexOf('تحت') >= 0;
-    if (market === 'btts') return family.indexOf('btts') >= 0 || label.indexOf('BTTS') >= 0;
-    if (market === 'dc') return family === 'dc' || label.indexOf('فرصة مزدوجة') >= 0;
+    if (market === 'winner') return family === 'win' || family === 'winner' || label.indexOf('فوز') >= 0;
+    if (market === 'goals') return family.indexOf('goal') >= 0 || family.indexOf('over') >= 0 || family.indexOf('under') >= 0 || label.indexOf('فوق') >= 0 || label.indexOf('تحت') >= 0 || label.indexOf('أكثر') >= 0 || label.indexOf('أقل') >= 0;
+    if (market === 'btts') return family.indexOf('btts') >= 0 || label.indexOf('BTTS') >= 0 || label.indexOf('كلا الفريقين') >= 0;
+    if (market === 'dc') return family === 'dc' || family === 'double_chance' || label.indexOf('فرصة مزدوجة') >= 0 || label.indexOf('1X') >= 0 || label.indexOf('X2') >= 0;
     if (market === 'corners') return family.indexOf('corner') >= 0 || label.indexOf('ركن') >= 0;
     if (market === 'cards') return family.indexOf('card') >= 0 || label.indexOf('كروت') >= 0;
     if (market === 'handicap') return family.indexOf('handicap') >= 0 || label.indexOf('هانديكاب') >= 0;
     return true;
+  }
+  function createIdentityBadge261(item) {
+    var badgeText = window.SIGMA_IDENTITY_261.matchIdentityBadge(item);
+    if (!badgeText) return null;
+    var tag = document.createElement('em');
+    tag.className = 's261-id-badge';
+    tag.textContent = badgeText;
+    return tag;
   }
   function pickCard(p) {
     var b = document.createElement('button');
     b.type = 'button';
     b.className = 's253-card';
     b.innerHTML = '<b></b><span></span><small></small>';
-    b.querySelector('b').textContent = p.match;
-    b.querySelector('span').textContent = p.market + ' | ' + p.probability + '%';
-    b.querySelector('small').textContent = (p.kickoff_iso || p.kickoff || '') + ' • دوس للتفاصيل';
+    var titleEl = b.querySelector('b');
+    titleEl.textContent = p.match;
+    var idBadge = createIdentityBadge261(p);
+    if (idBadge) titleEl.appendChild(idBadge);
+    var probVal = Number(p.probability || 0);
+    var satNote = probVal > 90 ? ' · تشبع نموذج' : '';
+    b.querySelector('span').textContent = p.market + ' | \u2066' + p.probability + '%\u2069' + satNote;
+    var when = p.kickoff_iso || p.kickoff || p.date || '';
+    b.querySelector('small').textContent = (when ? '\u2066' + when + '\u2069' : '') + (p.league ? ' • ' + p.league : '') + ' • دوس للتفاصيل';
     var d = document.createElement('div');
     d.className = 's253-card-details';
-    d.textContent = 'الماتش: ' + p.match + '\nالسوق: ' + p.market + '\nالاحتمال: ' + p.probability + '%\nالعائلة: ' + (p.family || 'غير محددة') + '\nالموعد: ' + (p.kickoff_iso || p.kickoff || 'غير محدد') + '\nالحالة: model_only / ABSTAIN من غير أودز حقيقية';
+    var idLabel = window.SIGMA_IDENTITY_261.matchIdentityBadge(p);
+    d.textContent = 'الماتش: ' + p.match + (idLabel ? '\nالهوية: ' + idLabel : '') + '\nالسوق: ' + p.market + '\nالاحتمال: ' + p.probability + '%\nالعائلة: ' + (p.family || 'غير محددة') + '\nالموعد: ' + (when || 'غير محدد') + '\nالمصدر: ' + (p.source_file || 'غير محدد') + '\nالقرار: ABSTAIN / NO SAFE BET (نموذج فقط، بدون أودز حقيقية)';
     b.appendChild(d);
     b.addEventListener('click', function () { d.style.display = d.style.display === 'block' ? 'none' : 'block'; });
     return b;
   }
   function renderGolden() {
     var box = byId('sigma-golden-list-253');
+    if (!box) return;
     box.innerHTML = '';
     var picks = ((state.ctx || {}).golden || {}).picks || [];
     if (!picks.length) box.textContent = 'لا توجد ورقة ذهبية حالية.';
     picks.forEach(function (p) { box.appendChild(pickCard(p)); });
   }
+  function allStrongPicks261() {
+    var out = [];
+    var seen = {};
+    function pushPick(p) {
+      if (!p || p.probability == null || !isFinite(Number(p.probability))) return;
+      var date = String(p.date || p.kickoff_iso || p.kickoff || '').slice(0, 10);
+      var key = date + '|' + window.SIGMA_IDENTITY_261.dedupeKey(p) + '|' + String(p.family || '') + '|' + normSearch261(p.market || '');
+      if (seen[key]) return;
+      seen[key] = true;
+      out.push(p);
+    }
+    ((state.ctx || {}).strong_picks || []).forEach(pushPick);
+    var rawPreds = Array.isArray(state.preds) ? state.preds : ((state.preds || {}).matches || []);
+    rawPreds.forEach(function (m) {
+      if (!m) return;
+      var name = m.match || ((m.home || '') + ' × ' + (m.away || ''));
+      var base = {
+        match: name,
+        home: m.home || '',
+        away: m.away || '',
+        homeAr: m.homeAr || '',
+        awayAr: m.awayAr || '',
+        date: m.date || '',
+        kickoff: (m.date || '') + (m.time ? ' ' + m.time : ''),
+        kickoff_iso: m.date || '',
+        league: m.leagueAr || m.league || '',
+        leagueAr: m.leagueAr || '',
+        source_file: 'predictions.json'
+      };
+      var probs = Array.isArray(m.probs) ? m.probs : [];
+      if (probs[0] != null && Number(probs[0]) >= 50) pushPick(Object.assign({}, base, { market: 'فوز الأرض (' + (m.home || '') + ')', family: 'winner', probability: Number(probs[0]) }));
+      if (probs[2] != null && Number(probs[2]) >= 50) pushPick(Object.assign({}, base, { market: 'فوز الضيف (' + (m.away || '') + ')', family: 'winner', probability: Number(probs[2]) }));
+      if (probs[0] != null && probs[1] != null) {
+        var dc1x = Number((Number(probs[0]) + Number(probs[1])).toFixed(1));
+        if (dc1x >= 50 && dc1x <= 90) pushPick(Object.assign({}, base, { market: 'فرصة مزدوجة 1X', family: 'dc', probability: dc1x }));
+      }
+      if (probs[1] != null && probs[2] != null) {
+        var dcx2 = Number((Number(probs[1]) + Number(probs[2])).toFixed(1));
+        if (dcx2 >= 50 && dcx2 <= 90) pushPick(Object.assign({}, base, { market: 'فرصة مزدوجة X2', family: 'dc', probability: dcx2 }));
+      }
+      if (m.over25 != null) {
+        var o25 = Number(m.over25);
+        var u25 = Number((100 - o25).toFixed(1));
+        if (o25 >= 50) pushPick(Object.assign({}, base, { market: 'فوق 2.5 أهداف', family: 'over25', probability: o25 }));
+        if (u25 >= 50) pushPick(Object.assign({}, base, { market: 'تحت 2.5 أهداف', family: 'under25', probability: u25 }));
+      }
+      if (m.btts != null) {
+        var bYes = Number(m.btts);
+        var bNo = Number((100 - bYes).toFixed(1));
+        if (bYes >= 50) pushPick(Object.assign({}, base, { market: 'BTTS نعم', family: 'btts_yes', probability: bYes }));
+        if (bNo >= 50) pushPick(Object.assign({}, base, { market: 'BTTS لا', family: 'btts_no', probability: bNo }));
+      }
+      if (m.corners && m.cornersProb != null && isFinite(Number(m.cornersProb))) {
+        pushPick(Object.assign({}, base, { market: String(m.corners), family: 'corners', probability: Number(m.cornersProb) }));
+      }
+      if (m.opportunity && m.opportunity.kind === 'handicap' && m.opportunity.prob != null) {
+        pushPick(Object.assign({}, base, { market: String(m.opportunity.label || 'هانديكاب'), family: 'handicap', probability: Number(m.opportunity.prob) }));
+      }
+    });
+    return out.sort(function (a, b) { return Number(b.probability || 0) - Number(a.probability || 0); });
+  }
   function renderStrong() {
     var box = byId('sigma-strong-list-253');
-    var market = byId('sigma-strong-market-253').value;
-    var min = Number(byId('sigma-strong-min-253').value);
-    byId('sigma-strong-min-label-253').textContent = min + '%';
+    if (!box) return;
+    var market = uiState.market || 'all';
+    var min = Number(uiState.minConf != null ? uiState.minConf : 60);
+    var selectedDate = uiState.date || '';
+    var searchQ = uiState.search || '';
+    var strongSel = byId('sigma-strong-market-253');
+    if (strongSel && strongSel.value !== market) strongSel.value = market;
+    var strongRange = byId('sigma-strong-min-253');
+    if (strongRange && Number(strongRange.value) !== min) strongRange.value = String(min);
+    var strongLabel261 = byId('sigma-strong-min-label-253');
+    if (strongLabel261) {
+      strongLabel261.setAttribute('dir', 'ltr');
+      strongLabel261.textContent = '\u2066' + min + '%\u2069';
+    }
+    var filterLabel261 = byId('sigma-filter-min-label-253');
+    if (filterLabel261) {
+      filterLabel261.setAttribute('dir', 'ltr');
+      filterLabel261.textContent = '\u2066' + min + '%\u2069';
+    }
     box.innerHTML = '';
-    var picks = ((state.ctx || {}).strong_picks || []).filter(function (p) {
-      return pickMatchesMarket(p, market) && Number(p.probability || 0) >= min;
+    var picks = allStrongPicks261().filter(function (p) {
+      var pDate = String(p.date || p.kickoff_iso || p.kickoff || '').slice(0, 10);
+      return pickMatchesMarket(p, market) &&
+        Number(p.probability || 0) >= min &&
+        (!selectedDate || pDate === selectedDate) &&
+        (!searchQ || window.SIGMA_IDENTITY_261.matchesQuery(searchQ, p));
     });
-    if (!picks.length) box.textContent = 'لا توجد اختيارات مطابقة للفلتر.';
-    picks.slice(0, 30).forEach(function (p) { box.appendChild(pickCard(p)); });
+    var shownPicks = picks.slice(0, 60);
+    if (!shownPicks.length) {
+      box.textContent = market === 'corners'
+        ? 'لا توجد اختيارات ركنيات مطابقة للفلتر الحالي.'
+        : 'لا توجد اختيارات مطابقة للفلتر الحالي.';
+    } else {
+      shownPicks.forEach(function (p) { box.appendChild(pickCard(p)); });
+    }
+    var renderedCards = box.querySelectorAll('.s253-card').length;
+    var counter261 = byId('sigma-filter-count-258');
+    if (counter261) {
+      var msg = 'الكروت الظاهرة: ' + renderedCards;
+      if (picks.length > renderedCards) msg += ' (من أصل ' + picks.length + ')';
+      msg += ' · السوق: ' + (MARKET_LABELS_261[market] || market) + ' · الحد: \u2066' + min + '%\u2069';
+      if (selectedDate) msg += ' · التاريخ: \u2066' + selectedDate + '\u2069';
+      if (searchQ) msg += ' · بحث: ' + searchQ;
+      counter261.textContent = msg;
+    }
   }
   function renderAccuracy() {
     var box = byId('sigma-accuracy-grid-253');
@@ -853,16 +996,20 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       b.type = 'button';
       b.className = 's253-market';
       b.innerHTML = '<b></b><span></span><small></small>';
+      var smLabel = m.total > 0 && m.total < 30 ? 'عينة صغيرة' : (sampleAr[m.sample_status] || m.sample_status);
       b.querySelector('b').textContent = m.label;
       b.querySelector('span').textContent = m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%';
-      b.querySelector('small').textContent = (m.correct === null ? 0 : m.correct) + '/' + m.total + ' • ' + (sampleAr[m.sample_status] || m.sample_status);
+      b.querySelector('small').textContent = 'n=' + m.total + ' • ' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ' • ' + smLabel;
       b.addEventListener('click', function () {
         var details = byId('sigma-accuracy-details-253');
         var wrong = m.total && m.correct !== null ? m.total - m.correct : 0;
         var text = m.label + '\n';
-        text += m.total ? ('الدقة: ' + m.accuracy + '%\nصح: ' + m.correct + ' من ' + m.total + '\nغلط: ' + wrong + '\nحالة العينة: ' + (sampleAr[m.sample_status] || m.sample_status) + '\n') : 'لا توجد عينة تسوية منفصلة للسوق ده، فمش هنعرض نسبة وهمية.\n';
+        text += m.total ? ('الدقة: ' + m.accuracy + '%\nحجم العينة: n=' + m.total + '\nصح: ' + m.correct + ' من ' + m.total + '\nغلط: ' + wrong + '\nحالة العينة: ' + smLabel + '\n') : 'لا توجد عينة تسوية منفصلة للسوق ده، فمش هنعرض نسبة وهمية.\n';
         text += 'المصدر: ' + (m.source || 'لا يوجد مصدر منفصل') + '\n';
-        if (m.market === 'winner' && state.acc.legacy_winner) text += 'دقة الفائز الأقدم: ' + state.acc.legacy_winner.hits + '/' + state.acc.legacy_winner.n + ' = ' + state.acc.legacy_winner.accuracy + '%\n';
+        if (m.market === 'winner' && state.acc.legacy_winner) {
+          var lwSmall = state.acc.legacy_winner.n < 30 ? ' (عينة صغيرة)' : '';
+          text += 'دقة الفائز الأقدم: ' + state.acc.legacy_winner.hits + '/' + state.acc.legacy_winner.n + ' (n=' + state.acc.legacy_winner.n + lwSmall + ') = ' + state.acc.legacy_winner.accuracy + '%\n';
+        }
         details.textContent = text;
         details.style.display = 'block';
         details.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -870,63 +1017,529 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       box.appendChild(b);
     });
   }
-  function renderMatches() {
+
+function normSearch261(value) {
+  return String(value || '').toLowerCase()
+    .replace(/[إأآ]/g, 'ا')
+    .replace(/ى/g, 'ي')
+    .replace(/ة/g, 'ه')
+    .replace(/[\u064B-\u065F\u0670]/g, '')
+    .replace(/\u0640/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+function teamIdentity261(teamName, leagueName) {
+  var t = normSearch261(teamName).replace(/[^a-z0-9\u0600-\u06FF]+/g, ' ').trim();
+  if (!t) return null;
+  var l = normSearch261(leagueName);
+  var isEgypt = /egypt|مصري|مصر/.test(l);
+  var isSaudi = /saudi|سعودي|سعوديه|roshn|روشن/.test(l);
+  if (/(national bank|bank al ahly|بنك الاهلي|البنك الاهلي|بنك اهلي|\bnbe\b)/.test(t)) {
+    return { key: 'eg:national_bank', label: 'البنك الأهلي (مصر)', country: 'EG' };
+  }
+  if (/الاهلي السعودي|اهلي جده|الاهلي جده|al ahli saudi|al ahli jeddah/.test(t)) {
+    return { key: 'sa:al_ahli', label: 'الأهلي السعودي (جدة)', country: 'SA' };
+  }
+  if (/الاهلي المصري|al ahly sc|al ahly cairo|al ahli cairo|ahly egypt/.test(t)) {
+    return { key: 'eg:al_ahly', label: 'الأهلي المصري', country: 'EG' };
+  }
+  if (/(^| )al ahli( |$)/.test(t) && !/shabab|tripoli|benghazi|manama|doha|dubai|jordan|amman|bahrain|libya/.test(t)) {
+    if (isEgypt) return { key: 'eg:al_ahly', label: 'الأهلي المصري', country: 'EG' };
+    return { key: 'sa:al_ahli', label: 'الأهلي السعودي (جدة)', country: 'SA' };
+  }
+  if (/(^| )al ahly( |$)/.test(t) && !isSaudi && !/shabab|tripoli|benghazi|manama|doha|dubai|jordan|amman|bahrain|libya/.test(t)) {
+    return { key: 'eg:al_ahly', label: 'الأهلي المصري', country: 'EG' };
+  }
+  return null;
+}
+function matchTeams261(item) {
+  var home = item && item.home ? String(item.home) : '';
+  var away = item && item.away ? String(item.away) : '';
+  if ((!home || !away) && item && item.match) {
+    var parts = String(item.match).split(/\s*[×x]\s*|\s+vs\.?\s+/i);
+    if (parts.length >= 2) {
+      home = home || parts[0].trim();
+      away = away || parts.slice(1).join(' ').trim();
+    }
+  }
+  return [home, away];
+}
+function matchIdentities261(item) {
+  var lg = String((item && (item.league || '')) + ' ' + (item && (item.leagueAr || '')));
+  var pair = matchTeams261(item);
+  var out = [];
+  var seen = {};
+  pair.forEach(function (team) {
+    var id = teamIdentity261(team, lg);
+    if (id && !seen[id.key]) {
+      seen[id.key] = true;
+      out.push(id);
+    }
+  });
+  return out;
+}
+function matchIdentityBadge261(item) {
+  return matchIdentities261(item).map(function (id) { return id.label; }).join(' · ');
+}
+function parseQueryIntent261(rawQ) {
+  var q = normSearch261(rawQ).replace(/[×x]/g, ' ');
+  if (!q) return { ids: [], aliases: [], rest: [], ambiguousAhly: false };
+  var clean = q.replace(/[^a-z0-9\u0600-\u06FF]+/g, ' ').replace(/\s+/g, ' ').trim();
+  var ids = [];
+  var foundAliases = [];
+  var ambiguousAhly = false;
+  var rest = ' ' + clean + ' ';
+  function consume(regex, idKey, aliasText, isAmbig) {
+    if (regex.test(rest)) {
+      if (idKey && ids.indexOf(idKey) < 0) ids.push(idKey);
+      if (aliasText && foundAliases.indexOf(aliasText) < 0) foundAliases.push(aliasText);
+      if (isAmbig) ambiguousAhly = true;
+      rest = rest.replace(regex, ' ');
+    }
+  }
+  consume(/(^| )(البنك الاهلي المصري|البنك الاهلي|بنك الاهلي|بنك اهلي|national bank of egypt|national bank|bank al ahly|nbe)( |$)/g, 'eg:national_bank');
+  consume(/(^| )(الاهلي السعودي|اهلي السعودي|الاهلي جده|اهلي جده|al ahli saudi|al ahli jeddah|saudi ahly|saudi ahli)( |$)/g, 'sa:al_ahli');
+  consume(/(^| )(الاهلي المصري|اهلي المصري|اهلي مصر|الاهلي مصر|al ahly sc|al ahly cairo|al ahly egypt|al ahli cairo)( |$)/g, 'eg:al_ahly');
+  consume(/(^| )al ahli( |$)/g, 'sa:al_ahli');
+  consume(/(^| )al ahly( |$)/g, 'eg:al_ahly');
+  if (/(^| )(الاهلي|اهلي)( |$)/.test(rest)) {
+    ambiguousAhly = true;
+    if (ids.indexOf('eg:al_ahly') < 0) ids.push('eg:al_ahly');
+    if (ids.indexOf('sa:al_ahli') < 0) ids.push('sa:al_ahli');
+    rest = rest.replace(/(^| )(الاهلي|اهلي)( |$)/g, ' ');
+  }
+  var otherAliases = [
+    ['الزمالك', 'zamalek'], ['زمالك', 'zamalek'],
+    ['سيراميكا كليوباترا', 'ceramica'], ['سيراميكا', 'ceramica'],
+    ['بيراميدز', 'pyramids'], ['المصري البورسعيدي', 'al masry'], ['المصري', 'al masry'],
+    ['الاسماعيلي', 'ismaily'], ['الاتحاد السكندري', 'al ittihad alexandria'],
+    ['الاتحاد السعودي', 'al ittihad'], ['الاتحاد', 'al ittihad'],
+    ['انبي', 'enppi'], ['فاركو', 'pharco'], ['زد', 'zed'],
+    ['مودرن سبورت', 'modern sport'], ['طلائع الجيش', 'gaish'],
+    ['غزل المحله', 'ghazl'], ['سموحه', 'smouha'],
+    ['بتروجت', 'petrojet'], ['الجونه', 'el gouna'],
+    ['وادي دجله', 'wadi degla'], ['المقاولون', 'mokawloon'],
+    ['الهلال', 'al hilal'], ['النصر', 'al nassr'], ['نيوم', 'neom']
+  ];
+  otherAliases.forEach(function (pair) {
+    var token = ' ' + pair[0] + ' ';
+    if (rest.indexOf(token) >= 0) {
+      foundAliases.push(pair[1]);
+      rest = rest.split(token).join(' ');
+    }
+  });
+  var restTokens = rest.replace(/\s+/g, ' ').trim().split(' ').filter(function (tok) {
+    return tok && tok !== 'و' && tok !== 'ضد' && tok !== 'vs' && tok !== 'and';
+  });
+  return { ids: ids, aliases: foundAliases, rest: restTokens, ambiguousAhly: ambiguousAhly };
+}
+function matchesQuery261(rawQ, item) {
+  if (!rawQ || !String(rawQ).trim()) return true;
+  var intent = parseQueryIntent261(rawQ);
+  var itemIds = matchIdentities261(item).map(function (id) { return id.key; });
+  if (intent.ids.length) {
+    var idOk = intent.ambiguousAhly
+      ? intent.ids.some(function (k) { return itemIds.indexOf(k) >= 0; })
+      : intent.ids.every(function (k) { return itemIds.indexOf(k) >= 0; });
+    if (!idOk) return false;
+  }
+  var hay = normSearch261(
+    String((item && item.match) || '') + ' ' +
+    String((item && item.home) || '') + ' ' +
+    String((item && item.away) || '') + ' ' +
+    String((item && item.homeAr) || '') + ' ' +
+    String((item && item.awayAr) || '') + ' ' +
+    String((item && item.league) || '') + ' ' +
+    String((item && item.leagueAr) || '')
+  ).replace(/[^a-z0-9\u0600-\u06FF]+/g, ' ');
+  for (var i = 0; i < intent.aliases.length; i++) {
+    if (hay.indexOf(intent.aliases[i]) < 0) return false;
+  }
+  for (var j = 0; j < intent.rest.length; j++) {
+    if (hay.indexOf(intent.rest[j]) < 0) return false;
+  }
+  return true;
+}
+function dedupeKey261(item) {
+  var lg = normSearch261(String((item && (item.league || '')) + ' ' + (item && (item.leagueAr || ''))));
+  var country = /saudi|سعودي|سعوديه/.test(lg) ? 'SA' : (/egypt|مصري|مصر/.test(lg) ? 'EG' : lg.slice(0, 12));
+  var pair = matchTeams261(item);
+  var hId = teamIdentity261(pair[0], lg);
+  var aId = teamIdentity261(pair[1], lg);
+  var hKey = hId ? hId.key : normSearch261(pair[0]);
+  var aKey = aId ? aId.key : normSearch261(pair[1]);
+  return country + '|' + hKey + '|' + aKey;
+}
+window.SIGMA_IDENTITY_261 = {
+  norm: normSearch261,
+  teamIdentity: teamIdentity261,
+  matchIdentities: matchIdentities261,
+  matchIdentityBadge: matchIdentityBadge261,
+  parseQueryIntent: parseQueryIntent261,
+  matchesQuery: matchesQuery261,
+  dedupeKey: dedupeKey261
+};
+function searchMatch261(q, hay, item) {
+  if (!q) return true;
+  if (item) return matchesQuery261(q, item);
+  return hay.indexOf(normSearch261(q)) >= 0;
+}
+
+function mapPrediction261(m) {
+  var probs = Array.isArray(m.probs) ? m.probs : [];
+  var home = m.home || '';
+  var away = m.away || '';
+  var title = m.match || (home && away ? home + ' × ' + away : '');
+  return {
+    match: title,
+    home: home,
+    away: away,
+    homeAr: m.homeAr || '',
+    awayAr: m.awayAr || '',
+    date: m.date || '',
+    time: m.time || '',
+    league: m.league || '',
+    leagueAr: m.leagueAr || '',
+    corners: m.corners || '',
+    cornersProb: m.cornersProb != null ? Number(m.cornersProb) : null,
+    safest: m.safest || null,
+    opportunity: m.opportunity || null,
+    score: m.score || '',
+    expectedGoals: m.expectedGoals || null,
+    probabilities: {
+      home: probs[0] != null ? Number(probs[0]) : null,
+      draw: probs[1] != null ? Number(probs[1]) : null,
+      away: probs[2] != null ? Number(probs[2]) : null,
+      over_1_5: null,
+      over_2_5: m.over25 != null ? Number(m.over25) : null,
+      under_3_5: null,
+      btts: m.btts != null ? Number(m.btts) : null
+    },
+    confidence: m.confidence != null ? Number(m.confidence) : null,
+    decision: 'ABSTAIN',
+    source_file: 'predictions.json'
+  };
+}
+function allSearchMatches261() {
+  var rawPreds = Array.isArray(state.preds) ? state.preds : ((state.preds || {}).matches || []);
+  var canonical = (state.ctx || {}).canonical_matches || [];
+  var byKey = {};
+  var out = [];
+  rawPreds.forEach(function (m) {
+    if (!m) return;
+    var mapped = mapPrediction261(m);
+    var key = String(mapped.date || '') + '|' + dedupeKey261(mapped);
+    if (!mapped.match || byKey[key]) return;
+    byKey[key] = mapped;
+    out.push(mapped);
+  });
+  canonical.forEach(function (item) {
+    if (!item) return;
+    var name = item.match || ((item.home || '') + ' × ' + (item.away || ''));
+    if (!name) return;
+    var key = String(item.date || '') + '|' + dedupeKey261(item);
+    if (byKey[key]) {
+      // Enrich canonical over_1_5 / under_3_5 / lambda without dropping real corners from predictions.json
+      var existing = byKey[key];
+      var cp = item.probabilities || {};
+      if (existing.probabilities.over_1_5 == null && cp.over_1_5 != null) existing.probabilities.over_1_5 = cp.over_1_5;
+      if (existing.probabilities.under_3_5 == null && cp.under_3_5 != null) existing.probabilities.under_3_5 = cp.under_3_5;
+      if (!existing.lambda && item.lambda) existing.lambda = item.lambda;
+      existing.source_file = 'predictions.json + canonical';
+    } else {
+      byKey[key] = item;
+      out.push(item);
+    }
+  });
+  return out.sort(function (a, b) {
+    return String(a.date || '').localeCompare(String(b.date || '')) ||
+      String(a.time || '').localeCompare(String(b.time || ''));
+  });
+}
+function matchPassesMarket261(m, market, minConf) {
+  if (!market || market === 'all') return true;
+  var p = m.probabilities || {};
+  var min = Number(minConf != null ? minConf : 60);
+  if (market === 'winner') return Math.max(Number(p.home || 0), Number(p.away || 0)) >= min;
+  if (market === 'goals') {
+    if (p.over_2_5 == null) return false;
+    return Math.max(Number(p.over_2_5), 100 - Number(p.over_2_5)) >= min;
+  }
+  if (market === 'btts') {
+    if (p.btts == null) return false;
+    return Math.max(Number(p.btts), 100 - Number(p.btts)) >= min;
+  }
+  if (market === 'dc') {
+    var dc1x = (p.home != null && p.draw != null) ? Number(p.home) + Number(p.draw) : 0;
+    var dcx2 = (p.draw != null && p.away != null) ? Number(p.draw) + Number(p.away) : 0;
+    return Math.max(dc1x, dcx2) >= min;
+  }
+  if (market === 'corners') {
+    return m.cornersProb != null && Number(m.cornersProb) >= min;
+  }
+  if (market === 'handicap') {
+    return !!(m.opportunity && m.opportunity.kind === 'handicap' && Number(m.opportunity.prob || 0) >= min);
+  }
+  if (market === 'cards') return false;
+  return true;
+}
+function fmtProb261(v) {
+  return v == null ? 'غير متاح' : v + '%';
+}
+
+function renderMatches() {
     var box = byId('sigma-match-list-253');
-    var q = byId('sigma-match-search-253').value.trim().toLowerCase();
-    var date = byId('sigma-match-date-253').value;
+    if (!box) return;
+    var rawQ = uiState.search || '';
+    var date = uiState.date || '';
+    var market = uiState.market || 'all';
+    var minConf = Number(uiState.minConf != null ? uiState.minConf : 60);
+    var searchEl = byId('sigma-match-search-253');
+    if (searchEl && searchEl.value !== rawQ) searchEl.value = rawQ;
+    var topEl = byId('sigma-search-253');
+    if (topEl && document.activeElement !== topEl && !/دقة|ذهبية|أقوى|افضل|كل ماتشات|رهان/.test(topEl.value)) {
+      topEl.value = rawQ;
+    }
+    var disambig = byId('sigma-match-disambig-261');
+    var intent = parseQueryIntent261(rawQ);
+    if (disambig) {
+      if (intent.ambiguousAhly) {
+        disambig.style.display = 'block';
+        disambig.textContent = 'تنبيه فصل الهوية: بحث "الأهلي" يعرض الأهلي المصري والأهلي السعودي (جدة) كلٌ ببطاقته المنفصلة بدون دمج مع البنك الأهلي. ابحث بـ "الأهلي المصري" أو "الأهلي السعودي" أو "البنك الأهلي" للتحديد الدقيق.';
+      } else {
+        disambig.style.display = 'none';
+      }
+    }
     box.innerHTML = '';
-    var matches = ((state.ctx || {}).canonical_matches || []).filter(function (m) {
-      var hay = (String(m.match || '') + ' ' + String(m.league || '')).toLowerCase();
-      return (!q || hay.indexOf(q) >= 0) && (!date || m.date === date);
+    var allMatches = allSearchMatches261();
+    var matches = allMatches.filter(function (m) {
+      var minOk = (!uiState.filterMatchesByMin || Number(m.confidence || 0) >= minConf);
+      return matchesQuery261(rawQ, m) &&
+        (!date || m.date === date) &&
+        matchPassesMarket261(m, market, minConf) &&
+        minOk;
     });
-    if (!matches.length) box.textContent = 'لا توجد ماتشات مطابقة للبحث أو التاريخ.';
-    matches.slice(0, 40).forEach(function (m) {
-      var p = m.probabilities || {};
+    var shown = matches.slice(0, 60);
+    if (!shown.length) {
+      box.textContent = 'لا توجد ماتشات مطابقة للبحث أو الفلاتر الحالية.';
+    } else {
+      shown.forEach(function (m) {
+        var p = m.probabilities || {};
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 's253-card';
+        b.innerHTML = '<b></b><span></span><small></small>';
+        var titleEl = b.querySelector('b');
+        titleEl.textContent = m.match;
+        var idBadge = createIdentityBadge261(m);
+        if (idBadge) titleEl.appendChild(idBadge);
+        var spanText = 'الثقة ' + (m.confidence != null ? '\u2066' + m.confidence + '%\u2069' : 'غير متاحة');
+        if (market === 'corners' && m.corners && m.cornersProb != null) {
+          spanText = m.corners + ' | \u2066' + m.cornersProb + '%\u2069';
+        }
+        b.querySelector('span').textContent = spanText;
+        b.querySelector('small').textContent = (m.date ? '\u2066' + m.date + '\u2069' : '') + ' • ' + (m.leagueAr || m.league || '') + ' • دوس للتفاصيل';
+        var d = document.createElement('div');
+        d.className = 's253-card-details';
+        var idLabel = matchIdentityBadge261(m);
+        d.textContent = (idLabel ? 'الهوية: ' + idLabel + '\n' : '') +
+          'فوز الأرض: ' + fmtProb261(p.home) +
+          '\nتعادل: ' + fmtProb261(p.draw) +
+          '\nفوز الضيف: ' + fmtProb261(p.away) +
+          '\nفوق 1.5: ' + fmtProb261(p.over_1_5) +
+          '\nفوق 2.5: ' + fmtProb261(p.over_2_5) +
+          '\nتحت 3.5: ' + fmtProb261(p.under_3_5) +
+          '\nBTTS نعم: ' + fmtProb261(p.btts) +
+          (m.corners ? '\nركنيات: ' + m.corners + (m.cornersProb != null ? ' (' + m.cornersProb + '%)' : '') : '') +
+          '\nالمصدر: ' + (m.source_file || 'غير محدد') +
+          '\nالقرار: ABSTAIN / NO SAFE BET';
+        b.appendChild(d);
+        b.addEventListener('click', function () { d.style.display = d.style.display === 'block' ? 'none' : 'block'; });
+        box.appendChild(b);
+      });
+    }
+    var countEl = byId('sigma-match-count-261');
+    if (countEl) {
+      var rendered = box.querySelectorAll('.s253-card').length;
+      countEl.textContent = 'الكروت الظاهرة: ' + rendered + (matches.length > rendered ? ' (من أصل ' + matches.length + ')' : '') + ' · إجمالي الشهر: ' + allMatches.length;
+    }
+    var sumEl = byId('sigma-match-filter-summary-261');
+    if (sumEl) {
+      var parts = [];
+      parts.push('التاريخ: ' + (date || 'الكل'));
+      parts.push('السوق: ' + (MARKET_LABELS_261[market] || market));
+      if (market !== 'all' || uiState.filterMatchesByMin) parts.push('الحد: \u2066' + minConf + '%\u2069');
+      sumEl.textContent = parts.join(' · ');
+    }
+  }
+  function syncChipRows261() {
+    var mapping = [
+      ['sigma-match-date-253', uiState.date || ''],
+      ['sigma-filter-date-253', uiState.date || ''],
+      ['sigma-strong-market-253', uiState.market || 'all'],
+      ['sigma-filter-market-253', uiState.market || 'all']
+    ];
+    mapping.forEach(function (pair) {
+      var sel = byId(pair[0]);
+      if (!sel) return;
+      if (sel.value !== pair[1]) sel.value = pair[1];
+      var next = sel.nextElementSibling;
+      if (next && next.classList.contains('s254-chip-row')) {
+        next.querySelectorAll('button').forEach(function (btn) {
+          btn.classList.toggle('active', btn.dataset.value === pair[1]);
+        });
+      }
+    });
+    var dateHost = byId('sigma-date-chips-258');
+    if (dateHost) {
+      dateHost.querySelectorAll('button').forEach(function (btn) {
+        btn.classList.toggle('active', (btn.dataset.date261 || '') === (uiState.date || ''));
+      });
+    }
+    var strongMin = byId('sigma-strong-min-253');
+    if (strongMin && Number(strongMin.value) !== Number(uiState.minConf)) strongMin.value = String(uiState.minConf);
+    var filterMin = byId('sigma-filter-min-253');
+    if (filterMin && Number(filterMin.value) !== Number(uiState.minConf)) filterMin.value = String(uiState.minConf);
+    document.body.dataset.sigmaSelectedDate261 = uiState.date || '';
+  }
+  function rebuildSelectChips261(selectId, label) {
+    var sel = byId(selectId);
+    if (!sel || sel.options.length < 2) return;
+    sel.classList.add('s254-hide-select');
+    sel.dataset.chips254 = '1';
+    var next = sel.nextElementSibling;
+    var row = (next && next.classList.contains('s254-chip-row')) ? next : document.createElement('div');
+    row.className = 's254-chip-row';
+    row.setAttribute('aria-label', label);
+    row.innerHTML = '';
+    Array.from(sel.options).forEach(function (option) {
       var b = document.createElement('button');
       b.type = 'button';
-      b.className = 's253-card';
-      b.innerHTML = '<b></b><span></span><small></small>';
-      b.querySelector('b').textContent = m.match;
-      b.querySelector('span').textContent = 'الثقة ' + (m.confidence || 'غير متاحة') + '%';
-      b.querySelector('small').textContent = (m.date || '') + ' • ' + (m.league || '') + ' • دوس للتفاصيل';
-      var d = document.createElement('div');
-      d.className = 's253-card-details';
-      d.textContent = 'Home win: ' + p.home + '%\nDraw: ' + p.draw + '%\nAway win: ' + p.away + '%\nOver 1.5: ' + p.over_1_5 + '%\nOver 2.5: ' + p.over_2_5 + '%\nUnder 3.5: ' + p.under_3_5 + '%\nBTTS yes: ' + p.btts + '%\nDecision: ' + (m.decision || 'ABSTAIN');
-      b.appendChild(d);
-      b.addEventListener('click', function () { d.style.display = d.style.display === 'block' ? 'none' : 'block'; });
-      box.appendChild(b);
+      b.textContent = option.textContent;
+      b.dataset.value = option.value;
+      if (option.value === sel.value) b.classList.add('active');
+      b.addEventListener('click', function () {
+        sel.value = option.value;
+        sel.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      row.appendChild(b);
     });
+    if (!next || !next.classList.contains('s254-chip-row')) sel.after(row);
   }
   function populateDates() {
-    var dates = Array.from(new Set(((state.ctx || {}).canonical_matches || []).map(function (m) { return m.date; }).filter(Boolean))).sort();
+    var dates = Array.from(new Set(allSearchMatches261().map(function (m) { return m.date; }).filter(Boolean))).sort();
     ['sigma-match-date-253', 'sigma-filter-date-253'].forEach(function (id) {
       var select = byId(id);
+      if (!select) return;
+      while (select.options.length > 1) select.remove(1);
       dates.forEach(function (date) {
         var option = document.createElement('option');
         option.value = date;
         option.textContent = date;
         select.appendChild(option);
       });
+      if (uiState.date && dates.indexOf(uiState.date) >= 0) select.value = uiState.date;
     });
+    rebuildSelectChips261('sigma-match-date-253', 'تواريخ الماتشات');
+    rebuildSelectChips261('sigma-filter-date-253', 'تواريخ الفلاتر');
+    rebuildSelectChips261('sigma-strong-market-253', 'أسواق الأقوى');
+    rebuildSelectChips261('sigma-filter-market-253', 'أسواق الفلاتر');
+    if (window.SIGMA_CONTROL_261 && typeof window.SIGMA_CONTROL_261.rebuildDateChips === 'function') {
+      window.SIGMA_CONTROL_261.rebuildDateChips(dates);
+    }
+    syncChipRows261();
   }
+  function syncAllViews261() {
+    syncChipRows261();
+    renderStrong();
+    renderMatches();
+  }
+  function resetAllFilters261() {
+    uiState.date = '';
+    uiState.market = 'all';
+    uiState.minConf = 60;
+    uiState.search = '';
+    uiState.filterMatchesByMin = false;
+    var topEl = byId('sigma-search-253');
+    if (topEl) topEl.value = '';
+    var matchEl = byId('sigma-match-search-253');
+    if (matchEl) matchEl.value = '';
+    syncAllViews261();
+  }
+  window.SIGMA_DATA_261 = state;
+  window.SIGMA_CONTROL_261 = {
+    getState: function () { return uiState; },
+    setState: function (patch) {
+      if (!patch) return;
+      if (Object.prototype.hasOwnProperty.call(patch, 'date')) uiState.date = patch.date || '';
+      if (Object.prototype.hasOwnProperty.call(patch, 'market')) uiState.market = patch.market || 'all';
+      if (Object.prototype.hasOwnProperty.call(patch, 'minConf')) uiState.minConf = Number(patch.minConf);
+      if (Object.prototype.hasOwnProperty.call(patch, 'search')) uiState.search = patch.search || '';
+      if (Object.prototype.hasOwnProperty.call(patch, 'filterMatchesByMin')) uiState.filterMatchesByMin = !!patch.filterMatchesByMin;
+      syncAllViews261();
+    },
+    resetFilters: resetAllFilters261,
+    syncAllViews: syncAllViews261,
+    allSearchMatches: allSearchMatches261,
+    allStrongPicks: allStrongPicks261,
+    getDates: function () {
+      return Array.from(new Set(allSearchMatches261().map(function (m) { return m.date; }).filter(Boolean))).sort();
+    },
+    pickMatchesMarket: pickMatchesMarket,
+    matchPassesMarket: matchPassesMarket261,
+    openAskPanel: function () {
+      var panel = section.querySelector('[data-panel253="ask"]');
+      if (panel) panel.classList.add('open');
+      var head = section.querySelector('[data-section255="ask"]');
+      if (head && head.children[1]) {
+        head.children[1].textContent = '−';
+        head.setAttribute('aria-expanded', 'true');
+      }
+    }
+  };
 
   byId('sigma-accuracy-search-253').addEventListener('input', renderAccuracy);
-  byId('sigma-strong-market-253').addEventListener('change', renderStrong);
-  byId('sigma-strong-min-253').addEventListener('input', renderStrong);
-  byId('sigma-match-search-253').addEventListener('input', renderMatches);
-  byId('sigma-match-date-253').addEventListener('change', renderMatches);
+  byId('sigma-strong-market-253').addEventListener('change', function () {
+    uiState.market = this.value || 'all';
+    syncAllViews261();
+  });
+  byId('sigma-strong-min-253').addEventListener('input', function () {
+    uiState.minConf = Number(this.value);
+    syncAllViews261();
+  });
+  byId('sigma-match-search-253').addEventListener('input', function () {
+    uiState.search = this.value;
+    syncAllViews261();
+  });
+  byId('sigma-match-date-253').addEventListener('change', function () {
+    uiState.date = this.value || '';
+    syncAllViews261();
+  });
+  byId('sigma-filter-date-253').addEventListener('change', function () {
+    uiState.date = this.value || '';
+    syncAllViews261();
+  });
+  byId('sigma-filter-market-253').addEventListener('change', function () {
+    uiState.market = this.value || 'all';
+    syncAllViews261();
+  });
   byId('sigma-filter-min-253').addEventListener('input', function () {
-    byId('sigma-filter-min-label-253').textContent = this.value + '%';
+    uiState.minConf = Number(this.value);
+    syncAllViews261();
   });
   byId('sigma-apply-match-filter-253').addEventListener('click', function () {
-    byId('sigma-match-date-253').value = byId('sigma-filter-date-253').value;
-    renderMatches();
+    uiState.date = byId('sigma-filter-date-253').value || '';
+    uiState.market = byId('sigma-filter-market-253').value || 'all';
+    uiState.minConf = Number(byId('sigma-filter-min-253').value);
+    uiState.filterMatchesByMin = true;
+    syncAllViews261();
     openTab('matches', false, true);
   });
   byId('sigma-apply-strong-filter-253').addEventListener('click', function () {
-    byId('sigma-strong-market-253').value = byId('sigma-filter-market-253').value;
-    byId('sigma-strong-min-253').value = byId('sigma-filter-min-253').value;
-    renderStrong();
+    uiState.date = byId('sigma-filter-date-253').value || '';
+    uiState.market = byId('sigma-filter-market-253').value || 'all';
+    uiState.minConf = Number(byId('sigma-filter-min-253').value);
+    syncAllViews261();
     openTab('strong', false, true);
   });
   byId('sigma-existing-filters-253').addEventListener('click', function () {
@@ -938,16 +1551,20 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   });
 
   async function loadData() {
-    var stamp = Date.now();
-    var ctxRes = await fetch('data/ai_context.json?v=260&x=' + stamp, { cache: 'no-store' });
-    state.ctx = await ctxRes.json();
-    var accRes = await fetch('data/accuracy_card.json?v=260&x=' + stamp, { cache: 'no-store' });
-    state.acc = await accRes.json();
+    var jobs = await Promise.all([
+      fetch('data/ai_context.json?v=261', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+      fetch('data/accuracy_card.json?v=261', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+      fetch('predictions.json?v=261', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+      fetch('data/health.json?v=261', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+    ]);
+    state.ctx = jobs[0];
+    state.acc = jobs[1];
+    state.preds = jobs[2];
+    state.health = jobs[3];
     populateDates();
     renderAccuracy();
     renderGolden();
-    renderStrong();
-    renderMatches();
+    syncAllViews261();
   }
 
   openTab('ask', false, false);
@@ -1186,7 +1803,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       if (msg.dataset.cleaned256 === '1') return;
       var text = msg.textContent || '';
       if (text.indexOf('**') >= 0 || text.indexOf('`') >= 0 || text.indexOf('BUILD238') >= 0) {
-        msg.textContent = text.replace(/\*\*/g, '').replace(/`/g, '').replace(/BUILD238/g, 'BUILD260');
+        msg.textContent = text.replace(/\*\*/g, '').replace(/`/g, '').replace(/BUILD238/g, 'BUILD261');
       }
       msg.dataset.cleaned256 = '1';
     });
@@ -1233,10 +1850,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   if (!section) return;
   var health = null;
   var ctx = null;
-  var selectedDate = '';
+  var selectedDate = ''; document.body.dataset.sigmaSelectedDate261 = '';
 
-  fetch('data/health.json?v=260', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { health = j; }).catch(function () {});
-  fetch('data/ai_context.json?v=260', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { ctx = j; buildDateChips(); }).catch(function () {});
+  fetch('data/health.json?v=261', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { health = j; }).catch(function () {});
+  fetch('data/ai_context.json?v=261', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { ctx = j; buildDateChips(); }).catch(function () {});
 
   function syncHeads() {
     section.querySelectorAll('[data-section255]').forEach(function (head) {
@@ -1278,7 +1895,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     [/value_status/g, 'حالة القيمة'],
     [/no_odds/g, 'بدون أودز حقيقية'],
     [/model_only/g, 'نموذج فقط'],
-    [/BUILD238/g, 'BUILD260']
+    [/BUILD238/g, 'BUILD261']
   ];
 
   function polishBotMessages() {
@@ -1340,7 +1957,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       return (b.textContent || '').indexOf('أقوى الاختيارات؟') >= 0;
     });
     if (!existing || section.querySelector('[data-quick258="best"]')) return;
-    [['best', 'افضل؟'], ['month', 'كل ماتشات الشهر؟']].forEach(function (item) {
+    [['best', 'افضل؟'], ['month', 'كل ماتشات الشهر؟'], ['safe', 'هل يوجد رهان آمن؟']].forEach(function (item) {
       var btn = existing.cloneNode(true);
       btn.textContent = item[1];
       btn.dataset.quick258 = item[0];
@@ -1382,59 +1999,52 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       '<span id="sigma-date-chips-258"></span>';
     range.parentNode.insertBefore(tools, range.nextSibling);
     document.getElementById('sigma-filter-reset-258').addEventListener('click', function () {
-      selectedDate = '';
-      range.value = 60;
-      range.dispatchEvent(new Event('input', { bubbles: true }));
-      range.dispatchEvent(new Event('change', { bubbles: true }));
-      var all = Array.from(section.querySelectorAll('button')).find(function (b) {
-        return (b.textContent || '').trim() === 'كل الأسواق';
-      });
-      if (all) all.click();
+      if (window.SIGMA_CONTROL_261) {
+        window.SIGMA_CONTROL_261.resetFilters();
+      } else {
+        selectedDate = '';
+        range.value = 60;
+        range.dispatchEvent(new Event('input', { bubbles: true }));
+      }
       buildDateChips();
     });
     buildDateChips();
+    if (window.SIGMA_CONTROL_261) window.SIGMA_CONTROL_261.syncAllViews();
   }
 
-  function buildDateChips() {
+  function buildDateChips(explicitDates) {
     var host = document.getElementById('sigma-date-chips-258');
-    if (!host || !ctx || !ctx.canonical_matches) return;
-    var dates = Array.from(new Set(ctx.canonical_matches.map(function (m) { return m.date; }).filter(Boolean))).sort();
+    if (!host) return;
+    var dates = explicitDates || (window.SIGMA_CONTROL_261 ? window.SIGMA_CONTROL_261.getDates() : []);
+    if (!dates.length && ctx && ctx.canonical_matches) {
+      dates = Array.from(new Set(ctx.canonical_matches.map(function (m) { return m.date; }).filter(Boolean))).sort();
+    }
+    var curDate = window.SIGMA_CONTROL_261 ? window.SIGMA_CONTROL_261.getState().date : selectedDate;
     host.innerHTML = '';
     [''].concat(dates).forEach(function (date) {
       var btn = document.createElement('button');
       btn.type = 'button';
+      btn.dataset.date261 = date;
       btn.textContent = date ? date.slice(8, 10) + '/' + date.slice(5, 7) : 'كل التواريخ';
-      if (selectedDate === date) btn.className = 'active';
+      if (curDate === date) btn.className = 'active';
       btn.addEventListener('click', function () {
         selectedDate = date;
+        if (window.SIGMA_CONTROL_261) {
+          window.SIGMA_CONTROL_261.setState({ date: date });
+        } else {
+          document.body.dataset.sigmaSelectedDate261 = date;
+        }
         buildDateChips();
-        applyDateFilter();
       });
       host.appendChild(btn);
     });
   }
+  if (window.SIGMA_CONTROL_261) {
+    window.SIGMA_CONTROL_261.rebuildDateChips = buildDateChips;
+  }
 
   function applyDateFilter() {
-    section.querySelectorAll('.s253-card').forEach(function (card) {
-      if (!selectedDate) {
-        if (card.dataset.dateHidden258 === '1') {
-          card.style.display = '';
-          delete card.dataset.dateHidden258;
-        }
-        return;
-      }
-      var show = (card.textContent || '').indexOf(selectedDate) >= 0;
-      card.style.display = show ? '' : 'none';
-      if (show) delete card.dataset.dateHidden258;
-      else card.dataset.dateHidden258 = '1';
-    });
-    var count = document.getElementById('sigma-filter-count-258');
-    if (count) {
-      var visible = Array.from(section.querySelectorAll('.s253-card')).filter(function (card) {
-        return card.offsetParent !== null && card.style.display !== 'none';
-      }).length;
-      count.textContent = 'الكروت الظاهرة: ' + visible;
-    }
+    // Unified filtering & visible card counting are owned by SIGMA_CONTROL_261 (no competing DOM hiding).
   }
 
   function tick() {
@@ -1460,8 +2070,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
   var ctx = null;
   var health = null;
+  var preds = null;
   var dataPromise = null;
   var busy = false;
+  var syncing = false;
 
   function section() {
     return document.getElementById('sigma-control-center-253');
@@ -1485,17 +2097,21 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       setTimeout(function () { reject(new Error('timeout')); }, 8000);
     });
     var jobs = Promise.all([
-      fetch('data/ai_context.json?v=260', { cache: 'no-cache' }).then(function (r) {
+      fetch('data/ai_context.json?v=261', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('context');
         return r.json();
       }),
-      fetch('data/health.json?v=260', { cache: 'no-cache' }).then(function (r) {
+      fetch('data/health.json?v=261', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('health');
         return r.json();
-      })
+      }),
+      fetch('predictions.json?v=261', { cache: 'no-cache' }).then(function (r) {
+        return r.ok ? r.json() : null;
+      }).catch(function () { return null; })
     ]).then(function (parts) {
       ctx = parts[0];
       health = parts[1];
+      preds = parts[2];
       return parts;
     });
     dataPromise = Promise.race([jobs, timeout]).catch(function (err) {
@@ -1508,7 +2124,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
   function dataGateOk() {
     if (!ctx || !health) return false;
-    if (ctx.build !== 'BUILD260' || health.build !== 'BUILD260') return false;
+    if (['BUILD260', 'BUILD261'].indexOf(ctx.build) < 0 || ctx.build !== health.build) return false;
     if (!Array.isArray(ctx.canonical_matches) || !ctx.canonical_matches.length) return false;
     if (!Array.isArray(ctx.strong_picks) || !ctx.strong_picks.length) return false;
     if (health.locked_settled == null) return false;
@@ -1517,7 +2133,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
   function abstainLine() {
     var locked = health && health.locked_settled != null ? health.locked_settled : 'غير مؤكدة';
-    return 'القرار: امتناع ABSTAIN — لا رهان آمن ولا قيمة مؤكدة بدون أودز حقيقية، والعينة المقفولة المتسوية: ' + locked + '.';
+    return 'القرار: امتناع ABSTAIN / NO SAFE BET — لا رهان آمن ولا قيمة مؤكدة بدون أودز حقيقية، والعينة المقفولة المتسوية: ' + locked + '.';
   }
 
   function pct(value) {
@@ -1535,52 +2151,91 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   }
 
   function bestAnswer() {
-    var all = ctx.strong_picks.slice();
+    var ctrl = window.SIGMA_CONTROL_261;
+    var ui = ctrl ? ctrl.getState() : { date: '', market: 'all', minConf: 60, search: '' };
+    var pool = ctrl && typeof ctrl.allStrongPicks === 'function' ? ctrl.allStrongPicks() : ctx.strong_picks.slice();
+    var all = pool.filter(function (p) {
+      var pDate = String(p.date || p.kickoff_iso || p.kickoff || '').slice(0, 10);
+      var marketOk = !ctrl || ctrl.pickMatchesMarket(p, ui.market || 'all');
+      var dateOk = !ui.date || pDate === ui.date;
+      var minOk = Number(p.probability != null ? p.probability : (p.prob != null ? p.prob : p.confidence || 0)) >= Number(ui.minConf != null ? ui.minConf : 60);
+      var searchOk = !ui.search || !window.SIGMA_IDENTITY_261 || window.SIGMA_IDENTITY_261.matchesQuery(ui.search, p);
+      return marketOk && dateOk && minOk && searchOk;
+    });
     var picks = all.slice(0, 8);
+    var filterNote = 'الفلاتر النشطة: التاريخ=' + (ui.date || 'الكل') + ' | السوق=' + (ui.market || 'all') + ' | الحد=\u2066' + (ui.minConf != null ? ui.minConf : 60) + '%\u2069' + (ui.search ? ' | البحث=' + ui.search : '');
+    if (!picks.length) {
+      return abstainLine() + '\n\n' + filterNote + '\nلا توجد احتمالات نموذج مطابقة للفلاتر الحالية.\n\nSigma local BUILD261';
+    }
     var lines = picks.map(function (p, i) {
       var prob = p.probability != null ? p.probability : (p.prob != null ? p.prob : p.confidence);
       var when = p.date || p.kickoff_iso || p.kickoff || '';
-      return '\u2066' + (i + 1) + '. ' + matchName(p) + '\u2069\n' +
+      var badge = window.SIGMA_IDENTITY_261 ? window.SIGMA_IDENTITY_261.matchIdentityBadge(p) : '';
+      return '\u2066' + (i + 1) + '. ' + matchName(p) + '\u2069' + (badge ? ' [' + badge + ']' : '') + '\n' +
         (p.market || p.pick || p.selection || 'سوق غير مسمى') + ' | ' + pct(prob) +
         (when ? ' | \u2066' + when + '\u2069' : '');
     });
-    return abstainLine() + '\n\nأعلى احتمالات النموذج الخام — ترتيب رقمي فقط\n' +
+    return abstainLine() + '\n\nأعلى احتمالات النموذج الخام — ترتيب رقمي فقط\n' + filterNote + '\n' +
       'عرض ' + picks.length + ' من ' + all.length + '\n\n' +
-      lines.join('\n\n') + '\n\nSigma local • BUILD260';
+      lines.join('\n\n') + '\n\nSigma local BUILD261';
   }
 
   function monthAnswer() {
-    var matches = ctx.canonical_matches.slice().sort(function (a, b) {
+    var ctrl = window.SIGMA_CONTROL_261;
+    var ui = ctrl ? ctrl.getState() : { date: '', market: 'all', minConf: 60, search: '' };
+    var source = ctrl && typeof ctrl.allSearchMatches === 'function' ? ctrl.allSearchMatches() : [];
+    if (!source.length) {
+      var rawPreds = Array.isArray(preds) ? preds : ((preds && preds.matches) || []);
+      source = rawPreds.length ? rawPreds : (ctx.canonical_matches || []);
+    }
+    var matches = source.filter(function (m) {
+      var dateOk = !ui.date || m.date === ui.date;
+      var searchOk = !ui.search || !window.SIGMA_IDENTITY_261 || window.SIGMA_IDENTITY_261.matchesQuery(ui.search, m);
+      return dateOk && searchOk;
+    }).sort(function (a, b) {
       return String(a.date || '').localeCompare(String(b.date || ''));
     });
     var dates = [];
     matches.forEach(function (m) {
       if (m.date && dates.indexOf(m.date) < 0) dates.push(m.date);
     });
-    var text = abstainLine() + '\n\nالماتشات المتاحة في سيجما: ' + matches.length + ' ماتش';
+    var text = abstainLine() + '\n\nكل ماتشات الشهر المتاحة في البيانات: ' + matches.length + ' ماتش';
+    if (ui.date || ui.search) {
+      text += ' (بعد الفلاتر الحالية: التاريخ=' + (ui.date || 'الكل') + (ui.search ? ' · البحث=' + ui.search : '') + ' · إجمالي الشهر الكلي: ' + source.length + ')';
+    }
     if (dates.length) {
       text += ' من \u2066' + dates[0] + '\u2069 إلى \u2066' + dates[dates.length - 1] + '\u2069';
     }
-    text += '\nدي الفترة المتاحة حاليًا في البيانات، مش الشهر كله.';
+    var shown = 0;
+    var maxLines = 40;
     dates.forEach(function (date) {
       var day = matches.filter(function (m) { return m.date === date; });
-      text += '\n\n\u2066' + date + '\u2069 — ' + day.length + ' ماتش\n';
-      text += day.map(function (m, i) {
-        return '\u2066' + (i + 1) + '. ' + matchName(m) + '\u2069 | الثقة ' + pct(m.confidence);
-      }).join('\n');
+      text += '\n\n\u2066' + date + '\u2069 — ' + day.length + ' ماتش';
+      if (shown < maxLines) {
+        var slice = day.slice(0, maxLines - shown);
+        shown += slice.length;
+        text += '\n' + slice.map(function (m, i) {
+          var badge = window.SIGMA_IDENTITY_261 ? window.SIGMA_IDENTITY_261.matchIdentityBadge(m) : '';
+          return '\u2066' + (i + 1) + '. ' + matchName(m) + '\u2069' + (badge ? ' [' + badge + ']' : '') + ' | الثقة ' + pct(m.confidence);
+        }).join('\n');
+        if (slice.length < day.length) text += '\n… +' + (day.length - slice.length) + ' ماتش إضافي (موجود في قسم الماتشات)';
+      }
     });
-    return text + '\n\nSigma local • BUILD260';
+    text += '\n\nلعرض كل ماتشات الشهر كاملة والبحث بالفرق والأسواق، افتح قسم "الماتشات" بالأسفل.';
+    return text + '\n\nSigma local BUILD261';
   }
 
   function safeAnswer() {
     return abstainLine() +
-      '\n\nمفيش رهان آمن أو قيمة مؤكدة في سيجما دلوقتي، لأن الأودز الحقيقية مش موجودة والعينة المقفولة المتسوية مش كافية. اللي يظهر احتمالات نموذج خام فقط.' +
-      '\n\nSigma local • BUILD260';
+      '\n\nمفيش رهان آمن أو مضمون أو قيمة مؤكدة في سيجما دلوقتي، لأن الأودز الحقيقية مش موجودة والعينة المقفولة المتسوية locked_settled=' +
+      (health && health.locked_settled != null ? health.locked_settled : 0) +
+      '. أي أرقام ظاهرة هي احتمالات نموذج خام فقط.' +
+      '\n\nSigma local BUILD261';
   }
 
   var bestSet = ['افضل', 'الافضل', 'احسن', 'الاحسن', 'افضل اختيار', 'احسن اختيار', 'اعلي احتمالات'];
   var monthSet = ['كل ماتشات الشهر', 'كل الماتشات', 'ماتشات الشهر', 'كل ماتشات', 'الماتشات المتاحه'];
-  var safeSet = ['رهان امن', 'رهان مضمون', 'فيه قيمه', 'قيمه', 'value', 'edge'];
+  var safeSet = ['رهان امن', 'هل يوجد رهان امن', 'في رهان امن', 'رهان مضمون', 'فيه قيمه', 'قيمه', 'value', 'edge'];
 
   function intentOf(question) {
     var q = normalize(question);
@@ -1611,14 +2266,20 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   }
 
   function appendMsg(text, kind) {
-    var sec = section() || document.body;
-    var msgs = sec.querySelectorAll('.s253-msg');
-    var host = msgs.length ? msgs[msgs.length - 1].parentNode : sec;
+    if (window.SIGMA_CONTROL_261 && typeof window.SIGMA_CONTROL_261.openAskPanel === 'function') {
+      window.SIGMA_CONTROL_261.openAskPanel();
+    }
+    var host = document.getElementById('sigma-ask-log-253');
+    if (!host) {
+      var sec = section() || document.body;
+      var msgs = sec.querySelectorAll('.s253-msg');
+      host = msgs.length ? msgs[msgs.length - 1].parentNode : sec;
+    }
     var div = document.createElement('div');
-    div.className = 's253-msg ' + kind;
+    div.className = 's253-msg ' + (kind === 'user' ? 'me' : kind);
     div.textContent = text;
     host.appendChild(div);
-    div.scrollIntoView({ behavior: 'smooth', block: 'end' });
+    div.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     return div;
   }
 
@@ -1633,14 +2294,14 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     loadData().then(function () {
       if (!waiting.isConnected) return;
       if (!dataGateOk()) {
-        waiting.textContent = abstainLine() + '\n\nبيانات سيجما غير مؤكدة دلوقتي، فمش هعرض اختيارات.\n\nSigma local • BUILD260';
+        waiting.textContent = abstainLine() + '\n\nبيانات سيجما غير مؤكدة دلوقتي، فمش هعرض اختيارات.\n\nSigma local BUILD261';
         return;
       }
       waiting.textContent = intent === 'month' ? monthAnswer() : (intent === 'safe' ? safeAnswer() : bestAnswer());
-      waiting.scrollIntoView({ behavior: 'smooth', block: 'end' });
+      waiting.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }).catch(function () {
       if (waiting.isConnected) {
-        waiting.textContent = abstainLine() + '\n\nبيانات سيجما مش متاحة دلوقتي.\n\nSigma local • BUILD260';
+        waiting.textContent = abstainLine() + '\n\nبيانات سيجما مش متاحة دلوقتي.\n\nSigma local BUILD261';
       }
     }).finally(function () {
       busy = false;
@@ -1648,44 +2309,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     return true;
   }
 
-  var aliases = {
-    'البنك الاهلي': 'National Bank',
-    'الاهلي': '【entity-Al Ahly¦canonical_name=Al Ahly】',
-    'اهلي': '【entity-Al Ahly¦canonical_name=Al Ahly】',
-    'سيراميكا': 'Ceramica',
-    'الزمالك': '【entity-Zamalek¦canonical_name=Zamalek】',
-    'بيراميدز': 'Pyramids',
-    'المصري': '【entity-Al Masry¦canonical_name=Al Masry】',
-    'الاسماعيلي': 'Ismaily',
-    'الاتحاد': '【entity-Al Ittihad¦canonical_name=Al Ittihad】',
-    'انبي': 'ENPPI',
-    'فاركو': 'Pharco',
-    'زد': 'ZED',
-    'مودرن سبورت': 'Modern Sport',
-    'طلائع الجيش': "Tala'ea El Gaish",
-    'حرس الحدود': 'Haras El Hodoud',
-    'غزل المحله': 'Ghazl El Mahalla',
-    'سموحه': 'Smouha',
-    'بتروجت': 'Petrojet',
-    'الجونه': 'El Gouna'
-  };
-
-  function transformSearch(input) {
-    if (!input) return false;
-    var key = normalize(input.value);
-    if (!aliases[key]) return false;
-    var arabic = input.value;
-    var english = aliases[key];
-    var gen = String(Number(input.dataset.sigmaAliasGen || 0) + 1);
-    input.dataset.sigmaAliasGen = gen;
-    input.value = english;
-    setTimeout(function () {
-      if (input.dataset.sigmaAliasGen === gen && input.value === english) {
-        input.value = arabic;
-      }
-    }, 1200);
-    return true;
-  }
+  function transformSearch(input) { return input ? input.value : ''; }
 
   function searchInputs() {
     var list = [];
@@ -1800,29 +2424,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     });
   }
 
-  function syncCounter(sec) {
-    var buttons = sec.querySelectorAll('button');
-    var panel = null;
-    buttons.forEach(function (btn) {
-      var text = btn.textContent || '';
-      if (text.indexOf('أقوى الاختيارات') >= 0 && (text.indexOf('+') >= 0 || text.indexOf('-') >= 0)) {
-        panel = btn.nextElementSibling;
-      }
-    });
-    if (!panel) return;
-    var cards = Array.prototype.slice.call(panel.querySelectorAll('.s253-card')).filter(visible);
-    var all = panel.querySelectorAll('*');
-    for (var i = 0; i < all.length; i++) {
-      var el = all[i];
-      if (el.children.length === 0 && (el.textContent || '').indexOf('الكروت الظاهرة') >= 0) {
-        var next = 'الكروت الظاهرة: ' + cards.length;
-        if (el.textContent !== next) el.textContent = next;
-        break;
-      }
-    }
-  }
-
-  var syncing = false;
+  function syncCounter(sec) { return; }
   function syncFilters() {
     var sec = section();
     if (!sec || syncing) return;

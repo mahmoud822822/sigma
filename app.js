@@ -133,10 +133,11 @@ if(bkAcc){
 const accOrder=['goals','btts','win','dc','corners','cards','handicap','team_goals','parity'];
 const accLabels={goals:lang==='ar'?'أكثر/أقل أهداف':'Over/Under goals',btts:lang==='ar'?'كلا الفريقين يسجلا':'BTTS',win:lang==='ar'?'الفائز':'Winner',dc:lang==='ar'?'فرصة مزدوجة':'Double chance',corners:lang==='ar'?'ركنيات':'Corners',cards:lang==='ar'?'كروت':'Cards',handicap:lang==='ar'?'هانديكاب':'Handicap',team_goals:lang==='ar'?'أهداف فريق':'Team goals',parity:lang==='ar'?'زوجي/فردي':'Odd/Even'};
 let thAcc=0,tnAcc=0;Object.values(bkAcc).forEach(v=>{thAcc+=v.hits||0;tnAcc+=v.n||0;});
-const chipsAcc=accOrder.filter(k=>bkAcc[k]&&bkAcc[k].n).map(k=>{const v=bkAcc[k];const pct=Math.round((v.rate||0)*100);const col=pct>=65?'#7CFC9A':pct>=50?'#FFD166':'#FF8A8A';const extra=k==='win'&&legacy&&legacy.n?'<small style="display:block;opacity:.65">'+(lang==='ar'?'أقدم ':'legacy ')+Math.round(legacy.rate*100)+'% '+legacy.hits+'/'+legacy.n+'</small>':'';return '<div style="background:rgba(255,255,255,.05);border-radius:12px;padding:10px 4px;text-align:center"><b style="display:block;font-size:20px;color:'+col+'">'+pct+'%</b><span style="display:block;font-size:12px;line-height:1.5">'+accLabels[k]+'</span><small style="opacity:.65">'+v.hits+'/'+v.n+'</small>'+extra+'</div>';}).join('');
+const chipsAcc=accOrder.filter(k=>bkAcc[k]&&bkAcc[k].n).map(k=>{const v=bkAcc[k];const pct=Math.round((v.rate||0)*100);const col=pct>=65?'#7CFC9A':pct>=50?'#FFD166':'#FF8A8A';const smallTag=v.n<30?' · '+(lang==='ar'?'عينة صغيرة':'small sample'):'';const extra=k==='win'&&legacy&&legacy.n?'<small style="display:block;opacity:.65">'+(lang==='ar'?'أقدم ':'legacy ')+Math.round(legacy.rate*100)+'% '+legacy.hits+'/'+legacy.n+'</small>':'';return '<div style="background:rgba(255,255,255,.05);border-radius:12px;padding:10px 4px;text-align:center"><b style="display:block;font-size:20px;color:'+col+'">'+pct+'%</b><span style="display:block;font-size:12px;line-height:1.5">'+accLabels[k]+'</span><small style="opacity:.65">n='+v.n+' · '+v.hits+'/'+v.n+smallTag+'</small>'+extra+'</div>';}).join('');
 const mainAcc=accuracyData.archive.main&&accuracyData.archive.main.main;
-const mainLine=mainAcc&&mainAcc.n?'<div style="font-size:12px;opacity:.75;margin-top:4px">'+(lang==='ar'?'التوقع الرئيسي ':'Main pick ')+Math.round(mainAcc.rate*100)+'% '+mainAcc.hits+'/'+mainAcc.n+'</div>':'';
-accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px;margin:10px 0"><div style="display:flex;justify-content:space-between;align-items:center"><b>🎯 '+(lang==='ar'?'دقة التوقعات إجمالي':'Prediction accuracy total')+'</b><b style="font-size:20px">'+(tnAcc?Math.round(thAcc/tnAcc*100):0)+'% <small style="font-size:12px;opacity:.65">'+thAcc+'/'+tnAcc+'</small></b></div>'+mainLine+'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">'+chipsAcc+'</div></div>';
+const mainLine=mainAcc&&mainAcc.n?'<div style="font-size:12px;opacity:.75;margin-top:4px">'+(lang==='ar'?'التوقع الرئيسي ':'Main pick ')+Math.round(mainAcc.rate*100)+'% '+mainAcc.hits+'/'+mainAcc.n+' (n='+mainAcc.n+(mainAcc.n<30?(lang==='ar'?' · عينة صغيرة':' · small sample'):'')+')</div>':'';
+const totalSmall=tnAcc&&tnAcc<30?' · '+(lang==='ar'?'عينة صغيرة':'small sample'):'';
+accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:12px;margin:10px 0"><div style="display:flex;justify-content:space-between;align-items:center"><b>🎯 '+(lang==='ar'?'دقة التوقعات إجمالي':'Prediction accuracy total')+'</b><b style="font-size:20px">'+(tnAcc?Math.round(thAcc/tnAcc*100):0)+'% <small style="font-size:12px;opacity:.65">'+thAcc+'/'+tnAcc+' (n='+tnAcc+totalSmall+')</small></b></div>'+mainLine+'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px">'+chipsAcc+'</div></div>';
 }else{accBox.innerHTML='';}
 
  renderCalibration();
@@ -192,20 +193,27 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
       +'<div><small>'+escHtml(goldenReason(m,p))+'</small></div>'
       +'<div><small>'+escHtml(goldenRisk(p.p))+'</small></div></div>').join('')
  ) || '<div class="gold-card">'+(lang==='ar'?'لا توجد اختيارات ذهبية قوية في الجولة القادمة':'No strong golden picks in the next the next round')+'</div>';
- const q=$('#search').value.trim().toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
+ const rawQ=$('#search').value.trim(),q=rawQ.toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
  const dayStr=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toLocaleDateString('en-CA');};
  const dateOk=m=>!df||(df==='yesterday'&&m.date===dayStr(-1))||(df==='today'&&m.date===dayStr(0))||(df==='tomorrow'&&m.date===dayStr(1))||(df==='after'&&m.date===dayStr(2))||m.date===df;
  const cornerP=m=>Number.isFinite(+m.cornersProb)&&+m.cornersProb>0?+m.cornersProb:({'8-10':55,'8-11':58,'9-11':62,'9-12':65,'10-12':68,'10-13':72}[m.corners]||0);
  const typeOk=m=>!tf||(tf==='win'&&Math.max(m.probs[0],m.probs[2])>=55)||(tf==='goals'&&Math.max(m.over25,100-m.over25)>=60)||(tf==='btts'&&Math.max(m.btts,100-m.btts)>=60)||(tf==='corners'&&cornerP(m)>=60)||(tf==='strong'&&bestPick(m).p>=65);
- let list=matches.filter(m=>(!lf||league(m)===lf)&&dateOk(m)&&typeOk(m)&&(!q||`${m.home} ${m.away} ${m.homeAr||''} ${m.awayAr||''}`.toLowerCase().includes(q)));
+ const idApi=window.SIGMA_IDENTITY_261;
+ const searchOk=m=>{
+  if(!rawQ)return true;
+  if(idApi&&typeof idApi.matchesQuery==='function')return idApi.matchesQuery(rawQ,m);
+  return `${m.home} ${m.away} ${m.homeAr||''} ${m.awayAr||''} ${m.league||''} ${m.leagueAr||''}`.toLowerCase().includes(q);
+ };
+ let list=matches.filter(m=>(!lf||league(m)===lf)&&dateOk(m)&&typeOk(m)&&searchOk(m));
  if(sf==='confidence')list.sort((a,b)=>bestPick(b).p-bestPick(a).p);
  if(sf==='goals')list.sort((a,b)=>b.over25-a.over25);
  if(sf==='time')list.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
  $('#matches').innerHTML=list.map(m=>{
   const p=bestPick(m);
+  const badge=idApi&&typeof idApi.matchIdentityBadge==='function'?idApi.matchIdentityBadge(m):'';
   const groups=poissonCards(m).map(([g,cards])=>`<div class="group-title">${g}</div><div class="cards">${cards.map(([label,v])=>`<div class="mini ${v>=65?'hot':v>=50?'mid':''}"><span>${label}</span><b>${clamp(v,1,99)}%</b><div class="track"><div class="fill ${v>=65?'green':v>=50?'yellow':''}" style="width:${clamp(v,1,99)}%"></div></div></div>`).join('')}</div>`).join('');
   return `<article class="match">
-   <div class="match-head"><span>${league(m)}</span><span>${m.date} ${m.time||''}</span></div>
+   <div class="match-head"><span>${escHtml(league(m))}${badge?' · '+escHtml(badge):''}</span><span>${escHtml(m.date)} ${escHtml(m.time||'')}</span></div>
    <div class="teams"><b>${name(m,'home')}</b><span class="vs">×</span><b>${name(m,'away')}</b></div>
    <div class="pick"><span>${t.pick}: ${p.label}</span><span>${p.p}%</span></div>
    <div class="bars">${bar(name(m,'home'),m.probs[0])}${bar(lang==='ar'?'تعادل':'Draw',m.probs[1])}${bar(name(m,'away'),m.probs[2])}${bar(lang==='ar'?'فوق 2.5':'Over 2.5',m.over25)}${bar('BTTS',m.btts)}</div>
@@ -261,7 +269,7 @@ $('#notifyBtn').onclick=async()=>{if('Notification'in window){await Notification
 ['search','leagueFilter','dateFilter','typeFilter','sortFilter'].forEach(id=>$('#'+id).addEventListener('input',render));
 load();setInterval(load,5*60*1000);
 
-/* BUILD225_DATE_CHIPS */
+/* BUILD261_DATE_CHIPS */
 (function(){
   const byId = id => document.getElementById(id);
   const dayString = off => {
@@ -282,7 +290,7 @@ load();setInterval(load,5*60*1000);
     });
     const vc = byId('visibleCount');
     if(vc && Array.isArray(matches)){
-      const shown = document.querySelectorAll('.match-head').length;
+      const shown = document.querySelectorAll('#matches .match').length;
       const text = (lang === 'ar' ? 'عرض ' : 'Showing ') +
         shown + ' / ' + matches.length;
       if(vc.textContent !== text) vc.textContent = text;

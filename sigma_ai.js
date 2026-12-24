@@ -3,16 +3,16 @@
   const cfg = window.SIGMA_AI_CONFIG || {};
 const sigma240Time=v=>{const m=String(v||"").match(/\d{4}-\d\d-\d\d(?:[ T]\d\d:\d\d)?/);return m?Date.parse(m[0].replace(" ","T")):NaN;};
 const sigma240Eligible=(p,hours)=>{const t=sigma240Time(p.kickoff_iso||p.kickoff);const pr=Number(p.probability);const now=Date.now();return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+hours*3600e3&&pr>=65&&pr<=90;};
-const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,72)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD260"}};};
+const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,72)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD261"}};};
 
-  const state = {health:null, context:null, model:null, value:null, agents:null};
+  const state = {health:null, context:null, model:null, value:null, agents:null, predictions:null};
   const $ = (s,r=document)=>r.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  async function loadJson(path){ try{ const r=await fetch(path+"?v="+Date.now(),{cache:"no-store"}); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
+  async function loadJson(path){ try{ const r=await fetch(path+"?v=261",{cache:"no-cache"}); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
   async function loadState(){
-    [state.health,state.context,state.model,state.value,state.agents] = await Promise.all([
+    [state.health,state.context,state.model,state.value,state.agents,state.predictions] = await Promise.all([
       loadJson("data/health.json"), loadJson("data/ai_context.json"), loadJson("data/model_lab.json"),
-      loadJson("data/value.json"), loadJson("data/sigma_agents.json")
+      loadJson("data/value.json"), loadJson("data/sigma_agents.json"), loadJson("predictions.json")
     ]);
     state.context=sigma240Context(state.context||{});if(state.health&&(!state.context.strong_picks.length||state.health.value_status==="no_odds")){state.health.status="degraded";state.health.prediction_status="ABSTAIN";}renderHealth();
   }
@@ -23,7 +23,7 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
     const status=h.status||"unknown";
     const updated=h.generated_at_cairo||h.generated_at||"غير معروف";
     const locked=h.locked_settled ?? "غير معروف";
-    bar.innerHTML=`<b>Σ BUILD234</b> · البيانات: <b class="${status!=="ok"?"sigma-degraded":""}">${esc(status)}</b> · آخر فحص: ${esc(updated)} · Locked settled: ${esc(locked)} · 🧠 Mahmoud Emad`;
+    bar.innerHTML=`<b>Σ BUILD261</b> · البيانات: <b class="${status!=="ok"?"sigma-degraded":""}">${esc(status)}</b> · آخر فحص: ${esc(updated)} · Locked settled: ${esc(locked)} · 🧠 Mahmoud Emad`;
     document.body.prepend(bar);
   }
   function addMsg(text,who="bot"){
@@ -64,33 +64,48 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
       if(!picks.length) return "ABSTAIN: لا توجد اختيارات قوية مؤهلة في سياق آخر فحص.";
       return "أقوى الاختيارات المؤهلة:\n"+picks.map((p,i)=>`${i+1}) ${p.match} — ${p.market||"اختيار"} ${p.probability}%`).join("\n");
     }
-    const matches=c.matches||[];
-    const found=matches.filter(x=>JSON.stringify(x).toLowerCase().includes(s)).slice(0,3);
-    if(found.length) return found.map(x=>`${x.match}\nالموعد: ${x.kickoff||"غير معروف"}\nأقوى احتمال مسجل: ${x.max_probability ?? "غير معروف"}%\nالسوق: ${x.market||"غير محدد"}`).join("\n\n");
+    const fullPreds = Array.isArray(state.predictions) ? state.predictions : ((state.predictions && state.predictions.matches) || []);
+    const pool = fullPreds.map(x => ({
+      match: x.match || ((x.home || "") + " × " + (x.away || "")),
+      home: x.home || "",
+      away: x.away || "",
+      homeAr: x.homeAr || "",
+      awayAr: x.awayAr || "",
+      league: x.league || x.leagueAr || "",
+      leagueAr: x.leagueAr || "",
+      kickoff: (x.date || "") + (x.time ? " " + x.time : ""),
+      max_probability: x.confidence != null ? x.confidence : null,
+      market: x.corners ? x.corners + (x.cornersProb != null ? " " + x.cornersProb + "%" : "") : "ABSTAIN"
+    })).concat(c.matches || []);
+    const idApi = window.SIGMA_IDENTITY_261;
+    const found = pool.filter(x => {
+      if (idApi && typeof idApi.matchesQuery === "function") return idApi.matchesQuery(q, x);
+      const hay = String((x.match || "") + " " + (x.home || "") + " " + (x.away || "") + " " + (x.league || "")).toLowerCase();
+      return hay.includes(s);
+    }).slice(0, 5);
+    if(found.length) return found.map(x => {
+      const badge = idApi && typeof idApi.matchIdentityBadge === "function" ? idApi.matchIdentityBadge(x) : "";
+      return `${x.match}${badge ? " [" + badge + "]" : ""}\nالموعد: ${x.kickoff||"غير معروف"}\nأقوى احتمال مسجل: ${x.max_probability ?? "غير معروف"}%\nالسوق: ${x.market||"غير محدد"}\nالقرار: ABSTAIN / NO SAFE BET`;
+    }).join("\n\n");
     return null;
   }
-  async function ask(q){
+  let sigmaAskBusy261=false;async function ask(q){if(sigmaAskBusy261)return;sigmaAskBusy261=true;try{return await askInner261(q);}finally{sigmaAskBusy261=false;}}async function askInner261(q){
     if(!q.trim()) return;
-    addMsg(q,"me");
-    await loadState();
+    addMsg(q,"me");if(/(رهان\s*آمن|مضمون|\bvalue\b|\bedge\b|\bclv\b)/i.test(q)){addMsg("ABSTAIN\nلا يوجد رهان آمن: locked_settled=0 ولا توجد أودز حقيقية.\nSigma local BUILD261");return;}await loadState();
     const local=localAnswer(q);
-    if(local){ addMsg(local+"
-
-— Sigma local · BUILD260"); return; }
+    if(local){ addMsg(local+"\n\n— Sigma local BUILD261"); return; }
     if(!cfg.endpoint){ addMsg("العقل المحلي شغال، لكن AI Gateway لسه مش مربوط."); return; }
     addMsg("بفكر وبراجع بيانات سيجما…");
     const visible=(document.body.innerText||"").slice(0,6000);
     try{
-      const r=await fetch(cfg.endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+      const ctrl261=new AbortController();setTimeout(()=>ctrl261.abort(),15000);const r=await fetch(cfg.endpoint,{signal:ctrl261.signal,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
         message:q,
         context:{health:state.health,ai_context:state.context,model_lab:state.model,value:state.value,agents:state.agents,visible_text:visible}
       })});
       const data=await r.json().catch(()=>({}));
       const log=$("#sigma-ai-log"); if(log && log.lastChild) log.lastChild.remove();
       if(!r.ok) throw new Error(data.error||("HTTP "+r.status));
-      addMsg((data.answer||"ABSTAIN")+"
-
-— "+(data.provider||"gateway")+" · "+(data.build||"BUILD238"));
+      addMsg((data.answer||"ABSTAIN")+"\n\n— "+(data.provider||"gateway")+" · "+(data.build||"BUILD261"));
     }catch(e){
       const log=$("#sigma-ai-log"); if(log && log.lastChild && log.lastChild.textContent.includes("بفكر")) log.lastChild.remove();
       addMsg("مزود AI الخارجي مش متاح أو لسه ما اتفعلش بمفتاح على السيرفر. العقل المحلي لسيجما شغال: اسألني عن الصحة، الذهبية، المعايرة، القيمة، الوكلاء، أو أقوى الاختيارات.\nتفاصيل للأدمن: "+e.message);
