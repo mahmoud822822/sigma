@@ -22,7 +22,7 @@ jobs:
       - name: Check provider secret names only
         run: |
           set -euo pipefail
-          supabase secrets list --project-ref "$PROJECT_REF" > /tmp/sigma-secrets.txt
+          supabase secrets list --remote="$PROJECT_REF" > /tmp/sigma-secrets.txt
           for name in ANTHROPIC_API_KEY CLOUDFLARE_API_TOKEN COHERE_API_KEY GEMINI_API_KEY GROQ_API_KEY HUGGINGFACE_API_KEY META_MODEL_API_KEY MISTRAL_API_KEY OPENAI_API_KEY OPENROUTER_API_KEY TOGETHER_API_KEY; do
             if grep -qw "$name" /tmp/sigma-secrets.txt; then
               echo "SECRET_PRESENT $name"
@@ -32,7 +32,7 @@ jobs:
           done
 
       - name: Deploy ai-chat
-        run: supabase functions deploy ai-chat --project-ref "$PROJECT_REF"
+        run: supabase functions deploy ai-chat --remote="$PROJECT_REF" --yes --no-verify-jwt
 
       - name: Verify function listed
-        run: supabase functions list --project-ref "$PROJECT_REF" | grep -i "ai-chat"
+        run: supabase functions list --remote="$PROJECT_REF" | grep -i "ai-chat"

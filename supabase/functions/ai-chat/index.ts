@@ -92,7 +92,7 @@ Deno.serve(async (req) => {
   for(const name of order){
     try{
       const answer=await providers[name](message,body.context||{});
-      if(answer.trim()) return json({answer,provider:name,build:"BUILD233"});
+      if(answer.trim()) return json({answer,provider:name,build:"BUILD237"});
       errors.push(`${name}: empty`);
     }catch(e){ errors.push(`${name}: ${String(e).slice(0,160)}`); }
   }
