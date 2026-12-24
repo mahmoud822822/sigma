@@ -17,7 +17,7 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=244">
+  <link rel="stylesheet" href="sigma_ai.css?v=245">
 </head>
 <body>
 <header class="topbar">
@@ -58,8 +58,79 @@
   </section>
 </main>
 <footer>Sigma Engine · Poisson + Form + News · <span id="footNote">النسب تقديرية وليست ضماناً</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
-<script src="app.js?v=244"></script>
-  <script src="sigma_ai_config.js?v=244"></script>
-  <script src="sigma_ai.js?v=244"></script>
+<script src="app.js?v=245"></script>
+  <script src="sigma_ai_config.js?v=245"></script>
+  <script src="sigma_ai.js?v=245"></script>
+
+<script>
+/* BUILD245_INLINE_ASK */
+(function () {
+  function openPanel() {
+    var panel = document.getElementById('sigma-ai-panel');
+    if (panel) {
+      panel.classList.add('open');
+      panel.style.display = 'block';
+      panel.style.visibility = 'visible';
+      panel.style.opacity = '1';
+      var input = document.getElementById('sigma-ai-input');
+      if (input) setTimeout(function () { input.focus(); }, 250);
+    } else {
+      alert('لوحة Ask Sigma لسه ما اتحملتش، اعمل تحديث للصفحة');
+    }
+  }
+
+  function ensureAskButton245() {
+    if (!document.body) return;
+    var original = document.getElementById('sigma-ai-btn');
+    var fallback = document.getElementById('sigmaAiBtn245');
+
+    if (original && fallback) {
+      fallback.remove();
+      fallback = null;
+    }
+
+    var btn = original || fallback;
+    if (!btn) {
+      btn = document.createElement('button');
+      btn.id = 'sigmaAiBtn245';
+      btn.type = 'button';
+      btn.textContent = 'Σ اسأل سيجما';
+      btn.addEventListener('click', openPanel);
+      document.body.appendChild(btn);
+    }
+
+    btn.style.cssText = [
+      'position:fixed !important',
+      'right:16px !important',
+      'bottom:16px !important',
+      'z-index:2147483647 !important',
+      'display:flex !important',
+      'visibility:visible !important',
+      'opacity:1 !important',
+      'align-items:center !important',
+      'justify-content:center !important',
+      'padding:13px 18px !important',
+      'border:0 !important',
+      'border-radius:999px !important',
+      'background:linear-gradient(135deg,#2563eb,#06b6d4) !important',
+      'color:#fff !important',
+      'font-weight:800 !important',
+      'font-size:16px !important',
+      'box-shadow:0 10px 30px rgba(0,0,0,.45) !important',
+      'cursor:pointer !important'
+    ].join(';');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', ensureAskButton245);
+  } else {
+    ensureAskButton245();
+  }
+  setTimeout(ensureAskButton245, 500);
+  setTimeout(ensureAskButton245, 1500);
+  setTimeout(ensureAskButton245, 3000);
+})();
+</script>
+
 </body>
 </html>
