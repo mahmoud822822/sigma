@@ -17,10 +17,10 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=247">
+  <link rel="stylesheet" href="sigma_ai.css?v=248">
 
 <style>
-/* BUILD247_PANEL_UI_CSS */
+/* BUILD248_PANEL_UI_CSS */
 body.sigma-panel-open #sigmaAiBtn245,
 body.sigma-panel-open #sigmaAiBtn244,
 body.sigma-panel-open #sigma-ai-btn {
@@ -75,9 +75,9 @@ body.sigma-panel-open #sigma-ai-btn {
   </section>
 </main>
 <footer>Sigma Engine · Poisson + Form + News · <span id="footNote">النسب تقديرية وليست ضماناً</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
-<script src="app.js?v=247"></script>
-  <script src="sigma_ai_config.js?v=247"></script>
-  <script src="sigma_ai.js?v=247"></script>
+<script src="app.js?v=248"></script>
+  <script src="sigma_ai_config.js?v=248"></script>
+  <script src="sigma_ai.js?v=248"></script>
 
 <script>
 /* BUILD245_INLINE_ASK */
@@ -87,6 +87,7 @@ body.sigma-panel-open #sigma-ai-btn {
     if (panel) {
       panel.classList.add('open');
       document.body.classList.add('sigma-panel-open');
+      document.querySelectorAll('#sigmaAiBtn245,#sigmaAiBtn244,#sigma-ai-btn').forEach(function (b) { b.style.setProperty('display', 'none', 'important'); });
       panel.style.display = 'block';
       panel.style.visibility = 'visible';
       panel.style.opacity = '1';
@@ -152,7 +153,7 @@ body.sigma-panel-open #sigma-ai-btn {
 
 
 <script>
-/* BUILD247_PANEL_FALLBACK */
+/* BUILD248_PANEL_FALLBACK */
 (function () {
   function addMsg246(text, who) {
     var log = document.getElementById('sigma-ai-log');
@@ -166,7 +167,8 @@ body.sigma-panel-open #sigma-ai-btn {
 
   function formatPicks246(picks) {
     return (picks || []).map(function (p, i) {
-      return (i + 1) + '. \u2066' + p.match + '\u2069 — ' + p.market + ' — \u2066' + p.probability + '%\u2069 — \u2066' + (p.kickoff_iso || p.kickoff || '') + '\u2069';
+      return (i + 1) + '. ' + p.match + '
+' + p.market + ' | ' + '\u2066' + p.probability + '%\u2069' | ' + (p.kickoff_iso || p.kickoff || '');
     }).join('\n');
   }
 
@@ -175,7 +177,7 @@ body.sigma-panel-open #sigma-ai-btn {
     if (!q) return;
     addMsg246(q, 'me');
     try {
-      var res = await fetch('data/ai_context.json?v=247&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/ai_context.json?v=248&x=' + Date.now(), { cache: 'no-store' });
       var ctx = await res.json();
       var lower = q.toLowerCase();
       var answer = '';
@@ -202,18 +204,18 @@ body.sigma-panel-open #sigma-ai-btn {
           var under25 = (100 - Number(p.over_2_5 || 0)).toFixed(1);
           var bttsNo = (100 - Number(p.btts || 0)).toFixed(1);
           answer = m.match + ' — ' + m.date + ' — ' + (m.league || '') + '\n' +
-            'فوز الأرض: ' + p.home + '%\n' +
-            'تعادل: ' + p.draw + '%\n' +
-            'فوز الضيف: ' + p.away + '%\n' +
-            'فرصة مزدوجة 1X: ' + dc1x + '%\n' +
-            'فرصة مزدوجة 12: ' + dc12 + '%\n' +
-            'فرصة مزدوجة X2: ' + dcx2 + '%\n' +
-            'فوق 1.5: ' + p.over_1_5 + '%\n' +
-            'فوق 2.5: ' + p.over_2_5 + '%\n' +
-            'تحت 2.5: ' + under25 + '%\n' +
-            'تحت 3.5: ' + p.under_3_5 + '%\n' +
-            'BTTS نعم: ' + p.btts + '%\n' +
-            'BTTS لا: ' + bttsNo + '%\n' +
+            'فوز الأرض: ' + '\u2066' + p.home + '%\u2069'\n' +
+            'تعادل: ' + '\u2066' + p.draw + '%\u2069'\n' +
+            'فوز الضيف: ' + '\u2066' + p.away + '%\u2069'\n' +
+            'فرصة مزدوجة 1X: ' + '\u2066' + dc1x + '%\u2069'\n' +
+            'فرصة مزدوجة 12: ' + '\u2066' + dc12 + '%\u2069'\n' +
+            'فرصة مزدوجة X2: ' + '\u2066' + dcx2 + '%\u2069'\n' +
+            'فوق 1.5: ' + '\u2066' + p.over_1_5 + '%\u2069'\n' +
+            'فوق 2.5: ' + '\u2066' + p.over_2_5 + '%\u2069'\n' +
+            'تحت 2.5: ' + '\u2066' + under25 + '%\u2069'\n' +
+            'تحت 3.5: ' + '\u2066' + p.under_3_5 + '%\u2069'\n' +
+            'BTTS نعم: ' + '\u2066' + p.btts + '%\u2069'\n' +
+            'BTTS لا: ' + '\u2066' + bttsNo + '%\u2069'\n' +
             'Lambda: ' + JSON.stringify(m.lambda || {}) + '\n' +
             'Confidence: ' + m.confidence + '%\n' +
             'Decision: ' + (m.decision || 'ABSTAIN') + '\n' +
@@ -228,10 +230,54 @@ body.sigma-panel-open #sigma-ai-btn {
           'Canonical matches: ' + ((ctx.canonical_matches || []).length) + '\n' +
           'الحالة: model_only / no_odds / ABSTAIN لحد ما تتوفر أودز حقيقية وتسوية مقفولة كافية.';
       } else {
-        answer = 'اسألني عن: أقوى الاختيارات؟ أو الورقة الذهبية؟ أو سيراميكا والأهلي؟ أو حالة سيجما؟';
+        /* BUILD248_GATEWAY_ASK */
+        var cfg248 = window.SIGMA_AI_CONFIG || {};
+        var gateway248 = cfg248.gatewayUrl || cfg248.gateway_url || cfg248.aiGatewayUrl || cfg248.supabaseFunctionUrl || cfg248.functionUrl || cfg248.endpoint || '';
+        if (!gateway248) {
+          Object.values(cfg248).forEach(function (v) {
+            if (!gateway248 && typeof v === 'string' && /^https:\/\//.test(v) && /ai-chat|functions\/v1/.test(v)) {
+              gateway248 = v;
+            }
+          });
+        }
+        if (gateway248) {
+          var headers248 = { 'Content-Type': 'application/json' };
+          var anon248 = cfg248.supabaseAnonKey || cfg248.anonKey || cfg248.apikey || cfg248.apiKey || '';
+          if (anon248) {
+            headers248.apikey = anon248;
+            headers248.Authorization = 'Bearer ' + anon248;
+          }
+          var compactCtx248 = {
+            build: ctx.build,
+            strong_picks: ctx.strong_picks || [],
+            golden: ctx.golden || {},
+            canonical_matches: ctx.canonical_matches || [],
+            truth: 'Use only Sigma context probabilities. Do not invent odds, value, CLV, lineups, injuries, or results. State ABSTAIN/no_odds when relevant.'
+          };
+          var gr248 = await fetch(gateway248, {
+            method: 'POST',
+            headers: headers248,
+            body: JSON.stringify({
+              question: q,
+              message: q,
+              prompt: q,
+              context: compactCtx248
+            })
+          });
+          var gj248 = await gr248.json().catch(function () { return {}; });
+          answer = gj248.answer || gj248.reply || gj248.text || gj248.message || gj248.content ||
+            (gj248.choices && gj248.choices[0] && gj248.choices[0].message && gj248.choices[0].message.content) || '';
+          if (answer) {
+            answer += '\n\nGemini Gateway • BUILD248';
+          } else {
+            answer = 'Gateway رد من غير نص مفهوم: ' + JSON.stringify(gj248).slice(0, 500);
+          }
+        } else {
+          answer = 'اسألني عن: أقوى الاختيارات؟ أو الورقة الذهبية؟ أو سيراميكا والأهلي؟ أو حالة سيجما؟';
+        }
       }
 
-      addMsg246(answer + '\n\nSigma local • BUILD247', 'bot');
+      addMsg246(answer + '\n\nSigma local • BUILD248', 'bot');
     } catch (e) {
       addMsg246('حصل خطأ في تحميل سياق سيجما: ' + e.message, 'bot');
     }
@@ -246,7 +292,7 @@ body.sigma-panel-open #sigma-ai-btn {
     var panel = document.createElement('section');
     panel.id = 'sigma-ai-panel';
     panel.innerHTML =
-      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD247 • ABSTAIN من غير أودز</small></div>' +
+      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD248 • ABSTAIN من غير أودز</small></div>' +
       '<button id="sigma-ai-close" type="button">×</button></div>' +
       '<div id="sigma-ai-log"></div>' +
       '<div class="sigma-quick">' +
@@ -264,6 +310,7 @@ body.sigma-panel-open #sigma-ai-btn {
     document.getElementById('sigma-ai-close').onclick = function () {
       panel.classList.remove('open');
       document.body.classList.remove('sigma-panel-open');
+      document.querySelectorAll('#sigmaAiBtn245,#sigmaAiBtn244,#sigma-ai-btn').forEach(function (b) { b.style.setProperty('display', 'flex', 'important'); });
       panel.style.display = 'none';
     };
 
