@@ -3,7 +3,7 @@
   const cfg = window.SIGMA_AI_CONFIG || {};
 const sigma240Time=v=>{const m=String(v||"").match(/\d{4}-\d\d-\d\d(?:[ T]\d\d:\d\d)?/);return m?Date.parse(m[0].replace(" ","T")):NaN;};
 const sigma240Eligible=(p,hours)=>{const t=sigma240Time(p.kickoff_iso||p.kickoff);const pr=Number(p.probability);const now=Date.now();return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+hours*3600e3&&pr>=65&&pr<=90;};
-const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,72)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD243"}};};
+const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,72)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD244"}};};
 
   const state = {health:null, context:null, model:null, value:null, agents:null};
   const $ = (s,r=document)=>r.querySelector(s);
@@ -76,7 +76,7 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
     const local=localAnswer(q);
     if(local){ addMsg(local+"
 
-— Sigma local · BUILD243"); return; }
+— Sigma local · BUILD244"); return; }
     if(!cfg.endpoint){ addMsg("العقل المحلي شغال، لكن AI Gateway لسه مش مربوط."); return; }
     addMsg("بفكر وبراجع بيانات سيجما…");
     const visible=(document.body.innerText||"").slice(0,6000);
@@ -140,4 +140,77 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
     buildUI(); await loadState(); truthGuard();
     new MutationObserver(()=>truthGuard()).observe(document.body,{childList:true,subtree:true});
   });
+})();
+
+
+/* BUILD244_ASK_VISIBILITY */
+(function () {
+  function findPanel() {
+    var panel = document.querySelector('#sigmaAiPanel,#askSigmaPanel,.sigma-ai-panel,[data-sigma-panel]');
+    if (panel) return panel;
+    var nodes = Array.from(document.querySelectorAll('section,div'));
+    return nodes.find(function (e) {
+      var t = (e.textContent || '').trim();
+      return t.length < 3000 && /اسأل سيجما|Ask Sigma|Sigma AI/i.test(t) && e.querySelector('input,textarea');
+    }) || null;
+  }
+
+  function ensureAskButton() {
+    if (!document.body) return;
+    var btn = document.getElementById('sigmaAiBtn244');
+    if (!btn) {
+      btn = document.querySelector('#sigmaAiBtn,#askSigmaBtn,.sigma-ai-btn,[data-sigma-ask]');
+    }
+    if (!btn) {
+      btn = Array.from(document.querySelectorAll('button,a')).find(function (e) {
+        return /اسأل سيجما|Ask Sigma/i.test((e.textContent || '').trim());
+      }) || null;
+    }
+    if (!btn) {
+      btn = document.createElement('button');
+      btn.id = 'sigmaAiBtn244';
+      btn.type = 'button';
+      btn.textContent = 'اسأل سيجما';
+      btn.addEventListener('click', function () {
+        var panel = findPanel();
+        if (panel) {
+          if (window.getComputedStyle(panel).display === 'none') {
+            panel.style.display = 'block';
+          }
+          panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          var input = panel.querySelector('input,textarea');
+          if (input) setTimeout(function () { input.focus(); }, 350);
+        } else {
+          alert('لوحة Ask Sigma مش موجودة في الصفحة');
+        }
+      });
+      document.body.appendChild(btn);
+    }
+    btn.style.position = 'fixed';
+    btn.style.right = '16px';
+    btn.style.bottom = '16px';
+    btn.style.zIndex = '999999';
+    btn.style.display = 'flex';
+    btn.style.visibility = 'visible';
+    btn.style.opacity = '1';
+    btn.style.alignItems = 'center';
+    btn.style.justifyContent = 'center';
+    btn.style.padding = '13px 18px';
+    btn.style.border = '0';
+    btn.style.borderRadius = '999px';
+    btn.style.background = 'linear-gradient(135deg,#2563eb,#06b6d4)';
+    btn.style.color = '#fff';
+    btn.style.fontWeight = '800';
+    btn.style.fontSize = '16px';
+    btn.style.boxShadow = '0 10px 30px rgba(0,0,0,.45)';
+    btn.style.cursor = 'pointer';
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', ensureAskButton);
+  } else {
+    ensureAskButton();
+  }
+  setTimeout(ensureAskButton, 800);
+  setTimeout(ensureAskButton, 2000);
 })();
