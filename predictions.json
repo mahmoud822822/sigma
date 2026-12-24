@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:01:28+02:00",
+ "generated_at": "2026-12-24T20:33:48+02:00",
  "today": "2026-12-24",
  "window_end": "2027-01-23",
  "count": 424,
@@ -25,7 +25,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 83.3,
+   "cornersProb": 84.5,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -36,17 +36,17 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.9%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 94.9,
     "kind": "goals"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 83.3,
+    "prob": 84.5,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1129,7 +1129,7 @@
    "over25": 58.1,
    "btts": 56.0,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 75.5,
+   "cornersProb": 74.8,
    "score": "1-1",
    "confidence": 58.5,
    "expectedGoals": [
@@ -1175,7 +1175,7 @@
    "over25": 47.7,
    "btts": 52.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 82.9,
+   "cornersProb": 81.1,
    "score": "1-1",
    "confidence": 38.6,
    "expectedGoals": [
@@ -1195,9 +1195,9 @@
     "kind": "goals"
    },
    "opportunity": {
-    "label": "ركنيات أقل من 11.5",
-    "prob": 82.9,
-    "kind": "corners"
+    "label": "هانديكاب Moreirense FC +1.5",
+    "prob": 85.6,
+    "kind": "handicap"
    },
    "source": "SOURCE_NAMED_OPENFOOTBALL"
   },
@@ -1451,7 +1451,7 @@
    "over25": 61.0,
    "btts": 45.4,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 70.7,
+   "cornersProb": 71.9,
    "score": "2-0",
    "confidence": 76.5,
    "expectedGoals": [
@@ -1462,17 +1462,17 @@
     1724.4,
     1500.0
    ],
-   "evidenceAr": "الأأمن: هانديكاب Al Ahly SC +1.5 (98.5%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.9%)",
    "evidenceEn": "Elo 1724.4 vs 1500.0; xG 2.472 vs 0.685; Over 2.5 61.0%.",
-   "status": "آمن",
+   "status": "مراجعة",
    "safest": {
-    "label": "هانديكاب Al Ahly SC +1.5",
-    "prob": 98.5,
-    "kind": "handicap"
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.9,
+    "kind": "goals"
    },
    "opportunity": {
     "label": "هدف على الأقل من Al Ahly SC",
-    "prob": 89.2,
+    "prob": 82.9,
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -1635,7 +1635,7 @@
    "over25": 47.7,
    "btts": 52.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 76.4,
+   "cornersProb": 75.5,
    "score": "1-1",
    "confidence": 37.0,
    "expectedGoals": [
@@ -1911,7 +1911,7 @@
    "over25": 36.5,
    "btts": 38.3,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 87.7,
+   "cornersProb": 87.9,
    "score": "1-0",
    "confidence": 55.7,
    "expectedGoals": [
@@ -1922,17 +1922,17 @@
     1500.0,
     1469.5
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.4%)",
    "evidenceEn": "Elo 1500.0 vs 1469.5; xG 1.462 vs 0.691; Over 2.5 36.5%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 91.4,
     "kind": "goals"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 87.7,
+    "prob": 87.9,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -2693,7 +2693,7 @@
    "over25": 58.9,
    "btts": 60.8,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 72.5,
+   "cornersProb": 72.9,
    "score": "1-1",
    "confidence": 44.7,
    "expectedGoals": [
@@ -2739,7 +2739,7 @@
    "over25": 58.1,
    "btts": 56.0,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 75.5,
+   "cornersProb": 74.8,
    "score": "1-1",
    "confidence": 58.5,
    "expectedGoals": [
@@ -3981,7 +3981,7 @@
    "over25": 53.4,
    "btts": 38.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 74.9,
+   "cornersProb": 75.3,
    "score": "2-0",
    "confidence": 75.9,
    "expectedGoals": [
@@ -5131,7 +5131,7 @@
    "over25": 47.7,
    "btts": 52.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 82.9,
+   "cornersProb": 81.1,
    "score": "1-1",
    "confidence": 38.6,
    "expectedGoals": [
@@ -5151,9 +5151,9 @@
     "kind": "goals"
    },
    "opportunity": {
-    "label": "ركنيات أقل من 11.5",
-    "prob": 82.9,
-    "kind": "corners"
+    "label": "هانديكاب Moreirense FC +1.5",
+    "prob": 85.6,
+    "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
@@ -6097,7 +6097,7 @@
    "over25": 58.8,
    "btts": 61.1,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 70.0,
+   "cornersProb": 69.2,
    "score": "1-1",
    "confidence": 40.5,
    "expectedGoals": [
@@ -6235,7 +6235,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 87.0,
+   "cornersProb": 87.2,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -6246,17 +6246,17 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.4%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 95.4,
     "kind": "goals"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 87.0,
+    "prob": 87.2,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -6833,7 +6833,7 @@
    "over25": 50.7,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 77.1,
+   "cornersProb": 78.2,
    "score": "1-1",
    "confidence": 48.2,
    "expectedGoals": [
@@ -6844,17 +6844,17 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.8%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 93.6,
+    "prob": 93.8,
     "kind": "goals"
    },
    "opportunity": {
-    "label": "هانديكاب National Bank +1.5",
-    "prob": 91.2,
+    "label": "هانديكاب Al Ittihad Alexandria +1.5",
+    "prob": 84.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -8765,7 +8765,7 @@
    "over25": 53.4,
    "btts": 38.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 74.9,
+   "cornersProb": 75.3,
    "score": "2-0",
    "confidence": 75.9,
    "expectedGoals": [
@@ -8811,7 +8811,7 @@
    "over25": 50.9,
    "btts": 46.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 72.3,
+   "cornersProb": 70.2,
    "score": "1-0",
    "confidence": 64.1,
    "expectedGoals": [
@@ -8949,7 +8949,7 @@
    "over25": 42.6,
    "btts": 48.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 81.3,
+   "cornersProb": 80.4,
    "score": "1-1",
    "confidence": 38.0,
    "expectedGoals": [
@@ -8969,9 +8969,9 @@
     "kind": "goals"
    },
    "opportunity": {
-    "label": "ركنيات أقل من 11.5",
-    "prob": 81.3,
-    "kind": "corners"
+    "label": "أقل من 4.5 هدف",
+    "prob": 86.9,
+    "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
@@ -9777,7 +9777,7 @@
    "over25": 51.5,
    "btts": 55.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 75.9,
+   "cornersProb": 75.2,
    "score": "1-1",
    "confidence": 39.5,
    "expectedGoals": [
@@ -11341,7 +11341,7 @@
    "over25": 55.7,
    "btts": 45.2,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 86.0,
+   "cornersProb": 85.2,
    "score": "2-0",
    "confidence": 71.6,
    "expectedGoals": [
@@ -11362,7 +11362,7 @@
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 86.0,
+    "prob": 85.2,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -13319,7 +13319,7 @@
    "over25": 71.2,
    "btts": 39.0,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 78.3,
+   "cornersProb": 78.7,
    "score": "3-0",
    "confidence": 87.9,
    "expectedGoals": [
@@ -14653,7 +14653,7 @@
    "over25": 54.0,
    "btts": 56.7,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 72.5,
+   "cornersProb": 70.3,
    "score": "1-1",
    "confidence": 46.1,
    "expectedGoals": [
@@ -15067,7 +15067,7 @@
    "over25": 50.9,
    "btts": 50.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 71.3,
+   "cornersProb": 70.6,
    "score": "1-0",
    "confidence": 57.1,
    "expectedGoals": [
