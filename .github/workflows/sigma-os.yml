@@ -1,0 +1,31 @@
+name: Sigma OS Truth Model Value Agents
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */3 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: sigma-os
+  cancel-in-progress: false
+jobs:
+  sigma-os:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run truth gate, model lab, value layer, agents
+        run: python scripts/sigma_os.py
+      - name: Commit generated real status
+        run: |
+          git config user.name "sigma-os"
+          git config user.email "sigma-os@users.noreply.github.com"
+          git add data/health.json data/ai_context.json data/model_lab.json data/value.json data/agents.json data/odds_template.csv
+          if git diff --cached --quiet; then
+            echo "No generated changes"
+          else
+            git commit -m "BUILD233 Sigma OS status"
+            git push
+          fi

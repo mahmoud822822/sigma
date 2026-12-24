@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "source": "sigma_history.csv",
+  "history_rows": 6977,
+  "evaluated_matches": 6577,
+  "method": "walk-forward Poisson + Elo + Dixon-Coles rho=-0.08",
+  "metrics": {
+    "brier": 0.613,
+    "log_loss": 1.0268,
+    "rps": 0.2126,
+    "accuracy": 49.9
+  },
+  "baseline": {
+    "brier": 0.6475,
+    "log_loss": 1.0707,
+    "rps": 0.2295,
+    "accuracy": 44.3
+  },
+  "verdict": "النموذج كسب Baseline في Brier"
+}

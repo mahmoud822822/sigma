@@ -1,0 +1,135 @@
+(function(){
+  "use strict";
+  const cfg = window.SIGMA_AI_CONFIG || {};
+  const state = {health:null, context:null, model:null, value:null, agents:null};
+  const $ = (s,r=document)=>r.querySelector(s);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  async function loadJson(path){ try{ const r=await fetch(path+"?v="+Date.now(),{cache:"no-store"}); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
+  async function loadState(){
+    [state.health,state.context,state.model,state.value,state.agents] = await Promise.all([
+      loadJson("data/health.json"), loadJson("data/ai_context.json"), loadJson("data/model_lab.json"),
+      loadJson("data/value.json"), loadJson("data/agents.json")
+    ]);
+    renderHealth();
+  }
+  function renderHealth(){
+    if($("#sigma-health-bar")) return;
+    const bar=document.createElement("div"); bar.id="sigma-health-bar";
+    const h=state.health||{};
+    const status=h.status||"unknown";
+    const updated=h.generated_at_cairo||h.generated_at||"غير معروف";
+    const locked=h.locked_settled ?? "غير معروف";
+    bar.innerHTML=`<b>Σ BUILD233</b> · البيانات: <b class="${status!=="ok"?"sigma-degraded":""}">${esc(status)}</b> · آخر فحص: ${esc(updated)} · Locked settled: ${esc(locked)} · 🧠 Mahmoud Emad`;
+    document.body.prepend(bar);
+  }
+  function addMsg(text,who="bot"){
+    const log=$("#sigma-ai-log"); if(!log) return;
+    const div=document.createElement("div"); div.className="sigma-msg "+who; div.textContent=text;
+    log.appendChild(div); log.scrollTop=log.scrollHeight;
+    try{
+      const hist=JSON.parse(localStorage.getItem("sigma_ai_history")||"[]");
+      hist.push({who,text,at:new Date().toISOString()});
+      localStorage.setItem("sigma_ai_history",JSON.stringify(hist.slice(-30)));
+    }catch(e){}
+  }
+  function localAnswer(q){
+    const s=q.toLowerCase();
+    const h=state.health||{}, c=state.context||{}, m=state.model||{}, v=state.value||{}, a=state.agents||{};
+    if(/صح|مصدر|تحديث|health|degraded/.test(s)){
+      return `حالة البيانات: ${h.status||"غير معروفة"}\nآخر فحص: ${h.generated_at_cairo||h.generated_at||"غير معروف"}\nماتشات مكتشفة: ${h.matches_detected ?? "غير معروف"}\nLocked settled: ${h.locked_settled ?? "غير معروف"}\nتحذيرات: ${(h.warnings||[]).join("، ")||"لا يوجد تحذير مسجل"}`;
+    }
+    if(/ذهب|golden|48/.test(s)){
+      const g=c.golden||{};
+      if(!g.picks || !g.picks.length) return "الورقة الذهبية: ABSTAIN. لا توجد اختيارات مؤهلة داخل 48 ساعة فعليًا حسب آخر فحص، ومش هخترع ورقة.";
+      return "الورقة الذهبية داخل 48 ساعة فعليًا:\n"+g.picks.map((p,i)=>`${i+1}) ${p.match} — ${p.market||"اختيار"} ${p.probability}%`).join("\n")+`\nاحتمال نجاحهم معًا: ${g.combined_probability}%\nده احتمال نموذج، مش ضمان ولا قيمة من غير أودز.`;
+    }
+    if(/دق|معاير|brier|نموذج|model/.test(s)){
+      if(m.status!=="ok") return `مختبر النموذج: ${m.status||"غير جاهز"}. ${m.reason||"محتاج بيانات تاريخية بصيغة مفهومة."} ومش هعرض دقة وهمية.`;
+      return `Walk-forward حقيقي على ${m.evaluated_matches} ماتش:\nBrier: ${m.metrics.brier}\nLog Loss: ${m.metrics.log_loss}\nRPS: ${m.metrics.rps}\nAccuracy الفائز: ${m.metrics.accuracy}%\nBaseline Brier: ${m.baseline.brier}\nالحكم: ${m.verdict}`;
+    }
+    if(/قيم|أودز|odds|clv|edge/.test(s)){
+      if(v.status!=="ok") return "طبقة القيمة جاهزة حسابيًا، لكن لا توجد أودز حقيقية مسجلة لحد دلوقتي. من غير odds_taken وodds_close مفيش VALUE ولا CLV، ومش هخترع أسعار.";
+      return `اختيارات بأودز: ${v.count}\nمتوسط Edge: ${v.avg_edge}%\nمتوسط CLV: ${v.avg_clv}%\nROI المسجل: ${v.roi ?? "لسه مفيش نتائج كفاية"}`;
+    }
+    if(/وكيل|وكلاء|مجلس|agents/.test(s)){
+      const list=a.agents||[];
+      return list.length ? "مجلس وكلاء سيجما:\n"+list.map(x=>`• ${x.name}: ${x.status} — ${x.note}`).join("\n") : "الوكلاء لسه ما طلعوش تقرير في آخر فحص.";
+    }
+    if(/أقوى|اقوى|65|اختيار/.test(s)){
+      const picks=(c.strong_picks||[]).slice(0,8);
+      if(!picks.length) return "ABSTAIN: لا توجد اختيارات قوية مؤهلة في سياق آخر فحص.";
+      return "أقوى الاختيارات المؤهلة:\n"+picks.map((p,i)=>`${i+1}) ${p.match} — ${p.market||"اختيار"} ${p.probability}%`).join("\n");
+    }
+    const matches=c.matches||[];
+    const found=matches.filter(x=>JSON.stringify(x).toLowerCase().includes(s)).slice(0,3);
+    if(found.length) return found.map(x=>`${x.match}\nالموعد: ${x.kickoff||"غير معروف"}\nأقوى احتمال مسجل: ${x.max_probability ?? "غير معروف"}%\nالسوق: ${x.market||"غير محدد"}`).join("\n\n");
+    return null;
+  }
+  async function ask(q){
+    if(!q.trim()) return;
+    addMsg(q,"me");
+    await loadState();
+    const local=localAnswer(q);
+    if(local){ addMsg(local); return; }
+    if(!cfg.endpoint){ addMsg("العقل المحلي شغال، لكن AI Gateway لسه مش مربوط."); return; }
+    addMsg("بفكر وبراجع بيانات سيجما…");
+    const visible=(document.body.innerText||"").slice(0,6000);
+    try{
+      const r=await fetch(cfg.endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+        message:q,
+        context:{health:state.health,ai_context:state.context,model_lab:state.model,value:state.value,agents:state.agents,visible_text:visible}
+      })});
+      const data=await r.json().catch(()=>({}));
+      const log=$("#sigma-ai-log"); if(log && log.lastChild) log.lastChild.remove();
+      if(!r.ok) throw new Error(data.error||("HTTP "+r.status));
+      addMsg(data.answer||"المزود رجع رد فاضي.");
+    }catch(e){
+      const log=$("#sigma-ai-log"); if(log && log.lastChild && log.lastChild.textContent.includes("بفكر")) log.lastChild.remove();
+      addMsg("مزود AI الخارجي مش متاح أو لسه ما اتفعلش بمفتاح على السيرفر. العقل المحلي لسيجما شغال: اسألني عن الصحة، الذهبية، المعايرة، القيمة، الوكلاء، أو أقوى الاختيارات.\nتفاصيل للأدمن: "+e.message);
+    }
+  }
+  function buildUI(){
+    if($("#sigma-ai-btn")) return;
+    const btn=document.createElement("button"); btn.id="sigma-ai-btn"; btn.textContent="Σ اسأل سيجما";
+    const panel=document.createElement("section"); panel.id="sigma-ai-panel";
+    panel.innerHTML=`
+      <div class="sigma-ai-head"><div><b>Σ عقل سيجما</b><small>بيانات حقيقية · ABSTAIN عند الضعف · 🧠 Mahmoud Emad</small></div><button id="sigma-ai-close">×</button></div>
+      <div id="sigma-ai-log"></div>
+      <div class="sigma-quick">
+        <button>حالة البيانات؟</button><button>الورقة الذهبية؟</button><button>أقوى الاختيارات؟</button>
+        <button>المعايرة والنموذج؟</button><button>القيمة وCLV؟</button><button>الوكلاء بيقولوا إيه؟</button>
+      </div>
+      <form class="sigma-ai-form"><button type="button" id="sigma-ai-mic" title="صوت">🎙</button><input id="sigma-ai-input" placeholder="اسأل عن ماتش أو اختيار أو مخاطرة…" autocomplete="off"><button>إرسال</button></form>`;
+    document.body.append(btn,panel);
+    btn.onclick=()=>{panel.classList.add("open"); if(!$("#sigma-ai-log").children.length) addMsg("أنا عقل سيجما. هجاوب من بيانات البرنامج الحقيقية، ولو الدليل ضعيف هقول ABSTAIN بدل ما أبيع لك وهم.");};
+    $("#sigma-ai-close").onclick=()=>panel.classList.remove("open");
+    panel.querySelectorAll(".sigma-quick button").forEach(b=>b.onclick=()=>ask(b.textContent));
+    panel.querySelector("form").onsubmit=e=>{e.preventDefault(); const input=$("#sigma-ai-input"); const q=input.value; input.value=""; ask(q);};
+    const mic=$("#sigma-ai-mic");
+    mic.onclick=()=>{
+      const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+      if(!SR){addMsg("التعرف الصوتي مش مدعوم في المتصفح ده.");return;}
+      const rec=new SR(); rec.lang="ar-EG"; rec.interimResults=false;
+      rec.onresult=e=>{ $("#sigma-ai-input").value=e.results[0][0].transcript; };
+      rec.onerror=()=>addMsg("ما قدرتش أسمع الصوت، اكتب السؤال.");
+      rec.start();
+    };
+  }
+  function truthGuard(){
+    document.querySelectorAll("*").forEach(el=>{
+      if(el.children.length>4) return;
+      const t=(el.innerText||"").trim();
+      if(!/الاقتراح|اقتراح تلقائي/.test(t)) return;
+      const nums=[...t.matchAll(/(\d+(?:\.\d+)?)\s*%/g)].map(x=>parseFloat(x[1]));
+      if(nums.length && Math.max(...nums)<60 && !el.querySelector(".sigma-abstain-badge")){
+        el.classList.add("sigma-abstain");
+        const badge=document.createElement("span"); badge.className="sigma-abstain-badge";
+        badge.textContent="ABSTAIN · لا اختيار واضح"; el.appendChild(badge);
+      }
+    });
+  }
+  document.addEventListener("DOMContentLoaded",async()=>{
+    buildUI(); await loadState(); truthGuard();
+    new MutationObserver(()=>truthGuard()).observe(document.body,{childList:true,subtree:true});
+  });
+})();

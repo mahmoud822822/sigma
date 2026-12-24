@@ -1,0 +1,20 @@
+#sigma-health-bar{position:sticky;top:0;z-index:9998;background:#07111f;color:#dbeafe;border-bottom:1px solid #1e3a5f;padding:7px 10px;font:13px/1.5 system-ui;text-align:center}
+#sigma-health-bar b{color:#7dd3fc}.sigma-degraded{color:#fbbf24!important}
+#sigma-ai-btn{position:fixed;left:14px;bottom:16px;z-index:10000;border:0;border-radius:999px;padding:13px 16px;background:linear-gradient(135deg,#2563eb,#06b6d4);color:white;font-weight:800;box-shadow:0 10px 30px #0008;cursor:pointer}
+#sigma-ai-panel{position:fixed;inset:auto 0 0 0;z-index:10001;max-height:88vh;background:#07111f;color:#e5e7eb;border-top:1px solid #1e3a5f;border-radius:22px 22px 0 0;box-shadow:0 -20px 60px #000a;display:none;direction:rtl;font-family:system-ui}
+#sigma-ai-panel.open{display:flex;flex-direction:column}
+.sigma-ai-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid #17304d}
+.sigma-ai-head b{font-size:18px}.sigma-ai-head small{display:block;color:#93c5fd}
+#sigma-ai-close{background:#10243d;color:#fff;border:0;border-radius:10px;padding:8px 11px}
+#sigma-ai-log{overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;min-height:220px}
+.sigma-msg{max-width:92%;padding:11px 13px;border-radius:16px;white-space:pre-wrap;line-height:1.65}
+.sigma-msg.me{align-self:flex-start;background:#1d4ed8;color:white}
+.sigma-msg.bot{align-self:flex-end;background:#0f2238;border:1px solid #1e3a5f}
+.sigma-quick{display:flex;gap:8px;overflow:auto;padding:0 12px 10px}
+.sigma-quick button{white-space:nowrap;background:#10243d;color:#bfdbfe;border:1px solid #1e3a5f;border-radius:999px;padding:8px 11px}
+.sigma-ai-form{display:flex;gap:8px;padding:12px;border-top:1px solid #17304d}
+#sigma-ai-input{flex:1;background:#0b1b2e;color:white;border:1px solid #1e3a5f;border-radius:14px;padding:12px;font-size:16px}
+.sigma-ai-form button{background:#2563eb;color:white;border:0;border-radius:14px;padding:0 15px;font-weight:700}
+.sigma-abstain{outline:2px solid #f59e0b!important;filter:saturate(.55)}
+.sigma-abstain-badge{display:inline-block;margin:6px;padding:3px 8px;border-radius:999px;background:#78350f;color:#fde68a;font-size:12px;font-weight:800}
+@media(min-width:800px){#sigma-ai-panel{inset:auto 18px 18px auto;width:460px;border-radius:22px;border:1px solid #1e3a5f}}
