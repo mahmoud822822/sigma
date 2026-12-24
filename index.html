@@ -17,10 +17,10 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=255">
+  <link rel="stylesheet" href="sigma_ai.css?v=256">
 
 <style>
-/* BUILD255_PANEL_UI_CSS */
+/* BUILD256_PANEL_UI_CSS */
 body.sigma-panel-open #sigmaAiBtn245,
 body.sigma-panel-open #sigmaAiBtn244,
 body.sigma-panel-open #sigma-ai-btn {
@@ -37,7 +37,7 @@ body.sigma-panel-open #sigma-ai-btn {
 
 
 <style>
-/* BUILD255_ACCURACY_CSS */
+/* BUILD256_ACCURACY_CSS */
 .sigma-msg.bot{direction:ltr!important;text-align:left!important;unicode-bidi:plaintext;white-space:pre-wrap}
 .sigma-msg.me{direction:rtl!important;text-align:right!important}
 body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.sigma-panel-open #sigma-ai-btn{display:none!important}
@@ -54,7 +54,7 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
 
 
 <style>
-/* BUILD255_ACCURACY_INTERACTIVE_CSS */
+/* BUILD256_ACCURACY_INTERACTIVE_CSS */
 .sigma-acc-item251{cursor:pointer;text-align:right;width:100%;border:1px solid transparent;color:inherit;font:inherit}
 .sigma-acc-item251:active{transform:scale(.99)}
 .sigma-acc-item251.active251{border-color:#38bdf8;outline:2px solid rgba(56,189,248,.35)}
@@ -65,7 +65,7 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
 
 
 <style>
-/* BUILD255_ASK_STANDALONE_CSS */
+/* BUILD256_ASK_STANDALONE_CSS */
 #sigmaAiBtn245,#sigmaAiBtn244,#sigma-ai-btn,#sigma-ai-panel{display:none!important}
 #sigmaAskBtn252{position:fixed;right:16px;bottom:18px;z-index:2147483647;border:0;border-radius:999px;padding:16px 24px;background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;font-size:20px;font-weight:900;box-shadow:0 12px 32px rgba(0,0,0,.45);pointer-events:auto!important;touch-action:manipulation}
 #sigmaAskPanel252{position:fixed;left:0;right:0;bottom:0;z-index:2147483646;display:none;flex-direction:column;max-height:88vh;background:#07111f;color:#e5e7eb;border-top:1px solid rgba(56,189,248,.45);border-radius:22px 22px 0 0;box-shadow:0 -18px 50px rgba(0,0,0,.55)}
@@ -178,6 +178,15 @@ body.s254-shell>*{display:block!important}
 @media(max-width:560px){.s253-tools{grid-template-columns:1fr}.s253-grid{grid-template-columns:1fr 1fr}}
 </style>
 
+
+<style id="sigma-polish-style-256">
+header{display:none!important}
+#sigma-control-center-253>h2{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.s256-signature{font-size:14px;color:#bfdbfe;white-space:nowrap}
+.s253-msg.bot{direction:rtl!important;text-align:right!important}
+.s253-msg{overflow-wrap:anywhere}
+</style>
+
 </head>
 <body>
 <header class="topbar">
@@ -218,9 +227,9 @@ body.s254-shell>*{display:block!important}
   </section>
 </main>
 <footer>Sigma Engine · Poisson + Form + News · <span id="footNote">النسب تقديرية وليست ضماناً</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
-<script src="app.js?v=255"></script>
-  <script src="sigma_ai_config.js?v=255"></script>
-  <script src="sigma_ai.js?v=255"></script>
+<script src="app.js?v=256"></script>
+  <script src="sigma_ai_config.js?v=256"></script>
+  <script src="sigma_ai.js?v=256"></script>
 
 <script>
 /* BUILD245_INLINE_ASK */
@@ -296,7 +305,7 @@ body.s254-shell>*{display:block!important}
 
 
 <script>
-/* BUILD255_PANEL_FALLBACK */
+/* BUILD256_PANEL_FALLBACK */
 (function () {
   function addMsg246(text, who) {
     var log = document.getElementById('sigma-ai-log');
@@ -320,13 +329,13 @@ body.s254-shell>*{display:block!important}
     if (!q) return;
     addMsg246(q, 'me');
     try {
-      var res = await fetch('data/ai_context.json?v=255&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/ai_context.json?v=256&x=' + Date.now(), { cache: 'no-store' });
       var ctx = await res.json();
       var lower = q.toLowerCase();
       var answer = '';
 
       if (/دقة|accuracy/.test(lower)) {
-        var ar250 = await fetch('data/accuracy_card.json?v=255&x=' + Date.now(), { cache: 'no-store' });
+        var ar250 = await fetch('data/accuracy_card.json?v=256&x=' + Date.now(), { cache: 'no-store' });
         var acc250 = await ar250.json();
         answer = 'دقة سيجما حسب السوق:\n' + (acc250.markets || []).map(function (m) {
           return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | ' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ' | ' + m.sample_status;
@@ -336,7 +345,21 @@ body.s254-shell>*{display:block!important}
         answer = 'الورقة الذهبية في الجولة القادمة:\n' + formatPicks246(golden) +
           '\nالاحتمال المشترك التقديري: ' + ((ctx.golden || {}).combined_probability || 'غير متاح') + '%' +
           '\nدي احتمالات نموذج، مش رهان آمن. الحالة: ABSTAIN / no_odds.';
-      } else if (/أقوى|اختيارات|strong/.test(lower)) {
+      } else if (/كل ماتشات|ماتشات الشهر|كل الماتشات/.test(q)) {
+        var allMatches = (ctx.canonical_matches || []).slice().sort(function (a, b) {
+          return String(a.date).localeCompare(String(b.date)) || Number(b.confidence || 0) - Number(a.confidence || 0);
+        });
+        var dates = Array.from(new Set(allMatches.map(function (m) { return m.date; })));
+        answer = 'كل الماتشات المتاحة في سيجما: ' + allMatches.length + ' ماتش';
+        if (dates.length) answer += ' من ' + dates[0] + ' إلى ' + dates[dates.length - 1];
+        answer += '\nدي الفترة المتاحة حاليًا في البيانات، مش الشهر كله لو التواريخ مش مغطياه.\n';
+        dates.forEach(function (date) {
+          answer += '\n' + date + '\n';
+          answer += allMatches.filter(function (m) { return m.date === date; }).map(function (m, i) {
+            return (i + 1) + '. ' + m.match + ' | الثقة ' + m.confidence + '% | ' + (m.decision || 'ABSTAIN');
+          }).join('\n') + '\n';
+        });
+      } else if (/أقوى|افضل|أفضل|احسن|أحسن|اختيارات|strong/.test(lower)) {
         answer = 'أقوى الاختيارات من سيجما:\n' + formatPicks246((ctx.strong_picks || []).filter(function (p, i, a) { return a.findIndex(function (x) { return x.match === p.match; }) === i; }).slice(0, 8)) +
           '\nدي احتمالات نموذج، مش Value من غير أودز حقيقية.';
       } else if (/سيراميكا/.test(q) && /أهلي|اهلي/.test(q)) {
@@ -379,7 +402,7 @@ body.s254-shell>*{display:block!important}
           'Canonical matches: ' + ((ctx.canonical_matches || []).length) + '\n' +
           'الحالة: model_only / no_odds / ABSTAIN لحد ما تتوفر أودز حقيقية وتسوية مقفولة كافية.';
       } else {
-        /* BUILD255_GATEWAY_ASK */
+        /* BUILD256_GATEWAY_ASK */
         var cfg248 = window.SIGMA_AI_CONFIG || {};
         var gateway248 = cfg248.gatewayUrl || cfg248.gateway_url || cfg248.aiGatewayUrl || cfg248.supabaseFunctionUrl || cfg248.functionUrl || cfg248.endpoint || '';
         if (!gateway248) {
@@ -418,7 +441,7 @@ body.s254-shell>*{display:block!important}
           answer = gj248.answer || gj248.reply || gj248.text || gj248.message || gj248.content ||
             (gj248.choices && gj248.choices[0] && gj248.choices[0].message && gj248.choices[0].message.content) || '';
           if (answer) {
-            answer += '\n\nGemini Gateway • BUILD255';
+            answer += '\n\nGemini Gateway • BUILD256';
           } else {
             answer = 'Gateway رد من غير نص مفهوم: ' + JSON.stringify(gj248).slice(0, 500);
           }
@@ -427,7 +450,7 @@ body.s254-shell>*{display:block!important}
         }
       }
 
-      addMsg246(answer + '\n\nSigma local • BUILD255', 'bot');
+      addMsg246(answer + '\n\nSigma local • BUILD256', 'bot');
     } catch (e) {
       var fallback251 = 'Gateway مش متاح دلوقتي (' + e.message + '). اسألني عن أقوى الاختيارات أو الورقة الذهبية أو الدقة أو سيراميكا والأهلي.';
       try {
@@ -440,7 +463,7 @@ body.s254-shell>*{display:block!important}
           fallback251 = 'الأهلي مرشح أكتر لأن نموذج سيجما مديله ' + pp251.away + '% للفوز مقابل ' + pp251.home + '% لسيراميكا و' + pp251.draw + '% للتعادل. الفرصة المزدوجة X2 نسبتها ' + (Number(pp251.draw || 0) + Number(pp251.away || 0)).toFixed(1) + '%، وفوق 1.5 نسبتها ' + pp251.over_1_5 + '%، وBTTS نعم ' + pp251.btts + '%. دي احتمالات نموذج من canonical_matches، والقرار ABSTAIN من غير أودز حقيقية.';
         }
       } catch (e2) {}
-      addMsg246(fallback251 + '\n\nSigma local fallback • BUILD255', 'bot');
+      addMsg246(fallback251 + '\n\nSigma local fallback • BUILD256', 'bot');
     }
   }
 
@@ -453,7 +476,7 @@ body.s254-shell>*{display:block!important}
     var panel = document.createElement('section');
     panel.id = 'sigma-ai-panel';
     panel.innerHTML =
-      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD255 • ABSTAIN من غير أودز</small></div>' +
+      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD256 • ABSTAIN من غير أودز</small></div>' +
       '<button id="sigma-ai-close" type="button">×</button></div>' +
       '<div id="sigma-ai-log"></div>' +
       '<div class="sigma-quick">' +
@@ -499,12 +522,12 @@ body.s254-shell>*{display:block!important}
 
 
 <script>
-/* BUILD255_ACCURACY_CARD */
+/* BUILD256_ACCURACY_CARD */
 (function () {
   async function renderAccuracy250() {
     if (document.getElementById('sigma-accuracy-card250')) return;
     try {
-      var res = await fetch('data/accuracy_card.json?v=255&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/accuracy_card.json?v=256&x=' + Date.now(), { cache: 'no-store' });
       var data = await res.json();
       var card = document.createElement('section');
       card.id = 'sigma-accuracy-card250';
@@ -701,10 +724,10 @@ body.s254-shell>*{display:block!important}
         var gj = await gr.json();
         answer = gj.answer || gj.reply || gj.text || '';
         if (!answer) throw new Error('Gateway empty answer');
-        addMsg(answer + '\n\n' + (gj.provider || 'Gemini Gateway') + ' • ' + (gj.build || 'BUILD255'), 'bot');
+        addMsg(answer + '\n\n' + (gj.provider || 'Gemini Gateway') + ' • ' + 'BUILD256', 'bot');
         return;
       }
-      addMsg(answer + '\n\nSigma local • BUILD255', 'bot');
+      addMsg(answer + '\n\nSigma local • BUILD256', 'bot');
     } catch (e) {
       var fallback = 'Gateway مش متاح دلوقتي (' + e.message + '). اسألني عن أقوى الاختيارات أو الورقة الذهبية أو الدقة أو سيراميكا والأهلي.';
       if (state.ctx && /أهلي|اهلي|سيراميكا/.test(q)) {
@@ -714,7 +737,7 @@ body.s254-shell>*{display:block!important}
           fallback = 'الأهلي مرشح أكتر لأن نموذج سيجما مديله ' + pp.away + '% للفوز مقابل ' + pp.home + '% لسيراميكا و' + pp.draw + '% للتعادل. X2 نسبتها ' + (Number(pp.draw || 0) + Number(pp.away || 0)).toFixed(1) + '%، وفوق 1.5 نسبتها ' + pp.over_1_5 + '%، وBTTS نعم ' + pp.btts + '%. القرار ABSTAIN من غير أودز حقيقية.';
         }
       }
-      addMsg(fallback + '\n\nSigma local fallback • BUILD255', 'bot');
+      addMsg(fallback + '\n\nSigma local fallback • BUILD256', 'bot');
     }
   }
 
@@ -885,9 +908,9 @@ body.s254-shell>*{display:block!important}
 
   async function loadData() {
     var stamp = Date.now();
-    var ctxRes = await fetch('data/ai_context.json?v=255&x=' + stamp, { cache: 'no-store' });
+    var ctxRes = await fetch('data/ai_context.json?v=256&x=' + stamp, { cache: 'no-store' });
     state.ctx = await ctxRes.json();
-    var accRes = await fetch('data/accuracy_card.json?v=255&x=' + stamp, { cache: 'no-store' });
+    var accRes = await fetch('data/accuracy_card.json?v=256&x=' + stamp, { cache: 'no-store' });
     state.acc = await accRes.json();
     populateDates();
     renderAccuracy();
@@ -1091,6 +1114,84 @@ body.s254-shell>*{display:block!important}
   }
   hideFloatingAsk();
   setInterval(hideFloatingAsk, 1000);
+})();
+</script>
+
+
+<script id="sigma-polish-script-256">
+(function () {
+  var section = document.getElementById('sigma-control-center-253');
+  if (section) {
+    var title = section.querySelector('h2');
+    if (title && !title.querySelector('.s256-signature')) {
+      var sig = document.createElement('span');
+      sig.className = 's256-signature';
+      sig.textContent = '🧠 Mahmoud Emad';
+      title.appendChild(sig);
+    }
+  }
+
+  var translations = [
+    [/usable_sample/g, 'عينة كافية'],
+    [/small_sample/g, 'عينة صغيرة'],
+    [/no_sample/g, 'لا توجد عينة'],
+    [/Locked settled/g, 'المقفول المتسوي'],
+    [/model_only/g, 'نموذج فقط'],
+    [/no_odds/g, 'بدون أودز']
+  ];
+
+  function polishText() {
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var text = node.nodeValue;
+      var next = text;
+      translations.forEach(function (pair) { next = next.replace(pair[0], pair[1]); });
+      if (next !== text) node.nodeValue = next;
+    });
+
+    document.querySelectorAll('.s253-msg.bot').forEach(function (msg) {
+      if (msg.dataset.cleaned256 === '1') return;
+      var text = msg.textContent || '';
+      if (text.indexOf('**') >= 0 || text.indexOf('`') >= 0 || text.indexOf('BUILD238') >= 0) {
+        msg.textContent = text.replace(/\*\*/g, '').replace(/`/g, '').replace(/BUILD238/g, 'BUILD256');
+      }
+      msg.dataset.cleaned256 = '1';
+    });
+  }
+
+  function bindOriginalAccuracy() {
+    var card = document.getElementById('sigma-accuracy-card250');
+    if (!card || card.dataset.bound256 === '1') return;
+    var items = card.querySelectorAll('.sigma-acc-item250');
+    if (!items.length) return;
+    card.dataset.bound256 = '1';
+    items.forEach(function (item, index) {
+      item.style.cursor = 'pointer';
+      item.addEventListener('click', function () {
+        var panel = section ? section.querySelector('[data-panel253="accuracy"]') : null;
+        var head = section ? section.querySelector('[data-section255="accuracy"]') : null;
+        if (panel) panel.classList.add('open');
+        if (head) {
+          head.children[1].textContent = '−';
+          head.setAttribute('aria-expanded', 'true');
+          head.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        setTimeout(function () {
+          var markets = section ? section.querySelectorAll('.s253-market') : [];
+          if (markets[index]) markets[index].click();
+        }, 450);
+      });
+    });
+  }
+
+  polishText();
+  bindOriginalAccuracy();
+  setInterval(function () {
+    polishText();
+    bindOriginalAccuracy();
+  }, 1000);
 })();
 </script>
 
