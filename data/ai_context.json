@@ -1,6 +1,6 @@
 {
-  "build": "BUILD259",
-  "generated_at": "2026-12-24T05:03:37.032705+00:00",
+  "build": "BUILD260",
+  "generated_at": "2026-12-24T05:10:26.867604+00:00",
   "matches": [
     {
       "match": "Aston Villa × Leeds United FC",
@@ -1625,7 +1625,7 @@
     "status": "eligible"
   },
   "owner": "🧠 Mahmoud Emad",
-  "canonical259": {
+  "canonical260": {
     "source": "data/predictions_2027_clean.json",
     "today_cairo": "2026-12-24",
     "matches_total": 2026,
@@ -3251,15 +3251,15 @@
     "Probabilities above 90 are saturated and must not be presented as safe picks.",
     "Value is ABSTAIN when real odds are absent."
   ],
-  "quality259": {
-    "generated_at": "2026-12-24T05:03:37.032705+00:00",
-    "raw_matches": 14825,
-    "contaminated_excluded": 2096,
+  "quality260": {
+    "generated_at": "2026-12-24T05:10:26.867604+00:00",
+    "raw_matches": 14830,
+    "contaminated_excluded": 2101,
     "upcoming_raw": 621,
     "upcoming_deduped": 492,
     "context_matches": 160,
     "strong_eligible": 14,
     "golden_eligible": 3,
-    "guard": "BUILD259"
+    "guard": "BUILD260"
   }
 }

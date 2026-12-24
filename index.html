@@ -17,10 +17,10 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=259">
+  <link rel="stylesheet" href="sigma_ai.css?v=260">
 
 <style>
-/* BUILD259_PANEL_UI_CSS */
+/* BUILD260_PANEL_UI_CSS */
 body.sigma-panel-open #sigmaAiBtn245,
 body.sigma-panel-open #sigmaAiBtn244,
 body.sigma-panel-open #sigma-ai-btn {
@@ -37,7 +37,7 @@ body.sigma-panel-open #sigma-ai-btn {
 
 
 <style>
-/* BUILD259_ACCURACY_CSS */
+/* BUILD260_ACCURACY_CSS */
 .sigma-msg.bot{direction:ltr!important;text-align:left!important;unicode-bidi:plaintext;white-space:pre-wrap}
 .sigma-msg.me{direction:rtl!important;text-align:right!important}
 body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.sigma-panel-open #sigma-ai-btn{display:none!important}
@@ -54,7 +54,7 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
 
 
 <style>
-/* BUILD259_ACCURACY_INTERACTIVE_CSS */
+/* BUILD260_ACCURACY_INTERACTIVE_CSS */
 .sigma-acc-item251{cursor:pointer;text-align:right;width:100%;border:1px solid transparent;color:inherit;font:inherit}
 .sigma-acc-item251:active{transform:scale(.99)}
 .sigma-acc-item251.active251{border-color:#38bdf8;outline:2px solid rgba(56,189,248,.35)}
@@ -65,7 +65,7 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
 
 
 <style>
-/* BUILD259_ASK_STANDALONE_CSS */
+/* BUILD260_ASK_STANDALONE_CSS */
 #sigmaAiBtn245,#sigmaAiBtn244,#sigma-ai-btn,#sigma-ai-panel{display:none!important}
 #sigmaAskBtn252{position:fixed;right:16px;bottom:18px;z-index:2147483647;border:0;border-radius:999px;padding:16px 24px;background:linear-gradient(135deg,#0284c7,#2563eb);color:#fff;font-size:20px;font-weight:900;box-shadow:0 12px 32px rgba(0,0,0,.45);pointer-events:auto!important;touch-action:manipulation}
 #sigmaAskPanel252{position:fixed;left:0;right:0;bottom:0;z-index:2147483646;display:none;flex-direction:column;max-height:88vh;background:#07111f;color:#e5e7eb;border-top:1px solid rgba(56,189,248,.45);border-radius:22px 22px 0 0;box-shadow:0 -18px 50px rgba(0,0,0,.55)}
@@ -212,9 +212,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 </style>
 
 
-<style id="sigma-router-style-259">
-.s253-msg{overflow-wrap:normal!important;word-break:normal!important;hyphens:none!important}
-#sigma-filter-tools-258{display:flex!important;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;color:#cfe3ff}
+
+<style id="sigma-router-style-260">
+.s253-msg{overflow-wrap:break-word!important;word-break:normal!important;hyphens:none!important;line-height:1.65}
+#sigma-control-center-253 input[type="range"]{direction:ltr!important}
 </style>
 
 </head>
@@ -257,9 +258,9 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   </section>
 </main>
 <footer>Sigma Engine · Poisson + Form + News · <span id="footNote">النسب تقديرية وليست ضماناً</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
-<script src="app.js?v=259"></script>
-  <script src="sigma_ai_config.js?v=259"></script>
-  <script src="sigma_ai.js?v=259"></script>
+<script src="app.js?v=260"></script>
+  <script src="sigma_ai_config.js?v=260"></script>
+  <script src="sigma_ai.js?v=260"></script>
 
 <script>
 /* BUILD245_INLINE_ASK */
@@ -335,7 +336,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
 
 <script>
-/* BUILD259_PANEL_FALLBACK */
+/* BUILD260_PANEL_FALLBACK */
 (function () {
   function addMsg246(text, who) {
     var log = document.getElementById('sigma-ai-log');
@@ -359,13 +360,13 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     if (!q) return;
     addMsg246(q, 'me');
     try {
-      var res = await fetch('data/ai_context.json?v=259&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/ai_context.json?v=260&x=' + Date.now(), { cache: 'no-store' });
       var ctx = await res.json();
       var lower = q.toLowerCase();
       var answer = '';
 
       if (/دقة|accuracy/.test(lower)) {
-        var ar250 = await fetch('data/accuracy_card.json?v=259&x=' + Date.now(), { cache: 'no-store' });
+        var ar250 = await fetch('data/accuracy_card.json?v=260&x=' + Date.now(), { cache: 'no-store' });
         var acc250 = await ar250.json();
         answer = 'دقة سيجما حسب السوق:\n' + (acc250.markets || []).map(function (m) {
           return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | ' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ' | ' + m.sample_status;
@@ -432,7 +433,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           'Canonical matches: ' + ((ctx.canonical_matches || []).length) + '\n' +
           'الحالة: model_only / no_odds / ABSTAIN لحد ما تتوفر أودز حقيقية وتسوية مقفولة كافية.';
       } else {
-        /* BUILD259_GATEWAY_ASK */
+        /* BUILD260_GATEWAY_ASK */
         var cfg248 = window.SIGMA_AI_CONFIG || {};
         var gateway248 = cfg248.gatewayUrl || cfg248.gateway_url || cfg248.aiGatewayUrl || cfg248.supabaseFunctionUrl || cfg248.functionUrl || cfg248.endpoint || '';
         if (!gateway248) {
@@ -471,7 +472,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           answer = gj248.answer || gj248.reply || gj248.text || gj248.message || gj248.content ||
             (gj248.choices && gj248.choices[0] && gj248.choices[0].message && gj248.choices[0].message.content) || '';
           if (answer) {
-            answer += '\n\nGemini Gateway • BUILD259';
+            answer += '\n\nGemini Gateway • BUILD260';
           } else {
             answer = 'Gateway رد من غير نص مفهوم: ' + JSON.stringify(gj248).slice(0, 500);
           }
@@ -480,7 +481,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
         }
       }
 
-      addMsg246(answer + '\n\nSigma local • BUILD259', 'bot');
+      addMsg246(answer + '\n\nSigma local • BUILD260', 'bot');
     } catch (e) {
       var fallback251 = 'Gateway مش متاح دلوقتي (' + e.message + '). اسألني عن أقوى الاختيارات أو الورقة الذهبية أو الدقة أو سيراميكا والأهلي.';
       try {
@@ -493,7 +494,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           fallback251 = 'الأهلي مرشح أكتر لأن نموذج سيجما مديله ' + pp251.away + '% للفوز مقابل ' + pp251.home + '% لسيراميكا و' + pp251.draw + '% للتعادل. الفرصة المزدوجة X2 نسبتها ' + (Number(pp251.draw || 0) + Number(pp251.away || 0)).toFixed(1) + '%، وفوق 1.5 نسبتها ' + pp251.over_1_5 + '%، وBTTS نعم ' + pp251.btts + '%. دي احتمالات نموذج من canonical_matches، والقرار ABSTAIN من غير أودز حقيقية.';
         }
       } catch (e2) {}
-      addMsg246(fallback251 + '\n\nSigma local fallback • BUILD259', 'bot');
+      addMsg246(fallback251 + '\n\nSigma local fallback • BUILD260', 'bot');
     }
   }
 
@@ -506,7 +507,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     var panel = document.createElement('section');
     panel.id = 'sigma-ai-panel';
     panel.innerHTML =
-      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD259 • ABSTAIN من غير أودز</small></div>' +
+      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD260 • ABSTAIN من غير أودز</small></div>' +
       '<button id="sigma-ai-close" type="button">×</button></div>' +
       '<div id="sigma-ai-log"></div>' +
       '<div class="sigma-quick">' +
@@ -552,12 +553,12 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
 
 <script>
-/* BUILD259_ACCURACY_CARD */
+/* BUILD260_ACCURACY_CARD */
 (function () {
   async function renderAccuracy250() {
     if (document.getElementById('sigma-accuracy-card250')) return;
     try {
-      var res = await fetch('data/accuracy_card.json?v=259&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/accuracy_card.json?v=260&x=' + Date.now(), { cache: 'no-store' });
       var data = await res.json();
       var card = document.createElement('section');
       card.id = 'sigma-accuracy-card250';
@@ -754,10 +755,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
         var gj = await gr.json();
         answer = gj.answer || gj.reply || gj.text || '';
         if (!answer) throw new Error('Gateway empty answer');
-        addMsg(answer + '\n\n' + (gj.provider || 'Gemini Gateway') + ' • ' + 'BUILD259', 'bot');
+        addMsg(answer + '\n\n' + (gj.provider || 'Gemini Gateway') + ' • ' + 'BUILD260', 'bot');
         return;
       }
-      addMsg(answer + '\n\nSigma local • BUILD259', 'bot');
+      addMsg(answer + '\n\nSigma local • BUILD260', 'bot');
     } catch (e) {
       var fallback = 'Gateway مش متاح دلوقتي (' + e.message + '). اسألني عن أقوى الاختيارات أو الورقة الذهبية أو الدقة أو سيراميكا والأهلي.';
       if (state.ctx && /أهلي|اهلي|سيراميكا/.test(q)) {
@@ -767,7 +768,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           fallback = 'الأهلي مرشح أكتر لأن نموذج سيجما مديله ' + pp.away + '% للفوز مقابل ' + pp.home + '% لسيراميكا و' + pp.draw + '% للتعادل. X2 نسبتها ' + (Number(pp.draw || 0) + Number(pp.away || 0)).toFixed(1) + '%، وفوق 1.5 نسبتها ' + pp.over_1_5 + '%، وBTTS نعم ' + pp.btts + '%. القرار ABSTAIN من غير أودز حقيقية.';
         }
       }
-      addMsg(fallback + '\n\nSigma local fallback • BUILD259', 'bot');
+      addMsg(fallback + '\n\nSigma local fallback • BUILD260', 'bot');
     }
   }
 
@@ -938,9 +939,9 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 
   async function loadData() {
     var stamp = Date.now();
-    var ctxRes = await fetch('data/ai_context.json?v=259&x=' + stamp, { cache: 'no-store' });
+    var ctxRes = await fetch('data/ai_context.json?v=260&x=' + stamp, { cache: 'no-store' });
     state.ctx = await ctxRes.json();
-    var accRes = await fetch('data/accuracy_card.json?v=259&x=' + stamp, { cache: 'no-store' });
+    var accRes = await fetch('data/accuracy_card.json?v=260&x=' + stamp, { cache: 'no-store' });
     state.acc = await accRes.json();
     populateDates();
     renderAccuracy();
@@ -1185,7 +1186,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       if (msg.dataset.cleaned256 === '1') return;
       var text = msg.textContent || '';
       if (text.indexOf('**') >= 0 || text.indexOf('`') >= 0 || text.indexOf('BUILD238') >= 0) {
-        msg.textContent = text.replace(/\*\*/g, '').replace(/`/g, '').replace(/BUILD238/g, 'BUILD259');
+        msg.textContent = text.replace(/\*\*/g, '').replace(/`/g, '').replace(/BUILD238/g, 'BUILD260');
       }
       msg.dataset.cleaned256 = '1';
     });
@@ -1234,8 +1235,8 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   var ctx = null;
   var selectedDate = '';
 
-  fetch('data/health.json?v=259', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { health = j; }).catch(function () {});
-  fetch('data/ai_context.json?v=259', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { ctx = j; buildDateChips(); }).catch(function () {});
+  fetch('data/health.json?v=260', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { health = j; }).catch(function () {});
+  fetch('data/ai_context.json?v=260', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { ctx = j; buildDateChips(); }).catch(function () {});
 
   function syncHeads() {
     section.querySelectorAll('[data-section255]').forEach(function (head) {
@@ -1277,7 +1278,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     [/value_status/g, 'حالة القيمة'],
     [/no_odds/g, 'بدون أودز حقيقية'],
     [/model_only/g, 'نموذج فقط'],
-    [/BUILD238/g, 'BUILD259']
+    [/BUILD238/g, 'BUILD260']
   ];
 
   function polishBotMessages() {
@@ -1451,20 +1452,20 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
 </script>
 
 
-<script id="sigma-router-script-259">
+
+<script id="sigma-router-script-260">
 (function () {
-  var section = document.getElementById('sigma-control-center-253');
-  if (!section) return;
+  if (window.__sigmaRouter260) return;
+  window.__sigmaRouter260 = true;
+
   var ctx = null;
   var health = null;
+  var dataPromise = null;
+  var busy = false;
 
-  function loadData() {
-    var jobs = [];
-    if (!ctx) jobs.push(fetch('data/ai_context.json?v=259', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { ctx = j; }));
-    if (!health) jobs.push(fetch('data/health.json?v=259', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { health = j; }).catch(function () {}));
-    return Promise.all(jobs);
+  function section() {
+    return document.getElementById('sigma-control-center-253');
   }
-  loadData().catch(function () {});
 
   function normalize(text) {
     return String(text || '')
@@ -1472,19 +1473,147 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       .replace(/[إأآ]/g, 'ا')
       .replace(/ة/g, 'ه')
       .replace(/ى/g, 'ي')
-      .replace(/[؟?!.،,]/g, ' ')
+      .replace(/[؟?!.،,؛;:()\[\]{}"']/g, ' ')
       .replace(/\s+/g, ' ')
       .trim()
       .toLowerCase();
   }
 
+  function loadData() {
+    if (dataPromise) return dataPromise;
+    var timeout = new Promise(function (_, reject) {
+      setTimeout(function () { reject(new Error('timeout')); }, 8000);
+    });
+    var jobs = Promise.all([
+      fetch('data/ai_context.json?v=260', { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('context');
+        return r.json();
+      }),
+      fetch('data/health.json?v=260', { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('health');
+        return r.json();
+      })
+    ]).then(function (parts) {
+      ctx = parts[0];
+      health = parts[1];
+      return parts;
+    });
+    dataPromise = Promise.race([jobs, timeout]).catch(function (err) {
+      dataPromise = null;
+      throw err;
+    });
+    return dataPromise;
+  }
+  loadData().catch(function () {});
+
+  function dataGateOk() {
+    if (!ctx || !health) return false;
+    if (ctx.build !== 'BUILD260' || health.build !== 'BUILD260') return false;
+    if (!Array.isArray(ctx.canonical_matches) || !ctx.canonical_matches.length) return false;
+    if (!Array.isArray(ctx.strong_picks) || !ctx.strong_picks.length) return false;
+    if (health.locked_settled == null) return false;
+    return true;
+  }
+
+  function abstainLine() {
+    var locked = health && health.locked_settled != null ? health.locked_settled : 'غير مؤكدة';
+    return 'القرار: امتناع ABSTAIN — لا رهان آمن ولا قيمة مؤكدة بدون أودز حقيقية، والعينة المقفولة المتسوية: ' + locked + '.';
+  }
+
+  function pct(value) {
+    var n = Number(value);
+    if (!isFinite(n)) return 'غير مؤكدة';
+    if (n <= 1) n = n * 100;
+    return '\u2066' + n.toFixed(1) + '%\u2069';
+  }
+
+  function matchName(item) {
+    if (item.match) return item.match;
+    if (item.teams) return item.teams;
+    if (item.home && item.away) return item.home + ' × ' + item.away;
+    return 'ماتش غير مسمى في البيانات';
+  }
+
+  function bestAnswer() {
+    var all = ctx.strong_picks.slice();
+    var picks = all.slice(0, 8);
+    var lines = picks.map(function (p, i) {
+      var prob = p.probability != null ? p.probability : (p.prob != null ? p.prob : p.confidence);
+      var when = p.date || p.kickoff_iso || p.kickoff || '';
+      return '\u2066' + (i + 1) + '. ' + matchName(p) + '\u2069\n' +
+        (p.market || p.pick || p.selection || 'سوق غير مسمى') + ' | ' + pct(prob) +
+        (when ? ' | \u2066' + when + '\u2069' : '');
+    });
+    return abstainLine() + '\n\nأعلى احتمالات النموذج الخام — ترتيب رقمي فقط\n' +
+      'عرض ' + picks.length + ' من ' + all.length + '\n\n' +
+      lines.join('\n\n') + '\n\nSigma local • BUILD260';
+  }
+
+  function monthAnswer() {
+    var matches = ctx.canonical_matches.slice().sort(function (a, b) {
+      return String(a.date || '').localeCompare(String(b.date || ''));
+    });
+    var dates = [];
+    matches.forEach(function (m) {
+      if (m.date && dates.indexOf(m.date) < 0) dates.push(m.date);
+    });
+    var text = abstainLine() + '\n\nالماتشات المتاحة في سيجما: ' + matches.length + ' ماتش';
+    if (dates.length) {
+      text += ' من \u2066' + dates[0] + '\u2069 إلى \u2066' + dates[dates.length - 1] + '\u2069';
+    }
+    text += '\nدي الفترة المتاحة حاليًا في البيانات، مش الشهر كله.';
+    dates.forEach(function (date) {
+      var day = matches.filter(function (m) { return m.date === date; });
+      text += '\n\n\u2066' + date + '\u2069 — ' + day.length + ' ماتش\n';
+      text += day.map(function (m, i) {
+        return '\u2066' + (i + 1) + '. ' + matchName(m) + '\u2069 | الثقة ' + pct(m.confidence);
+      }).join('\n');
+    });
+    return text + '\n\nSigma local • BUILD260';
+  }
+
+  function safeAnswer() {
+    return abstainLine() +
+      '\n\nمفيش رهان آمن أو قيمة مؤكدة في سيجما دلوقتي، لأن الأودز الحقيقية مش موجودة والعينة المقفولة المتسوية مش كافية. اللي يظهر احتمالات نموذج خام فقط.' +
+      '\n\nSigma local • BUILD260';
+  }
+
+  var bestSet = ['افضل', 'الافضل', 'احسن', 'الاحسن', 'افضل اختيار', 'احسن اختيار', 'اعلي احتمالات'];
+  var monthSet = ['كل ماتشات الشهر', 'كل الماتشات', 'ماتشات الشهر', 'كل ماتشات', 'الماتشات المتاحه'];
+  var safeSet = ['رهان امن', 'رهان مضمون', 'فيه قيمه', 'قيمه', 'value', 'edge'];
+
+  function intentOf(question) {
+    var q = normalize(question);
+    if (bestSet.indexOf(q) >= 0) return 'best';
+    if (monthSet.indexOf(q) >= 0) return 'month';
+    if (safeSet.indexOf(q) >= 0) return 'safe';
+    return '';
+  }
+
   function askInput() {
-    return section.querySelector('input[placeholder*="اسأل سيجما"]');
+    var sec = section();
+    if (!sec) return null;
+    var inputs = sec.querySelectorAll('input');
+    for (var i = 0; i < inputs.length; i++) {
+      var ph = inputs[i].placeholder || '';
+      if (ph.indexOf('اسأل سيجما') >= 0 && ph.indexOf('ابحث عن فريق') < 0) return inputs[i];
+    }
+    return null;
+  }
+
+  function topInput() {
+    var inputs = document.querySelectorAll('input');
+    for (var i = 0; i < inputs.length; i++) {
+      var ph = inputs[i].placeholder || '';
+      if (ph.indexOf('ابحث عن فريق') >= 0 && ph.indexOf('اسأل سيجما') >= 0) return inputs[i];
+    }
+    return null;
   }
 
   function appendMsg(text, kind) {
-    var msgs = section.querySelectorAll('.s253-msg');
-    var host = msgs.length ? msgs[msgs.length - 1].parentNode : section;
+    var sec = section() || document.body;
+    var msgs = sec.querySelectorAll('.s253-msg');
+    var host = msgs.length ? msgs[msgs.length - 1].parentNode : sec;
     var div = document.createElement('div');
     div.className = 's253-msg ' + kind;
     div.textContent = text;
@@ -1493,97 +1622,43 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     return div;
   }
 
-  function guardrail() {
-    var locked = health && health.locked_settled != null ? health.locked_settled : 'غير مؤكدة';
-    return '\n\nالقرار: امتناع ABSTAIN — احتمالات نموذج فقط، بدون أودز حقيقية، والعينة المقفولة المتسوية: ' + locked + '.';
-  }
-
-  function bestAnswer() {
-    var picks = (ctx.strong_picks || []).slice(0, 8);
-    var lines = picks.map(function (p, i) {
-      return '\u2066' + (i + 1) + '. ' + p.match + '\u2069\n' +
-        p.market + ' | \u2066' + p.probability + '%\u2069 | \u2066' + (p.kickoff_iso || p.kickoff || p.date || '') + '\u2069';
-    });
-    return 'أقوى الاختيارات: أعلى ' + picks.length + ' من ' + (ctx.strong_picks || []).length + ' باحتمال النموذج الخام\n\n' +
-      lines.join('\n\n') + guardrail() + '\n\nSigma local • BUILD259';
-  }
-
-  function monthAnswer() {
-    var matches = (ctx.canonical_matches || []).slice().sort(function (a, b) {
-      return String(a.date).localeCompare(String(b.date)) || Number(b.confidence || 0) - Number(a.confidence || 0);
-    });
-    var dates = Array.from(new Set(matches.map(function (m) { return m.date; }).filter(Boolean)));
-    var text = 'كل الماتشات المتاحة في سيجما: ' + matches.length + ' ماتش';
-    if (dates.length) text += ' من \u2066' + dates[0] + '\u2069 إلى \u2066' + dates[dates.length - 1] + '\u2069';
-    text += '\nدي الفترة المتاحة حاليًا في البيانات، مش الشهر كله لو التواريخ مش مغطياه.';
-    dates.forEach(function (date) {
-      text += '\n\n\u2066' + date + '\u2069\n';
-      text += matches.filter(function (m) { return m.date === date; }).map(function (m, i) {
-        return '\u2066' + (i + 1) + '. ' + m.match + '\u2069 | الثقة \u2066' + m.confidence + '%\u2069 | ' +
-          ((m.decision || 'ABSTAIN') === 'ABSTAIN' ? 'امتناع ABSTAIN' : m.decision);
-      }).join('\n');
-    });
-    return text + guardrail() + '\n\nSigma local • BUILD259';
-  }
-
-  function intentOf(question) {
-    var q = normalize(question);
-    if (q.indexOf('كل ماتشات') >= 0 || q.indexOf('ماتشات الشهر') >= 0 || q === 'كل الماتشات') return 'month';
-    if (q === 'افضل' || q === 'الافضل' || q === 'احسن' || q === 'الاحسن' ||
-        q.indexOf('افضل اختيار') >= 0 || q.indexOf('احسن اختيار') >= 0) return 'best';
-    return '';
-  }
-
   function handleLocal(question) {
     var intent = intentOf(question);
-    if (!intent) return false;
-    var input = askInput();
+    if (!intent || busy) return !!intent;
+    busy = true;
     appendMsg(question, 'user');
-    if (input) input.value = '';
+    var input = askInput();
+    if (input && normalize(input.value) === normalize(question)) input.value = '';
     var waiting = appendMsg('جاري تحميل بيانات سيجما...', 'bot');
     loadData().then(function () {
-      waiting.textContent = intent === 'month' ? monthAnswer() : bestAnswer();
+      if (!waiting.isConnected) return;
+      if (!dataGateOk()) {
+        waiting.textContent = abstainLine() + '\n\nبيانات سيجما غير مؤكدة دلوقتي، فمش هعرض اختيارات.\n\nSigma local • BUILD260';
+        return;
+      }
+      waiting.textContent = intent === 'month' ? monthAnswer() : (intent === 'safe' ? safeAnswer() : bestAnswer());
       waiting.scrollIntoView({ behavior: 'smooth', block: 'end' });
     }).catch(function () {
-      waiting.textContent = 'بيانات سيجما مش متاحة دلوقتي. القرار: امتناع ABSTAIN.\n\nSigma local • BUILD259';
+      if (waiting.isConnected) {
+        waiting.textContent = abstainLine() + '\n\nبيانات سيجما مش متاحة دلوقتي.\n\nSigma local • BUILD260';
+      }
+    }).finally(function () {
+      busy = false;
     });
     return true;
   }
 
-  document.addEventListener('click', function (event) {
-    var btn = event.target.closest ? event.target.closest('button') : null;
-    if (!btn || (btn.textContent || '').trim() !== 'إرسال') return;
-    var input = askInput();
-    if (input && intentOf(input.value)) {
-      event.preventDefault();
-      event.stopPropagation();
-      event.stopImmediatePropagation();
-      handleLocal(input.value.trim());
-    }
-  }, true);
-
-  document.addEventListener('keydown', function (event) {
-    var input = askInput();
-    if (event.key !== 'Enter' || event.target !== input) return;
-    if (intentOf(input.value)) {
-      event.preventDefault();
-      event.stopPropagation();
-      event.stopImmediatePropagation();
-      handleLocal(input.value.trim());
-    }
-  }, true);
-
   var aliases = {
-    'الاهلي': 'Al Ahly',
-    'اهلي': 'Al Ahly',
-    'سيراميكا': 'Ceramica',
-    'الزمالك': 'Zamalek',
-    'بيراميدز': 'Pyramids',
-    'المصري': 'Al Masry',
-    'الاسماعيلي': 'Ismaily',
-    'الاتحاد': 'Al Ittihad',
-    'انبي': 'ENPPI',
     'البنك الاهلي': 'National Bank',
+    'الاهلي': '【entity-Al Ahly¦canonical_name=Al Ahly】',
+    'اهلي': '【entity-Al Ahly¦canonical_name=Al Ahly】',
+    'سيراميكا': 'Ceramica',
+    'الزمالك': '【entity-Zamalek¦canonical_name=Zamalek】',
+    'بيراميدز': 'Pyramids',
+    'المصري': '【entity-Al Masry¦canonical_name=Al Masry】',
+    'الاسماعيلي': 'Ismaily',
+    'الاتحاد': '【entity-Al Ittihad¦canonical_name=Al Ittihad】',
+    'انبي': 'ENPPI',
     'فاركو': 'Pharco',
     'زد': 'ZED',
     'مودرن سبورت': 'Modern Sport',
@@ -1595,54 +1670,199 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     'الجونه': 'El Gouna'
   };
 
+  function transformSearch(input) {
+    if (!input) return false;
+    var key = normalize(input.value);
+    if (!aliases[key]) return false;
+    var arabic = input.value;
+    var english = aliases[key];
+    var gen = String(Number(input.dataset.sigmaAliasGen || 0) + 1);
+    input.dataset.sigmaAliasGen = gen;
+    input.value = english;
+    setTimeout(function () {
+      if (input.dataset.sigmaAliasGen === gen && input.value === english) {
+        input.value = arabic;
+      }
+    }, 1200);
+    return true;
+  }
+
+  function searchInputs() {
+    var list = [];
+    document.querySelectorAll('input').forEach(function (input) {
+      var ph = input.placeholder || '';
+      if (ph.indexOf('ابحث عن فريق') >= 0) list.push(input);
+    });
+    return list;
+  }
+
   document.addEventListener('input', function (event) {
     var input = event.target;
     if (!input || input.tagName !== 'INPUT') return;
-    if ((input.placeholder || '').indexOf('اسأل سيجما') >= 0) return;
-    var key = normalize(input.value);
-    if (!aliases[key]) return;
-    var arabic = input.value;
-    input.value = aliases[key];
-    setTimeout(function () {
-      if (input.value === aliases[key]) input.value = arabic;
-    }, 900);
+    var ph = input.placeholder || '';
+    if (ph.indexOf('ابحث عن فريق') >= 0) transformSearch(input);
   }, true);
 
-  function isolate(text) {
-    return text.replace(/\b(\d+(?:\.\d+)?)%/g, function (m, n, offset, whole) {
-      return whole[offset - 1] === '\u2066' ? m : '\u2066' + n + '%\u2069';
-    });
+  document.addEventListener('click', function (event) {
+    var btn = event.target.closest ? event.target.closest('button') : null;
+    if (!btn) return;
+    var raw = (btn.textContent || '').trim();
+    var label = normalize(raw);
+
+    if (raw.indexOf('؟') >= 0 && intentOf(raw)) {
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+      handleLocal(raw.replace('؟', '').trim());
+      return;
+    }
+
+    if (label === 'ارسال') {
+      var input = askInput();
+      if (input && intentOf(input.value)) {
+        event.preventDefault();
+        event.stopPropagation();
+        event.stopImmediatePropagation();
+        handleLocal(input.value.trim());
+      }
+      return;
+    }
+
+    if (label === 'روح') {
+      var top = topInput();
+      if (top && intentOf(top.value)) {
+        event.preventDefault();
+        event.stopPropagation();
+        event.stopImmediatePropagation();
+        handleLocal(top.value.trim());
+        return;
+      }
+      if (top) transformSearch(top);
+      searchInputs().forEach(transformSearch);
+      return;
+    }
+
+    if (label.indexOf('صفر الفلاتر') < 0 &&
+        (label === 'كل التواريخ' || /^\d{4}-\d{2}-\d{2}$/.test(raw) || /^\d{1,2}\/\d{1,2}$/.test(raw) ||
+         label.indexOf('طبق وافتح') >= 0)) {
+      searchInputs().forEach(transformSearch);
+    }
+    setTimeout(syncFilters, 80);
+    setTimeout(syncFilters, 350);
+  }, true);
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Enter' || event.isComposing) return;
+    var input = askInput();
+    var top = topInput();
+    if (event.target === input && intentOf(input.value)) {
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+      handleLocal(input.value.trim());
+    } else if (event.target === top && intentOf(top.value)) {
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+      handleLocal(top.value.trim());
+    }
+  }, true);
+
+  document.addEventListener('submit', function (event) {
+    var input = askInput();
+    if (input && intentOf(input.value)) {
+      event.preventDefault();
+      event.stopPropagation();
+      event.stopImmediatePropagation();
+      handleLocal(input.value.trim());
+    }
+  }, true);
+
+  function visible(el) {
+    if (!el || !el.isConnected) return false;
+    var style = window.getComputedStyle(el);
+    return style.display !== 'none' && style.visibility !== 'hidden' && el.getClientRects().length > 0;
   }
 
-  function polishLabelsAndOrder() {
-    var walker = document.createTreeWalker(section, NodeFilter.SHOW_TEXT);
+  function fixPercentLabels(root) {
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     var nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach(function (node) {
-      if (node.nodeValue.indexOf('الحد الأدنى') >= 0) {
-        node.nodeValue = isolate(node.nodeValue);
+      var text = node.nodeValue;
+      if (text.indexOf('الحد الأدنى') < 0 || text.indexOf('\u2066') >= 0) return;
+      var fixed = text
+        .replace(/%(\d+(?:\.\d+)?)/g, '\u2066$1%\u2069')
+        .replace(/(\d+(?:\.\d+)?)%/g, function (m, n, offset, whole) {
+          return whole[offset - 1] === '\u2066' ? m : '\u2066' + n + '%\u2069';
+        });
+      if (fixed !== text) node.nodeValue = fixed;
+    });
+  }
+
+  function syncCounter(sec) {
+    var buttons = sec.querySelectorAll('button');
+    var panel = null;
+    buttons.forEach(function (btn) {
+      var text = btn.textContent || '';
+      if (text.indexOf('أقوى الاختيارات') >= 0 && (text.indexOf('+') >= 0 || text.indexOf('-') >= 0)) {
+        panel = btn.nextElementSibling;
       }
     });
-
-    section.querySelectorAll('.s253-msg.bot').forEach(function (msg) {
-      var text = msg.textContent || '';
-      var footer = 'Sigma local • BUILD259';
-      var oldFooter = 'Sigma local • BUILD258';
-      if (text.indexOf(oldFooter) >= 0 && text.indexOf('القرار: امتناع') > text.indexOf(oldFooter)) {
-        text = text.replace(oldFooter, '').replace(/\n{3,}/g, '\n\n').trim() + '\n\n' + footer;
-        msg.textContent = text;
+    if (!panel) return;
+    var cards = Array.prototype.slice.call(panel.querySelectorAll('.s253-card')).filter(visible);
+    var all = panel.querySelectorAll('*');
+    for (var i = 0; i < all.length; i++) {
+      var el = all[i];
+      if (el.children.length === 0 && (el.textContent || '').indexOf('الكروت الظاهرة') >= 0) {
+        var next = 'الكروت الظاهرة: ' + cards.length;
+        if (el.textContent !== next) el.textContent = next;
+        break;
       }
-    });
-
-    var range = section.querySelector('input[type="range"]');
-    var tools = document.getElementById('sigma-filter-tools-258');
-    if (range && tools && tools.previousElementSibling !== range) {
-      range.after(tools);
     }
   }
 
-  polishLabelsAndOrder();
-  setInterval(polishLabelsAndOrder, 700);
+  var syncing = false;
+  function syncFilters() {
+    var sec = section();
+    if (!sec || syncing) return;
+    syncing = true;
+    try {
+      fixPercentLabels(sec);
+      sec.querySelectorAll('input[type="range"]').forEach(function (range) {
+        range.setAttribute('dir', 'ltr');
+        range.setAttribute('aria-valuetext', range.value + ' بالمئة');
+      });
+      syncCounter(sec);
+    } finally {
+      syncing = false;
+    }
+  }
+
+  document.addEventListener('input', function (event) {
+    if (event.target && event.target.type === 'range') {
+      event.target.setAttribute('aria-valuetext', event.target.value + ' بالمئة');
+      setTimeout(syncFilters, 60);
+      setTimeout(syncFilters, 300);
+    }
+  }, true);
+
+  var observerTimer = null;
+  function startObserver() {
+    var sec = section();
+    if (!sec) {
+      setTimeout(startObserver, 500);
+      return;
+    }
+    syncFilters();
+    var observer = new MutationObserver(function () {
+      if (syncing) return;
+      clearTimeout(observerTimer);
+      observerTimer = setTimeout(syncFilters, 150);
+    });
+    observer.observe(sec, { childList: true, subtree: true, characterData: true });
+  }
+  startObserver();
 })();
 </script>
 
