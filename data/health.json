@@ -1,6 +1,6 @@
 {
-  "build": "BUILD234",
-  "status": "ok",
+  "build": "BUILD240",
+  "status": "degraded",
   "source_status": "unknown",
   "generated_at": "2026-12-24T01:02:28.144545+00:00",
   "generated_at_cairo": "2026-12-24 03:02 القاهرة",
@@ -112,8 +112,12 @@
   ],
   "locked_settled": 0,
   "warnings": [],
-  "golden_status": "ok",
+  "golden_status": "no_eligible",
   "model_status": "ok",
   "value_status": "no_odds",
-  "owner": "🧠 Mahmoud Emad"
+  "owner": "🧠 Mahmoud Emad",
+  "ui_build": "BUILD240",
+  "strong_status": "no_eligible",
+  "prediction_status": "ABSTAIN",
+  "context_guard": "BUILD240"
 }

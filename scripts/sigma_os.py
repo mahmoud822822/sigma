@@ -346,14 +346,14 @@ def main():
         warnings.append("locked_settled غير معلن في البيانات الحالية")
     status = "degraded" if source_status=="degraded" or not matches else "ok"
     health = {
-        "build":"BUILD234","status":status,"source_status":source_status,
+        "build":"BUILD240","status":status,"source_status":source_status,
         "generated_at":NOW.isoformat(),"generated_at_cairo":cairo_time(NOW),
         "matches_detected":len(matches),"data_files":files,
         "locked_settled":locked_settled,"warnings":warnings,
         "golden_status":golden["status"],"model_status":model["status"],"value_status":value["status"],
         "owner":"🧠 Mahmoud Emad"
     }
-    context = {"build":"BUILD234","generated_at":NOW.isoformat(),"matches":matches[:500],
+    context = {"build":"BUILD240","generated_at":NOW.isoformat(),"matches":matches[:500],
                "strong_picks":strong,"golden":golden,"owner":"🧠 Mahmoud Emad"}
     agents = {"generated_at":NOW.isoformat(),"agents":[
         {"name":"حارس البيانات","status":status,"note":f"{len(matches)} ماتش مكتشف، المصدر {source_status}"},
@@ -363,6 +363,52 @@ def main():
         {"name":"الورقة الذهبية","status":golden["status"],"note":f"{len(golden['picks'])} اختيار داخل 48 ساعة، المشترك {golden['combined_probability']}"},
         {"name":"المخاطر","status":"ok","note":"ABSTAIN لأي اقتراح أقل من 60%، ولا VALUE من غير أودز"},
     ]}
+    # BUILD240 truth guard
+    import re as _re240
+    from datetime import datetime as _dt240, timezone as _tz240, timedelta as _td240
+    def _parse240(v):
+        _m=_re240.search(r"\d{4}-\d\d-\d\d(?:[ T]\d\d:\d\d(?::\d\d)?)?",str(v or ""))
+        if not _m: return None
+        try: _d=_dt240.fromisoformat(_m.group(0).replace(" ","T"))
+        except Exception: return None
+        return _d.replace(tzinfo=_tz240.utc) if _d.tzinfo is None else _d
+    def _eligible240(item,hours):
+        _t=_parse240(item.get("kickoff_iso") or item.get("kickoff"))
+        try: _pr=float(item.get("probability"))
+        except Exception: return False
+        _now=_dt240.now(_tz240.utc)
+        return bool(_t and _now-_td240(hours=3)<=_t<=_now+_td240(hours=hours) and 65<=_pr<=90)
+    _now240=_dt240.now(_tz240.utc)
+    _matches240=[]
+    for _m in context.get("matches",[]):
+        _t=_parse240(_m.get("kickoff_iso") or _m.get("kickoff"))
+        if _t and _now240-_td240(hours=3)<=_t<=_now240+_td240(days=30):
+            _mm=dict(_m)
+            try: _sat=float(_mm.get("max_probability"))>90
+            except Exception: _sat=False
+            if _sat: _mm["max_probability"]=None
+            _mm["probability_saturated"]=_sat
+            _matches240.append((_t,_mm))
+    context["build"]="BUILD240"
+    context["matches"]=[_m for _,_m in sorted(_matches240,key=lambda x:x[0])[:160]]
+    context["strong_picks"]=[_x for _x in context.get("strong_picks",[]) if _eligible240(_x,168)][:20]
+    _golden240=dict(context.get("golden") or {})
+    _golden240["picks"]=[_x for _x in _golden240.get("picks",[]) if _eligible240(_x,48)][:10]
+    _golden240["status"]="eligible" if _golden240["picks"] else "no_eligible"
+    _combined240=1.0
+    for _p in _golden240["picks"]: _combined240*=float(_p.get("probability",0))/100.0
+    _golden240["combined_probability"]=round(_combined240*100,1) if _golden240["picks"] else 0
+    context["golden"]=_golden240
+    context["quality240"]={"generated_at":context.get("generated_at"),"upcoming_matches":len(context["matches"]),"strong_eligible":len(context["strong_picks"]),"golden_eligible":len(_golden240["picks"]),"guard":"BUILD240"}
+    health["build"]="BUILD240"
+    health["ui_build"]="BUILD240"
+    health["strong_status"]="eligible" if context["strong_picks"] else "no_eligible"
+    health["golden_status"]=_golden240["status"]
+    health["prediction_status"]="eligible" if context["strong_picks"] and _golden240["picks"] else "ABSTAIN"
+    health["context_guard"]="BUILD240"
+    if not context["strong_picks"] or health.get("value_status")=="no_odds" or health.get("locked_settled")==0:
+        health["status"]="degraded"
+
     for name,obj in [("health.json",health),("ai_context.json",context),("model_lab.json",model),
                      ("value.json",value),("sigma_agents.json",agents)]:
         (DATA/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding="utf-8")
