@@ -3,7 +3,7 @@
   const cfg = window.SIGMA_AI_CONFIG || {};
 const sigma240Time=v=>{const m=String(v||"").match(/\d{4}-\d\d-\d\d(?:[ T]\d\d:\d\d)?/);return m?Date.parse(m[0].replace(" ","T")):NaN;};
 const sigma240Eligible=(p,hours)=>{const t=sigma240Time(p.kickoff_iso||p.kickoff);const pr=Number(p.probability);const now=Date.now();return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+hours*3600e3&&pr>=65&&pr<=90;};
-const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,72)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD246"}};};
+const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).filter(m=>{const t=sigma240Time(m.kickoff_iso||m.kickoff);return Number.isFinite(t)&&t>=now-3*3600e3&&t<=now+30*86400e3;}).sort((a,b)=>sigma240Time(a.kickoff_iso||a.kickoff)-sigma240Time(b.kickoff_iso||b.kickoff)).slice(0,160).map(m=>({...m,max_probability:Number(m.max_probability)>90?null:m.max_probability,probability_saturated:Number(m.max_probability)>90}));const strong=(c.strong_picks||[]).filter(x=>sigma240Eligible(x,168)).slice(0,20);const goldenPicks=((c.golden||{}).picks||[]).filter(x=>sigma240Eligible(x,72)).slice(0,10);return {...c,matches,strong_picks:strong,golden:{...(c.golden||{}),picks:goldenPicks,status:goldenPicks.length?"eligible":"no_eligible"},quality240:{generated_at:c.generated_at||null,upcoming_matches:matches.length,strong_eligible:strong.length,golden_eligible:goldenPicks.length,guard:"BUILD247"}};};
 
   const state = {health:null, context:null, model:null, value:null, agents:null};
   const $ = (s,r=document)=>r.querySelector(s);
@@ -76,7 +76,7 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
     const local=localAnswer(q);
     if(local){ addMsg(local+"
 
-— Sigma local · BUILD246"); return; }
+— Sigma local · BUILD247"); return; }
     if(!cfg.endpoint){ addMsg("العقل المحلي شغال، لكن AI Gateway لسه مش مربوط."); return; }
     addMsg("بفكر وبراجع بيانات سيجما…");
     const visible=(document.body.innerText||"").slice(0,6000);
@@ -109,8 +109,8 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
       </div>
       <form class="sigma-ai-form"><button type="button" id="sigma-ai-mic" title="صوت">🎙</button><input id="sigma-ai-input" placeholder="اسأل عن ماتش أو اختيار أو مخاطرة…" autocomplete="off"><button>إرسال</button></form>`;
     document.body.append(btn,panel);
-    btn.onclick=()=>{panel.classList.add("open"); if(!$("#sigma-ai-log").children.length) addMsg("أنا عقل سيجما. هجاوب من بيانات البرنامج الحقيقية، ولو الدليل ضعيف هقول ABSTAIN بدل ما أبيع لك وهم.");};
-    $("#sigma-ai-close").onclick=()=>panel.classList.remove("open");
+    btn.onclick=()=>{panel.classList.add("open");document.body.classList.add("sigma-panel-open"); if(!$("#sigma-ai-log").children.length) addMsg("أنا عقل سيجما. هجاوب من بيانات البرنامج الحقيقية، ولو الدليل ضعيف هقول ABSTAIN بدل ما أبيع لك وهم.");};
+    $("#sigma-ai-close").onclick=()=>{panel.classList.remove("open");document.body.classList.remove("sigma-panel-open");};
     panel.querySelectorAll(".sigma-quick button").forEach(b=>b.onclick=()=>ask(b.textContent));
     panel.querySelector("form").onsubmit=e=>{e.preventDefault(); const input=$("#sigma-ai-input"); const q=input.value; input.value=""; ask(q);};
     const mic=$("#sigma-ai-mic");
@@ -140,7 +140,7 @@ const sigma240Context=c=>{const now=Date.now();const matches=(c.matches||[]).fil
 })();
 
 
-/* BUILD246_ASK_VISIBILITY */
+/* BUILD247_ASK_VISIBILITY */
 (function () {
   function findPanel() {
     var panel = document.querySelector('#sigma-ai-panel,#sigmaAiPanel,#askSigmaPanel,.sigma-ai-panel,[data-sigma-panel]');
