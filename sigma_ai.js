@@ -8,7 +8,7 @@
   async function loadState(){
     [state.health,state.context,state.model,state.value,state.agents] = await Promise.all([
       loadJson("data/health.json"), loadJson("data/ai_context.json"), loadJson("data/model_lab.json"),
-      loadJson("data/value.json"), loadJson("data/agents.json")
+      loadJson("data/value.json"), loadJson("data/sigma_agents.json")
     ]);
     renderHealth();
   }
@@ -19,7 +19,7 @@
     const status=h.status||"unknown";
     const updated=h.generated_at_cairo||h.generated_at||"غير معروف";
     const locked=h.locked_settled ?? "غير معروف";
-    bar.innerHTML=`<b>Σ BUILD233</b> · البيانات: <b class="${status!=="ok"?"sigma-degraded":""}">${esc(status)}</b> · آخر فحص: ${esc(updated)} · Locked settled: ${esc(locked)} · 🧠 Mahmoud Emad`;
+    bar.innerHTML=`<b>Σ BUILD234</b> · البيانات: <b class="${status!=="ok"?"sigma-degraded":""}">${esc(status)}</b> · آخر فحص: ${esc(updated)} · Locked settled: ${esc(locked)} · 🧠 Mahmoud Emad`;
     document.body.prepend(bar);
   }
   function addMsg(text,who="bot"){

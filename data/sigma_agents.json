@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-24T01:01:07.350248+00:00",
+  "agents": [
+    {
+      "name": "حارس البيانات",
+      "status": "ok",
+      "note": "14830 ماتش مكتشف، المصدر unknown"
+    },
+    {
+      "name": "المعايرة",
+      "status": "waiting",
+      "note": "Locked settled = 0"
+    },
+    {
+      "name": "مختبر النموذج",
+      "status": "ok",
+      "note": "النموذج كسب Baseline في Brier"
+    },
+    {
+      "name": "القيمة وCLV",
+      "status": "no_odds",
+      "note": "لا توجد أودز حقيقية مسجلة في data/odds.csv"
+    },
+    {
+      "name": "الورقة الذهبية",
+      "status": "ok",
+      "note": "3 اختيار داخل 48 ساعة، المشترك 94.3"
+    },
+    {
+      "name": "المخاطر",
+      "status": "ok",
+      "note": "ABSTAIN لأي اقتراح أقل من 60%، ولا VALUE من غير أودز"
+    }
+  ]
+}

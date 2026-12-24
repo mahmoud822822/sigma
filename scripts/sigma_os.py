@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 NOW = datetime.now(timezone.utc)
-GENERATED = {"health.json","ai_context.json","model_lab.json","value.json","agents.json"}
+GENERATED = {"health.json","ai_context.json","model_lab.json","value.json","agents.json","sigma_agents.json"}
 
 def cairo_time(dt):
     try:
@@ -137,17 +137,41 @@ def find_number(obj, names):
 
 def source_health(files):
     warnings, locked_settled, source_status = [], None, "unknown"
-    for name in files:
-        obj = load_json(DATA / name)
+    paths = sorted(
+        DATA.rglob("*.json"),
+        key=lambda p: (0 if "calibration" in p.name else 1 if "ledger" in str(p) else 2, str(p))
+    )
+    for path in paths:
+        if path.name in GENERATED:
+            continue
+        try:
+            if path.stat().st_size > 20_000_000:
+                continue
+        except Exception:
+            continue
+        obj = load_json(path)
         if obj is None:
             continue
-        val = find_number(obj, {"locked_settled","settled_locked","lockedsettled"})
-        if val is not None:
-            locked_settled = int(val)
-        text = json.dumps(obj, ensure_ascii=False).lower()
-        if "degraded" in text or "http 400" in text or "source_error" in text:
-            source_status = "degraded"
-            warnings.append(f"مصدر متدهور ظاهر في {name}")
+        for d in walk(obj):
+            locked_obj = d.get("locked")
+            if isinstance(locked_obj, dict):
+                val = locked_obj.get("settled_matches")
+                try:
+                    locked_settled = int(val)
+                except Exception:
+                    pass
+            for k, v in d.items():
+                if str(k).lower() in {"locked_settled", "settled_locked", "lockedsettled"}:
+                    try:
+                        locked_settled = int(float(v))
+                    except Exception:
+                        pass
+        name = str(path).lower()
+        if any(x in name for x in ["health", "status", "source", "calibration"]):
+            text = json.dumps(obj, ensure_ascii=False).lower()
+            if "degraded" in text or "http 400" in text or "source_error" in text:
+                source_status = "degraded"
+                warnings.append(f"مصدر متدهور ظاهر في {path.relative_to(ROOT)}")
     return source_status, locked_settled, warnings
 
 def golden_and_strong(matches):
@@ -322,14 +346,14 @@ def main():
         warnings.append("locked_settled غير معلن في البيانات الحالية")
     status = "degraded" if source_status=="degraded" or not matches else "ok"
     health = {
-        "build":"BUILD233","status":status,"source_status":source_status,
+        "build":"BUILD234","status":status,"source_status":source_status,
         "generated_at":NOW.isoformat(),"generated_at_cairo":cairo_time(NOW),
         "matches_detected":len(matches),"data_files":files,
         "locked_settled":locked_settled,"warnings":warnings,
         "golden_status":golden["status"],"model_status":model["status"],"value_status":value["status"],
         "owner":"🧠 Mahmoud Emad"
     }
-    context = {"build":"BUILD233","generated_at":NOW.isoformat(),"matches":matches[:500],
+    context = {"build":"BUILD234","generated_at":NOW.isoformat(),"matches":matches[:500],
                "strong_picks":strong,"golden":golden,"owner":"🧠 Mahmoud Emad"}
     agents = {"generated_at":NOW.isoformat(),"agents":[
         {"name":"حارس البيانات","status":status,"note":f"{len(matches)} ماتش مكتشف، المصدر {source_status}"},
@@ -340,7 +364,7 @@ def main():
         {"name":"المخاطر","status":"ok","note":"ABSTAIN لأي اقتراح أقل من 60%، ولا VALUE من غير أودز"},
     ]}
     for name,obj in [("health.json",health),("ai_context.json",context),("model_lab.json",model),
-                     ("value.json",value),("agents.json",agents)]:
+                     ("value.json",value),("sigma_agents.json",agents)]:
         (DATA/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding="utf-8")
     print(json.dumps(health,ensure_ascii=False,indent=2))
 
