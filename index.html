@@ -17,10 +17,10 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=248">
+  <link rel="stylesheet" href="sigma_ai.css?v=250">
 
 <style>
-/* BUILD248_PANEL_UI_CSS */
+/* BUILD250_PANEL_UI_CSS */
 body.sigma-panel-open #sigmaAiBtn245,
 body.sigma-panel-open #sigmaAiBtn244,
 body.sigma-panel-open #sigma-ai-btn {
@@ -33,6 +33,23 @@ body.sigma-panel-open #sigma-ai-btn {
   unicode-bidi: plaintext;
   white-space: pre-wrap;
 }
+</style>
+
+
+<style>
+/* BUILD250_ACCURACY_CSS */
+.sigma-msg.bot{direction:ltr!important;text-align:left!important;unicode-bidi:plaintext;white-space:pre-wrap}
+.sigma-msg.me{direction:rtl!important;text-align:right!important}
+body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.sigma-panel-open #sigma-ai-btn{display:none!important}
+#sigma-ai-panel{z-index:2147483646!important}
+#sigma-accuracy-card250{margin:12px;padding:14px;border:1px solid rgba(96,165,250,.35);border-radius:18px;background:rgba(8,20,38,.92);color:#e5e7eb}
+#sigma-accuracy-card250 h3{margin:0 0 6px;font-size:18px}
+#sigma-accuracy-card250 p{margin:0 0 10px;color:#93c5fd;font-size:13px}
+.sigma-acc-grid250{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sigma-acc-item250{padding:10px;border-radius:12px;background:rgba(15,35,60,.9)}
+.sigma-acc-item250 b{display:block;font-size:20px}
+.sigma-acc-item250 span{display:block;color:#cbd5e1;font-size:13px}
+.sigma-acc-item250 small{display:block;color:#94a3b8;font-size:12px}
 </style>
 
 </head>
@@ -75,9 +92,9 @@ body.sigma-panel-open #sigma-ai-btn {
   </section>
 </main>
 <footer>Sigma Engine · Poisson + Form + News · <span id="footNote">النسب تقديرية وليست ضماناً</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
-<script src="app.js?v=248"></script>
-  <script src="sigma_ai_config.js?v=248"></script>
-  <script src="sigma_ai.js?v=248"></script>
+<script src="app.js?v=250"></script>
+  <script src="sigma_ai_config.js?v=250"></script>
+  <script src="sigma_ai.js?v=250"></script>
 
 <script>
 /* BUILD245_INLINE_ASK */
@@ -94,7 +111,7 @@ body.sigma-panel-open #sigma-ai-btn {
       var input = document.getElementById('sigma-ai-input');
       if (input) setTimeout(function () { input.focus(); }, 250);
     } else {
-      alert('لوحة Ask Sigma لسه ما اتحملتش، اعمل تحديث للصفحة');
+      window.__sigmaPanelRetry250=(window.__sigmaPanelRetry250||0)+1; if(window.__sigmaPanelRetry250<=5)setTimeout(openPanel,700);
     }
   }
 
@@ -153,7 +170,7 @@ body.sigma-panel-open #sigma-ai-btn {
 
 
 <script>
-/* BUILD248_PANEL_FALLBACK */
+/* BUILD250_PANEL_FALLBACK */
 (function () {
   function addMsg246(text, who) {
     var log = document.getElementById('sigma-ai-log');
@@ -177,12 +194,18 @@ body.sigma-panel-open #sigma-ai-btn {
     if (!q) return;
     addMsg246(q, 'me');
     try {
-      var res = await fetch('data/ai_context.json?v=248&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/ai_context.json?v=250&x=' + Date.now(), { cache: 'no-store' });
       var ctx = await res.json();
       var lower = q.toLowerCase();
       var answer = '';
 
-      if (/ذهبية|golden/.test(lower)) {
+      if (/دقة|accuracy/.test(lower)) {
+        var ar250 = await fetch('data/accuracy_card.json?v=250&x=' + Date.now(), { cache: 'no-store' });
+        var acc250 = await ar250.json();
+        answer = 'دقة سيجما حسب السوق:\n' + (acc250.markets || []).map(function (m) {
+          return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | ' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ' | ' + m.sample_status;
+        }).join('\n') + '\nLocked settled: ' + acc250.locked_settled + '\nالدقة القديمة منفصلة عن دفتر التوقعات المقفول.';
+      } else if (/ذهبية|golden/.test(lower)) {
         var golden = (ctx.golden || {}).picks || [];
         answer = 'الورقة الذهبية في الجولة القادمة:\n' + formatPicks246(golden) +
           '\nالاحتمال المشترك التقديري: ' + ((ctx.golden || {}).combined_probability || 'غير متاح') + '%' +
@@ -230,7 +253,7 @@ body.sigma-panel-open #sigma-ai-btn {
           'Canonical matches: ' + ((ctx.canonical_matches || []).length) + '\n' +
           'الحالة: model_only / no_odds / ABSTAIN لحد ما تتوفر أودز حقيقية وتسوية مقفولة كافية.';
       } else {
-        /* BUILD248_GATEWAY_ASK */
+        /* BUILD250_GATEWAY_ASK */
         var cfg248 = window.SIGMA_AI_CONFIG || {};
         var gateway248 = cfg248.gatewayUrl || cfg248.gateway_url || cfg248.aiGatewayUrl || cfg248.supabaseFunctionUrl || cfg248.functionUrl || cfg248.endpoint || '';
         if (!gateway248) {
@@ -268,7 +291,7 @@ body.sigma-panel-open #sigma-ai-btn {
           answer = gj248.answer || gj248.reply || gj248.text || gj248.message || gj248.content ||
             (gj248.choices && gj248.choices[0] && gj248.choices[0].message && gj248.choices[0].message.content) || '';
           if (answer) {
-            answer += '\n\nGemini Gateway • BUILD248';
+            answer += '\n\nGemini Gateway • BUILD250';
           } else {
             answer = 'Gateway رد من غير نص مفهوم: ' + JSON.stringify(gj248).slice(0, 500);
           }
@@ -277,7 +300,7 @@ body.sigma-panel-open #sigma-ai-btn {
         }
       }
 
-      addMsg246(answer + '\n\nSigma local • BUILD248', 'bot');
+      addMsg246(answer + '\n\nSigma local • BUILD250', 'bot');
     } catch (e) {
       addMsg246('حصل خطأ في تحميل سياق سيجما: ' + e.message, 'bot');
     }
@@ -292,14 +315,14 @@ body.sigma-panel-open #sigma-ai-btn {
     var panel = document.createElement('section');
     panel.id = 'sigma-ai-panel';
     panel.innerHTML =
-      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD248 • ABSTAIN من غير أودز</small></div>' +
+      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD250 • ABSTAIN من غير أودز</small></div>' +
       '<button id="sigma-ai-close" type="button">×</button></div>' +
       '<div id="sigma-ai-log"></div>' +
       '<div class="sigma-quick">' +
       '<button type="button">أقوى الاختيارات؟</button>' +
       '<button type="button">الورقة الذهبية؟</button>' +
       '<button type="button">سيراميكا والأهلي؟</button>' +
-      '<button type="button">حالة سيجما؟</button>' +
+      '<button type="button">حالة سيجما؟</button><button type="button">الدقة؟</button>' +
       '</div>' +
       '<form class="sigma-ai-form">' +
       '<input id="sigma-ai-input" placeholder="اسأل سيجما..." autocomplete="off">' +
@@ -329,8 +352,51 @@ body.sigma-panel-open #sigma-ai-btn {
     addMsg246('أنا سيجما. اسألني عن أقوى الاختيارات أو الورقة الذهبية أو سيراميكا والأهلي.', 'bot');
   }
 
+  setTimeout(ensurePanel246, 0);
+  setTimeout(ensurePanel246, 500);
+  setTimeout(ensurePanel246, 1500);
   setTimeout(ensurePanel246, 3500);
-  setTimeout(ensurePanel246, 6000);
+})();
+</script>
+
+
+<script>
+/* BUILD250_ACCURACY_CARD */
+(function () {
+  async function renderAccuracy250() {
+    if (document.getElementById('sigma-accuracy-card250')) return;
+    try {
+      var res = await fetch('data/accuracy_card.json?v=250&x=' + Date.now(), { cache: 'no-store' });
+      var data = await res.json();
+      var card = document.createElement('section');
+      card.id = 'sigma-accuracy-card250';
+      var title = document.createElement('h3');
+      title.textContent = 'دقة سيجما حسب السوق';
+      var note = document.createElement('p');
+      note.textContent = 'Locked settled: ' + data.locked_settled + ' • الدقة القديمة منفصلة عن الدفتر المقفول • العينة الصغيرة لا تعني رهان آمن';
+      var grid = document.createElement('div');
+      grid.className = 'sigma-acc-grid250';
+      (data.markets || []).forEach(function (m) {
+        var item = document.createElement('div');
+        item.className = 'sigma-acc-item250';
+        var pct = document.createElement('b');
+        pct.textContent = m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%';
+        var label = document.createElement('span');
+        label.textContent = m.label;
+        var sample = document.createElement('small');
+        sample.textContent = (m.correct === null ? 0 : m.correct) + '/' + m.total + ' • ' + m.sample_status;
+        item.append(pct, label, sample);
+        grid.appendChild(item);
+      });
+      card.append(title, note, grid);
+      var main = document.querySelector('main');
+      if (main) main.prepend(card);
+      else document.body.prepend(card);
+    } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderAccuracy250);
+  else renderAccuracy250();
+  setTimeout(renderAccuracy250, 1200);
 })();
 </script>
 

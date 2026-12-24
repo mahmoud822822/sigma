@@ -1,0 +1,130 @@
+{
+  "build": "BUILD250",
+  "generated_at": "2026-12-24T04:01:19.849814+00:00",
+  "owner": "🧠 Mahmoud Emad",
+  "locked_settled": 0,
+  "value_status": "no_odds",
+  "legacy_market_correct": 49,
+  "legacy_market_sample": 566,
+  "legacy_market_accuracy": 8.7,
+  "markets": [
+    {
+      "market": "winner",
+      "label": "الفائز",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    },
+    {
+      "market": "over_1_5",
+      "label": "فوق 1.5",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    },
+    {
+      "market": "over_2_5",
+      "label": "فوق 2.5",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    },
+    {
+      "market": "under_2_5",
+      "label": "تحت 2.5",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    },
+    {
+      "market": "under_3_5",
+      "label": "تحت 3.5",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    },
+    {
+      "market": "btts_yes",
+      "label": "BTTS نعم",
+      "correct": 6,
+      "total": 9,
+      "accuracy": 66.7,
+      "source": "sigma_accuracy.json",
+      "sample_status": "small_sample"
+    },
+    {
+      "market": "btts_no",
+      "label": "BTTS لا",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    },
+    {
+      "market": "double_chance",
+      "label": "فرصة مزدوجة",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    },
+    {
+      "market": "corners",
+      "label": "ركنيات",
+      "correct": 12,
+      "total": 21,
+      "accuracy": 57.1,
+      "source": "sigma_accuracy.json",
+      "sample_status": "small_sample"
+    },
+    {
+      "market": "cards",
+      "label": "كروت",
+      "correct": null,
+      "total": 498,
+      "accuracy": null,
+      "source": "sigma_team_stats_all.json",
+      "sample_status": "usable_sample"
+    },
+    {
+      "market": "handicap",
+      "label": "هانديكاب",
+      "correct": 16,
+      "total": 18,
+      "accuracy": 88.9,
+      "source": "sigma_accuracy.json",
+      "sample_status": "small_sample"
+    },
+    {
+      "market": "team_goals",
+      "label": "أهداف فريق",
+      "correct": 15,
+      "total": 20,
+      "accuracy": 75.0,
+      "source": "sigma_accuracy.json",
+      "sample_status": "small_sample"
+    },
+    {
+      "market": "odd_even",
+      "label": "فردي / زوجي",
+      "correct": null,
+      "total": 0,
+      "accuracy": null,
+      "source": null,
+      "sample_status": "no_sample"
+    }
+  ],
+  "truth": "Legacy market accuracy is separate from locked ledger settlement. Markets without samples have no accuracy."
+}
