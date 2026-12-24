@@ -144,7 +144,7 @@ for path in DATA.glob("*.csv"):
     for key, (correct, total) in grouped.items():
         add_market(key, correct, total, None, path.name)
 
-# BUILD253_SIGMA_ACCURACY_SOURCE
+# BUILD254_SIGMA_ACCURACY_SOURCE
 archive_main = {}
 legacy_winner = {}
 sigma_accuracy_path = DATA / "sigma_accuracy.json"
@@ -208,7 +208,7 @@ for key, label in DEFAULT_MARKETS:
 legacy_correct = sum(m["correct"] or 0 for m in markets)
 legacy_total = sum(m["total"] or 0 for m in markets)
 output = {
-    "build": "BUILD253",
+    "build": "BUILD254",
     "generated_at": datetime.now(timezone.utc).isoformat(),
     "owner": "🧠 Mahmoud Emad",
     "archive_main": archive_main,
