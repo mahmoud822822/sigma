@@ -346,14 +346,14 @@ def main():
         warnings.append("locked_settled غير معلن في البيانات الحالية")
     status = "degraded" if source_status=="degraded" or not matches else "ok"
     health = {
-        "build":"BUILD250","status":status,"source_status":source_status,
+        "build":"BUILD251","status":status,"source_status":source_status,
         "generated_at":NOW.isoformat(),"generated_at_cairo":cairo_time(NOW),
         "matches_detected":len(matches),"data_files":files,
         "locked_settled":locked_settled,"warnings":warnings,
         "golden_status":golden["status"],"model_status":model["status"],"value_status":value["status"],
         "owner":"🧠 Mahmoud Emad"
     }
-    context = {"build":"BUILD250","generated_at":NOW.isoformat(),"matches":matches[:500],
+    context = {"build":"BUILD251","generated_at":NOW.isoformat(),"matches":matches[:500],
                "strong_picks":strong,"golden":golden,"owner":"🧠 Mahmoud Emad"}
     agents = {"generated_at":NOW.isoformat(),"agents":[
         {"name":"حارس البيانات","status":status,"note":f"{len(matches)} ماتش مكتشف، المصدر {source_status}"},
@@ -363,7 +363,7 @@ def main():
         {"name":"الورقة الذهبية","status":golden["status"],"note":f"{len(golden['picks'])} اختيار داخل 48 ساعة، المشترك {golden['combined_probability']}"},
         {"name":"المخاطر","status":"ok","note":"ABSTAIN لأي اقتراح أقل من 60%، ولا VALUE من غير أودز"},
     ]}
-    # BUILD250 truth guard
+    # BUILD251 truth guard
     import re as _re241
     from datetime import datetime as _dt241, timezone as _tz241, timedelta as _td241
     def _parse241(v):
@@ -602,7 +602,7 @@ def main():
                 "combined_probability": round(_combined243 * 100, 1),
                 "status": "eligible",
             }
-    context["canonical250"] = _canonical_stats243
+    context["canonical251"] = _canonical_stats243
     try:
         import json as _json244
         from pathlib import Path as _Path244
@@ -635,7 +635,7 @@ def main():
         context["canonical_matches"] = []
         context["canonical_matches_error"] = str(_e244)
 
-    context["build"] = "BUILD250"
+    context["build"] = "BUILD251"
     context["matches"] = _context_matches241
     context["strong_picks"] = _strong241
     context["golden"] = _golden241
@@ -645,7 +645,7 @@ def main():
         "Probabilities above 90 are saturated and must not be presented as safe picks.",
         "Value is ABSTAIN when real odds are absent.",
     ]
-    context["quality250"] = {
+    context["quality251"] = {
         "generated_at": context.get("generated_at"),
         "raw_matches": len(_source241),
         "contaminated_excluded": _contaminated241,
@@ -654,14 +654,14 @@ def main():
         "context_matches": len(_context_matches241),
         "strong_eligible": len(_strong241),
         "golden_eligible": len(_golden_picks241),
-        "guard": "BUILD250",
+        "guard": "BUILD251",
     }
-    health["build"] = "BUILD250"
-    health["ui_build"] = "BUILD250"
+    health["build"] = "BUILD251"
+    health["ui_build"] = "BUILD251"
     health["strong_status"] = "eligible" if _strong241 else "no_eligible"
     health["golden_status"] = _golden241["status"]
     health["prediction_status"] = "model_only" if _strong241 and _golden_picks241 else "ABSTAIN"
-    health["context_guard"] = "BUILD250"
+    health["context_guard"] = "BUILD251"
     if not _strong241 or health.get("value_status") == "no_odds" or health.get("locked_settled") == 0:
         health["status"] = "degraded"
     for name,obj in [("health.json",health),("ai_context.json",context),("model_lab.json",model),

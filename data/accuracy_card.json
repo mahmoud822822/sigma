@@ -1,21 +1,1105 @@
 {
-  "build": "BUILD250",
-  "generated_at": "2026-12-24T04:01:19.849814+00:00",
+  "build": "BUILD251",
+  "generated_at": "2026-12-24T04:07:30.955922+00:00",
   "owner": "🧠 Mahmoud Emad",
+  "archive_main": {
+    "main": {
+      "n": 9,
+      "hits": 7,
+      "void": 0,
+      "rate": 0.7778,
+      "wilson95": [
+        0.4526,
+        0.9368
+      ],
+      "avg_prob": 0.941,
+      "brier": 0.1987
+    },
+    "main_on_opportunity_diff": {
+      "n": 2,
+      "hits": 1,
+      "void": 0,
+      "rate": 0.5,
+      "wilson95": [
+        0.0945,
+        0.9055
+      ],
+      "avg_prob": 0.8785,
+      "brier": 0.3998
+    },
+    "main_on_safest_diff": {
+      "n": 9,
+      "hits": 8,
+      "void": 0,
+      "rate": 0.8889,
+      "wilson95": [
+        0.565,
+        0.9801
+      ],
+      "avg_prob": 0.8788,
+      "brier": 0.1006
+    },
+    "main_roles_v1": {
+      "n": 9,
+      "hits": 8,
+      "void": 0,
+      "rate": 0.8889,
+      "wilson95": [
+        0.565,
+        0.9801
+      ],
+      "avg_prob": 0.8788,
+      "brier": 0.1006
+    },
+    "opportunity": {
+      "n": 9,
+      "hits": 8,
+      "void": 0,
+      "rate": 0.8889,
+      "wilson95": [
+        0.565,
+        0.9801
+      ],
+      "avg_prob": 0.8704,
+      "brier": 0.0958
+    },
+    "opportunity_diff": {
+      "n": 2,
+      "hits": 1,
+      "void": 0,
+      "rate": 0.5,
+      "wilson95": [
+        0.0945,
+        0.9055
+      ],
+      "avg_prob": 0.841,
+      "brier": 0.3784
+    },
+    "safest": {
+      "n": 9,
+      "hits": 7,
+      "void": 0,
+      "rate": 0.7778,
+      "wilson95": [
+        0.4526,
+        0.9368
+      ],
+      "avg_prob": 0.941,
+      "brier": 0.1987
+    },
+    "safest_diff": {
+      "n": 9,
+      "hits": 7,
+      "void": 0,
+      "rate": 0.7778,
+      "wilson95": [
+        0.4526,
+        0.9368
+      ],
+      "avg_prob": 0.941,
+      "brier": 0.1987
+    }
+  },
+  "legacy_winner": {
+    "n": 356,
+    "hits": 183,
+    "rate": 0.514,
+    "by_league": {
+      "2026-27-english-premier-league": {
+        "n": 7,
+        "hits": 3,
+        "void": 0,
+        "rate": 0.4286,
+        "wilson95": [
+          0.1582,
+          0.7495
+        ],
+        "avg_prob": 0.5726,
+        "brier": 0.3288
+      },
+      "2026-27-english-womens-super-league": {
+        "n": 2,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.6576
+        ],
+        "avg_prob": 0.4555,
+        "brier": 0.2129
+      },
+      "2026-27-german-2-bundesliga": {
+        "n": 6,
+        "hits": 3,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.1876,
+          0.8124
+        ],
+        "avg_prob": 0.5028,
+        "brier": 0.2179
+      },
+      "2026-27-german-bundesliga": {
+        "n": 7,
+        "hits": 5,
+        "void": 0,
+        "rate": 0.7143,
+        "wilson95": [
+          0.3589,
+          0.9178
+        ],
+        "avg_prob": 0.6106,
+        "brier": 0.1939
+      },
+      "2026-27-italian-serie-a": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.589,
+        "brier": 0.1689
+      },
+      "2026-27-keuken-kampioen-divisie": {
+        "n": 10,
+        "hits": 8,
+        "void": 0,
+        "rate": 0.8,
+        "wilson95": [
+          0.4902,
+          0.9433
+        ],
+        "avg_prob": 0.3961,
+        "brier": 0.3246
+      },
+      "2026-27-laliga": {
+        "n": 5,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.4,
+        "wilson95": [
+          0.1176,
+          0.7693
+        ],
+        "avg_prob": 0.5122,
+        "brier": 0.2189
+      },
+      "2026-27-ligue-1": {
+        "n": 3,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.6667,
+        "wilson95": [
+          0.2077,
+          0.9385
+        ],
+        "avg_prob": 0.569,
+        "brier": 0.2648
+      },
+      "2026-27-ligue-2": {
+        "n": 6,
+        "hits": 5,
+        "void": 0,
+        "rate": 0.8333,
+        "wilson95": [
+          0.4365,
+          0.9699
+        ],
+        "avg_prob": 0.5093,
+        "brier": 0.2398
+      },
+      "2026-27-russian-premier-league": {
+        "n": 5,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.4,
+        "wilson95": [
+          0.1176,
+          0.7693
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.2401
+      },
+      "2026-27-saudi-pro-league": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.3721
+      },
+      "2026-27-scottish-championship": {
+        "n": 4,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.25,
+        "wilson95": [
+          0.0456,
+          0.6994
+        ],
+        "avg_prob": 0.492,
+        "brier": 0.3022
+      },
+      "2026-27-spanish-liga-f": {
+        "n": 3,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.6667,
+        "wilson95": [
+          0.2077,
+          0.9385
+        ],
+        "avg_prob": 0.484,
+        "brier": 0.246
+      },
+      "2026-27-turkish-super-lig": {
+        "n": 2,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.2621
+      },
+      "2026-allsvenskan": {
+        "n": 3,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.3333,
+        "wilson95": [
+          0.0615,
+          0.7923
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.2254
+      },
+      "2026-bolivian-liga-profesional": {
+        "n": 2,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.6576
+        ],
+        "avg_prob": 0.3715,
+        "brier": 0.1384
+      },
+      "2026-brasileiro-serie-a": {
+        "n": 6,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.3333,
+        "wilson95": [
+          0.0968,
+          0.7
+        ],
+        "avg_prob": 0.4377,
+        "brier": 0.2796
+      },
+      "2026-club-friendly": {
+        "n": 2,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ],
+        "avg_prob": 0.3845,
+        "brier": 0.2689
+      },
+      "2026-eliteserien": {
+        "n": 3,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.3333,
+        "wilson95": [
+          0.0615,
+          0.7923
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.2254
+      },
+      "2026-ncaa-division-i-men": {
+        "n": 16,
+        "hits": 13,
+        "void": 0,
+        "rate": 0.8125,
+        "wilson95": [
+          0.5699,
+          0.9341
+        ],
+        "avg_prob": 0.4101,
+        "brier": 0.3095
+      },
+      "2026-ncaa-division-i-women": {
+        "n": 32,
+        "hits": 24,
+        "void": 0,
+        "rate": 0.75,
+        "wilson95": [
+          0.5789,
+          0.8675
+        ],
+        "avg_prob": 0.424,
+        "brier": 0.2918
+      },
+      "2026-primera-division-de-chile": {
+        "n": 5,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.4,
+        "wilson95": [
+          0.1176,
+          0.7693
+        ],
+        "avg_prob": 0.4244,
+        "brier": 0.2292
+      },
+      "2026-swedish-prorel-playoffs": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.1521
+      },
+      "4th-round": {
+        "n": 8,
+        "hits": 3,
+        "void": 0,
+        "rate": 0.375,
+        "wilson95": [
+          0.1368,
+          0.6943
+        ],
+        "avg_prob": 0.4176,
+        "brier": 0.2051
+      },
+      "apertura": {
+        "n": 3,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.3333,
+        "wilson95": [
+          0.0615,
+          0.7923
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.2254
+      },
+      "apertura---finals": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.364,
+        "brier": 0.4045
+      },
+      "bol.1": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.412,
+        "brier": 0.1697
+      },
+      "caf.confed": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.498,
+        "brier": 0.248
+      },
+      "clausura": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.388,
+        "brier": 0.3745
+      },
+      "clausura---round-of-16": {
+        "n": 3,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.5615
+        ],
+        "avg_prob": 0.494,
+        "brier": 0.2537
+      },
+      "clausura-quadrangular": {
+        "n": 2,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ],
+        "avg_prob": 0.365,
+        "brier": 0.2662
+      },
+      "eastern-conference-playoffs---round-one": {
+        "n": 2,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ],
+        "avg_prob": 0.7735,
+        "brier": 0.2934
+      },
+      "eastern-conference-playoffs---wild-card": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.447,
+        "brier": 0.3058
+      },
+      "eng.3": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.1521
+      },
+      "esp.2": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.406,
+        "brier": 0.1648
+      },
+      "fall-season": {
+        "n": 3,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.6667,
+        "wilson95": [
+          0.2077,
+          0.9385
+        ],
+        "avg_prob": 0.3803,
+        "brier": 0.3108
+      },
+      "final": {
+        "n": 2,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.6576
+        ],
+        "avg_prob": 0.6305,
+        "brier": 0.3984
+      },
+      "final-stage": {
+        "n": 3,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.6667,
+        "wilson95": [
+          0.2077,
+          0.9385
+        ],
+        "avg_prob": 0.4293,
+        "brier": 0.2544
+      },
+      "first-phase": {
+        "n": 4,
+        "hits": 3,
+        "void": 0,
+        "rate": 0.75,
+        "wilson95": [
+          0.3006,
+          0.9544
+        ],
+        "avg_prob": 0.4748,
+        "brier": 0.2424
+      },
+      "fra.1": {
+        "n": 3,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.5615
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.1521
+      },
+      "fra.2": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.412,
+        "brier": 0.3457
+      },
+      "group-stage": {
+        "n": 24,
+        "hits": 13,
+        "void": 0,
+        "rate": 0.5417,
+        "wilson95": [
+          0.3507,
+          0.7211
+        ],
+        "avg_prob": 0.5968,
+        "brier": 0.2089
+      },
+      "ita.1": {
+        "n": 3,
+        "hits": 3,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.4385,
+          1
+        ],
+        "avg_prob": 0.395,
+        "brier": 0.3661
+      },
+      "ita.2": {
+        "n": 5,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.4,
+        "wilson95": [
+          0.1176,
+          0.7693
+        ],
+        "avg_prob": 0.389,
+        "brier": 0.2393
+      },
+      "league-phase": {
+        "n": 5,
+        "hits": 3,
+        "void": 0,
+        "rate": 0.6,
+        "wilson95": [
+          0.2307,
+          0.8824
+        ],
+        "avg_prob": 0.5632,
+        "brier": 0.2909
+      },
+      "mex.1": {
+        "n": 2,
+        "hits": 2,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.3424,
+          1
+        ],
+        "avg_prob": 0.397,
+        "brier": 0.3638
+      },
+      "nor.1": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.1521
+      },
+      "playoffs---championship": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.51,
+        "brier": 0.2601
+      },
+      "playoffs---semifinals": {
+        "n": 4,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.25,
+        "wilson95": [
+          0.0456,
+          0.6994
+        ],
+        "avg_prob": 0.4482,
+        "brier": 0.2705
+      },
+      "promotion-playoffs---first-round": {
+        "n": 4,
+        "hits": 2,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.15,
+          0.85
+        ],
+        "avg_prob": 0.5312,
+        "brier": 0.2309
+      },
+      "regular-season": {
+        "n": 98,
+        "hits": 43,
+        "void": 0,
+        "rate": 0.4388,
+        "wilson95": [
+          0.3447,
+          0.5375
+        ],
+        "avg_prob": 0.5057,
+        "brier": 0.2617
+      },
+      "sco.1": {
+        "n": 2,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.6576
+        ],
+        "avg_prob": 0.412,
+        "brier": 0.1697
+      },
+      "sco.2": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.3721
+      },
+      "third-round": {
+        "n": 2,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ],
+        "avg_prob": 0.452,
+        "brier": 0.3137
+      },
+      "torneo-apertura": {
+        "n": 8,
+        "hits": 3,
+        "void": 0,
+        "rate": 0.375,
+        "wilson95": [
+          0.1368,
+          0.6943
+        ],
+        "avg_prob": 0.4209,
+        "brier": 0.2704
+      },
+      "torneo-apertura-2026": {
+        "n": 8,
+        "hits": 4,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.2152,
+          0.7848
+        ],
+        "avg_prob": 0.4259,
+        "brier": 0.2284
+      },
+      "torneo-clausura": {
+        "n": 5,
+        "hits": 3,
+        "void": 0,
+        "rate": 0.6,
+        "wilson95": [
+          0.2307,
+          0.8824
+        ],
+        "avg_prob": 0.4618,
+        "brier": 0.2584
+      },
+      "torneo-clausura-2026": {
+        "n": 2,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ],
+        "avg_prob": 0.379,
+        "brier": 0.2538
+      },
+      "torneo-reducido---quarterfinals": {
+        "n": 3,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.3333,
+        "wilson95": [
+          0.0615,
+          0.7923
+        ],
+        "avg_prob": 0.4,
+        "brier": 0.2234
+      },
+      "tur.1": {
+        "n": 2,
+        "hits": 1,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ],
+        "avg_prob": 0.412,
+        "brier": 0.2577
+      },
+      "uru.1": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.3721
+      },
+      "western-conference-playoffs---round-one": {
+        "n": 1,
+        "hits": 1,
+        "void": 0,
+        "rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1
+        ],
+        "avg_prob": 0.39,
+        "brier": 0.3721
+      },
+      "western-conference-playoffs---wild-card": {
+        "n": 1,
+        "hits": 0,
+        "void": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0,
+          0.7935
+        ],
+        "avg_prob": 0.388,
+        "brier": 0.1505
+      }
+    },
+    "by_grade": {
+      "A": {
+        "n": 28,
+        "hits": 14,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.3263,
+          0.6737
+        ],
+        "avg_prob": 0.6032,
+        "brier": null
+      },
+      "A+": {
+        "n": 47,
+        "hits": 27,
+        "void": 0,
+        "rate": 0.5745,
+        "wilson95": [
+          0.4328,
+          0.7049
+        ],
+        "avg_prob": 0.7409,
+        "brier": null
+      },
+      "B": {
+        "n": 45,
+        "hits": 26,
+        "void": 0,
+        "rate": 0.5778,
+        "wilson95": [
+          0.433,
+          0.7103
+        ],
+        "avg_prob": 0.5175,
+        "brier": null
+      },
+      "C": {
+        "n": 236,
+        "hits": 116,
+        "void": 0,
+        "rate": 0.4915,
+        "wilson95": [
+          0.4284,
+          0.5549
+        ],
+        "avg_prob": 0.3969,
+        "brier": null
+      }
+    },
+    "by_quality": {
+      "full": {
+        "n": 215,
+        "hits": 112,
+        "void": 0,
+        "rate": 0.5209,
+        "wilson95": [
+          0.4544,
+          0.5868
+        ],
+        "avg_prob": 0.5277,
+        "brier": 0.2583
+      },
+      "prior": {
+        "n": 141,
+        "hits": 71,
+        "void": 0,
+        "rate": 0.5035,
+        "wilson95": [
+          0.422,
+          0.5849
+        ],
+        "avg_prob": 0.3917,
+        "brier": 0.2633
+      }
+    },
+    "by_golden": {
+      "False": {
+        "n": 277,
+        "hits": 138,
+        "void": 0,
+        "rate": 0.4982,
+        "wilson95": [
+          0.4397,
+          0.5567
+        ],
+        "avg_prob": 0.4143,
+        "brier": 0.2581
+      },
+      "True": {
+        "n": 79,
+        "hits": 45,
+        "void": 0,
+        "rate": 0.5696,
+        "wilson95": [
+          0.4597,
+          0.6731
+        ],
+        "avg_prob": 0.6824,
+        "brier": 0.268
+      }
+    },
+    "by_conf_bucket": {
+      "30": {
+        "n": 179,
+        "hits": 88,
+        "void": 0,
+        "rate": 0.4916,
+        "wilson95": [
+          0.4193,
+          0.5643
+        ],
+        "avg_prob": 0.3867,
+        "brier": null
+      },
+      "40": {
+        "n": 70,
+        "hits": 35,
+        "void": 0,
+        "rate": 0.5,
+        "wilson95": [
+          0.386,
+          0.614
+        ],
+        "avg_prob": 0.4407,
+        "brier": null
+      },
+      "50": {
+        "n": 46,
+        "hits": 29,
+        "void": 0,
+        "rate": 0.6304,
+        "wilson95": [
+          0.486,
+          0.7548
+        ],
+        "avg_prob": 0.5445,
+        "brier": null
+      },
+      "60": {
+        "n": 30,
+        "hits": 12,
+        "void": 0,
+        "rate": 0.4,
+        "wilson95": [
+          0.2459,
+          0.5768
+        ],
+        "avg_prob": 0.6509,
+        "brier": null
+      },
+      "70": {
+        "n": 20,
+        "hits": 12,
+        "void": 0,
+        "rate": 0.6,
+        "wilson95": [
+          0.3866,
+          0.7812
+        ],
+        "avg_prob": 0.7449,
+        "brier": null
+      },
+      "80": {
+        "n": 11,
+        "hits": 7,
+        "void": 0,
+        "rate": 0.6364,
+        "wilson95": [
+          0.3538,
+          0.8483
+        ],
+        "avg_prob": 0.8311,
+        "brier": null
+      }
+    },
+    "brier_1x2": 0.6356,
+    "brier_n": 356,
+    "scope": "legacy_1x2_pick_only",
+    "n_total": 2286,
+    "n_settled": 356,
+    "n_unsettled": 1930,
+    "date_min": "2026-11-19",
+    "date_max": "2026-11-27",
+    "avg_p_pick": 0.4738,
+    "brier_pick": 0.2603,
+    "logloss_pick": 0.7165,
+    "by_pick": {
+      "1": {
+        "n": 270,
+        "hits": 141,
+        "void": 0,
+        "rate": 0.5222,
+        "wilson95": [
+          0.4627,
+          0.5811
+        ],
+        "avg_prob": 0.4543,
+        "brier": null
+      },
+      "2": {
+        "n": 86,
+        "hits": 42,
+        "void": 0,
+        "rate": 0.4884,
+        "wilson95": [
+          0.3855,
+          0.5922
+        ],
+        "avg_prob": 0.535,
+        "brier": null
+      }
+    },
+    "calibration_error_conf_bucket": 0.1108
+  },
   "locked_settled": 0,
   "value_status": "no_odds",
-  "legacy_market_correct": 49,
-  "legacy_market_sample": 566,
-  "legacy_market_accuracy": 8.7,
+  "legacy_market_correct": 102,
+  "legacy_market_sample": 143,
+  "legacy_market_accuracy": 71.3,
   "markets": [
     {
       "market": "winner",
       "label": "الفائز",
-      "correct": null,
-      "total": 0,
-      "accuracy": null,
-      "source": null,
-      "sample_status": "no_sample"
+      "correct": 4,
+      "total": 9,
+      "accuracy": 44.4,
+      "source": "sigma_accuracy.json archive.by_kind.win",
+      "sample_status": "small_sample"
+    },
+    {
+      "market": "goals_combined",
+      "label": "أكثر/أقل أهداف",
+      "correct": 27,
+      "total": 38,
+      "accuracy": 71.1,
+      "source": "sigma_accuracy.json archive.by_kind.goals",
+      "sample_status": "usable_sample"
     },
     {
       "market": "over_1_5",
@@ -55,11 +1139,11 @@
     },
     {
       "market": "btts_yes",
-      "label": "BTTS نعم",
+      "label": "كلا الفريقين يسجلا (BTTS)",
       "correct": 6,
       "total": 9,
       "accuracy": 66.7,
-      "source": "sigma_accuracy.json",
+      "source": "sigma_accuracy.json archive.by_kind.btts",
       "sample_status": "small_sample"
     },
     {
@@ -74,11 +1158,11 @@
     {
       "market": "double_chance",
       "label": "فرصة مزدوجة",
-      "correct": null,
-      "total": 0,
-      "accuracy": null,
-      "source": null,
-      "sample_status": "no_sample"
+      "correct": 8,
+      "total": 9,
+      "accuracy": 88.9,
+      "source": "sigma_accuracy.json archive.by_kind.dc",
+      "sample_status": "small_sample"
     },
     {
       "market": "corners",
@@ -86,17 +1170,17 @@
       "correct": 12,
       "total": 21,
       "accuracy": 57.1,
-      "source": "sigma_accuracy.json",
+      "source": "sigma_accuracy.json archive.by_kind.corners",
       "sample_status": "small_sample"
     },
     {
       "market": "cards",
       "label": "كروت",
-      "correct": null,
-      "total": 498,
-      "accuracy": null,
-      "source": "sigma_team_stats_all.json",
-      "sample_status": "usable_sample"
+      "correct": 11,
+      "total": 14,
+      "accuracy": 78.6,
+      "source": "sigma_accuracy.json archive.by_kind.cards",
+      "sample_status": "small_sample"
     },
     {
       "market": "handicap",
@@ -104,7 +1188,7 @@
       "correct": 16,
       "total": 18,
       "accuracy": 88.9,
-      "source": "sigma_accuracy.json",
+      "source": "sigma_accuracy.json archive.by_kind.handicap",
       "sample_status": "small_sample"
     },
     {
@@ -113,17 +1197,17 @@
       "correct": 15,
       "total": 20,
       "accuracy": 75.0,
-      "source": "sigma_accuracy.json",
+      "source": "sigma_accuracy.json archive.by_kind.team_goals",
       "sample_status": "small_sample"
     },
     {
       "market": "odd_even",
       "label": "فردي / زوجي",
-      "correct": null,
-      "total": 0,
-      "accuracy": null,
-      "source": null,
-      "sample_status": "no_sample"
+      "correct": 3,
+      "total": 5,
+      "accuracy": 60.0,
+      "source": "sigma_accuracy.json archive.by_kind.parity",
+      "sample_status": "small_sample"
     }
   ],
   "truth": "Legacy market accuracy is separate from locked ledger settlement. Markets without samples have no accuracy."

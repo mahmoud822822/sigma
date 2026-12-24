@@ -9,11 +9,12 @@ DATA = ROOT / "data"
 
 DEFAULT_MARKETS = [
     ("winner", "الفائز"),
+    ("goals_combined", "أكثر/أقل أهداف"),
     ("over_1_5", "فوق 1.5"),
     ("over_2_5", "فوق 2.5"),
     ("under_2_5", "تحت 2.5"),
     ("under_3_5", "تحت 3.5"),
-    ("btts_yes", "BTTS نعم"),
+    ("btts_yes", "كلا الفريقين يسجلا (BTTS)"),
     ("btts_no", "BTTS لا"),
     ("double_chance", "فرصة مزدوجة"),
     ("corners", "ركنيات"),
@@ -25,6 +26,7 @@ DEFAULT_MARKETS = [
 
 ALIASES = {
     "winner": ["winner", "1x2", "match winner", "الفائز"],
+    "goals_combined": ["goals_combined", "goals", "أكثر/أقل أهداف"],
     "over_1_5": ["over_1_5", "over 1.5", "فوق 1.5"],
     "over_2_5": ["over_2_5", "over 2.5", "فوق 2.5"],
     "under_2_5": ["under_2_5", "under 2.5", "تحت 2.5"],
@@ -142,6 +144,49 @@ for path in DATA.glob("*.csv"):
     for key, (correct, total) in grouped.items():
         add_market(key, correct, total, None, path.name)
 
+# BUILD251_SIGMA_ACCURACY_SOURCE
+archive_main = {}
+legacy_winner = {}
+sigma_accuracy_path = DATA / "sigma_accuracy.json"
+if sigma_accuracy_path.exists():
+    try:
+        sigma_accuracy = json.loads(sigma_accuracy_path.read_text(errors="ignore"))
+        archive = sigma_accuracy.get("archive") or {}
+        archive_main = archive.get("main") or {}
+        legacy_winner = sigma_accuracy.get("legacy_prediction_log") or {}
+        kind_map = {
+            "goals": "goals_combined",
+            "btts": "btts_yes",
+            "win": "winner",
+            "dc": "double_chance",
+            "corners": "corners",
+            "cards": "cards",
+            "handicap": "handicap",
+            "team_goals": "team_goals",
+            "parity": "odd_even",
+        }
+        for kind, key in kind_map.items():
+            item = (archive.get("by_kind") or {}).get(kind) or {}
+            hits = number(item.get("hits", item.get("correct")))
+            total = number(item.get("n", item.get("total")))
+            accuracy = number(item.get("accuracy"))
+            if total:
+                if hits is not None:
+                    accuracy = hits * 100 / total
+                found[key] = {
+                    "market": key,
+                    "label": dict(DEFAULT_MARKETS)[key],
+                    "correct": int(hits) if hits is not None else None,
+                    "total": int(total),
+                    "accuracy": round(accuracy, 1) if accuracy is not None else None,
+                    "source": "sigma_accuracy.json archive.by_kind." + kind,
+                    "sample_status": "small_sample" if total < 30 else "usable_sample",
+                }
+        print("SIGMA_ACCURACY_SOURCE_OK", {"main": archive_main, "legacy_winner": legacy_winner})
+    except Exception as e:
+        print("SIGMA_ACCURACY_SOURCE_FAIL", repr(e))
+
+
 health = {}
 try:
     health = json.loads((DATA / "health.json").read_text(errors="ignore"))
@@ -163,9 +208,11 @@ for key, label in DEFAULT_MARKETS:
 legacy_correct = sum(m["correct"] or 0 for m in markets)
 legacy_total = sum(m["total"] or 0 for m in markets)
 output = {
-    "build": "BUILD250",
+    "build": "BUILD251",
     "generated_at": datetime.now(timezone.utc).isoformat(),
     "owner": "🧠 Mahmoud Emad",
+    "archive_main": archive_main,
+    "legacy_winner": legacy_winner,
     "locked_settled": health.get("locked_settled", 0),
     "value_status": health.get("value_status", "no_odds"),
     "legacy_market_correct": legacy_correct,

@@ -17,10 +17,10 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=250">
+  <link rel="stylesheet" href="sigma_ai.css?v=251">
 
 <style>
-/* BUILD250_PANEL_UI_CSS */
+/* BUILD251_PANEL_UI_CSS */
 body.sigma-panel-open #sigmaAiBtn245,
 body.sigma-panel-open #sigmaAiBtn244,
 body.sigma-panel-open #sigma-ai-btn {
@@ -37,7 +37,7 @@ body.sigma-panel-open #sigma-ai-btn {
 
 
 <style>
-/* BUILD250_ACCURACY_CSS */
+/* BUILD251_ACCURACY_CSS */
 .sigma-msg.bot{direction:ltr!important;text-align:left!important;unicode-bidi:plaintext;white-space:pre-wrap}
 .sigma-msg.me{direction:rtl!important;text-align:right!important}
 body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.sigma-panel-open #sigma-ai-btn{display:none!important}
@@ -50,6 +50,17 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
 .sigma-acc-item250 b{display:block;font-size:20px}
 .sigma-acc-item250 span{display:block;color:#cbd5e1;font-size:13px}
 .sigma-acc-item250 small{display:block;color:#94a3b8;font-size:12px}
+</style>
+
+
+<style>
+/* BUILD251_ACCURACY_INTERACTIVE_CSS */
+.sigma-acc-item251{cursor:pointer;text-align:right;width:100%;border:1px solid transparent;color:inherit;font:inherit}
+.sigma-acc-item251:active{transform:scale(.99)}
+.sigma-acc-item251.active251{border-color:#38bdf8;outline:2px solid rgba(56,189,248,.35)}
+#sigma-accuracy-hint251{color:#7dd3fc!important;font-weight:700}
+#sigma-accuracy-details251{display:none;margin-top:12px;padding:14px;border-radius:14px;background:rgba(2,12,27,.95);border:1px solid rgba(56,189,248,.4);white-space:pre-wrap;line-height:1.8}
+#sigma-accuracy-details251 button{margin-top:10px;padding:10px 14px;border:0;border-radius:999px;background:#0284c7;color:white;font-weight:800}
 </style>
 
 </head>
@@ -92,9 +103,9 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
   </section>
 </main>
 <footer>Sigma Engine · Poisson + Form + News · <span id="footNote">النسب تقديرية وليست ضماناً</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
-<script src="app.js?v=250"></script>
-  <script src="sigma_ai_config.js?v=250"></script>
-  <script src="sigma_ai.js?v=250"></script>
+<script src="app.js?v=251"></script>
+  <script src="sigma_ai_config.js?v=251"></script>
+  <script src="sigma_ai.js?v=251"></script>
 
 <script>
 /* BUILD245_INLINE_ASK */
@@ -170,7 +181,7 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
 
 
 <script>
-/* BUILD250_PANEL_FALLBACK */
+/* BUILD251_PANEL_FALLBACK */
 (function () {
   function addMsg246(text, who) {
     var log = document.getElementById('sigma-ai-log');
@@ -194,13 +205,13 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
     if (!q) return;
     addMsg246(q, 'me');
     try {
-      var res = await fetch('data/ai_context.json?v=250&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/ai_context.json?v=251&x=' + Date.now(), { cache: 'no-store' });
       var ctx = await res.json();
       var lower = q.toLowerCase();
       var answer = '';
 
       if (/دقة|accuracy/.test(lower)) {
-        var ar250 = await fetch('data/accuracy_card.json?v=250&x=' + Date.now(), { cache: 'no-store' });
+        var ar250 = await fetch('data/accuracy_card.json?v=251&x=' + Date.now(), { cache: 'no-store' });
         var acc250 = await ar250.json();
         answer = 'دقة سيجما حسب السوق:\n' + (acc250.markets || []).map(function (m) {
           return m.label + ' | ' + (m.accuracy === null ? 'لا توجد عينة' : m.accuracy + '%') + ' | ' + (m.correct === null ? 0 : m.correct) + '/' + m.total + ' | ' + m.sample_status;
@@ -253,7 +264,7 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
           'Canonical matches: ' + ((ctx.canonical_matches || []).length) + '\n' +
           'الحالة: model_only / no_odds / ABSTAIN لحد ما تتوفر أودز حقيقية وتسوية مقفولة كافية.';
       } else {
-        /* BUILD250_GATEWAY_ASK */
+        /* BUILD251_GATEWAY_ASK */
         var cfg248 = window.SIGMA_AI_CONFIG || {};
         var gateway248 = cfg248.gatewayUrl || cfg248.gateway_url || cfg248.aiGatewayUrl || cfg248.supabaseFunctionUrl || cfg248.functionUrl || cfg248.endpoint || '';
         if (!gateway248) {
@@ -288,10 +299,11 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
             })
           });
           var gj248 = await gr248.json().catch(function () { return {}; });
+          if (!gr248.ok) throw new Error('Gateway ' + gr248.status);
           answer = gj248.answer || gj248.reply || gj248.text || gj248.message || gj248.content ||
             (gj248.choices && gj248.choices[0] && gj248.choices[0].message && gj248.choices[0].message.content) || '';
           if (answer) {
-            answer += '\n\nGemini Gateway • BUILD250';
+            answer += '\n\nGemini Gateway • BUILD251';
           } else {
             answer = 'Gateway رد من غير نص مفهوم: ' + JSON.stringify(gj248).slice(0, 500);
           }
@@ -300,9 +312,20 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
         }
       }
 
-      addMsg246(answer + '\n\nSigma local • BUILD250', 'bot');
+      addMsg246(answer + '\n\nSigma local • BUILD251', 'bot');
     } catch (e) {
-      addMsg246('حصل خطأ في تحميل سياق سيجما: ' + e.message, 'bot');
+      var fallback251 = 'Gateway مش متاح دلوقتي (' + e.message + '). اسألني عن أقوى الاختيارات أو الورقة الذهبية أو الدقة أو سيراميكا والأهلي.';
+      try {
+        var mm251 = (ctx.canonical_matches || []).find(function (x) {
+          var name251 = String(x.match || '').toLowerCase();
+          return name251.indexOf('ceramica') >= 0 && name251.indexOf('ahly') >= 0;
+        });
+        if (mm251 && /أهلي|اهلي|سيراميكا/.test(q)) {
+          var pp251 = mm251.probabilities || {};
+          fallback251 = 'الأهلي مرشح أكتر لأن نموذج سيجما مديله ' + pp251.away + '% للفوز مقابل ' + pp251.home + '% لسيراميكا و' + pp251.draw + '% للتعادل. الفرصة المزدوجة X2 نسبتها ' + (Number(pp251.draw || 0) + Number(pp251.away || 0)).toFixed(1) + '%، وفوق 1.5 نسبتها ' + pp251.over_1_5 + '%، وBTTS نعم ' + pp251.btts + '%. دي احتمالات نموذج من canonical_matches، والقرار ABSTAIN من غير أودز حقيقية.';
+        }
+      } catch (e2) {}
+      addMsg246(fallback251 + '\n\nSigma local fallback • BUILD251', 'bot');
     }
   }
 
@@ -315,7 +338,7 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
     var panel = document.createElement('section');
     panel.id = 'sigma-ai-panel';
     panel.innerHTML =
-      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD250 • ABSTAIN من غير أودز</small></div>' +
+      '<div class="sigma-ai-head"><div><b>Σ اسأل سيجما</b><small>Sigma local • BUILD251 • ABSTAIN من غير أودز</small></div>' +
       '<button id="sigma-ai-close" type="button">×</button></div>' +
       '<div id="sigma-ai-log"></div>' +
       '<div class="sigma-quick">' +
@@ -361,12 +384,12 @@ body.sigma-panel-open #sigmaAiBtn245,body.sigma-panel-open #sigmaAiBtn244,body.s
 
 
 <script>
-/* BUILD250_ACCURACY_CARD */
+/* BUILD251_ACCURACY_CARD */
 (function () {
   async function renderAccuracy250() {
     if (document.getElementById('sigma-accuracy-card250')) return;
     try {
-      var res = await fetch('data/accuracy_card.json?v=250&x=' + Date.now(), { cache: 'no-store' });
+      var res = await fetch('data/accuracy_card.json?v=251&x=' + Date.now(), { cache: 'no-store' });
       var data = await res.json();
       var card = document.createElement('section');
       card.id = 'sigma-accuracy-card250';

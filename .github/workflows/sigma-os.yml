@@ -17,7 +17,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run truth gate, model lab, value layer, agents
-        run: python scripts/sigma_os.py
+        run: |
+          python3 scripts/sigma_os.py
+          python3 scripts/accuracy_card.py
       - name: Commit generated real status
         run: |
           git config user.name "sigma-os"
