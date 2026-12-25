@@ -156,15 +156,16 @@ function render(){
  $('#appTitle').textContent=t.title;$('#appSub').textContent=t.sub;$('#goldenTitle').textContent=t.golden;
  $('#historyTitle').textContent=t.history;$('#search').placeholder=t.search;$('#footNote').textContent=t.foot;
  $('#langBtn').textContent=lang==='ar'?'EN':'عربي';
- const strong=matches.filter(m=>bestPick(m).p>=65).length;
- const avgGoals=matches.length?Math.round(matches.reduce((s,m)=>s+m.over25,0)/matches.length):0;
+ const upcoming263=matches.filter(m=>m.date>=sigmaCairoDate263(0));
+  const strong=upcoming263.filter(m=>bestPick(m).p>=65).length;
+  const avgGoals=upcoming263.length?Math.round(upcoming263.reduce((s,m)=>s+m.over25,0)/upcoming263.length):0;
  if(!accuracyData&&!accuracyLoading){accuracyLoading=true;fetch('data/sigma_accuracy.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(d=>{accuracyData=d;render();}).catch(()=>{});}
 ensureCalibration();
  const legacy=accuracyData&&accuracyData.legacy_prediction_log;
 const winAcc=accuracyData&&accuracyData.archive&&accuracyData.archive.by_kind&&accuracyData.archive.by_kind.win;
 const acc=legacy&&legacy.n?Math.round(legacy.rate*100)+'%':'—';
 const accLabel=legacy&&legacy.n?t.accuracy+' '+legacy.hits+'/'+legacy.n+(winAcc&&winAcc.n?' · '+(lang==='ar'?'\u062d\u062f\u064a\u062b ':'recent ')+winAcc.hits+'/'+winAcc.n+' (n='+winAcc.n+(winAcc.n<30?' · '+(lang==='ar'?'عينة صغيرة':'small sample'):'')+')':''):t.accuracy;
- $('#stats').innerHTML=[[matches.length,t.matches],[strong,t.strong],[avgGoals+'%',t.goals],[acc,accLabel]]
+ $('#stats').innerHTML=[[upcoming263.length,t.matches],[strong,t.strong],[avgGoals+'%',t.goals],[acc,accLabel]]
   .map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('');
 const bkAcc=accuracyData&&accuracyData.archive&&accuracyData.archive.by_kind;
 let accBox=document.getElementById('accBreakdown');
@@ -183,7 +184,7 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
 }else{accBox.innerHTML='';}
 
  renderCalibration();
- const goldenDay=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toLocaleDateString('en-CA');};
+ const goldenDay=off=>sigmaCairoDate263(off);
  const goldenToday=goldenDay(0),goldenLimit=goldenDay(2);
  let goldenPool=matches.filter(m=>m.date>=goldenToday&&m.date<=goldenLimit&&!m.fallback);
  if(goldenPool.length<3)goldenPool=matches.filter(m=>m.date>=goldenToday&&!m.fallback);
@@ -228,8 +229,8 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
    + (goldenSat.length?'<div class="gold-card" style="grid-column:1/-1"><div><b>'+(lang==='ar'?'⚠️ ترتيب منفصل: أسواق مشبعة / شبه مؤكدة (مش ضمن الورقة الأساسية)':'⚠️ Separate ranking: saturated markets (excluded from main sheet)')+'</b></div><div><small>'+(lang==='ar'?'الأسواق دي متكررة/شبه مؤكدة زي +1.5 هانديكاب أو فوق 0.5 هدف، فمعروضة هنا بتحذير ومش بتتصدر.':'Trivial markets are shown separately with a warning and do not lead the sheet.')+'</small></div></div>'+goldenSat.map(goldenCardHtml).join('')
    : '')) || '<div class="gold-card">'+(lang==='ar'?'لا توجد احتمالات ذهبية خام في الجولة القادمة':'No raw golden probabilities in the next round')+'</div>';
  const rawQ=$('#search').value.trim(),q=rawQ.toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
- const dayStr=off=>{const d=new Date();d.setDate(d.getDate()+off);return d.toLocaleDateString('en-CA');};
- const dateOk=m=>!df||(df==='yesterday'&&m.date===dayStr(-1))||(df==='today'&&m.date===dayStr(0))||(df==='tomorrow'&&m.date===dayStr(1))||(df==='after'&&m.date===dayStr(2))||m.date===df;
+ const dayStr=off=>sigmaCairoDate263(off);
+  const dateOk=m=>{if(df==='yesterday')return m.date===dayStr(-1);if(!m.date||m.date<dayStr(0))return false;return !df||(df==='today'&&m.date===dayStr(0))||(df==='tomorrow'&&m.date===dayStr(1))||(df==='after'&&m.date===dayStr(2))||m.date===df;};
  const cornerP=m=>Number.isFinite(+m.cornersProb)&&+m.cornersProb>0?+m.cornersProb:({'8-10':55,'8-11':58,'9-11':62,'9-12':65,'10-12':68,'10-13':72}[m.corners]||0);
  const typeOk=m=>!tf||(tf==='win'&&Math.max(m.probs[0],m.probs[2])>=55)||(tf==='goals'&&Math.max(m.over25,100-m.over25)>=60)||(tf==='btts'&&Math.max(m.btts,100-m.btts)>=60)||(tf==='corners'&&cornerP(m)>=60)||(tf==='strong'&&bestPick(m).p>=65);
  const idApi=window.SIGMA_IDENTITY_261;
@@ -242,7 +243,7 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
  if(sf==='confidence')list.sort((a,b)=>bestPick(b).p-bestPick(a).p);
  if(sf==='goals')list.sort((a,b)=>b.over25-a.over25);
  if(sf==='time')list.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
- const shownList=list.slice(0,60);
+ const shownList=list.slice(0,60);window.__sigmaListTotal263=list.length;
  $('#matches').innerHTML=shownList.map(m=>{
   const p=bestPick(m);
   const badge=idApi&&typeof idApi.matchIdentityBadge==='function'?idApi.matchIdentityBadge(m):'';
@@ -267,13 +268,13 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
 }
 function fillFilters(){
  const t=T[lang];
- const leagues=[...new Set(matches.map(league))],dates=[...new Set(matches.map(m=>m.date))].sort();
+ const leagues=[...new Set(matches.filter(m=>m.date>=sigmaCairoDate263(0)).map(league))],dates=[...new Set(matches.map(m=>m.date).filter(d=>d>=sigmaCairoDate263(0)))].sort();
  $('#leagueFilter').innerHTML=`<option value="">${t.allLeagues}</option>`+leagues.map(x=>`<option>${x}</option>`).join('');
  $('#dateFilter').innerHTML=`<option value="">${t.allDates}</option><option value="today">${t.today}</option><option value="tomorrow">${t.tomorrow}</option><option value="after">${t.afterTomorrow}</option>`+dates.map(x=>`<option>${x}</option>`).join('');
  $('#typeFilter').innerHTML=`<option value="">${t.allTypes}</option><option value="win">${t.typeWin}</option><option value="goals">${t.typeGoals}</option><option value="btts">${t.typeBtts}</option><option value="corners">${t.typeCorners}</option><option value="strong">${t.typeStrong}</option>`;
 }
 async function load(){
- const today=new Date().toLocaleDateString('en-CA');
+ const today=sigmaCairoDate263(0);const prevDate263=window.__sigmaDateInit263?($('#dateFilter').value||''):null;
  let generatedAt='';
  const getJson=async(url)=>{try{const r=await fetch(url+'?v='+Date.now());if(!r.ok)return null;return await r.json();}catch(e){return null;}};
  const [predsData,ctxData,healthData]=await Promise.all([
@@ -313,7 +314,7 @@ async function load(){
  catch(e){history=[]}
  if(!Array.isArray(history))history=history.matches||history.history||[];history=history.map(h=>({...h,home:h.home||h.team1||h.home_team||'',away:h.away||h.team2||h.away_team||'',actual:h.actual||(h.home_goals!=null&&h.away_goals!=null?h.home_goals+'-'+h.away_goals:'')}));
  fillFilters();
- $('#dateFilter').value=matches.some(m=>m.date===today)?'today':'';
+ const upcomingDates263=[...new Set(matches.map(m=>m.date).filter(d=>d>=today))].sort();const defaultDate263=matches.some(m=>m.date===today)?'today':(upcomingDates263[0]||'');$('#dateFilter').value=(prevDate263!==null&&[...$('#dateFilter').options].some(o=>o.value===prevDate263))?prevDate263:defaultDate263;window.__sigmaDateInit263=true;
  render();
  $('#updatedAt').textContent=generatedAt
   ?new Date(generatedAt).toLocaleString(lang==='ar'?'ar-EG':'en-GB'):'—';
@@ -322,7 +323,7 @@ async function load(){
 function notifyNew(){
  if(!('Notification'in window)||Notification.permission!=='granted')return;
  const seen=JSON.parse(localStorage.getItem('sigma-seen')||'[]');
- const fresh=matches.filter(m=>!seen.includes(m.id)&&bestPick(m).p>=65);
+ const fresh=matches.filter(m=>m.date>=sigmaCairoDate263(0)&&!seen.includes(m.id)&&bestPick(m).p>=65);
  fresh.slice(0,3).forEach(m=>new Notification('Sigma',{body:`${name(m,'home')} × ${name(m,'away')}: ${bestPick(m).label} ${bestPick(m).p}%`}));
  localStorage.setItem('sigma-seen',JSON.stringify(matches.map(m=>m.id)));
 }
@@ -336,11 +337,7 @@ load();setInterval(load,5*60*1000);
 /* BUILD262_DATE_CHIPS */
 (function(){
   const byId = id => document.getElementById(id);
-  const dayString = off => {
-    const d = new Date();
-    d.setDate(d.getDate() + off);
-    return d.toLocaleDateString('en-CA');
-  };
+  const dayString = off => sigmaCairoDate263(off);
   function optionLabel(value){
     const df = byId('dateFilter');
     const option = df ? [...df.options].find(x => x.value === value) : null;
@@ -356,7 +353,7 @@ load();setInterval(load,5*60*1000);
     if(vc && Array.isArray(matches)){
       const shown = document.querySelectorAll('#matches .match').length;
       const text = (lang === 'ar' ? 'عرض ' : 'Showing ') +
-        shown + ' / ' + matches.length;
+        shown + ' / ' + (window.__sigmaListTotal263!=null?window.__sigmaListTotal263:matches.filter(m=>m.date>=dayString(0)).length);
       if(vc.textContent !== text) vc.textContent = text;
     }
   }
@@ -365,9 +362,9 @@ load();setInterval(load,5*60*1000);
     const df = byId('dateFilter');
     if(!box || !df || !Array.isArray(matches)) return;
     const counts = {};
-    matches.forEach(m => { counts[m.date] = (counts[m.date] || 0) + 1; });
+    matches.filter(m=>m.date>=dayString(0)).forEach(m => { counts[m.date] = (counts[m.date] || 0) + 1; });
     const items = [
-      ['', matches.length],
+      ['', matches.filter(m=>m.date>=dayString(0)).length],
       ['today', counts[dayString(0)] || 0],
       ['tomorrow', counts[dayString(1)] || 0],
       ['after', counts[dayString(2)] || 0]
@@ -395,7 +392,9 @@ load();setInterval(load,5*60*1000);
   }
   const originalFillFilters = fillFilters;
   fillFilters = function(){
+    const keep263={};['leagueFilter','dateFilter','typeFilter'].forEach(id=>{const el=byId(id);if(el)keep263[id]=el.value;});
     originalFillFilters();
+    ['leagueFilter','dateFilter','typeFilter'].forEach(id=>{const el=byId(id);if(el&&keep263[id]!==undefined&&[...el.options].some(o=>o.value===keep263[id]))el.value=keep263[id];});
     buildDateChips();
   };
   const reset = byId('resetFilters');
@@ -405,13 +404,13 @@ load();setInterval(load,5*60*1000);
         const el = byId(id);
         if(el) el.value = '';
       });
-      const sort = byId('sortFilter');
-      if(sort) sort.value = 'time';
+      const dfReset263=byId('dateFilter');if(dfReset263){const up263=[...new Set(matches.map(m=>m.date).filter(d=>d>=dayString(0)))].sort();dfReset263.value=matches.some(m=>m.date===dayString(0))?'today':(up263[0]||'');}
+    const sort = byId('sortFilter');
+    if(sort) sort.value = 'time';
       render();
       updateStatus();
     };
   }
-  new MutationObserver(updateStatus).observe(
-    document.body, {childList:true, subtree:true});
+  const matchesBox263=byId('matches');if(matchesBox263)new MutationObserver(updateStatus).observe(matchesBox263,{childList:true});const dfObs263=byId('dateFilter');if(dfObs263)dfObs263.addEventListener('change',updateStatus);
 })();
-
+function sigmaCairoDate263(off){off=off||0;var base=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});var a=base.split('-');var d=new Date(Date.UTC(+a[0],+a[1]-1,+a[2]+off));return d.toISOString().slice(0,10);}
