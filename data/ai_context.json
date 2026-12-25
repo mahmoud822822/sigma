@@ -1,6 +1,6 @@
 {
   "build": "BUILD260",
-  "generated_at": "2026-12-24T18:47:51.080829+00:00",
+  "generated_at": "2026-12-25T01:23:02.220191+00:00",
   "matches": [
     {
       "match": "Aston Villa × Leeds United FC",
@@ -1465,6 +1465,16 @@
       "source_file": "predictions_2027_clean.json"
     },
     {
+      "match": "Al Nassr FC × Al Hilal",
+      "market": "فوق 2.5 أهداف",
+      "family": "over25",
+      "probability": 73.3,
+      "kickoff": "2027-01-01",
+      "kickoff_iso": "2027-01-01",
+      "league": "الدوري السعودي",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
       "match": "Aston Villa FC × Liverpool FC",
       "market": "فوق 2.5 أهداف",
       "family": "over25",
@@ -1475,6 +1485,26 @@
       "source_file": "predictions_2027_clean.json"
     },
     {
+      "match": "Abha × Al Fateh FC",
+      "market": "فوق 2.5 أهداف",
+      "family": "over25",
+      "probability": 72.3,
+      "kickoff": "2027-01-01",
+      "kickoff_iso": "2027-01-01",
+      "league": "الدوري السعودي",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Nassr FC × Al Hilal",
+      "market": "فوز الأرض",
+      "family": "winner",
+      "probability": 71.3,
+      "kickoff": "2027-01-01",
+      "kickoff_iso": "2027-01-01",
+      "league": "الدوري السعودي",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
       "match": "Aston Villa FC × Liverpool FC",
       "market": "BTTS نعم",
       "family": "btts_yes",
@@ -1482,6 +1512,16 @@
       "kickoff": "2026-12-30",
       "kickoff_iso": "2026-12-30",
       "league": "English Premier League",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Abha × Al Fateh FC",
+      "market": "BTTS نعم",
+      "family": "btts_yes",
+      "probability": 70.6,
+      "kickoff": "2027-01-01",
+      "kickoff_iso": "2027-01-01",
+      "league": "الدوري السعودي",
       "source_file": "predictions_2027_clean.json"
     },
     {
@@ -1545,6 +1585,16 @@
       "source_file": "predictions_2027_clean.json"
     },
     {
+      "match": "West Bromwich Albion FC × Stoke City FC",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 66.4,
+      "kickoff": "2027-01-01",
+      "kickoff_iso": "2027-01-01",
+      "league": "English Championship",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
       "match": "Manchester United FC × Nottingham Forest FC",
       "market": "فوق 2.5 أهداف",
       "family": "over25",
@@ -1575,13 +1625,23 @@
       "source_file": "predictions_2027_clean.json"
     },
     {
-      "match": "Casa Pia AC × FC Famalicão",
+      "match": "Derby County FC × Blackburn Rovers FC",
       "market": "تحت 2.5 أهداف",
       "family": "under25",
-      "probability": 65.1,
-      "kickoff": "2026-12-27",
-      "kickoff_iso": "2026-12-27",
-      "league": "Portuguese Primeira Liga",
+      "probability": 65.5,
+      "kickoff": "2027-01-01",
+      "kickoff_iso": "2027-01-01",
+      "league": "English Championship",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Swansea City AFC × Charlton Athletic FC",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 65.5,
+      "kickoff": "2027-01-01",
+      "kickoff_iso": "2027-01-01",
+      "league": "English Championship",
       "source_file": "predictions_2027_clean.json"
     }
   ],
@@ -1591,6 +1651,26 @@
     "selection_days": 2,
     "picks": [
       {
+        "match": "FC Porto × CD Nacional",
+        "market": "فوز الأرض",
+        "family": "winner",
+        "probability": 78.2,
+        "kickoff": "2026-12-27",
+        "kickoff_iso": "2026-12-27",
+        "league": "Portuguese Primeira Liga",
+        "source_file": "predictions_2027_clean.json"
+      },
+      {
+        "match": "Vitória Guimarães × Rio Ave FC",
+        "market": "فوز الأرض",
+        "family": "winner",
+        "probability": 69.7,
+        "kickoff": "2026-12-27",
+        "kickoff_iso": "2026-12-27",
+        "league": "Portuguese Primeira Liga",
+        "source_file": "predictions_2027_clean.json"
+      },
+      {
         "match": "Blackburn Rovers FC × Birmingham City FC",
         "market": "تحت 2.5 أهداف",
         "family": "under25",
@@ -1599,110 +1679,21 @@
         "kickoff_iso": "2026-12-26",
         "league": "English Championship",
         "source_file": "predictions_2027_clean.json"
-      },
-      {
-        "match": "Everton FC × Sunderland AFC",
-        "market": "تحت 2.5 أهداف",
-        "family": "under25",
-        "probability": 65.5,
-        "kickoff": "2026-12-26",
-        "kickoff_iso": "2026-12-26",
-        "league": "English Premier League",
-        "source_file": "predictions_2027_clean.json"
-      },
-      {
-        "match": "Newcastle United FC × Manchester City FC",
-        "market": "BTTS نعم",
-        "family": "btts_yes",
-        "probability": 65.5,
-        "kickoff": "2026-12-26",
-        "kickoff_iso": "2026-12-26",
-        "league": "English Premier League",
-        "source_file": "predictions_2027_clean.json"
       }
     ],
-    "combined_probability": 29.0,
+    "combined_probability": 36.9,
     "status": "eligible"
   },
   "owner": "🧠 Mahmoud Emad",
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
-    "today_cairo": "2026-12-24",
+    "today_cairo": "2026-12-25",
     "matches_total": 2026,
-    "upcoming": 2026,
-    "candidates_7d": 14,
-    "strong_matches_7d": 12
+    "upcoming": 2023,
+    "candidates_7d": 21,
+    "strong_matches_7d": 17
   },
   "canonical_matches": [
-    {
-      "match": "Al Ittihad Alexandria × ZED FC",
-      "home": "Al Ittihad Alexandria",
-      "away": "ZED FC",
-      "date": "2026-12-24",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.585,
-        "away": 1.117
-      },
-      "confidence": 48.2,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Ceramica Cleopatra × Al Ahly SC",
-      "home": "Ceramica Cleopatra",
-      "away": "Al Ahly SC",
-      "date": "2026-12-24",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 17.6,
-        "draw": 21.7,
-        "away": 60.7,
-        "over_1_5": 77.7,
-        "over_2_5": 54.2,
-        "under_3_5": 68.1,
-        "btts": 51.5
-      },
-      "lambda": {
-        "home": 0.925,
-        "away": 1.924
-      },
-      "confidence": 60.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Suez Petrojet × Modern Sport FC",
-      "home": "Suez Petrojet",
-      "away": "Modern Sport FC",
-      "date": "2026-12-24",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.585,
-        "away": 1.117
-      },
-      "confidence": 48.2,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
     {
       "match": "Blackburn Rovers FC × Birmingham City FC",
       "home": "Blackburn Rovers FC",
@@ -3243,6 +3234,374 @@
       "confidence": 60.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Birmingham City FC × Portsmouth FC",
+      "home": "Birmingham City FC",
+      "away": "Portsmouth FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 54.8,
+        "draw": 24.8,
+        "away": 20.3,
+        "over_1_5": 71.1,
+        "over_2_5": 45.4,
+        "under_3_5": 75.9,
+        "btts": 46.7
+      },
+      "lambda": {
+        "home": 1.616,
+        "away": 0.876
+      },
+      "confidence": 54.8,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Bristol City FC × West Ham United FC",
+      "home": "Bristol City FC",
+      "away": "West Ham United FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 54.6,
+        "draw": 23.7,
+        "away": 21.7,
+        "over_1_5": 75.7,
+        "over_2_5": 51.5,
+        "under_3_5": 70.7,
+        "btts": 52.0
+      },
+      "lambda": {
+        "home": 1.734,
+        "away": 1.0
+      },
+      "confidence": 54.6,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Burnley FC × Sheffield United FC",
+      "home": "Burnley FC",
+      "away": "Sheffield United FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 41.8,
+        "draw": 28.9,
+        "away": 29.3,
+        "over_1_5": 64.3,
+        "over_2_5": 37.4,
+        "under_3_5": 82.1,
+        "btts": 43.7
+      },
+      "lambda": {
+        "home": 1.218,
+        "away": 0.971
+      },
+      "confidence": 41.8,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Derby County FC × Blackburn Rovers FC",
+      "home": "Derby County FC",
+      "away": "Blackburn Rovers FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 49.0,
+        "draw": 28.7,
+        "away": 22.3,
+        "over_1_5": 61.6,
+        "over_2_5": 34.5,
+        "under_3_5": 84.2,
+        "btts": 39.4
+      },
+      "lambda": {
+        "home": 1.303,
+        "away": 0.778
+      },
+      "confidence": 49.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Middlesbrough FC × Preston North End FC",
+      "home": "Middlesbrough FC",
+      "away": "Preston North End FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 60.5,
+        "draw": 23.5,
+        "away": 16.1,
+        "over_1_5": 70.7,
+        "over_2_5": 44.9,
+        "under_3_5": 76.4,
+        "btts": 43.4
+      },
+      "lambda": {
+        "home": 1.719,
+        "away": 0.754
+      },
+      "confidence": 60.5,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Millwall FC × Wolverhampton Wanderers FC",
+      "home": "Millwall FC",
+      "away": "Wolverhampton Wanderers FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 64.1,
+        "draw": 21.9,
+        "away": 14.0,
+        "over_1_5": 72.5,
+        "over_2_5": 47.2,
+        "under_3_5": 74.4,
+        "btts": 43.2
+      },
+      "lambda": {
+        "home": 1.842,
+        "away": 0.721
+      },
+      "confidence": 64.1,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Norwich City FC × Lincoln City FC",
+      "home": "Norwich City FC",
+      "away": "Lincoln City FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 44.3,
+        "draw": 25.1,
+        "away": 30.7,
+        "over_1_5": 76.5,
+        "over_2_5": 52.5,
+        "under_3_5": 69.7,
+        "btts": 55.8
+      },
+      "lambda": {
+        "home": 1.538,
+        "away": 1.239
+      },
+      "confidence": 44.3,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Southampton FC × Cardiff City FC",
+      "home": "Southampton FC",
+      "away": "Cardiff City FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 50.0,
+        "draw": 24.1,
+        "away": 25.8,
+        "over_1_5": 77.2,
+        "over_2_5": 53.6,
+        "under_3_5": 68.7,
+        "btts": 55.3
+      },
+      "lambda": {
+        "home": 1.682,
+        "away": 1.139
+      },
+      "confidence": 50.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Swansea City AFC × Charlton Athletic FC",
+      "home": "Swansea City AFC",
+      "away": "Charlton Athletic FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 49.1,
+        "draw": 28.7,
+        "away": 22.2,
+        "over_1_5": 61.5,
+        "over_2_5": 34.5,
+        "under_3_5": 84.3,
+        "btts": 39.3
+      },
+      "lambda": {
+        "home": 1.304,
+        "away": 0.775
+      },
+      "confidence": 49.1,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Watford FC × Queens Park Rangers FC",
+      "home": "Watford FC",
+      "away": "Queens Park Rangers FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 48.1,
+        "draw": 25.8,
+        "away": 26.1,
+        "over_1_5": 72.2,
+        "over_2_5": 46.9,
+        "under_3_5": 74.7,
+        "btts": 50.3
+      },
+      "lambda": {
+        "home": 1.509,
+        "away": 1.04
+      },
+      "confidence": 48.1,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "West Bromwich Albion FC × Stoke City FC",
+      "home": "West Bromwich Albion FC",
+      "away": "Stoke City FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 49.5,
+        "draw": 28.9,
+        "away": 21.6,
+        "over_1_5": 60.6,
+        "over_2_5": 33.6,
+        "under_3_5": 84.9,
+        "btts": 38.3
+      },
+      "lambda": {
+        "home": 1.295,
+        "away": 0.751
+      },
+      "confidence": 49.5,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Wrexham AFC × Bolton Wanderers FC",
+      "home": "Wrexham AFC",
+      "away": "Bolton Wanderers FC",
+      "date": "2027-01-01",
+      "league": "English Championship",
+      "probabilities": {
+        "home": 43.3,
+        "draw": 24.7,
+        "away": 31.9,
+        "over_1_5": 78.0,
+        "over_2_5": 54.6,
+        "under_3_5": 67.7,
+        "btts": 57.6
+      },
+      "lambda": {
+        "home": 1.56,
+        "away": 1.306
+      },
+      "confidence": 43.3,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Leeds United FC × Everton FC",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "date": "2027-01-01",
+      "league": "English Premier League",
+      "probabilities": {
+        "home": 64.5,
+        "draw": 21.5,
+        "away": 14.0,
+        "over_1_5": 73.7,
+        "over_2_5": 48.7,
+        "under_3_5": 73.1,
+        "btts": 44.4
+      },
+      "lambda": {
+        "home": 1.883,
+        "away": 0.741
+      },
+      "confidence": 64.5,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Abha × Al Fateh FC",
+      "home": "Abha",
+      "away": "Al Fateh FC",
+      "date": "2027-01-01",
+      "league": "الدوري السعودي",
+      "probabilities": {
+        "home": 29.2,
+        "draw": 20.8,
+        "away": 50.1,
+        "over_1_5": 88.9,
+        "over_2_5": 72.3,
+        "under_3_5": 48.3,
+        "btts": 70.6
+      },
+      "lambda": {
+        "home": 1.611,
+        "away": 2.143
+      },
+      "confidence": 50.1,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Nassr FC × Al Hilal",
+      "home": "Al Nassr FC",
+      "away": "Al Hilal",
+      "date": "2027-01-01",
+      "league": "الدوري السعودي",
+      "probabilities": {
+        "home": 71.3,
+        "draw": 15.7,
+        "away": 13.0,
+        "over_1_5": 89.3,
+        "over_2_5": 73.3,
+        "under_3_5": 47.2,
+        "btts": 62.3
+      },
+      "lambda": {
+        "home": 2.712,
+        "away": 1.1
+      },
+      "confidence": 71.3,
+      "decision": "توقع مش رهان آمن",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Neom SC × Al Ahli",
+      "home": "Neom SC",
+      "away": "Al Ahli",
+      "date": "2027-01-01",
+      "league": "الدوري السعودي",
+      "probabilities": {
+        "home": 47.3,
+        "draw": 25.2,
+        "away": 27.6,
+        "over_1_5": 75.1,
+        "over_2_5": 50.5,
+        "under_3_5": 71.5,
+        "btts": 53.6
+      },
+      "lambda": {
+        "home": 1.563,
+        "away": 1.133
+      },
+      "confidence": 47.3,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
     }
   ],
   "truth_rules": [
@@ -3252,13 +3611,13 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-24T18:47:51.080829+00:00",
+    "generated_at": "2026-12-25T01:23:02.220191+00:00",
     "raw_matches": 14825,
     "contaminated_excluded": 2096,
-    "upcoming_raw": 621,
-    "upcoming_deduped": 492,
+    "upcoming_raw": 683,
+    "upcoming_deduped": 553,
     "context_matches": 160,
-    "strong_eligible": 14,
+    "strong_eligible": 20,
     "golden_eligible": 3,
     "guard": "BUILD260"
   }
