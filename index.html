@@ -17,7 +17,7 @@
 .filter-status{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px;color:#cbd5e1}
 #resetFilters{border:1px solid rgba(255,255,255,.16);background:#142238;color:#fff;border-radius:999px;padding:8px 12px;font:inherit;cursor:pointer}
 </style>
-  <link rel="stylesheet" href="sigma_ai.css?v=262">
+  <link rel="stylesheet" href="sigma_ai.css?v=263">
 
 <style>
 /* BUILD262_PANEL_UI_CSS */
@@ -291,6 +291,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   </section>
 </main>
 <footer>Sigma Engine · BUILD262 · Poisson + Form · <span id="footNote">النسب احتمالات نموذج خام وليست توصيات</span> · <span class="signature" dir="ltr" style="font-weight:600">🧠 Mahmoud Emad</span></footer>
+<script>/*BUILD263*/window.SIGMA_BUILD=263;function sigmaCairoDate263(off){off=off||0;var base=new Date().toLocaleDateString('en-CA',{timeZone:'Africa/Cairo'});var a=base.split('-');var d=new Date(Date.UTC(+a[0],+a[1]-1,+a[2]+off));return d.toISOString().slice(0,10);}window.sigmaCairoDate263=sigmaCairoDate263;function sigmaCleanPast263(){var t=sigmaCairoDate263(0);document.querySelectorAll('option[value]').forEach(function(o){if(/^\d{4}-\d{2}-\d{2}$/.test(o.value)&&o.value<t)o.remove();});document.querySelectorAll('[data-date261]').forEach(function(b){var d=b.dataset.date261;if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&d<t)b.remove();});}document.addEventListener('DOMContentLoaded',function(){sigmaCleanPast263();setInterval(sigmaCleanPast263,3000);});</script>
 <script id="sigma-unified-261">
 (function () {
   var DEDUPE_WINDOW_DAYS = 14;
@@ -795,7 +796,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   }
 
   function todayMatches(dateStr, preds, ctx, health) {
-    var target = dateStr || new Date().toLocaleDateString('en-CA');
+    var target = dateStr || sigmaCairoDate263(0);
     return build(preds, ctx, health).filter(function (m) { return m.date === target; });
   }
 
@@ -830,9 +831,9 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   }
 })();
 </script>
-<script src="app.js?v=262"></script>
-  <script src="sigma_ai_config.js?v=262"></script>
-  <script src="sigma_ai.js?v=262"></script>
+<script src="app.js?v=263"></script>
+  <script src="sigma_ai_config.js?v=263"></script>
+  <script src="sigma_ai.js?v=263"></script>
 
 <script>
 /* BUILD245_INLINE_ASK */
@@ -934,9 +935,9 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     addMsg246(q, 'me');
     try {
       var fetched246 = await Promise.all([
-        fetch('data/ai_context.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
-        fetch('predictions.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-        fetch('data/health.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+        fetch('data/ai_context.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+        fetch('predictions.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+        fetch('data/health.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
       ]);
       var ctx = fetched246[0];
       var preds246 = fetched246[1] || (window.SIGMA_DATA_261 && window.SIGMA_DATA_261.preds) || null;
@@ -950,7 +951,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       if (/رهان\s*آمن|مضمون|\bvalue\b|\bedge\b|\bclv\b|هل\s*توجد\s*توصية|توصية\s*حالية/i.test(q)) {
         answer = 'ABSTAIN / NO SAFE BET\nلا توجد توصية مؤكدة أو تقييم سوق حالياً: locked_settled=0 ولا توجد أودز حقيقية.';
       } else if (/دقة|accuracy/.test(lower)) {
-        var ar250 = await fetch('data/accuracy_card.json?v=262', { cache: 'no-cache' });
+        var ar250 = await fetch('data/accuracy_card.json?v=263', { cache: 'no-cache' });
         var acc250 = await ar250.json();
         var accMarkets250 = (acc250.markets || []).filter(function (m) { return Number(m.total) > 0 && m.accuracy !== null && m.accuracy !== undefined; });
         answer = 'دقة الأرشيف القديم من 9 ماتشات — مش معايرة مقفولة\n' + accMarkets250.map(function (m) {
@@ -963,7 +964,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           '\nالاحتمال المشترك التقديري: ' + ((sanCtx246.golden || {}).combined_probability || 'غير متاح') + '%' +
           '\nدي احتمالات نموذج، مش توصية مؤكدة. الحالة: ABSTAIN / NO SAFE BET / no_odds.';
       } else if (/ماتشات اليوم|مباريات اليوم|ماتشات النهارده|ماتشات النهاردة/.test(q)) {
-        var todayKey246 = new Date().toLocaleDateString('en-CA');
+        var todayKey246 = sigmaCairoDate263(0);
         var todayRows246 = unified246.filter(function (m) { return m.date === todayKey246; });
         answer = 'مباريات اليوم (' + todayKey246 + '): ' + todayRows246.length + ' ماتش\n';
         answer += todayRows246.length
@@ -1152,7 +1153,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   async function renderAccuracy250() {
     if (document.getElementById('sigma-accuracy-card250')) return;
     try {
-      var res = await fetch('data/accuracy_card.json?v=262', { cache: 'no-cache' });
+      var res = await fetch('data/accuracy_card.json?v=263', { cache: 'no-cache' });
       var data = await res.json();
       var card = document.createElement('section');
       card.id = 'sigma-accuracy-card250';
@@ -1355,7 +1356,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
           return true;
         }).slice(0, 8));
       } else if (/ماتشات اليوم|مباريات اليوم|ماتشات النهارده|ماتشات النهاردة/.test(q)) {
-        var todayKey253 = new Date().toLocaleDateString('en-CA');
+        var todayKey253 = sigmaCairoDate263(0);
         var todayRows253 = allSearchMatches261().filter(function (m) { return m.date === todayKey253; });
         answer = 'مباريات اليوم (' + todayKey253 + '): ' + todayRows253.length + ' ماتش\n' +
           (todayRows253.length
@@ -1770,7 +1771,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       var pDate = String(p.date || p.kickoff_iso || p.kickoff || '').slice(0, 10);
       return pickMatchesMarket(p, market) &&
         Number(p.probability || 0) >= min &&
-        (!selectedDate || pDate === selectedDate) &&
+        (pDate >= sigmaCairoDate263(0) && (!selectedDate || pDate === selectedDate)) &&
         (!searchQ || window.SIGMA_IDENTITY_261.matchesQuery(searchQ, p));
     });
     var normalPicks = [];
@@ -2413,10 +2414,10 @@ function renderDedupeReport262(allMatches) {
 
   async function loadData() {
     var jobs = await Promise.all([
-      fetch('data/ai_context.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
-      fetch('data/accuracy_card.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
-      fetch('predictions.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-      fetch('data/health.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      fetch('data/ai_context.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+      fetch('data/accuracy_card.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
+      fetch('predictions.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+      fetch('data/health.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
     ]);
     state.ctx = jobs[0];
     state.acc = jobs[1];
@@ -2490,7 +2491,7 @@ function renderDedupeReport262(allMatches) {
         originalPanel.classList.add('open');
         originalChip.classList.add('active');
         var frame = document.getElementById('sigma-original-frame-254');
-        if (!frame.src) frame.src = location.pathname + '?v=262&original=1';
+        if (!frame.src) frame.src = location.pathname + '?v=263&original=1';
       }
     });
   }
@@ -2711,8 +2712,8 @@ function renderDedupeReport262(allMatches) {
   var ctx = null;
   var selectedDate = ''; document.body.dataset.sigmaSelectedDate261 = '';
 
-  fetch('data/health.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { health = j; }).catch(function () {});
-  fetch('data/ai_context.json?v=262', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { ctx = j; buildDateChips(); }).catch(function () {});
+  fetch('data/health.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { health = j; }).catch(function () {});
+  fetch('data/ai_context.json?v=263', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { ctx = j; buildDateChips(); }).catch(function () {});
 
   function syncHeads() {
     section.querySelectorAll('[data-section255]').forEach(function (head) {
@@ -2956,15 +2957,15 @@ function renderDedupeReport262(allMatches) {
       setTimeout(function () { reject(new Error('timeout')); }, 8000);
     });
     var jobs = Promise.all([
-      fetch('data/ai_context.json?v=262', { cache: 'no-cache' }).then(function (r) {
+      fetch('data/ai_context.json?v=263', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('context');
         return r.json();
       }),
-      fetch('data/health.json?v=262', { cache: 'no-cache' }).then(function (r) {
+      fetch('data/health.json?v=263', { cache: 'no-cache' }).then(function (r) {
         if (!r.ok) throw new Error('health');
         return r.json();
       }),
-      fetch('predictions.json?v=262', { cache: 'no-cache' }).then(function (r) {
+      fetch('predictions.json?v=263', { cache: 'no-cache' }).then(function (r) {
         return r.ok ? r.json() : null;
       }).catch(function () { return null; })
     ]).then(function (parts) {
@@ -3045,7 +3046,7 @@ function renderDedupeReport262(allMatches) {
   }
 
   function todayAnswer() {
-    var todayKey = new Date().toLocaleDateString('en-CA');
+    var todayKey = sigmaCairoDate263(0);
     var source = window.SIGMA_UNIFIED_261 ? window.SIGMA_UNIFIED_261.build(preds, ctx, health) : [];
     var rows = source.filter(function (m) { return m.date === todayKey; });
     var text = abstainLine() + '\n\nمباريات اليوم (\u2066' + todayKey + '\u2069): ' + rows.length + ' ماتش';
