@@ -97,7 +97,7 @@ ${esc(RAW_NOTE_262)}</div>
   </details>`}
  </article>`;}).join(''):'<div class="card">مفيش ماتشات مطابقة. الدوريات الناقصة محتاجة مصدر حقيقي، ومش هنخترع ماتشات.</div>';
 }
-fetch('data/predictions_next_year.json?v=262').then(r=>r.json()).then(d=>{
+fetch('data/predictions_next_year.json?ts='+Date.now()).then(r=>r.json()).then(d=>{
  DATA=d;
  document.getElementById('summary').textContent='الماتشات: '+d.count+' - موثق: '+d.verified_count+' - NEED_SOURCE: '+d.need_source_count+' - دوريات ناقصة: '+(d.missing_leagues_need_source||[]).join('، ');
  const sel=document.getElementById('league');
