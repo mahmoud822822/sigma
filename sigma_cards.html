@@ -1,5 +1,6 @@
 <!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="sigma-build" content="BUILD262">
 <title>سيجما</title>
 <style>
 *{box-sizing:border-box}
@@ -10,7 +11,7 @@ h1{font-size:22px;margin:2px 0}
 .controls{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;margin-top:12px;min-width:0;width:100%}.controls>*{min-width:0}
 .row{display:flex;gap:8px;overflow-x:auto;width:100%;max-width:100%;min-width:0;padding-bottom:2px;scrollbar-width:none}
 button,select,input{font-size:15px;border-radius:999px;border:1px solid rgba(255,255,255,.14);padding:10px 14px;background:#18264a;color:#fff;white-space:nowrap;transition:.25s}
-button.on{background:#00a86b;border-color:#00a86b;transform:translateY(-1px)}
+button.on{background:#0369a1;border-color:#38bdf8;transform:translateY(-1px)}
 input,select{flex:1;min-width:0;background:#fff;color:#111}
 #summary{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;color:#dbe6ff;font-size:14px}
 .pill{background:rgba(255,255,255,.09);padding:7px 11px;border-radius:999px}
@@ -22,20 +23,20 @@ input,select{flex:1;min-width:0;background:#fff;color:#111}
 .teams{direction:ltr;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin:16px 0;text-align:center}
 .standing{display:block;font-size:11px;opacity:.75;margin-top:2px}.evidence{font-size:11px;opacity:.85}.team{min-width:0;overflow-wrap:anywhere;font-weight:850;font-size:18px;line-height:1.35}
 .avatar{width:48px;height:48px;margin:0 auto 7px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#243b73;font-weight:900;position:relative;overflow:hidden}.avatar img{position:absolute;inset:2px;width:44px;height:44px;object-fit:contain;background:#243b73;border-radius:50%}.sigma-signature{margin-top:4px;font-size:13px;font-weight:800;letter-spacing:.4px;color:#9db8ff;text-align:center;direction:ltr}.sigma-signature-footer{position:fixed;left:0;right:0;bottom:0;z-index:999;padding:5px 10px;background:rgba(8,15,35,.88);color:#9db8ff;font-size:12px;font-weight:800;letter-spacing:.4px;text-align:center;direction:ltr;pointer-events:none}body{padding-bottom:32px}
-.vs{background:#00a86b;border-radius:999px;padding:6px 10px;font-weight:900;font-size:13px}
+.vs{background:#1e3a5f;border:1px solid rgba(56,189,248,.4);border-radius:999px;padding:6px 10px;font-weight:900;font-size:13px}
 .roles{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:13px;opacity:.92}.roles span{border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px 8px}.betbox{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:14px}
-.betbox.safe{border-color:#00a86b}
+.betbox.safe{border-color:rgba(56,189,248,.55)}
 .betbox.review{border-color:#e0a800}
 .betbox.abstain{border-color:#d64545}
 .bet{font-size:21px;font-weight:950}
-.prob{font-size:32px;font-weight:950;color:#00e39a}
+.prob{font-size:32px;font-weight:950;color:#7dd3fc}
 .betbox.abstain .prob{color:#ff7b7b}.betbox.review .prob{color:#ffd166}.bar{height:10px;background:rgba(255,255,255,.12);border-radius:999px;overflow:hidden;margin-top:10px}
-.fill{height:100%;width:0;background:linear-gradient(90deg,#00a86b,#00e39a);border-radius:999px;transition:width .8s}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#0284c7,#38bdf8);border-radius:999px;transition:width .8s}
 .choices{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:12px}
 .choice{min-width:0;max-width:100%;white-space:normal;display:flex;justify-content:space-between;gap:10px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:11px 12px;cursor:pointer;transition:.25s;text-align:right;width:100%}
-.choice.on{background:rgba(0,168,107,.22);border-color:#00a86b}
+.choice.on{background:rgba(56,189,248,.16);border-color:rgba(56,189,248,.65)}
 .choice>span{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.5}.choice small{display:block;white-space:normal;color:#aeb9d4;margin-top:3px;line-height:1.45}
-.choice b{color:#00e39a;white-space:nowrap}
+.choice b{color:#7dd3fc;white-space:nowrap}
 .why{min-width:0;overflow-wrap:anywhere;background:rgba(0,0,0,.22);border-radius:16px;padding:12px;margin-top:12px;line-height:1.75;font-size:15px}
 .risk{color:#ffd166}
 .empty{text-align:center;color:#aeb9d4;padding:35px 10px}
@@ -53,20 +54,20 @@ header,.header{backdrop-filter:blur(14px);background:rgba(7,11,22,.80);border-bo
 .team{unicode-bidi:isolate;overflow-wrap:break-word;font-size:clamp(16px,4.6vw,20px);line-height:1.4}
 .vs{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900;color:#cfe0ff}
 .betbox{border:1px solid rgba(255,255,255,.12);border-inline-start:5px solid rgba(255,255,255,.25);border-radius:18px;padding:14px;background:rgba(0,0,0,.24)}
-.betbox.safe{border-color:rgba(52,211,153,.50);border-inline-start-color:#34d399}
+.betbox.safe{border-color:rgba(56,189,248,.50);border-inline-start-color:#38bdf8}
 .betbox.review{border-color:rgba(255,209,102,.50);border-inline-start-color:#ffd166}
 .betbox.abstain{border-color:rgba(255,123,123,.45);border-inline-start-color:#ff7b7b;border-style:dashed}
 .betbox.abstain .bar{opacity:.35;filter:grayscale(1)}
 .prob,.num{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-variant-numeric:tabular-nums}
 .prob{font-size:clamp(30px,9vw,40px);font-weight:950;line-height:1}
 .bar{direction:rtl;overflow:hidden;background:rgba(255,255,255,.10);border-radius:999px}
-.bar>*{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#00d4ff,#34d399)}
+.bar>*{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#0284c7,#38bdf8)}
 .betbox.review .bar>*{background:linear-gradient(90deg,#f59e0b,#ffd166)}
 .betbox.abstain .bar>*{background:linear-gradient(90deg,#9ca3af,#6b7280)}
 .choice{min-height:44px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055);border-radius:16px;padding:12px 14px;color:#eef2ff;text-align:start;transition:transform .15s,border-color .15s,background .15s}
 .choice:active{transform:scale(.99)}
 .choice.on{border-color:rgba(0,212,255,.65);background:rgba(0,212,255,.12);box-shadow:0 0 0 1px rgba(0,212,255,.25) inset}
-.choice.on b::after{content:" ✓";color:#34d399}
+.choice.on b::after{content:" ✓";color:#7dd3fc}
 .choice b{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-variant-numeric:tabular-nums;color:#fff}
 .choice small{color:#c3cee6;font-size:15px;line-height:1.6}
 .why{border-inline-start:3px solid rgba(0,212,255,.55);background:rgba(255,255,255,.045);font-size:15px;line-height:1.75}
@@ -81,7 +82,7 @@ input::placeholder{color:#93a4c4}
 select:focus-visible,input:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(0,212,255,.65);border-color:rgba(0,212,255,.65)}
 .choice.on b::after{content:" ●";color:#00d4ff;font-size:11px}
 .card:has(.betbox.review) .choice.on{border-color:rgba(255,209,102,.65);background:rgba(255,209,102,.10);box-shadow:0 0 0 1px rgba(255,209,102,.22) inset}
-.card:has(.betbox.safe) .choice.on{border-color:rgba(52,211,153,.65);background:rgba(52,211,153,.10)}
+.card:has(.betbox.safe) .choice.on{border-color:rgba(56,189,248,.65);background:rgba(56,189,248,.10)}
 .card:has(.betbox.abstain) .choice{opacity:.55;filter:grayscale(.45)}
 .card{scroll-margin-top:220px}
 .empty{color:#aeb9d4;text-align:center;padding:28px 12px}
@@ -107,7 +108,7 @@ select:focus-visible,input:focus-visible{outline:none;box-shadow:0 0 0 2px rgba(
 /*11D1*/
 body{padding-bottom:96px!important}
 .choices>*,.betbox{cursor:pointer}
-.slip-on{outline:2px solid #22c55e!important;outline-offset:2px}
+.slip-on{outline:2px solid #38bdf8!important;outline-offset:2px}
 .betbox.abstain .prob,.betbox.abstain .pct{font-size:38px!important}
 #slipbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:999;display:none;align-items:center;gap:8px;background:rgba(8,20,36,.96);border:1px solid rgba(56,189,248,.45);border-radius:18px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 #slipbar.on{display:flex}
@@ -121,8 +122,18 @@ body{padding-bottom:96px!important}
 /*سيجما-فلاتر-11C2*/
 #dates button{white-space:nowrap;padding:8px 10px;font-size:14px}
 .daynav>button{padding:8px 10px}
+
+/* BUILD262: neutral model styling + ABSTAIN/raw-model notice + saturation/fallback badges */
+.s262-abstain{background:rgba(127,29,29,.28);border:1px solid rgba(248,113,113,.55);border-radius:12px;padding:8px 10px;margin:0 0 10px;color:#fecaca;font-weight:800;line-height:1.7;direction:ltr;text-align:left;white-space:pre-wrap;font-size:13px}
+.s262-abstain small{display:block;color:#fde2e2;font-weight:600}
+.s262-badge{display:inline-block;margin:3px 0;padding:2px 8px;border-radius:999px;border:1px solid rgba(245,158,11,.6);background:rgba(245,158,11,.14);color:#fde68a;font-size:11px;font-weight:800;line-height:1.5}
+.s262-badge.fallback{border-color:rgba(148,163,184,.55);background:rgba(148,163,184,.14);color:#e2e8f0}
+.s262-decision{display:inline-block;margin-top:6px;padding:3px 9px;border-radius:999px;border:1px solid rgba(248,113,113,.5);background:rgba(127,29,29,.25);color:#fecaca;font-size:12px;font-weight:900;direction:ltr}
+.betbox.review{border-color:rgba(245,158,11,.55);border-inline-start-color:#f59e0b}
+.betbox.abstain{border-color:rgba(248,113,113,.55);border-inline-start-color:#f87171}
+.betbox.abstain .prob{color:#fca5a5}
 </style>
-<header><h1>⚽ سيجما</h1><div class="sigma-signature">🧠 Mahmoud Emad</div><div class="sub">أسهل اختيار لكل ماتش، وليه اخترناه، وايه الخطر</div>
+<header><h1>⚽ سيجما</h1><div class="sigma-signature">🧠 Mahmoud Emad</div><div class="sub">أعلى احتمال خام لكل ماتش، وليه، وايه الخطر · BUILD262</div>
 <div class="controls">
 <div class="daynav"><button id="prevDay" onclick="moveDay(-1)" aria-label="اليوم اللي قبله">قبله</button><div class="row" id="dates"></div><button id="nextDay" onclick="moveDay(1)" aria-label="اليوم اللي بعده">بعده</button></div>
 <div class="row" id="statuses"></div>
@@ -144,15 +155,13 @@ function dateLabel(v){
  const today=new Date().toLocaleDateString("en-CA");
  const t=new Date();t.setDate(t.getDate()+1);
  const tomorrow=t.toLocaleDateString("en-CA");
- const d=new Date(v+"T12:00:00");
- const wd=d.toLocaleDateString("ar-EG",{weekday:"short"});
- const name=v===today?"اليوم":(v===tomorrow?"غدًا":wd);
- return name+" "+v.slice(8,10)+"/"+v.slice(5,7)+" •"+(DATE_COUNTS[v]||0);
+ return v.slice(8,10)+"/"+v.slice(5,7)+" •"+(DATE_COUNTS[v]||0);
 }
 const initials=s=>s.split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join("").toUpperCase();
 function uniq(a){return [...new Set(a)]}
+function statusButtonLabel(v){const raw=String(v||"").replace("ABSTAIN - ","").trim();if(raw==="آمن"||raw==="امن"||raw==="safe")return "احتمال مرتفع (نموذج فقط)";return sanitizeModelText(raw);}
 function buttons(id,vals,key){
- $(id).innerHTML=vals.map(v=>`<button class="${F[key]===v?"on":""}" onclick="setF('${key}','${v}')">${esc(key==="date"?dateLabel(v):String(v).replace("ABSTAIN - ",""))}</button>`).join("");
+ $(id).innerHTML=vals.map(v=>`<button class="${F[key]===v?"on":""}" onclick="setF('${key}','${v}')">${esc(key==="date"?dateLabel(v):(key==="status"?statusButtonLabel(v):String(v)))}</button>`).join("");
 }
 function setF(k,v){F[k]=v;LIMIT=60;draw(true)}
 function pick(i,j){
@@ -183,31 +192,105 @@ function sigmaCardPass(c){const active=(F.market||"الكل")!=="الكل"||(+F.
 function sigmaBestAi(c){return Math.max(0,...((c.choices||[]).map(ch=>+ch.ai_score||0)));}
 function sigmaBestProb(c){return Math.max(0,...((c.choices||[]).map(ch=>+ch.prob||0)));}
 function sigmaRows(x){if(Array.isArray(x))return x;if(x&&typeof x==="object"){for(const k of ["results","matches","rows","data","items"])if(Array.isArray(x[k]))return x[k];}return [];}
-function sigmaInfoLoad(){if(window._sigmaInfoLoaded)return;window._sigmaInfoLoaded=true;const el=document.getElementById("sigmaInfo");if(!el)return;const upd=(()=>{const d=new Date(document.lastModified);return isNaN(d)?String(document.lastModified||""):String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0")+"/"+d.getFullYear()+" "+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")+":"+String(d.getSeconds()).padStart(2,"0")})();el.innerHTML=`<span class="pill">آخر تحديث ${esc(String(upd))}</span>`;
-Promise.allSettled([fetch("data/sigma_learning.json?v="+Date.now()).then(r=>r.ok?r.json():null),fetch("data/results_updates.json?v="+Date.now()).then(r=>r.ok?r.json():null),fetch("data/prediction_archive.json?v="+Date.now()).then(r=>r.ok?r.json():null)]).then(([a,b,arc])=>{const ARCH=arc.status==="fulfilled"&&arc.value?arc.value:{};let h=`<span class="pill">آخر تحديث ${esc(String(upd))}</span>`;const L=a.status==="fulfilled"?a.value:null;if(L){h+=`<span class="pill">التعلم: ${esc(String(L.history_rows??""))} مباراة</span>`;if(L.generated_at)h+=`<span class="pill">تعلم <bdi>${esc(String(L.generated_at).slice(0,16).replace("T"," "))}</bdi></span>`;}
+function sigmaInfoLoad(){if(window._sigmaInfoLoaded)return;window._sigmaInfoLoaded=true;const el=document.getElementById("sigmaInfo");if(!el)return;const upd=(()=>{const d=new Date(document.lastModified);return isNaN(d)?String(document.lastModified||""):String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0")+"/"+d.getFullYear()+" "+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")+":"+String(d.getSeconds()).padStart(2,"0")})();el.innerHTML=`<span class="pill">BUILD262</span><span class="pill">آخر تحديث ${esc(String(upd))}</span>`;
+Promise.allSettled([fetch("data/sigma_learning.json?v="+Date.now()).then(r=>r.ok?r.json():null),fetch("data/results_updates.json?v="+Date.now()).then(r=>r.ok?r.json():null),fetch("data/prediction_archive.json?v="+Date.now()).then(r=>r.ok?r.json():null)]).then(([a,b,arc])=>{const ARCH=arc.status==="fulfilled"&&arc.value?arc.value:{};let h=`<span class="pill">BUILD262</span><span class="pill">آخر تحديث ${esc(String(upd))}</span>`;const L=a.status==="fulfilled"?a.value:null;if(L){h+=`<span class="pill">التعلم: ${esc(String(L.history_rows??""))} مباراة</span>`;if(L.generated_at)h+=`<span class="pill">تعلم <bdi>${esc(String(L.generated_at).slice(0,16).replace("T"," "))}</bdi></span>`;}
 const R=b.status==="fulfilled"?sigmaRows(b.value):[];const fin=R.filter(r=>r&&(r.home_goals!=null||r.score||r.result)).sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))).slice(0,8);let finHtml="";if(fin.length){finHtml=`<div class="sigma-finished"><b>نتائج منتهية مقابل توقع سيجما</b>`+fin.map(r=>{const _h=r.home||r.team1||"",_a=r.away||r.team2||"";const card=CARDS.find(c=>c.home===_h&&c.away===_a&&(!r.date||c.date===r.date));const top=(card&&card.choices&&card.choices[0])||ARCH[r.date+"|"+_h+"|"+_a]||null;const sc=r.score||((r.home_goals??"")+"-"+(r.away_goals??""));return `<div>${esc(String(r.date||""))} ${esc(String(_h))} ${esc(String(sc))} ${esc(String(_a))}${top?` • التوقع: ${esc(String(top.label))} ${esc(String(top.prob))}% ذكاء ${esc(String(top.ai_score??""))}`:""}</div>`}).join("")+"</div>";}
 el.innerHTML=h;const fe=document.getElementById("sigmaFinished");if(fe)fe.innerHTML=finHtml;}).catch(()=>{});}
 
+function sanitizeModelText(s){
+ return String(s??"")
+  .replace(/القيمة\s*و\s*CLV/g,"تقييم السوق النموذجي")
+  .replace(/أودز\s*عادل\s*(\d+(?:\.\d+)?)/g,"احتمال نموذجي مكافئ $1 (ليست أودز مراهن)")
+  .replace(/أودز\s*عادل/g,"احتمال نموذجي مكافئ (ليست أودز مراهن)")
+  .replace(/الأأمن/g,"أعلى احتمال نموذجي")
+  .replace(/أأمن/g,"أعلى احتمالًا نموذجيًا")
+  .replace(/وحد\s*الأمان/g,"وعتبة النموذج")
+  .replace(/حد\s*الأمان/g,"عتبة النموذج")
+  .replace(/مساحة\s*أمان/g,"هامش نموذجي")
+  .replace(/توقع\s*مش\s*رهان(?:\s*آمن)?/g,"ABSTAIN / NO SAFE BET")
+  .replace(/رهان\s*آمن/g,"ABSTAIN / NO SAFE BET")
+  .replace(/مضمون(?:ة)?/g,"نموذجي")
+  .replace(/ضمان(?:اً|ا)?/g,"توصية")
+  .replace(/\bVALUE\b/gi,"توصية")
+  .replace(/\bEDGE\b/gi,"تفوق نموذجي")
+  .replace(/\bCLV\b/gi,"تغير سعري")
+  .replace(/\bprofit\b/gi,"نتيجة نموذجية")
+  .replace(/الاستنتاج من الداتا والأخبار/g,"الاستنتاج من الداتا فقط")
+  .replace(/آمن|أمان/g,"نموذجي");
+}
+function isSaturated262(ch,c){
+ const label=String((ch&&ch.label)||(c&& (c.bet||c.safest_label||c.opportunity_label))||"");
+ const p=Number((ch&&(ch.prob??ch.confidence))??(c&&(c.prob??c.confidence)));
+ if(Number.isFinite(p)&&p>90)return {saturated:true,reason:"احتمال أعلى من 90%"};
+ if(/(?:هانديكاب|handicap)/i.test(label)&&/(?:\+\s*1[.,]5|1[.,]5\s*\+)/.test(label))return {saturated:true,reason:"هانديكاب +1.5 شبه مؤكد"};
+ if(/(?:ركنيات|كورنر|corners?)[^\n]*(?:أقل|تحت|under)[^\n]*11[.,]5/i.test(label))return {saturated:true,reason:"ركنيات أقل من 11.5 شبه مؤكدة"};
+ if(/(?:أكثر|فوق|over)[^\n]*0[.,]5[^\n]*(?:هدف|goal)|0[.,]5\s*(?:هدف|goal)/i.test(label))return {saturated:true,reason:"أكثر من 0.5 هدف شبه مؤكد"};
+ return {saturated:false,reason:""};
+}
+function isFallback262(c){
+ if(!c)return false;
+ if(c.fallback)return true;
+ if(c.fallback_label)return true;
+ const p=c.probabilities||c.probs;
+ if(!p)return false;
+ const arr=Array.isArray(p)?p:[p.home,p.draw,p.away];
+ const same=[48.2,25.0,26.8].every((v,i)=>Math.abs(Number(arr[i])-v)<0.05);
+ const elo=c.elo;
+ const defElo=elo&&Math.abs(Number(elo.home)-1500)<0.6&&Math.abs(Number(elo.away)-1500)<0.6;
+ return same&&defElo;
+}
+function displayStatus(s){
+ const raw=String(s||"").replace("ABSTAIN - ","").trim();
+ if(raw==="آمن"||raw==="امن"||raw==="safe")return "احتمال مرتفع (نموذج فقط)";
+ return sanitizeModelText(raw);
+}
+function evidenceLabelFor(obj){
+ if(!obj||!obj.evidence_label)return "";
+ let label=sanitizeModelText(obj.evidence_label);
+ let n=Number(obj.evidence_n);
+ if(!Number.isFinite(n)||n<0){
+  const m=label.match(/دقة أولية\s*(\d+)\s*\/\s*(\d+)/);
+  if(m)n=Number(m[2]);
+ }
+ if(Number.isFinite(n)&&n>=0&&!/\(n=\d+/.test(label)){
+  if(n===0)label+=" • لا توجد عينة (n=0)";
+  else if(n<30)label+=" • عينة صغيرة (n="+n+")";
+  else label+=" • n="+n;
+ }
+ return label;
+}
 function choiceHtml(c,i){
  return c.choices.map((ch,j)=>{
   const on=((c._pick??c.choices.findIndex(x=>x.label===c.bet))===j?"on":"")+(sigmaChoicePass(ch)?"":" dimchoice");
-  return `<button class="choice ${on}" onclick="pick(${i},${j})"><span>${esc(ch.label)}<small>${esc(ch.reason)}${ch.evidence_label?` • ${esc(ch.evidence_label)}`:""}${ch.ai_score!=null?` • ذكاء ${ch.ai_score}/100 ${esc(String(ch.ai_verdict||""))} • مخاطرة ${esc(String(ch.ai_risk||""))} • أودز عادل ${ch.fair_odds||""}`:""}</small></span><b>${ch.prob}%</b></button>`;
+  const cleanReason=sanitizeModelText(ch.reason);
+  const modelOddNote=(ch.fair_odds&&cleanReason.indexOf("احتمال نموذجي مكافئ")<0)?` • احتمال نموذجي مكافئ ${esc(String(ch.fair_odds))} (ليست أودز مراهن)`:"";
+  const evLabel=evidenceLabelFor(ch);
+  const sat=isSaturated262(ch);
+  return `<button class="choice ${on}" onclick="pick(${i},${j})"><span>${esc(sanitizeModelText(ch.label))}${sat.saturated?' <em class="s262-badge">⚠️ سوق مشبع / شبه مؤكد</em>':''}<small>${esc(cleanReason)}${evLabel?` • ${esc(evLabel)}`:""}${ch.ai_score!=null?` • ذكاء ${ch.ai_score}/100 ${esc(sanitizeModelText(ch.ai_verdict||""))} • مخاطرة ${esc(sanitizeModelText(ch.ai_risk||""))}${modelOddNote}`:""}</small></span><b>${ch.prob}%</b></button>`;
  }).join("");
 }
-function rolesHtml(c){if(c.cls==="abstain")return '';const p=[];const main=c._sigmaBet||c.bet;const safe=c.safest_label&&c.safest_label!==main;const opp=c.opportunity_label&&c.opportunity_label!==main;if(safe&&opp&&c.safest_label===c.opportunity_label)p.push(`<span><b>الأأمن والفرصة:</b> ${esc(c.safest_label)} ${c.safest_prob}%</span>`);else{if(safe)p.push(`<span><b>الأأمن:</b> ${esc(c.safest_label)} ${c.safest_prob}%</span>`);if(opp)p.push(`<span><b>فرصة إضافية:</b> ${esc(c.opportunity_label)} ${c.opportunity_prob}%</span>`);}return p.length?`<div class="roles">${p.join('')}</div>`:'';}
+function rolesHtml(c){if(c.cls==="abstain")return '';const p=[];const main=c._sigmaBet||c.bet;const safe=c.safest_label&&c.safest_label!==main;const opp=c.opportunity_label&&c.opportunity_label!==main;const satTxt=v=>isSaturated262({label:v,prob:c.safest_prob}).saturated?' <em class="s262-badge">⚠️ مشبع</em>':'';if(safe&&opp&&c.safest_label===c.opportunity_label)p.push(`<span><b>أعلى احتمال نموذجي:</b> ${esc(sanitizeModelText(c.safest_label))} ${c.safest_prob}%${satTxt(c.safest_label)}</span>`);else{if(safe)p.push(`<span><b>أعلى احتمال نموذجي:</b> ${esc(sanitizeModelText(c.safest_label))} ${c.safest_prob}%${satTxt(c.safest_label)}</span>`);if(opp)p.push(`<span><b>أعلى احتمال بديل:</b> ${esc(sanitizeModelText(c.opportunity_label))} ${c.opportunity_prob}%${satTxt(c.opportunity_label)}</span>`);}return p.length?`<div class="roles">${p.join('')}</div>`:'';}
 function cardHtml(c,i){
- return `<article class="card">
+ const fb=isFallback262(c);
+ const sat=isSaturated262(null,c);
+ const rawNote="النسب دي احتمالات نموذج خام فقط وليست توصيات — مفيش أودز حقيقية.";
+ const statusTxt=fb?"بيانات غير كافية · متوسط دوري":displayStatus(c.status);
+ const satBadge=sat.saturated?`<span class="s262-badge">⚠️ سوق مشبع / شبه مؤكد: ${esc(sat.reason)}</span>`:"";
+ const fbBadge=fb?`<span class="s262-badge fallback">⚠️ بيانات غير كافية · متوسط دوري</span>`:"";
+ return `<article class="card" data-fallback="${fb?'1':'0'}" data-saturated="${sat.saturated?'1':'0'}">
+ <div class="s262-abstain">ABSTAIN / NO SAFE BET<small>${esc(rawNote)}</small></div>
  <div class="meta"><span>${esc(c.league)}</span><span>${esc(c.date)} ${esc(c.time||"")}</span></div>
  <div class="teams">
   <div class="team"><div class="avatar">${esc(initials(c.home))}${c.home_badge?`<img src="${esc(c.home_badge)}" alt="" loading="lazy" onerror="this.remove()">`:''}</div>${esc(c.home)}${c.home_rank?`<small class="standing">#${c.home_rank} • فاز ${c.home_wins}</small>`:""}</div>
   <div class="vs">VS</div>
   <div class="team"><div class="avatar">${esc(initials(c.away))}${c.away_badge?`<img src="${esc(c.away_badge)}" alt="" loading="lazy" onerror="this.remove()">`:''}</div>${esc(c.away)}${c.away_rank?`<small class="standing">#${c.away_rank} • فاز ${c.away_wins}</small>`:""}</div>
  </div>
- <div class="betbox ${c.cls}"><div class="meta"><span>${c.cls==="abstain"?"الحالة":(c._manual?"اختيارك":"اختيار سيجما")}</span><span>${esc(String(c.status).replace("ABSTAIN - ",""))}</span></div>
- <div class="bet">${esc(c.cls==="abstain"?"لا اختيار":c.bet)}</div><div class="prob">${c.cls!=="abstain"&&(c.confidence||c.prob)?(c.confidence||c.prob)+"%":"لا نسبة"}</div>
- <div class="bar"><div class="fill" data-w="${c.cls==="abstain"?0:c.prob}"></div></div></div>
- <div class="choices">${c.cls==="abstain"?'<div class="alt-note">حسابات للمراجعة، مش رهان</div>':""}${choiceHtml(c,i)}</div>
- ${rolesHtml(c)}<div class="why">${c.evidence_label?`<span class="evidence">${esc(c.evidence_label)}</span><br>`:""}<b>ليه؟</b><br>${c.reasons.map(x=>esc(x).replace(/(\d+(?:\.\d+)?%?)/g,'<bdi dir="ltr">$1</bdi>')).join("<br>")}<br><span class="risk"><b>الخطر:</b> ${esc(c.risk)}</span></div>
+ ${fbBadge}${satBadge}
+ <div class="betbox ${fb?'abstain':c.cls}" data-fallback="${fb?'1':'0'}" data-saturated="${sat.saturated?'1':'0'}"><div class="meta"><span>${fb?"بيانات غير كافية":(c.cls==="abstain"?"الحالة":(c._manual?"اختيارك":"أعلى احتمال خام"))}</span><span>${esc(statusTxt)}</span></div>
+ <div class="bet">${esc(fb?"احتمال نموذجي عام (متوسط دوري — مش تحليل فريق)":(c.cls==="abstain"?"لا اختيار":sanitizeModelText(c.bet)))}</div><div class="prob">${(fb||c.cls!=="abstain")&&(c.confidence||c.prob)?(c.confidence||c.prob)+"%":"لا نسبة"}</div>
+ <div class="bar"><div class="fill" data-w="${c.cls==="abstain"?0:c.prob}"></div></div><div class="s262-decision">ABSTAIN / NO SAFE BET</div></div>
+ <div class="choices">${c.cls==="abstain"?'<div class="alt-note">حسابات للمراجعة، مش رهان</div>':""}${fb?'':choiceHtml(c,i)}</div>
+ ${rolesHtml(c)}<div class="why">${fb?"⚠️ بيانات غير كافية · متوسط دوري — الاحتمالات دي عامة ومش تحليل خاص بالفريقين.":`${evidenceLabelFor(c)?`<span class="evidence">${esc(evidenceLabelFor(c))}</span><br>`:""}<b>ليه؟</b><br>${c.reasons.map(x=>esc(sanitizeModelText(x)).replace(/(\d+(?:\.\d+)?%?)/g,'<bdi dir="ltr">$1</bdi>')).join("<br>")}<br><span class="risk"><b>الخطر:</b> ${esc(sanitizeModelText(c.risk))}</span>`}</div>
  </article>`;
 }
 function draw(animate){
@@ -222,7 +305,7 @@ function draw(animate){
  const review=rows.filter(([c])=>c.cls==="review").length;
  const abstain=rows.filter(([c])=>c.cls==="abstain").length;
  /*11C3*/ rows.splice(0,rows.length,...rows.filter(([c])=>F.status==="الكل"||c.status===F.status));if(F.sort==="ai")rows.sort((a,b)=>sigmaBestAi(b[0])-sigmaBestAi(a[0]));else if(F.sort==="prob")rows.sort((a,b)=>sigmaBestProb(b[0])-sigmaBestProb(a[0]));else if(F.sort==="time")rows.sort((a,b)=>String(a[0].date+" "+(a[0].time||"")).localeCompare(String(b[0].date+" "+(b[0].time||""))));
- $("summary").innerHTML=`<span class="pill">الظاهر ${rows.length}</span><span class="pill">آمن ${safe}</span><span class="pill">مراجعة ${review}</span><span class="pill">لا رهان ${abstain}</span>`;
+ $("summary").innerHTML=`<span class="pill">الظاهر ${rows.length}</span><span class="pill">احتمال مرتفع (نموذج فقط) ${safe}</span><span class="pill">مراجعة ${review}</span><span class="pill">لا رهان ${abstain}</span>`;
  const list=$("list");
  const render=()=>{
   list.innerHTML=rows.length?rows.slice(0,LIMIT).map(([c,i])=>cardHtml(c,i)).join("")+(rows.length>LIMIT?`<button onclick="LIMIT+=60;draw(false)">عرض المزيد (${rows.length-LIMIT})</button>`:""):`<div class="empty">لا توجد ماتشات مطابقة</div>`;
@@ -247,15 +330,12 @@ var bar=document.createElement('div');bar.id='slipbar';bar.innerHTML='<b id="sli
 var toast=document.createElement('div');toast.id='slipToast';document.body.appendChild(toast);
 function showToast(t){toast.textContent=t;toast.classList.add('on');setTimeout(function(){toast.classList.remove('on')},1800)}
 function saveSlip(){try{localStorage.setItem(slipKey,JSON.stringify(slip))}catch(e){}document.getElementById('slipCount').textContent='الورقة: '+slip.length;bar.classList.toggle('on',slip.length>0)}
-function lines(el){return (el.innerText||'').split('
-').map(function(x){return x.trim()}).filter(Boolean)}
+function lines(el){return (el.innerText||'').split('\n').map(function(x){return x.trim()}).filter(Boolean)}
 function cardOf(el){var n=el;for(var k=0;k<9&&n;k++){if(n.querySelector&&n.querySelector('.betbox'))return n;n=n.parentElement}return null}
 function makeItem(el,card){var ls=lines(el);var pct=(ls.join(' ').match(/\d+(?:\.\d+)?%/)||[''])[0];var label=ls.filter(function(x){return x.indexOf('%')<0&&x.length<70&&!/مجموع|بيغطي|الاختيار|الحالة|مراجعة|ABSTAIN|لا اختيار|لا نسبة/.test(x)})[0]||ls[0]||'اختيار';var cls=lines(card);var teams=cls.filter(function(x){return /^[A-Za-z]/.test(x)&&x.length>2&&x!=='vs'&&x.indexOf('ABSTAIN')<0}).slice(0,4).join(' ');var date=(cls.join(' ').match(/20\d\d-\d\d-\d\d/)||[''])[0];return{key:date+'|'+teams+'|'+label+'|'+pct,text:(date?date+' ':'')+teams+': '+label+(pct?' '+pct:'')}}
 function mark(){document.querySelectorAll('.choices>*,.betbox').forEach(function(el){var c=cardOf(el);if(!c)return;var key=makeItem(el,c).key;el.classList.toggle('slip-on',slip.some(function(x){return x.key===key}))})}
 document.addEventListener('click',function(e){var ch=e.target.closest?e.target.closest('.choices>*'):null;var bb=e.target.closest?e.target.closest('.betbox'):null;var el=ch||bb;if(!el)return;var card=cardOf(el);if(!card)return;var box=card.querySelector('.betbox');if(box&&box.classList.contains('abstain')){showToast('لا رهان، مش هتتحط في الورقة');return}var item=makeItem(el,card);var ix=slip.findIndex(function(x){return x.key===item.key});if(ix>=0){slip.splice(ix,1);showToast('اتشالت من الورقة')}else{slip.push(item);showToast('اتضافت للورقة')}saveSlip();mark()});
-document.getElementById('slipCopy').onclick=function(){if(!slip.length)return;var txt='ورقة سيجما
-'+slip.map(function(x,i){return (i+1)+'. '+x.text}).join('
-');function done(){showToast('الورقة اتنسخت')}function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done()}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(fallback)}else fallback()};
+document.getElementById('slipCopy').onclick=function(){if(!slip.length)return;var txt='ورقة سيجما\n'+slip.map(function(x,i){return (i+1)+'. '+x.text}).join('\n');function done(){showToast('الورقة اتنسخت')}function fallback(){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done()}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(fallback)}else fallback()};
 document.getElementById('slipClear').onclick=function(){slip=[];saveSlip();mark();showToast('الورقة اتمسحت')};
 function fixNums(){document.querySelectorAll('.choices,.why').forEach(function(root){var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);nodes.forEach(function(node){if(!node.nodeValue||!/\d/.test(node.nodeValue))return;if(node.parentElement&&node.parentElement.tagName==='BDI')return;var parts=node.nodeValue.split(/(\d+(?:\.\d+)?%?[.]?)/g);if(parts.length<2)return;var frag=document.createDocumentFragment();parts.forEach(function(part){if(/^\d/.test(part)){var b=document.createElement('bdi');b.setAttribute('dir','ltr');b.textContent=part;frag.appendChild(b)}else frag.appendChild(document.createTextNode(part))});node.parentNode.replaceChild(frag,node)})})}
 var list=document.getElementById('list');var busy=false;function refresh(){if(busy)return;busy=true;setTimeout(function(){fixNums();mark();busy=false},40)}
@@ -318,4 +398,4 @@ setTimeout(function(){syncDayNav();addReset();},80);
 </script>
 <div class="sigma-signature-footer">🧠 Mahmoud Emad</div></html>
 
-<script src="sigma_assistant.js?v=1"></script>
+<script src="sigma_assistant.js?v=262"></script>

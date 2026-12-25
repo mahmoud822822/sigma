@@ -9,8 +9,8 @@ function json(body: unknown, status = 200) {
   return new Response(JSON.stringify(body), {status, headers: {...cors, "Content-Type": "application/json"}});
 }
 function env(name: string) { return Deno.env.get(name) || ""; }
-const SYSTEM = `أنت عقل سيجما، مساعد كرة قدم عربي مصري. استخدم سياق سيجما المرفق فقط للأرقام والماتشات والأخبار.
-ممنوع اختراع نسبة أو نتيجة أو إصابة أو أودز. لو الدليل ناقص أو قديم أو الاحتمال ضعيف قول ABSTAIN واشرح السبب.
+const SYSTEM = `أنت عقل سيجما، مساعد كرة قدم عربي مصري. استخدم سياق سيجما المرفق فقط للأرقام والماتشات. ممنوع اختراع أخبار أو نسب بدون مصدر حقيقي.
+ممنوع اختراع نسبة أو نتيجة أو إصابة أو أودز. لو الدليل ناقص أو قديم أو الاحتمال ضعيف قول ABSTAIN / NO SAFE BET واشرح السبب. النسب احتمالات نموذج خام وليست توصيات.
 فرق بين احتمال النموذج والقيمة: لا VALUE من غير أودز وEdge وCLV. اذكر وقت البيانات لو موجود. كن مختصرًا وواضحًا.`;
 
 async function openAICompatible(url: string, key: string, model: string, message: string, context: unknown, extraHeaders={}) {
@@ -92,7 +92,7 @@ Deno.serve(async (req) => {
   for(const name of order){
     try{
       const answer=await providers[name](message,body.context||{});
-      if(answer.trim()) return json({answer,provider:name,build:"BUILD238"});
+      if(answer.trim()) return json({answer,provider:name,build:"BUILD262"});
       errors.push(`${name}: empty`);
     }catch(e){ errors.push(`${name}: ${String(e).slice(0,160)}`); }
   }

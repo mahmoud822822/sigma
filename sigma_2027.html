@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>سيجما 2027</title>
+<meta name="sigma-build" content="BUILD262">
 <style>
 body{margin:0;background:#070b14;color:#eef4ff;font-family:system-ui,sans-serif}
 header{position:sticky;top:0;background:#0b1220;padding:14px;border-bottom:1px solid #22304d;z-index:2}
@@ -13,7 +14,10 @@ input,select{width:100%;box-sizing:border-box;padding:11px;border-radius:10px;bo
 main{padding:12px;max-width:900px;margin:auto}.card{background:#101a2c;border:1px solid #22304d;border-radius:16px;padding:14px;margin:0 0 12px}
 .meta{color:#9fb3cf;font-size:13px}.teams{font-size:19px;font-weight:800;margin:7px 0}.score{color:#ffd166;font-weight:800}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0}.box{background:#0b1220;border-radius:10px;padding:8px;text-align:center;font-size:13px}
-.best{color:#7CFC9A;font-weight:700}.decision{color:#ffb3b3;font-weight:700}details{margin-top:10px}summary{cursor:pointer;color:#8ec5ff;font-weight:700}
+.best{color:#7dd3fc;font-weight:700}.decision{color:#ffb3b3;font-weight:700}details{margin-top:10px}summary{cursor:pointer;color:#8ec5ff;font-weight:700}
+.s262-abstain{background:rgba(127,29,29,.28);border:1px solid rgba(248,113,113,.55);border-radius:10px;padding:9px 11px;color:#fecaca;font-weight:800;line-height:1.7;margin-bottom:8px;direction:ltr;text-align:left;white-space:pre-wrap}
+.s262-badge{display:inline-block;margin:4px 0;padding:3px 8px;border-radius:999px;border:1px solid rgba(245,158,11,.6);background:rgba(245,158,11,.14);color:#fde68a;font-size:12px;font-weight:800}
+.s262-badge.fallback{border-color:rgba(148,163,184,.55);background:rgba(148,163,184,.14);color:#e2e8f0}
 .op{border-top:1px solid #22304d;padding:8px 0;line-height:1.7}.op b{color:#ffd166}.reason{color:#a9bad3;font-size:13px}
 a{color:#8ec5ff}
 </style>
@@ -25,24 +29,58 @@ a{color:#8ec5ff}
 <div class="controls">
 <input id="q" placeholder="ابحث عن فريق">
 <select id="league"><option value="">كل الدوريات</option></select>
-<select id="decision"><option value="">كل القرارات</option><option>ABSTAIN</option><option>NEED_SOURCE - توقع مش رهان</option><option>توقع مش رهان آمن</option></select>
+<select id="decision"><option value="">كل القرارات</option><option>ABSTAIN</option></select>
 <a href="index.html">رجوع لسيجما</a>
 </div>
 </header>
 <main id="app"></main>
 <script>
 let DATA={matches:[],leagues:{},missing_leagues_need_source:[]};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function sanitizeText(v){
+ return String(v==null?'':v)
+  .replace(/القيمة\s*و\s*CLV/g,'تقييم السوق النموذجي')
+  .replace(/توقع\s*مش\s*رهان(?:\s*آمن)?/g,'ABSTAIN / NO SAFE BET')
+  .replace(/رهان\s*آمن/g,'ABSTAIN / NO SAFE BET')
+  .replace(/أودز\s*عادل\s*(\d+(?:\.\d+)?)/g,'احتمال نموذجي مكافئ $1 (ليست أودز مراهن)')
+  .replace(/أودز\s*عادل/g,'احتمال نموذجي مكافئ (ليست أودز مراهن)')
+  .replace(/الأأمن/g,'أعلى احتمال نموذجي')
+  .replace(/أأمن/g,'أعلى احتمالًا نموذجيًا')
+  .replace(/وحد\s*الأمان/g,'عتبة النموذج')
+  .replace(/حد\s*الأمان/g,'عتبة النموذج')
+  .replace(/مساحة\s*أمان/g,'هامش نموذجي')
+  .replace(/مضمون(?:ة)?/g,'نموذجي')
+  .replace(/ضمان(?:اً|ا)?/g,'توصية')
+  .replace(/\bVALUE\b/gi,'تقييم نموذجي')
+  .replace(/\bEDGE\b/gi,'تفوق نموذجي')
+  .replace(/\bCLV\b/gi,'تغير سعري')
+  .replace(/آمن/g,'نموذجي')
+  .replace(/أمان/g,'استقرار نموذجي');
+}
+const esc=s=>sanitizeText(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function isFallback2027(m){
+ const p=m&&m.probabilities||{};
+ const same=[p.home,p.draw,p.away].every((v,i)=>Math.abs(Number(v)-[48.2,25.0,26.8][i])<0.05);
+ const elo=m&&m.elo||{};
+ const defElo=Math.abs(Number(elo.home)-1500)<0.6&&Math.abs(Number(elo.away)-1500)<0.6;
+ return same&&defElo;
+}
+const RAW_NOTE_262='النسب المعروضة احتمالات نموذج خام فقط وليست توصيات — مفيش أودز حقيقية.';
 function render(){
  const q=document.getElementById('q').value.trim().toLowerCase();
  const league=document.getElementById('league').value;
  const decision=document.getElementById('decision').value;
- const rows=DATA.matches.filter(m=>(!league||m.league===league)&&(!decision||m.decision===decision)&&(!q||(m.home+' '+m.away+' '+m.league).toLowerCase().includes(q)));
- document.getElementById('app').innerHTML=rows.length?rows.map(m=>`
- <article class="card">
-  <div class="meta">${esc(m.date)} - ${esc(m.league)} - ${m.verified?'ماتش موثق':'NEED_SOURCE'}</div>
+ const rows=DATA.matches.filter(m=>(!league||m.league===league)&&(!decision||'ABSTAIN'===decision)&&(!q||(m.home+' '+m.away+' '+m.league).toLowerCase().includes(q)));
+ document.getElementById('app').innerHTML=rows.length?rows.map(m=>{const fallback=isFallback2027(m);return `
+ <article class="card" data-fallback="${fallback?'1':'0'}">
+  <div class="s262-abstain">ABSTAIN / NO SAFE BET
+${esc(RAW_NOTE_262)}</div>
+  <div class="meta">${esc(m.date)} - ${esc(m.league)} - ${m.verified?'مصدر موثق':'بدون مصدر موثق'} - BUILD262</div>
+  ${fallback?'<div class="s262-badge fallback">⚠️ بيانات غير كافية · متوسط دوري — مش تحليل خاص بالفريقين</div>':''}
   <div class="teams">${esc(m.home)} ضد ${esc(m.away)}</div>
-  <div>النتيجة الأقرب <span class="score">${esc(m.prediction)}</span> - الثقة ${esc(m.confidence)}%</div>
+  <div class="decision">ABSTAIN / NO SAFE BET — احتمال نموذجي خام، مش توصية</div>
+  ${fallback
+   ? '<div class="reason">⚠️ بيانات غير كافية · متوسط دوري — الاحتمالات دي عامة ومش تحليل خاص بالفريقين، فمش هتتعرض كتحليل للفرق.</div>'
+   : `<div>النتيجة الأقرب <span class="score">${esc(m.prediction)}</span> - احتمال نموذجي ${esc(m.confidence)}%</div>
   <div class="grid">
    <div class="box">بيت<br><b>${esc(m.probabilities.home)}%</b></div>
    <div class="box">تعادل<br><b>${esc(m.probabilities.draw)}%</b></div>
@@ -53,14 +91,13 @@ function render(){
    <div class="box">Under 3.5<br><b>${esc(m.probabilities.under_3_5)}%</b></div>
    <div class="box">Elo<br><b>${esc(Math.round(m.elo.home))} - ${esc(Math.round(m.elo.away))}</b></div>
   </div>
-  <div class="best">الأضمن حسابيا: ${esc(m.best_safe.label)} - ${esc(m.best_safe.probability)}%</div>
-  <div class="decision">${esc(m.decision)}</div>
+  <div class="best">أعلى احتمال خام: ${esc((m.highest_model_prob||m.best_safe||{}).label||'')} - ${esc((m.highest_model_prob||m.best_safe||{}).probability||'')}%${Number((m.highest_model_prob||m.best_safe||{}).probability||0)>90?' <span class="s262-badge">⚠️ سوق مشبع / شبه مؤكد</span>':''}</div>
   <details><summary>كل الآراء والأسباب</summary>
-   ${m.opinions.map(o=>`<div class="op"><b>${esc(o.agent)}:</b> ${esc(o.text)}<div class="reason">السبب: ${esc(o.reason)}</div></div>`).join('')}
-  </details>
- </article>`).join(''):'<div class="card">مفيش ماتشات مطابقة. الدوريات الناقصة محتاجة مصدر حقيقي، ومش هنخترع ماتشات.</div>';
+   ${(m.opinions||[]).filter(o=>!/أخبار|news/i.test(String(o.agent||''))&&!/SOURCE_MISSING/i.test(String(o.text||'')+String(o.reason||''))).map(o=>`<div class="op"><b>${esc(o.agent)}:</b> ${esc(o.text)}<div class="reason">السبب: ${esc(o.reason)}</div></div>`).join('')}
+  </details>`}
+ </article>`;}).join(''):'<div class="card">مفيش ماتشات مطابقة. الدوريات الناقصة محتاجة مصدر حقيقي، ومش هنخترع ماتشات.</div>';
 }
-fetch('data/predictions_next_year.json?ts='+Date.now()).then(r=>r.json()).then(d=>{
+fetch('data/predictions_next_year.json?v=262').then(r=>r.json()).then(d=>{
  DATA=d;
  document.getElementById('summary').textContent='الماتشات: '+d.count+' - موثق: '+d.verified_count+' - NEED_SOURCE: '+d.need_source_count+' - دوريات ناقصة: '+(d.missing_leagues_need_source||[]).join('، ');
  const sel=document.getElementById('league');

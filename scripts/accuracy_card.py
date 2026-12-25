@@ -80,7 +80,7 @@ def add_market(market, correct, total, accuracy, source):
         "total": int(total_n) if total_n else 0,
         "accuracy": round(acc_n, 1) if acc_n is not None else None,
         "source": source,
-        "sample_status": "no_sample" if not total_n else ("small_sample" if total_n < 30 else "usable_sample"),
+        "sample_status": "no_sample" if not total_n else ("small_sample" if total_n < 30 else "old_archive_overlapping"),
     }
     old = found.get(key)
     if not old or item["total"] > old["total"]:
@@ -144,7 +144,7 @@ for path in DATA.glob("*.csv"):
     for key, (correct, total) in grouped.items():
         add_market(key, correct, total, None, path.name)
 
-# BUILD260_SIGMA_ACCURACY_SOURCE
+# BUILD262_SIGMA_ACCURACY_SOURCE
 archive_main = {}
 legacy_winner = {}
 sigma_accuracy_path = DATA / "sigma_accuracy.json"
@@ -179,8 +179,8 @@ if sigma_accuracy_path.exists():
                     "correct": int(hits) if hits is not None else None,
                     "total": int(total),
                     "accuracy": round(accuracy, 1) if accuracy is not None else None,
-                    "source": "sigma_accuracy.json archive.by_kind." + kind,
-                    "sample_status": "small_sample" if total < 30 else "usable_sample",
+                    "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
+                    "sample_status": "small_sample" if total < 30 else "overlapping_old_archive",
                 }
         print("SIGMA_ACCURACY_SOURCE_OK", {"main": archive_main, "legacy_winner": legacy_winner})
     except Exception as e:
@@ -208,7 +208,7 @@ for key, label in DEFAULT_MARKETS:
 legacy_correct = sum(m["correct"] or 0 for m in markets)
 legacy_total = sum(m["total"] or 0 for m in markets)
 output = {
-    "build": "BUILD260",
+    "build": "BUILD262",
     "generated_at": datetime.now(timezone.utc).isoformat(),
     "owner": "🧠 Mahmoud Emad",
     "archive_main": archive_main,

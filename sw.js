@@ -1,12 +1,12 @@
-const CACHE = "sigma-v261";
+const CACHE = "sigma-v262";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./style.css",
-  "./sigma_ai.css?v=261",
-  "./app.js?v=261",
-  "./sigma_ai_config.js?v=261",
-  "./sigma_ai.js?v=261",
+  "./sigma_ai.css?v=262",
+  "./app.js?v=262",
+  "./sigma_ai_config.js?v=262",
+  "./sigma_ai.js?v=262",
   "./manifest.json",
   "./predictions.json",
   "./data/ai_context.json",

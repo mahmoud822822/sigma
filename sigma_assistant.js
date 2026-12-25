@@ -33,7 +33,7 @@
     <h3>مساعد سيجما الذكي</h3>
     <div class="sigma-ai-quick">
       <button data-q="ملخص اليوم">ملخص اليوم</button>
-      <button data-q="أأمن اختيارات اليوم">أأمن اختيارات</button>
+      <button data-q="أعلى احتمالات اليوم">أعلى الاحتمالات</button>
       <button data-q="أعلى ذكاء اليوم">أعلى ذكاء</button>
       <button data-q="التعلم والدقة">التعلم</button>
       <button data-q="آخر النتائج">النتائج</button>
@@ -50,7 +50,38 @@
   const logEl = panel.querySelector('#sigmaAiLog');
   const input = panel.querySelector('#sigmaAiInput');
 
-  function say(text) { logEl.textContent = text; }
+  function cleanText(v) {
+    return String(v == null ? '' : v)
+      .replace(/القيمة\s*و\s*CLV/g, 'تقييم السوق النموذجي')
+      .replace(/أودز\s*عادل\s*(\d+(?:\.\d+)?)/g, 'احتمال نموذجي مكافئ $1 (ليست أودز مراهن)')
+      .replace(/أودز\s*عادل/g, 'احتمال نموذجي مكافئ (ليست أودز مراهن)')
+      .replace(/الأأمن/g, 'أعلى احتمال نموذجي')
+      .replace(/أأمن/g, 'أعلى احتمالًا نموذجيًا')
+      .replace(/وحد\s*الأمان/g, 'عتبة النموذج')
+      .replace(/حد\s*الأمان/g, 'عتبة النموذج')
+      .replace(/مساحة\s*أمان/g, 'هامش نموذجي')
+      .replace(/توقع\s*مش\s*رهان(?:\s*آمن)?/g, 'ABSTAIN / NO SAFE BET')
+      .replace(/رهان\s*آمن/g, 'ABSTAIN / NO SAFE BET')
+      .replace(/مضمون(?:ة)?/g, 'نموذجي')
+      .replace(/ضمان(?:اً|ا)?/g, 'توصية')
+      .replace(/\bVALUE\b/gi, 'تقييم نموذجي')
+      .replace(/\bEDGE\b/gi, 'تفوق نموذجي')
+      .replace(/\bCLV\b/gi, 'تغير سعري')
+      .replace(/\bprofit\b/gi, 'نتيجة نموذجية')
+      .replace(/الاستنتاج من الداتا والأخبار/g, 'الاستنتاج من الداتا فقط')
+      .replace(/آمن/g, 'نموذجي')
+      .replace(/أمان/g, 'استقرار نموذجي');
+  }
+  const RAW_NOTE_262 = 'النسب المعروضة احتمالات نموذج خام فقط وليست توصيات — مفيش أودز حقيقية.';
+  function ensureAbstain262(text) {
+    const t = cleanText(text);
+    if (/^\s*ABSTAIN \/ NO SAFE BET/.test(t)) {
+      return t.indexOf(RAW_NOTE_262) >= 0 ? t : t.replace(/^\s*ABSTAIN \/ NO SAFE BET\s*/, 'ABSTAIN / NO SAFE BET\n' + RAW_NOTE_262 + '\n\n');
+    }
+    return 'ABSTAIN / NO SAFE BET\n' + RAW_NOTE_262 + '\n\n' + t;
+  }
+  window.SIGMA_ASSISTANT_BUILD = 'BUILD262';
+  function say(text) { logEl.textContent = ensureAbstain262(text); }
   function arr(x) { return Array.isArray(x) ? x : (x.cards || x.matches || x.results || []); }
   function dateStr(offset) {
     const d = new Date(); d.setDate(d.getDate() + (offset || 0));
@@ -62,7 +93,7 @@
     try { cards = arr(await (await fetch('data/cards_simple.json?v=' + Date.now())).json()); } catch (e) {}
     try { learning = await (await fetch('data/sigma_learning.json?v=' + Date.now())).json(); } catch (e) {}
     try { results = arr(await (await fetch('data/results_updates.json?v=' + Date.now())).json()); } catch (e) {}
-    say('جاهز. قريت ' + cards.length + ' ماتش من كروت سيجما.\nاسأل: ملخص اليوم، أأمن اختيارات، اسم فريق، أو ليه اخترت فريق معين؟');
+    say('جاهز. قريت ' + cards.length + ' ماتش من كروت سيجما.\nاسأل: ملخص اليوم، أعلى احتمالات خام، اسم فريق، أو ليه اخترت فريق معين؟');
   }
   function home(c) { return c.home || c.team1 || c.home_team || ''; }
   function away(c) { return c.away || c.team2 || c.away_team || ''; }
@@ -82,17 +113,25 @@
   }
   function line(c) {
     const b = best(c);
+    const fb = isFallbackCard(c);
     return (c.date || '') + ' ' + (c.time || '') + ' | ' + home(c) + ' ضد ' + away(c) +
-      (b ? '\n   ' + label(b) + ' | احتمال ' + prob(b).toFixed(1) + '% | ذكاء ' + score(b, c).toFixed(1) + ' | ' + risk(b, c) : '');
+      (fb ? '\n   ⚠️ بيانات غير كافية · متوسط دوري — احتمالات عامة ومش تحليل خاص بالفريقين' : '') +
+      (b ? '\n   ' + label(b) + ' | احتمال خام ' + prob(b).toFixed(1) + '% | ذكاء ' + score(b, c).toFixed(1) + ' | ' + risk(b, c) : '') +
+      '\n   ABSTAIN / NO SAFE BET';
   }
   function top(list, n) {
     return list.map(c => [c, best(c)]).filter(x => x[1])
       .sort((a, b) => (score(b[1], b[0]) - score(a[1], a[0])) || (prob(b[1]) - prob(a[1])))
       .slice(0, n || 5).map(x => line(x[0])).join('\n\n');
   }
-  function isSafe(c) {
-    const s = JSON.stringify(c).toLowerCase();
-    return s.includes('"safe"') || s.includes('آمن') || s.includes('امن');
+  function isFallbackCard(c) {
+    const p = c && c.probabilities || c && c.probs || null;
+    if (!p) return false;
+    const arr = Array.isArray(p) ? p : [p.home, p.draw, p.away];
+    const same = [48.2, 25.0, 26.8].every((v, i) => Math.abs(Number(arr[i]) - v) < 0.05);
+    const elo = c && c.elo || null;
+    const defElo = elo && Math.abs(Number(elo.home) - 1500) < 0.6 && Math.abs(Number(elo.away) - 1500) < 0.6;
+    return same && defElo;
   }
   function explain(c) {
     const b = best(c);
@@ -100,8 +139,23 @@
     const fields = ['lam_h','lam_a','lambda_home','lambda_away','expected_home','expected_away','ph','pd','pa','reason','why','analysis'];
     fields.forEach(k => { if (c[k] !== undefined) out += '\n' + k + ': ' + c[k]; });
     if (b) fields.forEach(k => { if (b[k] !== undefined) out += '\n' + k + ': ' + b[k]; });
-    if (learning) out += '\nالتعلم: ' + (learning.history_rows || '') + ' مباراة | الدقة ' + (learning.accuracy || '') + ' | rho ' + (learning.best_rho ?? '');
+    if (learning) {
+      const st = learningStats() || {};
+      out += '\nالتعلم: ' + (st.n != null ? st.n : '') + ' مباراة | الدقة ' +
+        (st.acc != null ? st.acc.toFixed(2) + '% (n=' + st.n + (st.small ? ' • عينة صغيرة' : '') + ')' : 'غير متاحة') +
+        ' | rho ' + (st.rho ?? '');
+    }
     return out;
+  }
+  function learningStats() {
+    if (!learning) return null;
+    const variants = learning.variants || {};
+    const chosen = variants[learning.best_rho] || variants[String(learning.best_rho)] || Object.values(variants)[0] || null;
+    const n = Number(chosen && chosen.n != null ? chosen.n : learning.history_rows);
+    const rawAcc = chosen && chosen.accuracy != null ? Number(chosen.accuracy) : Number(learning.accuracy);
+    let acc = Number.isFinite(rawAcc) ? rawAcc : null;
+    if (acc != null && acc <= 1) acc *= 100;
+    return { n: Number.isFinite(n) ? n : null, acc, small: Number.isFinite(n) && n < 30, rho: learning.best_rho ?? null };
   }
   function answer(raw) {
     const q = String(raw || '').trim();
@@ -110,10 +164,12 @@
     const tomorrow = cards.filter(c => c.date === dateStr(1));
 
     if (s.includes('تعلم') || s.includes('دقة') || s.includes('rho')) {
-      if (!learning) return 'ملف التعلم مش متاح دلوقتي.';
-      let acc = Number(learning.accuracy || 0); if (acc <= 1) acc *= 100;
+      if (!learning) return 'ملف التعلم مش متاح دلوقتي — دقة الأرشيف القديم من 9 ماتشات مش معايرة مقفولة.';
+      const st = learningStats();
+      if (!st || st.acc == null || st.n == null) return 'مفيش عينة دقة متاحة في ملف التعلم لحد دلوقتي، فمش هعرض نسبة بدون n.';
       return 'تعلم سيجما:\nمباريات تاريخية: ' + (learning.history_rows || '') +
-        '\nالدقة: ' + acc.toFixed(2) + '\nrho: ' + (learning.best_rho ?? '') +
+        '\nالدقة: ' + st.acc.toFixed(2) + '%\nحجم العينة: n=' + st.n + (st.small ? ' • عينة صغيرة' : '') +
+        '\nrho: ' + (st.rho ?? '') +
         '\nآخر تعلم: ' + (learning.generated_at || '');
     }
     if (s.includes('نتائج') || s.includes('انتهت') || s.includes('خلصت')) {
@@ -139,7 +195,7 @@
     if (needle) {
       teamCards = cards.filter(c => (home(c) + ' ' + away(c)).toLowerCase().includes(needle));
     } else {
-      const stop = ['ليه','اخترت','ماتش','مباراة','اليوم','بكرة','غدا','أفضل','افضل','أأمن','امن','ملخص','سيجما','اسأل','اشرح','سبب'];
+      const stop = ['ليه','اخترت','ماتش','مباراة','اليوم','بكرة','غدا','أفضل','افضل','أأمن','امن','ملخص','سيجما','اسأل','اشرح','سبب','أعلى','احتمالات','اختيارات'];
       const words = s.split(/\s+/).filter(w => w.length > 2 && !stop.includes(w));
       if (words.length) teamCards = cards.filter(c => words.some(w => (home(c) + ' ' + away(c)).toLowerCase().includes(w)));
     }
@@ -153,20 +209,17 @@
     }
 
     if (s.includes('بكرة') || s.includes('غدا') || s.includes('غدًا')) {
-      return 'بكرة عند سيجما ' + tomorrow.length + ' ماتش.\n\nأعلى اختيارات:\n\n' + (top(tomorrow, 5) || 'مفيش اختيارات متاحة.');
+      return 'بكرة عند سيجما ' + tomorrow.length + ' ماتش.\n\nأعلى احتمالات خام:\n\n' + (top(tomorrow, 5) || 'مفيش اختيارات متاحة.');
     }
-    if (s.includes('أأمن') || s.includes('امن') || s.includes('آمن') || s.includes('أفضل') || s.includes('افضل') || s.includes('ذكاء')) {
-      const safe = today.filter(isSafe);
-      const list = safe.length ? safe : today;
-      return (safe.length ? 'أأمن اختيارات اليوم:\n\n' : 'مفيش آمن صريح النهاردة، دي أعلى اختيارات اليوم:\n\n') +
-        (top(list, 5) || 'مفيش ماتشات النهاردة في الكروت.');
-    }
-    if (s.includes('ملخص') || s.includes('اليوم') || !q) {
-      return 'ملخص اليوم: ' + today.length + ' ماتش | آمن: ' + today.filter(isSafe).length +
-        ' | بكرة: ' + tomorrow.length + ' ماتش\n\nأعلى اختيارات النهاردة:\n\n' +
+    if (s.includes('أأمن') || s.includes('امن') || s.includes('آمن') || s.includes('أفضل') || s.includes('افضل') || s.includes('ذكاء') || s.includes('توصية') || s.includes('أعلى')) {
+      return 'أعلى الاحتمالات الخام (نموذج فقط — ABSTAIN / NO SAFE BET):\n\n' +
         (top(today, 5) || 'مفيش ماتشات النهاردة في الكروت.');
     }
-    return 'مش لاقي الفريق أو السؤال ده في كروت سيجما الحالية.\nجرب: ملخص اليوم، أأمن اختيارات، الأهلي، ليه اخترت الزمالك؟';
+    if (s.includes('ملخص') || s.includes('اليوم') || !q) {
+      return 'ملخص اليوم: ' + today.length + ' ماتش | بكرة: ' + tomorrow.length + ' ماتش\n\nأعلى الاحتمالات الخام النهاردة (نموذج فقط — ABSTAIN / NO SAFE BET):\n\n' +
+        (top(today, 5) || 'مفيش ماتشات النهاردة في الكروت.');
+    }
+    return 'مش لاقي الفريق أو السؤال ده في كروت سيجما الحالية.\nجرب: ملخص اليوم، أعلى احتمالات خام، الأهلي، ليه اخترت الزمالك؟';
   }
 
   btn.onclick = async () => {

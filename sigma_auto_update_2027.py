@@ -1,4 +1,4 @@
-import json, os, re, math, glob, shutil, hashlib
+import json, os, re, math, glob, shutil, hashlib, unicodedata
 from datetime import date, datetime, timedelta
 
 TODAY = date.today()
@@ -85,11 +85,57 @@ def parse_date(v):
     return None
 
 def norm(s):
-    s = str(s or "").lower()
-    s = s.replace("vitória sc", "vitória guimarães").replace("man utd", "manchester united").replace("man city", "manchester city")
-    s = re.sub(r"\b(fc|afc|cf|sc|club)\b", " ", s)
+    s = unicodedata.normalize("NFKD", str(s or "").lower())
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    aliases = [
+        (r"\bvitoria\s+(sc|de\s+guimaraes)\b", "vitoria guimaraes"),
+        (r"\b(man\s+utd|man\s+united|manchester\s+utd)\b", "manchester united"),
+        (r"\bman\s+city\b", "manchester city"),
+        (r"\bsport\s+lisboa\s+e\s+benfica\b", "benfica"),
+        (r"\bsporting\s+cp\b", "sporting clube de portugal"),
+        (r"\b(club\s+)?atletico\s+(de\s+)?madrid\b", "atletico madrid"),
+        (r"\b(fc\s+)?internazionale\s+milano\b", "internazionale"),
+        (r"\binter\s+milan\b", "internazionale"),
+        (r"\b(paris\s+saint[\s-]+germain|psg)\b", "paris sg"),
+        (r"\b(fc\s+)?bayern\s+munchen\b", "bayern munich"),
+    ]
+    for pat, rep in aliases:
+        s = re.sub(pat, rep, s)
+    s = re.sub(r"\b(fc|afc|cf|sc|ac|cd|cs|gd|rc|ud|ss|ssc|club|clube|de)\b", " ", s)
     s = re.sub(r"[^0-9a-z\u0600-\u06ff]+", "", s)
     return s
+
+def source_priority_rank(source, source_file, verified=False):
+    src = str(source or "").lower()
+    sf = str(source_file or "").lower()
+    if "source_named_football_data" in src or "football-data" in src or "football_data" in src or "football-data" in sf:
+        return 400
+    if "openfootball" in src or "openfootball" in sf:
+        return 200
+    if "canonical" in src or "predictions_2027_clean" in sf:
+        return 100
+    if verified or "source_named_" in src or src.startswith("http") or any(t in src for t in ["pitchapi", "openligadb", "espn", "api-football"]):
+        return 300
+    return 50
+
+def is_abstain_forced():
+    health = load("data/health.json", {}) or {}
+    cal = load("data/ledger/calibration.json", {}) or {}
+    locked_settled = health.get("locked_settled")
+    if locked_settled is None and isinstance(cal, dict):
+        locked_settled = ((cal.get("locked") or {}).get("settled_matches"))
+    locked_num = num(locked_settled)
+    no_locked = locked_num is None or locked_num <= 0
+    has_real_odds = False
+    odds_path = "data/odds.csv"
+    if os.path.exists(odds_path):
+        try:
+            with open(odds_path, encoding="utf-8-sig") as f:
+                lines = [ln.strip() for ln in f if ln.strip()]
+            has_real_odds = len(lines) > 1
+        except Exception:
+            has_real_odds = False
+    return no_locked or not has_real_odds, locked_settled, has_real_odds
 
 def team_name(v):
     if isinstance(v, str):
@@ -311,8 +357,9 @@ def walk(x, depth=0):
         for item in x:
             yield from walk(item, depth + 1)
 
-fixtures = {}
+fixtures_by_match = {}
 source_counts = {}
+DEDUPE_WINDOW_DAYS = 14
 for path in sorted(glob.glob("data/*.json")):
     name = os.path.basename(path).lower()
     if any(t in name for t in BLACK):
@@ -336,16 +383,36 @@ for path in sorted(glob.glob("data/*.json")):
         league = league_canonical(league_raw)
         source = str(first(item, ["source", "source_url", "url"]) or "")
         source_file = str(item.get("source_file") or path)
-        verified = bool(item.get("verified")) or source.startswith("http") or any(t in source.lower() for t in ["api-football", "football-data", "openligadb", "openfootball", "espn"])
+        verified = bool(item.get("verified")) or source.startswith("http") or any(t in source.lower() for t in ["api-football", "football-data", "openligadb", "openfootball", "espn", "pitchapi"])
         if is_fake_text(source) or is_fake_text(source_file):
             continue
         evidence = str(first(item, ["evidenceAr", "evidenceEn", "evidence"]) or "")
         quality = (4 if verified else 0) + (2 if evidence else 0) + (1 if "NEED_SOURCE" not in league else 0) + (2 if os.path.basename(source_file) in ["matches.json", "sigma_matches.json", "pending.json"] else 0)
-        key = d.isoformat() + "|" + norm(h) + "|" + norm(a)
-        rec = {"date": d.isoformat(), "league": league, "league_raw": league_raw, "home": h, "away": a, "source": source, "source_file": source_file, "verified": verified, "evidence": evidence[:300], "lineup_confirmed": bool(item.get("lineup_confirmed")), "_quality": quality}
-        if key not in fixtures or quality > fixtures[key]["_quality"]:
-            fixtures[key] = rec
+        priority = source_priority_rank(source, source_file, verified)
+        time_str = str(first(item, ["time", "kickoff_time"]) or "").strip()
+        rec_rank = (priority, 1 if time_str else 0, d.isoformat(), quality)
+        match_id = league + "|" + norm(h) + "|" + norm(a)
+        rec = {"date": d.isoformat(), "time": time_str, "league": league, "league_raw": league_raw, "home": h, "away": a, "source": source, "source_file": source_file, "verified": verified, "evidence": evidence[:300], "lineup_confirmed": bool(item.get("lineup_confirmed")), "_quality": quality, "_rank": rec_rank, "_date_obj": d}
+        bucket = fixtures_by_match.setdefault(match_id, [])
+        dup_idx = None
+        for idx, existing in enumerate(bucket):
+            if abs((existing["_date_obj"] - d).days) <= DEDUPE_WINDOW_DAYS:
+                dup_idx = idx
+                break
+        if dup_idx is None:
+            bucket.append(rec)
             source_counts[source_file] = source_counts.get(source_file, 0) + 1
+        elif rec_rank > bucket[dup_idx]["_rank"]:
+            bucket[dup_idx] = rec
+            source_counts[source_file] = source_counts.get(source_file, 0) + 1
+
+fixtures = {}
+for match_id, bucket in fixtures_by_match.items():
+    for rec in bucket:
+        key = rec["date"] + "|" + match_id
+        fixtures[key] = rec
+
+ABSTAIN_FORCED, LOCKED_SETTLED_VAL, HAS_REAL_ODDS = is_abstain_forced()
 
 def clamp(x, lo, hi):
     return max(lo, min(hi, x))
@@ -411,25 +478,29 @@ for fx in sorted(fixtures.values(), key=lambda x: (x["date"], x["league"], x["ho
     win_label = "فوز " + home if probs["home"] == confidence else "تعادل" if probs["draw"] == confidence else "فوز " + away
     candidates = [(win_label, confidence), ("Over 1.5", probs["over_1_5"]), ("Under 3.5", probs["under_3_5"])]
     best_label, best_prob = max(candidates, key=lambda x: x[1])
-    if not fx["verified"]:
-        decision = "NEED_SOURCE - توقع مش رهان"
-    elif confidence < 65:
+    source_status = "VERIFIED_SOURCE" if fx["verified"] else "SOURCE_MISSING"
+    if ABSTAIN_FORCED:
         decision = "ABSTAIN"
-    elif best_prob >= 85 and fx["lineup_confirmed"]:
-        decision = "قوي - يحتاج مراجعة أخيرة"
+        reason_parts = []
+        if LOCKED_SETTLED_VAL in (None, 0):
+            reason_parts.append("locked_settled=0")
+        if not HAS_REAL_ODDS:
+            reason_parts.append("no_real_odds")
+        decision_reason = "; ".join(reason_parts) or "model_only"
     else:
-        decision = "توقع مش رهان آمن"
+        decision = "ABSTAIN"
+        decision_reason = "model_only"
     opinions = [
         {"agent": "سيجما", "text": "النتيجة الأقرب " + best_score + "، أعلى احتمال " + win_label + " بنسبة " + str(confidence) + "%", "reason": "Elo " + home + " " + str(round(elo_h)) + " مقابل " + away + " " + str(round(elo_a))},
         {"agent": "بواسون", "text": "Lambda " + str(round(lam_h, 2)) + " - " + str(round(lam_a, 2)) + "، Over 2.5 بنسبة " + str(probs["over_2_5"]) + "%", "reason": "متوسط أهداف التاريخ " + str(avg_home) + " للبيت و " + str(avg_away) + " للضيف"},
         {"agent": "هجوم ودفاع", "text": "هجوم " + str(att_h) + "/" + str(att_a) + "، دفاع " + str(def_h) + "/" + str(def_a), "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"},
-        {"agent": "الداتا", "text": "المصدر " + fx["source_file"] + ("، موثق" if fx["verified"] else "، غير موثق NEED_SOURCE"), "reason": "مفيش تشكيل أو كورنرز مؤكدة من غير مصدر"},
-        {"agent": "الأخبار", "text": ("أخبار موثقة مربوطة: " + " | ".join(n["title"] for n in attached[:3])) if attached else "NEED_SOURCE", "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"},
-        {"agent": "جمهور وصحافة وسوشيال", "text": ("دليل محفوظ في الملف: " + fx["evidence"][:160]) if fx["evidence"] else "NEED_SOURCE", "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"},
-        {"agent": "الذهب", "text": "NO GOLD", "reason": "الذهب يحتاج 85% على الأقل وماتش موثق وتشكيل مؤكد"},
-        {"agent": "البرنامج", "text": decision, "reason": "الأضمن حسابيا " + best_label + " بنسبة " + str(best_prob) + "%"},
+        {"agent": "الداتا", "text": "المصدر " + fx["source_file"] + ("، موثق" if fx["verified"] else "، بدون مصدر موثق"), "reason": "حالة المصدر: " + source_status},
+        {"agent": "الأخبار", "text": ("أخبار موثقة مربوطة: " + " | ".join(n["title"] for n in attached[:3])) if attached else "SOURCE_MISSING", "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"},
+        {"agent": "جمهور وصحافة وسوشيال", "text": ("دليل محفوظ في الملف: " + fx["evidence"][:160]) if fx["evidence"] else "SOURCE_MISSING", "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"},
+        {"agent": "النموذج", "text": "ABSTAIN", "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"},
+        {"agent": "البرنامج", "text": decision, "reason": "أعلى احتمال نموذجي " + best_label + " بنسبة " + str(best_prob) + "% | " + decision_reason},
     ]
-    matches.append({"date": fx["date"], "league": fx["league"], "league_raw": fx["league_raw"], "home": home, "away": away, "source": fx["source"], "source_file": fx["source_file"], "verified": fx["verified"], "evidence": fx["evidence"], "lineup_confirmed": fx["lineup_confirmed"], "lineups": "مؤكدة" if fx["lineup_confirmed"] else "NEED_SOURCE", "corners": "NEED_SOURCE", "prediction": best_score, "confidence": confidence, "probabilities": probs, "lambda": {"home": round(lam_h, 3), "away": round(lam_a, 3)}, "elo": {"home": round(elo_h, 1), "away": round(elo_a, 1)}, "best_safe": {"label": best_label, "probability": best_prob}, "decision": decision, "news": attached, "opinions": opinions})
+    matches.append({"date": fx["date"], "time": fx.get("time", ""), "league": fx["league"], "league_raw": fx["league_raw"], "home": home, "away": away, "source": fx["source"], "source_file": fx["source_file"], "source_status": source_status, "verified": fx["verified"], "evidence": fx["evidence"], "lineup_confirmed": fx["lineup_confirmed"], "lineups": "مؤكدة" if fx["lineup_confirmed"] else "غير مؤكدة", "corners": "غير متاح", "prediction": best_score, "confidence": confidence, "probabilities": probs, "lambda": {"home": round(lam_h, 3), "away": round(lam_a, 3)}, "elo": {"home": round(elo_h, 1), "away": round(elo_a, 1)}, "highest_model_prob": {"label": best_label, "probability": best_prob}, "decision": decision, "reason": decision_reason, "news": attached, "opinions": opinions})
 
 leagues = {}
 by_year = {}
@@ -478,6 +549,7 @@ HTML = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>سيجما 2027</title>
+<meta name="sigma-build" content="BUILD262">
 <style>
 body{margin:0;background:#070b14;color:#eef4ff;font-family:system-ui,sans-serif}
 header{position:sticky;top:0;background:#0b1220;padding:14px;border-bottom:1px solid #22304d;z-index:2}
@@ -487,7 +559,10 @@ input,select{width:100%;box-sizing:border-box;padding:11px;border-radius:10px;bo
 main{padding:12px;max-width:900px;margin:auto}.card{background:#101a2c;border:1px solid #22304d;border-radius:16px;padding:14px;margin:0 0 12px}
 .meta{color:#9fb3cf;font-size:13px}.teams{font-size:19px;font-weight:800;margin:7px 0}.score{color:#ffd166;font-weight:800}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0}.box{background:#0b1220;border-radius:10px;padding:8px;text-align:center;font-size:13px}
-.best{color:#7CFC9A;font-weight:700}.decision{color:#ffb3b3;font-weight:700}details{margin-top:10px}summary{cursor:pointer;color:#8ec5ff;font-weight:700}
+.best{color:#7dd3fc;font-weight:700}.decision{color:#ffb3b3;font-weight:700}details{margin-top:10px}summary{cursor:pointer;color:#8ec5ff;font-weight:700}
+.s262-abstain{background:rgba(127,29,29,.28);border:1px solid rgba(248,113,113,.55);border-radius:10px;padding:9px 11px;color:#fecaca;font-weight:800;line-height:1.7;margin-bottom:8px;direction:ltr;text-align:left;white-space:pre-wrap}
+.s262-badge{display:inline-block;margin:4px 0;padding:3px 8px;border-radius:999px;border:1px solid rgba(245,158,11,.6);background:rgba(245,158,11,.14);color:#fde68a;font-size:12px;font-weight:800}
+.s262-badge.fallback{border-color:rgba(148,163,184,.55);background:rgba(148,163,184,.14);color:#e2e8f0}
 .op{border-top:1px solid #22304d;padding:8px 0;line-height:1.7}.op b{color:#ffd166}.reason{color:#a9bad3;font-size:13px}
 a{color:#8ec5ff}
 </style>
@@ -499,24 +574,58 @@ a{color:#8ec5ff}
 <div class="controls">
 <input id="q" placeholder="ابحث عن فريق">
 <select id="league"><option value="">كل الدوريات</option></select>
-<select id="decision"><option value="">كل القرارات</option><option>ABSTAIN</option><option>NEED_SOURCE - توقع مش رهان</option><option>توقع مش رهان آمن</option></select>
+<select id="decision"><option value="">كل القرارات</option><option>ABSTAIN</option></select>
 <a href="index.html">رجوع لسيجما</a>
 </div>
 </header>
 <main id="app"></main>
 <script>
 let DATA={matches:[],leagues:{},missing_leagues_need_source:[]};
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function sanitizeText(v){
+ return String(v==null?'':v)
+  .replace(/القيمة\s*و\s*CLV/g,'تقييم السوق النموذجي')
+  .replace(/توقع\s*مش\s*رهان(?:\s*آمن)?/g,'ABSTAIN / NO SAFE BET')
+  .replace(/رهان\s*آمن/g,'ABSTAIN / NO SAFE BET')
+  .replace(/أودز\s*عادل\s*(\d+(?:\.\d+)?)/g,'احتمال نموذجي مكافئ $1 (ليست أودز مراهن)')
+  .replace(/أودز\s*عادل/g,'احتمال نموذجي مكافئ (ليست أودز مراهن)')
+  .replace(/الأأمن/g,'أعلى احتمال نموذجي')
+  .replace(/أأمن/g,'أعلى احتمالًا نموذجيًا')
+  .replace(/وحد\s*الأمان/g,'عتبة النموذج')
+  .replace(/حد\s*الأمان/g,'عتبة النموذج')
+  .replace(/مساحة\s*أمان/g,'هامش نموذجي')
+  .replace(/مضمون(?:ة)?/g,'نموذجي')
+  .replace(/ضمان(?:اً|ا)?/g,'توصية')
+  .replace(/\bVALUE\b/gi,'تقييم نموذجي')
+  .replace(/\bEDGE\b/gi,'تفوق نموذجي')
+  .replace(/\bCLV\b/gi,'تغير سعري')
+  .replace(/آمن/g,'نموذجي')
+  .replace(/أمان/g,'استقرار نموذجي');
+}
+const esc=s=>sanitizeText(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function isFallback2027(m){
+ const p=m&&m.probabilities||{};
+ const same=[p.home,p.draw,p.away].every((v,i)=>Math.abs(Number(v)-[48.2,25.0,26.8][i])<0.05);
+ const elo=m&&m.elo||{};
+ const defElo=Math.abs(Number(elo.home)-1500)<0.6&&Math.abs(Number(elo.away)-1500)<0.6;
+ return same&&defElo;
+}
+const RAW_NOTE_262='النسب المعروضة احتمالات نموذج خام فقط وليست توصيات — مفيش أودز حقيقية.';
 function render(){
  const q=document.getElementById('q').value.trim().toLowerCase();
  const league=document.getElementById('league').value;
  const decision=document.getElementById('decision').value;
- const rows=DATA.matches.filter(m=>(!league||m.league===league)&&(!decision||m.decision===decision)&&(!q||(m.home+' '+m.away+' '+m.league).toLowerCase().includes(q)));
- document.getElementById('app').innerHTML=rows.length?rows.map(m=>`
- <article class="card">
-  <div class="meta">${esc(m.date)} - ${esc(m.league)} - ${m.verified?'ماتش موثق':'NEED_SOURCE'}</div>
+ const rows=DATA.matches.filter(m=>(!league||m.league===league)&&(!decision||'ABSTAIN'===decision)&&(!q||(m.home+' '+m.away+' '+m.league).toLowerCase().includes(q)));
+ document.getElementById('app').innerHTML=rows.length?rows.map(m=>{const fallback=isFallback2027(m);return `
+ <article class="card" data-fallback="${fallback?'1':'0'}">
+  <div class="s262-abstain">ABSTAIN / NO SAFE BET
+${esc(RAW_NOTE_262)}</div>
+  <div class="meta">${esc(m.date)} - ${esc(m.league)} - ${m.verified?'مصدر موثق':'بدون مصدر موثق'} - BUILD262</div>
+  ${fallback?'<div class="s262-badge fallback">⚠️ بيانات غير كافية · متوسط دوري — مش تحليل خاص بالفريقين</div>':''}
   <div class="teams">${esc(m.home)} ضد ${esc(m.away)}</div>
-  <div>النتيجة الأقرب <span class="score">${esc(m.prediction)}</span> - الثقة ${esc(m.confidence)}%</div>
+  <div class="decision">ABSTAIN / NO SAFE BET — احتمال نموذجي خام، مش توصية</div>
+  ${fallback
+   ? '<div class="reason">⚠️ بيانات غير كافية · متوسط دوري — الاحتمالات دي عامة ومش تحليل خاص بالفريقين، فمش هتتعرض كتحليل للفرق.</div>'
+   : `<div>النتيجة الأقرب <span class="score">${esc(m.prediction)}</span> - احتمال نموذجي ${esc(m.confidence)}%</div>
   <div class="grid">
    <div class="box">بيت<br><b>${esc(m.probabilities.home)}%</b></div>
    <div class="box">تعادل<br><b>${esc(m.probabilities.draw)}%</b></div>
@@ -527,12 +636,11 @@ function render(){
    <div class="box">Under 3.5<br><b>${esc(m.probabilities.under_3_5)}%</b></div>
    <div class="box">Elo<br><b>${esc(Math.round(m.elo.home))} - ${esc(Math.round(m.elo.away))}</b></div>
   </div>
-  <div class="best">الأضمن حسابيا: ${esc(m.best_safe.label)} - ${esc(m.best_safe.probability)}%</div>
-  <div class="decision">${esc(m.decision)}</div>
+  <div class="best">أعلى احتمال خام: ${esc((m.highest_model_prob||m.best_safe||{}).label||'')} - ${esc((m.highest_model_prob||m.best_safe||{}).probability||'')}%${Number((m.highest_model_prob||m.best_safe||{}).probability||0)>90?' <span class="s262-badge">⚠️ سوق مشبع / شبه مؤكد</span>':''}</div>
   <details><summary>كل الآراء والأسباب</summary>
-   ${m.opinions.map(o=>`<div class="op"><b>${esc(o.agent)}:</b> ${esc(o.text)}<div class="reason">السبب: ${esc(o.reason)}</div></div>`).join('')}
-  </details>
- </article>`).join(''):'<div class="card">مفيش ماتشات مطابقة. الدوريات الناقصة محتاجة مصدر حقيقي، ومش هنخترع ماتشات.</div>';
+   ${(m.opinions||[]).filter(o=>!/أخبار|news/i.test(String(o.agent||''))&&!/SOURCE_MISSING/i.test(String(o.text||'')+String(o.reason||''))).map(o=>`<div class="op"><b>${esc(o.agent)}:</b> ${esc(o.text)}<div class="reason">السبب: ${esc(o.reason)}</div></div>`).join('')}
+  </details>`}
+ </article>`;}).join(''):'<div class="card">مفيش ماتشات مطابقة. الدوريات الناقصة محتاجة مصدر حقيقي، ومش هنخترع ماتشات.</div>';
 }
 fetch('data/predictions_next_year.json?ts='+Date.now()).then(r=>r.json()).then(d=>{
  DATA=d;
