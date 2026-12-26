@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: sigma-auto-update
+  group: sigma-data-update
   cancel-in-progress: false
 jobs:
   update:
@@ -76,6 +76,7 @@ jobs:
             echo "لا تغيير حقيقي"
           else
             git commit -m "سيجما تحديث تلقائي نتائج وكروت حقيقية"
+            git pull --rebase origin main
             git push
           fi
       - name: سيجما مزامنة قاعدة البيانات

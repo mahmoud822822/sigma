@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: sigma-os
+  group: sigma-data-update
   cancel-in-progress: false
 jobs:
   sigma-os:
@@ -24,10 +24,11 @@ jobs:
         run: |
           git config user.name "sigma-os"
           git config user.email "sigma-os@users.noreply.github.com"
-          git add data/health.json data/ai_context.json data/model_lab.json data/value.json data/sigma_agents.json data/odds_template.csv
+          git add data/health.json data/ai_context.json data/model_lab.json data/value.json data/sigma_agents.json data/odds_template.csv data/accuracy_card.json
           if git diff --cached --quiet; then
             echo "No generated changes"
           else
-            git commit -m "BUILD233 Sigma OS status"
+            git commit -m "Sigma OS automated update"
+            git pull --rebase origin main
             git push
           fi
