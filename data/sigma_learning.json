@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-26T17:32:44.650251+00:00",
+  "generated_at": "2026-12-26T21:36:06.247353+00:00",
   "source": "data/sigma_history_merged.csv",
-  "history_rows": 10645,
+  "history_rows": 10651,
   "best_rho": 0.0,
   "variants": {
     "0.0": {
-      "n": 9061,
-      "logloss": 1.04562,
-      "brier": 0.62879,
-      "rps": 0.21929,
+      "n": 9067,
+      "logloss": 1.04571,
+      "brier": 0.62886,
+      "rps": 0.2193,
       "accuracy": 46.33
     },
     "-0.04": {
-      "n": 9061,
-      "logloss": 1.04563,
-      "brier": 0.62861,
-      "rps": 0.21926,
+      "n": 9067,
+      "logloss": 1.04572,
+      "brier": 0.62868,
+      "rps": 0.21927,
       "accuracy": 46.29
     },
     "-0.08": {
-      "n": 9061,
-      "logloss": 1.0461,
-      "brier": 0.62867,
-      "rps": 0.21927,
+      "n": 9067,
+      "logloss": 1.04618,
+      "brier": 0.62874,
+      "rps": 0.21928,
       "accuracy": 46.42
     },
     "-0.12": {
-      "n": 9061,
-      "logloss": 1.04702,
-      "brier": 0.62898,
-      "rps": 0.21932,
-      "accuracy": 46.37
+      "n": 9067,
+      "logloss": 1.0471,
+      "brier": 0.62904,
+      "rps": 0.21933,
+      "accuracy": 46.38
     }
   },
   "calibration_rho_-0.04": [
@@ -42,27 +42,27 @@
     },
     {
       "bin": "10-20",
-      "n": 2938,
+      "n": 2940,
       "predicted": 16.18,
-      "actual": 19.13
+      "actual": 19.15
     },
     {
       "bin": "20-30",
-      "n": 10821,
+      "n": 10827,
       "predicted": 25.46,
       "actual": 27.51
     },
     {
       "bin": "30-40",
-      "n": 5692,
+      "n": 5697,
       "predicted": 34.36,
-      "actual": 34.15
+      "actual": 34.14
     },
     {
       "bin": "40-50",
-      "n": 3540,
+      "n": 3544,
       "predicted": 44.61,
-      "actual": 40.34
+      "actual": 40.35
     },
     {
       "bin": "50-60",
@@ -78,9 +78,9 @@
     },
     {
       "bin": "70-80",
-      "n": 436,
-      "predicted": 74.15,
-      "actual": 73.17
+      "n": 437,
+      "predicted": 74.14,
+      "actual": 73.0
     },
     {
       "bin": "80-90",

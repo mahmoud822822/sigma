@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-26T17:32:35",
-  "count": 5685,
+  "generated_at": "2026-12-26T21:35:52",
+  "count": 5661,
   "by_year": {
-    "2026": 178,
+    "2026": 154,
     "2027": 5507
   },
   "leagues": {
-    "England": 73,
-    "PL": 73,
-    "الدوري الإنجليزي": 220,
-    "غير معروف - NEED_SOURCE": 1981,
+    "England": 67,
+    "PL": 67,
+    "الدوري الإنجليزي": 214,
+    "غير معروف - NEED_SOURCE": 1975,
     "الدوري البرتغالي": 172,
     "الدوري المصري": 50,
     "Championship": 276,
@@ -40,13 +40,13 @@
   "missing_leagues_need_source": [
     "دوري المؤتمر الأوروبي"
   ],
-  "verified_count": 3473,
-  "need_source_count": 2212,
-  "history_count": 3671,
+  "verified_count": 3467,
+  "need_source_count": 2194,
+  "history_count": 3677,
   "elo_teams": 617,
-  "pending_count": 20,
+  "pending_count": 14,
   "past_no_score_count": 19,
-  "results_added": 12,
+  "results_added": 6,
   "results_rejected": 129,
   "news_attached_matches": 0,
   "news_rejected": 0
