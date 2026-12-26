@@ -76,8 +76,8 @@ function satInfo262(prob,label){
  const api=window.SIGMA_UNIFIED_261;
  if(api&&typeof api.saturationInfo==='function')return api.saturationInfo({probability:prob,market:label||''});
  const p=Number(prob),l=String(label||'');
- const sat=(isFinite(p)&&p>90)||/(?:هانديكاب|handicap)/i.test(l)||/(?:ركنيات|كورنر|corners?)[^\n]*(?:أقل|تحت|under)[^\n]*11[.,]5/i.test(l)||/(?:أكثر|فوق|over)[^\n]*0[.,]5/i.test(l);
- return {saturated:sat,trivial:sat,reason:sat?'سوق مشبع / شبه مؤكد':''};
+ const high=isFinite(p)&&p>=90;const triv=/(?:هانديكاب|handicap)/i.test(l)&&/(?:\+\s*1[.,]5|1[.,]5\s*\+)/.test(l)||/(?:ركنيات|corners?)[^\n]*(?:تحت|under)[^\n]*1[.,]5/i.test(l)||/(?:فوق|over)[^\n]*0[.,]5/i.test(l);
+  return {saturated:high,trivial:triv,high:high,reason:high?'احتمال من 90%':(triv?'سوق تافه / شبه مؤكد':'')};
 }
 function modelClean262(v){
  const api=window.SIGMA_UNIFIED_261;
@@ -189,12 +189,12 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
  let goldenPool=matches.filter(m=>m.date>=goldenToday&&m.date<=goldenLimit&&!m.fallback);
  if(goldenPool.length<3)goldenPool=matches.filter(m=>m.date>=goldenToday&&!m.fallback);
  const goldenKind=p=>p.label.includes('BTTS')?'btts':p.label.includes('2.5')?'goals':'win';
- let goldenAll=goldenPool.map(m=>({m,p:bestPick(m)}))
+ const seenGold263=new Set();goldenPool=goldenPool.filter(m=>{const k=[m.date,[String(m.home||'').toLowerCase().replace(/\bfc\b/g,'').trim(),String(m.away||'').toLowerCase().replace(/\bfc\b/g,'').trim()].sort().join('|')].join('|');if(seenGold263.has(k))return false;seenGold263.add(k);return true;});let goldenAll=goldenPool.map(m=>({m,p:bestPick(m)}))
    .map(x=>Object.assign({},x,{sat:satInfo262(x.p.p,x.p.label)}))
    .sort((a,b)=>b.p.p-a.p.p||a.m.date.localeCompare(b.m.date));
- let goldenNormal=goldenAll.filter(x=>x.p.p>=65&&!x.sat.saturated);
- if(goldenNormal.length<3)goldenNormal=goldenAll.filter(x=>x.p.p>=60&&!x.sat.saturated);
- const goldenSat=goldenAll.filter(x=>x.sat.saturated&&x.p.p>=60).slice(0,4);
+ let goldenNormal=goldenAll.filter(x=>x.p.p>=65&&!(x.sat.saturated||x.sat.trivial));
+ if(goldenNormal.length<3)goldenNormal=goldenAll.filter(x=>x.p.p>=60&&!(x.sat.saturated||x.sat.trivial));
+ const goldenSat=goldenAll.filter(x=>(x.sat.saturated||x.sat.trivial)&&x.p.p>=60).slice(0,4);
  const golden=[],goldenLeagueCount={},goldenKindCount={};
  for(const x of goldenNormal){
    const lg=x.m.league||'',kd=goldenKind(x.p);
@@ -213,10 +213,10 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
  const goldenCombined=golden.slice(0,3).reduce((s,x)=>s*x.p.p/100,1);
  const goldenCardHtml=x=>{
    const m=x.m,p=x.p;
-   return '<div class="gold-card'+(x.sat&&x.sat.saturated?' sat':'')+'"><div><b>'+escHtml(name(m,'home'))+' × '+escHtml(name(m,'away'))+'</b></div>'
+   return '<div class="gold-card'+(x.sat&&(x.sat.saturated||x.sat.trivial)?' sat':'')+'"><div><b>'+escHtml(name(m,'home'))+' × '+escHtml(name(m,'away'))+'</b></div>'
       +'<div><small>'+escHtml(m.date)+' '+escHtml(m.time||'')+' · '+escHtml(league(m))+'</small></div>'
       +'<div>'+escHtml(modelClean262(p.label))+'</div><b>'+p.p+'%</b>'
-      +(x.sat&&x.sat.saturated?'<div><small>⚠️ سوق مشبع / شبه مؤكد: '+escHtml(x.sat.reason)+'</small></div>':'')
+      +(x.sat&&(x.sat.saturated||x.sat.trivial)?'<div><small>'+(x.sat.high?'⚠ سوق مشبع / شبه مؤكد: ':'⚠ سوق تافه / شبه مؤكد: ')+escHtml(x.sat.reason)+'</small></div>':'')
       +'<div><small>'+(lang==='ar'?'احتمال نموذج خام — مش توصية':'Raw model probability — not a recommendation')+'</small></div></div>';
  };
  $('#golden').innerHTML=abstainBlock262()
@@ -226,7 +226,7 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
      +'<div><small>'+(lang==='ar'?'احتمالات نموذج خام فقط — مفيش أودز حقيقية والقرار ABSTAIN / NO SAFE BET':'Raw model probabilities only — no real odds and decision ABSTAIN / NO SAFE BET')+'</small></div></div>'
    : '')
    + golden.map(goldenCardHtml).join('')
-   + (goldenSat.length?'<div class="gold-card" style="grid-column:1/-1"><div><b>'+(lang==='ar'?'⚠️ ترتيب منفصل: أسواق مشبعة / شبه مؤكدة (مش ضمن الورقة الأساسية)':'⚠️ Separate ranking: saturated markets (excluded from main sheet)')+'</b></div><div><small>'+(lang==='ar'?'الأسواق دي متكررة/شبه مؤكدة زي +1.5 هانديكاب أو فوق 0.5 هدف، فمعروضة هنا بتحذير ومش بتتصدر.':'Trivial markets are shown separately with a warning and do not lead the sheet.')+'</small></div></div>'+goldenSat.map(goldenCardHtml).join('')
+   + (goldenSat.length?'<div class="gold-card" style="grid-column:1/-1"><div><b>'+(lang==='ar'?'⚠️ ترتيب منفصل: أسواق مشبعة أو تافهة / شبه مؤكدة (مش ضمن الورقة الأساسية)':'⚠️ Separate ranking: saturated or trivial markets (excluded from main sheet)')+'</b></div><div><small>'+(lang==='ar'?'الأسواق دي متكررة/شبه مؤكدة زي +1.5 هانديكاب أو فوق 0.5 هدف، فمعروضة هنا بتحذير ومش بتتصدر.':'Trivial markets are shown separately with a warning and do not lead the sheet.')+'</small></div></div>'+goldenSat.map(goldenCardHtml).join('')
    : '')) || '<div class="gold-card">'+(lang==='ar'?'لا توجد احتمالات ذهبية خام في الجولة القادمة':'No raw golden probabilities in the next round')+'</div>';
  const rawQ=$('#search').value.trim(),q=rawQ.toLowerCase(),lf=$('#leagueFilter').value,df=$('#dateFilter').value,sf=$('#sortFilter').value,tf=$('#typeFilter').value;
  const dayStr=off=>sigmaCairoDate263(off);
@@ -243,7 +243,7 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
  if(sf==='confidence')list.sort((a,b)=>bestPick(b).p-bestPick(a).p);
  if(sf==='goals')list.sort((a,b)=>b.over25-a.over25);
  if(sf==='time')list.sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
- const shownList=list.slice(0,60);window.__sigmaListTotal263=list.length;
+ const seenList263=new Set();const deduped263=list.filter(m=>{const k=[m.date,[String(m.home||'').toLowerCase().replace(/\bfc\b/g,'').trim(),String(m.away||'').toLowerCase().replace(/\bfc\b/g,'').trim()].sort().join('|')].join('|');if(seenList263.has(k))return false;seenList263.add(k);return true;});const shownList=deduped263.slice(0,60);window.__sigmaListTotal263=deduped263.length;
  $('#matches').innerHTML=shownList.map(m=>{
   const p=bestPick(m);
   const badge=idApi&&typeof idApi.matchIdentityBadge==='function'?idApi.matchIdentityBadge(m):'';
@@ -251,11 +251,11 @@ accBox.innerHTML='<div style="background:rgba(255,255,255,.06);border:1px solid 
   const sat=satInfo262(p.p,p.label);
   const groups=fb?'':poissonCards(m).map(([g,cards])=>`<div class="group-title">${g}</div><div class="cards">${cards.map(([label,v])=>`<div class="mini ${v>=65?'neutral':v>=50?'mid':''}"><span>${label}</span><b>${clamp(v,1,99)}%</b><div class="track"><div class="fill ${v>=65?'neutral':v>=50?'yellow':''}" style="width:${clamp(v,1,99)}%"></div></div></div>`).join('')}</div>`).join('');
   const extraBars=bar(lang==='ar'?'تحت 2.5':'Under 2.5',100-m.over25)+bar('BTTS '+(lang==='ar'?'لا':'No'),100-m.btts);
-  return `<article class="match" data-fallback="${fb?'1':'0'}" data-saturated="${sat.saturated?'1':'0'}">
+  return `<article class="match" data-fallback="${fb?'1':'0'}" data-saturated="${(sat.saturated||sat.trivial)?'1':'0'}">
    ${abstainBlock262()}
    <div class="match-head"><span>${escHtml(league(m))}${badge?' · '+escHtml(badge):''}</span><span>${escHtml(m.date)} ${escHtml(m.time||'')}</span></div>
    ${fb?'<div class="s262-badge fallback">⚠️ بيانات غير كافية · متوسط دوري</div>':''}
-   ${sat.saturated?'<div class="s262-badge sat">⚠️ سوق مشبع / شبه مؤكد: '+escHtml(sat.reason)+'</div>':''}
+   ${(sat.saturated||sat.trivial)?'<div class="s262-badge sat">'+(sat.high?'⚠ سوق مشبع / شبه مؤكد: ':'⚠ سوق تافه / شبه مؤكد: ')+escHtml(sat.reason)+'</div>':''}
    <div class="teams"><b>${escHtml(name(m,'home'))}</b><span class="vs">×</span><b>${escHtml(name(m,'away'))}</b></div>
    <div class="pick"><span>${fb?(lang==='ar'?'احتمال نموذجي عام (مش تحليل فريق)':'Generic model probability (not team analysis)'):t.pick+': '+escHtml(modelClean262(p.label))}</span><span>${p.p}%</span></div>
    <div class="bars">${bar(escHtml(name(m,'home')),m.probs[0])}${bar(lang==='ar'?'تعادل':'Draw',m.probs[1])}${bar(escHtml(name(m,'away')),m.probs[2])}${bar(lang==='ar'?'فوق 2.5':'Over 2.5',m.over25)}${extraBars}${m.cornersProb!=null?bar(escHtml(modelClean262(m.corners||(lang==='ar'?'ركنيات':'Corners'))),Number(m.cornersProb)):''}</div>

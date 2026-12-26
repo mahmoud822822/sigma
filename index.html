@@ -482,14 +482,30 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     var label = String((p && (p.market || p.label || p.safest_label || p.opportunity_label || '')) || '');
     var probRaw = p && (p.probability != null ? p.probability : (p.prob != null ? p.prob : p.confidence));
     var prob = Number(probRaw);
-    var reasons = [];
-    if (isFinite(prob) && prob >= 90) reasons.push('احتمال أعلى من 90%');
-    if (/(?:هانديكاب|handicap)/i.test(label) && /(?:\+\s*1[.,]5|1[.,]5\s*\+)/.test(label)) reasons.push('هانديكاب +1.5 شبه مؤكد');
-    if (/(?:ركنيات|كورنر|corners?)[^\n]*(?:أقل|تحت|under)[^\n]*11[.,]5/i.test(label)) reasons.push('ركنيات أقل من 11.5 شبه مؤكدة');
-    if (/(?:أكثر|فوق|over)[^\n]*0[.,]5[^\n]*(?:هدف|goal)|0[.,]5\s*(?:هدف|goal)/i.test(label)) reasons.push('أكثر من 0.5 هدف شبه مؤكد');
-    return { saturated: reasons.length > 0, trivial: reasons.length > 0, reason: reasons.join(' · ') };
+    var highReasons = [];
+    var trivialReasons = [];
+    if (isFinite(prob) && prob >= 90) highReasons.push('احتمال من 90%');
+    if (/(?:هانديكاب|handicap)/i.test(label) && /(?:\+\s*1[.,]5|1[.,]5\s*\+)/.test(label)) trivialReasons.push('هانديكاب +1.5 سوق تافه');
+    if (/(?:ركنيات|corners?)[^\n]*(?:تحت|under)[^\n]*1[.,]5/i.test(label)) trivialReasons.push('ركنيات تحت 1.5 سوق تافه');
+    if (/(?:فوق|over)[^\n]*0[.,]5[^\n]*(?:هدف|goal)|0[.,]5\s*(?:هدف|goal)/i.test(label)) trivialReasons.push('فوق 0.5 هدف سوق تافه');
+    return { saturated: highReasons.length > 0, trivial: trivialReasons.length > 0, high: highReasons.length > 0, reason: highReasons.concat(trivialReasons).join(' · ') };
   }
 
+  function norm263(s) { return String(s || '').toLowerCase().replace(/\b(fc|cf|sc|ac|club)\b/g, ' ').replace(/[^a-z0-9\u0600-\u06FF]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function dedupeKey263(o, withMarket) {
+    if (o == null) return '';
+    var home = o.home || o.home_team || o.team1 || '';
+    var away = o.away || o.away_team || o.team2 || '';
+    var teams = (home && away) ? [norm263(home), norm263(away)].sort().join(' x ') : norm263(o.match || o.title || o.name || '');
+    var date = String(o.date || o.kickoff_iso || o.kickoff || '').slice(0, 10);
+    var market = withMarket ? norm263(o.market || o.label || o.safest_label || o.opportunity_label || '') : '';
+    return teams ? [date, teams, market].join('|') : '';
+  }
+  function dedupePicks263(list, withMarket) {
+    var seen = {}, out = [];
+    (list || []).forEach(function (o) { var k = dedupeKey263(o, withMarket); if (k && seen[k]) return; if (k) seen[k] = 1; out.push(o); });
+    return out;
+  }
   function samePredictionNumbers(a, b) {
     if (!a || !b) return false;
     function eq(x, y) {
@@ -671,7 +687,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
   function withSaturation(p) {
     if (!p || typeof p !== 'object') return p;
     var sat = saturationInfo(p);
-    p.saturated = sat.saturated;
+    p.saturated = sat.saturated; p.trivial = sat.trivial; p.high = sat.high;
     p.trivial = sat.trivial;
     p.saturation_reason = sat.reason;
     return p;
@@ -1539,7 +1555,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     b.className = 's253-card';
     b.innerHTML = '<b></b><span></span><small></small>';
     var sat = window.SIGMA_UNIFIED_261.saturationInfo(p);
-    b.dataset.saturated = sat.saturated ? '1' : '0';
+    b.dataset.saturated = (sat.saturated||sat.trivial) ? '1' : '0';
     b.dataset.fallback = p.fallback ? '1' : '0';
     var titleEl = b.querySelector('b');
     titleEl.textContent = p.match;
@@ -1548,8 +1564,8 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     var probVal = Number(p.probability || 0);
     var pickFallback = !!p.fallback;
     var spanEl = b.querySelector('span');
-    spanEl.textContent = (pickFallback ? 'احتمال نموذجي عام (بيانات غير كافية — مش تحليل فريق)' : (p.market || 'سوق غير مسمى')) + ' | \u2066' + p.probability + '%\u2069' + (sat.saturated ? ' · سوق مشبع' : '');
-    if (sat.saturated) spanEl.appendChild(modelBadge('⚠️ سوق مشبع / شبه مؤكد', 'sat'));
+    spanEl.textContent = (pickFallback ? 'احتمال نموذجي عام (بيانات غير كافية — مش تحليل فريق)' : (p.market || 'سوق غير مسمى')) + ' | \u2066' + p.probability + '%\u2069' + ((sat.saturated||sat.trivial) ? ' · سوق مشبع' : '');
+    if ((sat.saturated||sat.trivial)) spanEl.appendChild(modelBadge((sat.high || /90/.test(sat.reason || '')) ? '⚠ سوق مشبع / شبه مؤكد' : '⚠ سوق تافه / شبه مؤكد', 'sat'));
     if (p.fallback) spanEl.appendChild(modelBadge('⚠️ بيانات غير كافية · متوسط دوري', 'fallback'));
     var smallEl = b.querySelector('small');
     var when = p.kickoff_iso || p.kickoff || p.date || '';
@@ -1568,7 +1584,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       lines.push('السوق: ' + (p.market || 'غير محدد'));
       lines.push('الاحتمال الخام: \u2066' + p.probability + '%\u2069');
     }
-    if (sat.saturated) lines.push('⚠️ سوق مشبع / شبه مؤكد: ' + sat.reason);
+    if ((sat.saturated||sat.trivial)) lines.push(((sat.high || /90/.test(sat.reason || '')) ? '⚠ سوق مشبع / شبه مؤكد: ' : '⚠ سوق تافه / شبه مؤكد: ') + sat.reason);
     lines.push('الموعد: ' + (when || 'غير محدد'));
     if (p.league) lines.push('الدوري: ' + p.league);
     lines.push('القرار: ABSTAIN / NO SAFE BET — مفيش أودز حقيقية والقرار مش توصية.');
@@ -1592,9 +1608,10 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     }
     var normal = [];
     var saturatedPicks = [];
+    picks = dedupePicks263(picks, true);
     picks.forEach(function (p) {
       var sat = window.SIGMA_UNIFIED_261.saturationInfo(p);
-      if (sat.saturated) saturatedPicks.push(p); else normal.push(p);
+      if ((sat.saturated||sat.trivial)) saturatedPicks.push(p); else normal.push(p);
     });
     if (normal.length) {
       var h = document.createElement('div');
@@ -1611,7 +1628,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     if (saturatedPicks.length) {
       var hs = document.createElement('div');
       hs.className = 's262-section-title sat';
-      hs.textContent = '⚠️ ترتيب منفصل: أسواق مشبعة / شبه مؤكدة (مش بتتصدر الورقة الذهبية)';
+      hs.textContent = '⚠️ ترتيب منفصل: أسواق مشبعة أو تافهة / شبه مؤكدة (مش بتتصدر الورقة الذهبية)';
       box.appendChild(hs);
       saturatedPicks.forEach(function (p) { box.appendChild(pickCard(p)); });
     }
@@ -1777,7 +1794,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     var saturatedPicks = [];
     picks.forEach(function (p) {
       var sat = window.SIGMA_UNIFIED_261.saturationInfo(p);
-      if (sat.saturated) saturatedPicks.push(p); else normalPicks.push(p);
+      if ((sat.saturated||sat.trivial)) saturatedPicks.push(p); else normalPicks.push(p);
     });
     function appendPickSection(titleText, list, isSat) {
       if (!list.length) return;
@@ -1796,7 +1813,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
       box.appendChild(emptyStrong);
     } else {
       appendPickSection('أعلى احتمال خام — أقوى الاختيارات (أسواق غير مشبعة)', normalPicks.slice(0, 60), false);
-      appendPickSection('⚠️ ترتيب منفصل: أسواق مشبعة / شبه مؤكدة (مش بتتصدر القائمة الأساسية)', saturatedPicks.slice(0, 60), true);
+      appendPickSection('⚠️ ترتيب منفصل: أسواق مشبعة أو تافهة / شبه مؤكدة (مش بتتصدر القائمة الأساسية)', saturatedPicks.slice(0, 60), true);
       if (!normalPicks.length && saturatedPicks.length) {
         var onlySat = document.createElement('div');
         onlySat.className = 's262-note';
@@ -2148,6 +2165,7 @@ function renderDedupeReport262(allMatches) {
         matchPassesMarket261(m, market, minConf) &&
         minOk;
     });
+    matches = dedupePicks263(matches, false);
     var shown = matches.slice(0, 60);
     if (!shown.length) {
       box.textContent = 'لا توجد ماتشات مطابقة للبحث أو الفلاتر الحالية.';
@@ -2158,7 +2176,7 @@ function renderDedupeReport262(allMatches) {
         var b = document.createElement('button');
         b.type = 'button';
         b.className = 's253-card';
-        b.dataset.saturated = sat && sat.saturated ? '1' : '0';
+        b.dataset.saturated = sat && (sat.saturated||sat.trivial) ? '1' : '0';
         b.dataset.fallback = m.fallback ? '1' : '0';
         b.innerHTML = '<b></b><span></span><small></small>';
         var titleEl = b.querySelector('b');
@@ -2172,7 +2190,7 @@ function renderDedupeReport262(allMatches) {
         }
         spanEl.textContent = spanText;
         if (m.fallback) spanEl.appendChild(modelBadge('⚠️ بيانات غير كافية · متوسط دوري', 'fallback'));
-        if (sat && sat.saturated) spanEl.appendChild(modelBadge('⚠️ سوق مشبع / شبه مؤكد', 'sat'));
+        if (sat && (sat.saturated||sat.trivial)) spanEl.appendChild(modelBadge((sat.high || /90/.test(sat.reason || '')) ? '⚠ سوق مشبع / شبه مؤكد' : '⚠ سوق تافه / شبه مؤكد', 'sat'));
         b.querySelector('small').textContent = (m.date ? '\u2066' + m.date + '\u2069' : '') + ' • ' + (m.leagueAr || m.league || '') + ' • دوس للتفاصيل';
         var d = document.createElement('div');
         d.className = 's253-card-details';
@@ -2181,7 +2199,7 @@ function renderDedupeReport262(allMatches) {
         var idLabel = matchIdentityBadge261(m);
         if (idLabel) lines.push('الهوية: ' + idLabel);
         if (m.fallback) lines.push('⚠️ بيانات غير كافية · متوسط دوري — الاحتمالات دي عامة ومش تحليل خاص بالفريقين.');
-        if (sat && sat.saturated) lines.push('⚠️ سوق مشبع / شبه مؤكد: ' + sat.reason);
+        if (sat && (sat.saturated||sat.trivial)) lines.push(((sat.high || /90/.test(sat.reason || '')) ? '⚠ سوق مشبع / شبه مؤكد: ' : '⚠ سوق تافه / شبه مؤكد: ') + sat.reason);
         lines.push('فوز الأرض: ' + fmtProb261(p.home));
         lines.push('تعادل: ' + fmtProb261(p.draw));
         lines.push('فوز الضيف: ' + fmtProb261(p.away));
