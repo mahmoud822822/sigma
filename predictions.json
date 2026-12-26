@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T10:33:39+02:00",
+ "generated_at": "2026-12-26T11:38:52+02:00",
  "today": "2026-12-26",
  "window_end": "2027-01-25",
- "count": 466,
+ "count": 465,
  "signature": "🧠 Mahmoud Emad",
  "matches": [
   {
@@ -1154,52 +1154,6 @@
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
-   "id": "2026-12-28-olympicelqanahfc-suezpetrojet",
-   "date": "2026-12-28",
-   "time": "",
-   "league": "غير معروف - NEED_SOURCE",
-   "leagueAr": "غير معروف - NEED_SOURCE",
-   "home": "Olympic El Qanah FC",
-   "away": "Suez Petrojet",
-   "homeAr": "Olympic El Qanah FC",
-   "awayAr": "Suez Petrojet",
-   "homeBadge": null,
-   "awayBadge": null,
-   "probs": [
-    48.2,
-    25.0,
-    26.8
-   ],
-   "over25": 50.7,
-   "btts": 53.5,
-   "corners": "—",
-   "cornersProb": 0,
-   "score": "1-1",
-   "confidence": 48.2,
-   "expectedGoals": [
-    1.585,
-    1.117
-   ],
-   "elo": [
-    1500.0,
-    1500.0
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.3%)",
-   "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.585 vs 1.117; Over 2.5 50.7%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 93.3,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هانديكاب Olympic El Qanah FC +1.5",
-    "prob": 89.8,
-    "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_PITCHAPI"
   },
   {
    "id": "2026-12-28-almokawloonalarab-aboqirsemad",
