@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-25T10:06:36.855548+00:00",
+ "generated_at": "2026-12-26T08:33:40.191260+00:00",
  "owner": "🧠 Mahmoud Emad",
  "source": "data/prediction_archive_v2.json + data/cards_simple.json",
  "policy": {
@@ -11,11 +11,11 @@
   "checkpoint_preferred_over_archive_locked": true
  },
  "counts": {
-  "prediction_records": 2273,
+  "prediction_records": 2311,
   "legacy_records": 2004,
-  "locked_records": 247,
-  "locked_all_records": 269,
-  "checkpoint_records": 50,
+  "locked_records": 284,
+  "locked_all_records": 307,
+  "checkpoint_records": 57,
   "result_records": 23
  },
  "legacy": {
