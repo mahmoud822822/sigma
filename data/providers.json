@@ -1,0 +1,108 @@
+{
+  "owner": "🧠 Mahmoud Emad",
+  "providers": [
+    {
+      "id": "gemini_agent",
+      "status": "existing_code_secret_unverified",
+      "role": "code_research",
+      "secret_names": [
+        "GEMINI_API_KEY",
+        "GOOGLE_API_KEY"
+      ],
+      "enabled": false,
+      "default_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "id": "supabase_ai_chat",
+      "status": "existing_gateway_unverified",
+      "role": "ask_sigma",
+      "secret_names": [
+        "SUPABASE_ACCESS_TOKEN"
+      ],
+      "enabled": false
+    },
+    {
+      "id": "openrouter_free",
+      "status": "planned",
+      "role": "council_classify",
+      "secret_names": [
+        "OPENROUTER_API_KEY"
+      ],
+      "enabled": false
+    },
+    {
+      "id": "groq_free",
+      "status": "planned",
+      "role": "fast_classify",
+      "secret_names": [
+        "GROQ_API_KEY"
+      ],
+      "enabled": false
+    },
+    {
+      "id": "chatgpt_manual",
+      "status": "manual_packet",
+      "role": "deep_review",
+      "secret_names": [],
+      "enabled": false
+    },
+    {
+      "id": "claude_manual",
+      "status": "manual_packet",
+      "role": "deep_review",
+      "secret_names": [],
+      "enabled": false
+    },
+    {
+      "id": "opencode",
+      "status": "planned",
+      "role": "code_executor",
+      "secret_names": [],
+      "enabled": false
+    },
+    {
+      "id": "openhands",
+      "status": "planned",
+      "role": "code_executor",
+      "secret_names": [],
+      "enabled": false
+    },
+    {
+      "id": "telegram_alerts",
+      "status": "planned_dry_run_first",
+      "role": "notifications",
+      "secret_names": [
+        "TELEGRAM_BOT_TOKEN",
+        "TELEGRAM_CHAT_ID"
+      ],
+      "enabled": false
+    }
+  ],
+  "rules": [
+    "quota_manager",
+    "cache",
+    "fallback",
+    "redact_secrets",
+    "shadow_mode_before_decision"
+  ],
+  "truth_policy": {
+    "real_inputs_only": true,
+    "invented_numbers_forbidden": true,
+    "missing_source_status": "NEED_SOURCE",
+    "weak_or_incomplete_signal": "ABSTAIN",
+    "probability_is_model_estimate_not_fact": true,
+    "odds_require_real_snapshot": true,
+    "news_require_verified_source": true,
+    "lineup_require_confirmed_source": true,
+    "live_require_verified_event": true,
+    "status_existing_requires_evidence": true,
+    "evidence_required": [
+      "source",
+      "source_url_or_file",
+      "fetched_at",
+      "verified_at",
+      "sample_count",
+      "lineage"
+    ]
+  }
+}
