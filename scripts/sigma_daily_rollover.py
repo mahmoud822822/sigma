@@ -168,7 +168,9 @@ def dashboard():
                             'kind': card.get('opportunity_kind')},
             'source': card.get('source'),
         })
-    if bad or not rows:
+    if bad:
+        print('DASHBOARD_SKIP_NO_PROBS', len(bad), bad[:10], 'rows', len(rows))
+    if not rows:
         print('DASHBOARD_BAD', len(bad), bad[:10], 'rows', len(rows))
         raise SystemExit(2)
     payload = {'generated_at': NOW.isoformat(timespec='seconds'),
