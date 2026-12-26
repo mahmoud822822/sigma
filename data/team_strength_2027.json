@@ -503,14 +503,6 @@
     "gf": 7,
     "ga": 5
   },
-  "Cardiff City FC": {
-    "elo": 1532.6,
-    "attack": 0.719,
-    "defense": 1.292,
-    "played": 46,
-    "gf": 48,
-    "ga": 73
-  },
   "Al-Ettifaq": {
     "elo": 1532.4,
     "attack": 0.855,
@@ -599,14 +591,6 @@
     "gf": 17,
     "ga": 15
   },
-  "Middlesbrough FC": {
-    "elo": 1528.6,
-    "attack": 0.954,
-    "defense": 0.934,
-    "played": 95,
-    "gf": 137,
-    "ga": 106
-  },
   "IF Elfsborg": {
     "elo": 1528.4,
     "attack": 0.992,
@@ -662,6 +646,14 @@
     "played": 4,
     "gf": 8,
     "ga": 6
+  },
+  "Bolton Wanderers FC": {
+    "elo": 1526.0,
+    "attack": 1.0,
+    "defense": 1.0,
+    "played": null,
+    "gf": null,
+    "ga": null
   },
   "Partizani": {
     "elo": 1525.8,
@@ -791,6 +783,14 @@
     "gf": 178,
     "ga": 82
   },
+  "Millwall FC": {
+    "elo": 1522.0,
+    "attack": 0.79,
+    "defense": 0.893,
+    "played": 94,
+    "gf": 111,
+    "ga": 100
+  },
   "Independiente": {
     "elo": 1521.9,
     "attack": 0.622,
@@ -798,6 +798,14 @@
     "played": 54,
     "gf": 48,
     "ga": 49
+  },
+  "Wrexham AFC": {
+    "elo": 1521.8,
+    "attack": 0.991,
+    "defense": 1.161,
+    "played": 46,
+    "gf": 69,
+    "ga": 65
   },
   "Ajax": {
     "elo": 1521.5,
@@ -831,6 +839,14 @@
     "gf": 118,
     "ga": 105
   },
+  "Derby County FC": {
+    "elo": 1520.9,
+    "attack": 0.834,
+    "defense": 1.04,
+    "played": 92,
+    "gf": 115,
+    "ga": 115
+  },
   "Al Taawon": {
     "elo": 1520.8,
     "attack": 0.891,
@@ -855,14 +871,6 @@
     "gf": 20,
     "ga": 15
   },
-  "Derby County FC": {
-    "elo": 1520.3,
-    "attack": 0.834,
-    "defense": 1.04,
-    "played": 92,
-    "gf": 115,
-    "ga": 115
-  },
   "Heart of Midlothian": {
     "elo": 1520.3,
     "attack": 0.721,
@@ -870,6 +878,14 @@
     "played": 12,
     "gf": 11,
     "ga": 20
+  },
+  "Cardiff City FC": {
+    "elo": 1520.2,
+    "attack": 0.719,
+    "defense": 1.292,
+    "played": 46,
+    "gf": 48,
+    "ga": 73
   },
   "Olympique de Marseille": {
     "elo": 1520.1,
@@ -926,6 +942,14 @@
     "played": 68,
     "gf": 99,
     "ga": 110
+  },
+  "Middlesbrough FC": {
+    "elo": 1519.6,
+    "attack": 0.954,
+    "defense": 0.934,
+    "played": 95,
+    "gf": 137,
+    "ga": 106
   },
   "Sporting CP": {
     "elo": 1519.4,
@@ -990,14 +1014,6 @@
     "played": 18,
     "gf": 32,
     "ga": 21
-  },
-  "Bolton Wanderers FC": {
-    "elo": 1518.5,
-    "attack": 1.0,
-    "defense": 1.0,
-    "played": null,
-    "gf": null,
-    "ga": null
   },
   "Brann": {
     "elo": 1518.1,
@@ -1303,6 +1319,14 @@
     "gf": 108,
     "ga": 74
   },
+  "Sheffield United FC": {
+    "elo": 1512.7,
+    "attack": 0.944,
+    "defense": 0.917,
+    "played": 96,
+    "gf": 137,
+    "ga": 105
+  },
   "Celtic": {
     "elo": 1512.6,
     "attack": 0.993,
@@ -1318,6 +1342,14 @@
     "played": 28,
     "gf": 57,
     "ga": 33
+  },
+  "Norwich City FC": {
+    "elo": 1512.0,
+    "attack": 0.963,
+    "defense": 1.118,
+    "played": 92,
+    "gf": 134,
+    "ga": 124
   },
   "Jagiellonia": {
     "elo": 1511.8,
@@ -1359,6 +1391,14 @@
     "gf": null,
     "ga": null
   },
+  "West Bromwich Albion FC": {
+    "elo": 1511.4,
+    "attack": 0.766,
+    "defense": 0.954,
+    "played": 92,
+    "gf": 105,
+    "ga": 105
+  },
   "Viktoria Plzen": {
     "elo": 1511.4,
     "attack": 1.0,
@@ -1383,14 +1423,6 @@
     "gf": 7,
     "ga": 7
   },
-  "Wolverhampton Wanderers FC": {
-    "elo": 1510.7,
-    "attack": 0.722,
-    "defense": 1.472,
-    "played": 76,
-    "gf": 81,
-    "ga": 137
-  },
   "Hull City AFC": {
     "elo": 1510.6,
     "attack": 0.82,
@@ -1398,14 +1430,6 @@
     "played": 96,
     "gf": 118,
     "ga": 121
-  },
-  "Norwich City FC": {
-    "elo": 1510.3,
-    "attack": 0.963,
-    "defense": 1.118,
-    "played": 92,
-    "gf": 134,
-    "ga": 124
   },
   "Beşiktaş": {
     "elo": 1510.2,
@@ -1431,14 +1455,6 @@
     "gf": 83,
     "ga": 106
   },
-  "Wrexham AFC": {
-    "elo": 1510.1,
-    "attack": 0.991,
-    "defense": 1.161,
-    "played": 46,
-    "gf": 69,
-    "ga": 65
-  },
   "FC Internazionale Milano": {
     "elo": 1510.1,
     "attack": 1.361,
@@ -1454,14 +1470,6 @@
     "played": 16,
     "gf": 25,
     "ga": 18
-  },
-  "West Bromwich Albion FC": {
-    "elo": 1509.9,
-    "attack": 0.766,
-    "defense": 0.954,
-    "played": 92,
-    "gf": 105,
-    "ga": 105
   },
   "Atalanta BC": {
     "elo": 1509.9,
@@ -1486,14 +1494,6 @@
     "played": 102,
     "gf": 257,
     "ga": 106
-  },
-  "Millwall FC": {
-    "elo": 1509.6,
-    "attack": 0.79,
-    "defense": 0.893,
-    "played": 94,
-    "gf": 111,
-    "ga": 100
   },
   "AGF": {
     "elo": 1509.5,
@@ -1535,14 +1535,6 @@
     "gf": 18,
     "ga": 17
   },
-  "Stoke City FC": {
-    "elo": 1509.3,
-    "attack": 0.705,
-    "defense": 1.066,
-    "played": 92,
-    "gf": 96,
-    "ga": 118
-  },
   "Aris Thessalonikis": {
     "elo": 1508.9,
     "attack": 0.849,
@@ -1574,6 +1566,14 @@
     "played": null,
     "gf": null,
     "ga": null
+  },
+  "Wolverhampton Wanderers FC": {
+    "elo": 1508.7,
+    "attack": 0.722,
+    "defense": 1.472,
+    "played": 76,
+    "gf": 81,
+    "ga": 137
   },
   "FC Schalke 04": {
     "elo": 1508.7,
@@ -1663,13 +1663,13 @@
     "gf": 29,
     "ga": 39
   },
-  "West Ham United FC": {
+  "Charlton Athletic FC": {
     "elo": 1508.1,
-    "attack": 0.809,
-    "defense": 1.363,
-    "played": 77,
-    "gf": 93,
-    "ga": 128
+    "attack": 0.667,
+    "defense": 1.047,
+    "played": 46,
+    "gf": 44,
+    "ga": 58
   },
   "Viking FK": {
     "elo": 1508.1,
@@ -1727,6 +1727,14 @@
     "gf": 9,
     "ga": 11
   },
+  "West Ham United FC": {
+    "elo": 1506.5,
+    "attack": 0.809,
+    "defense": 1.363,
+    "played": 77,
+    "gf": 93,
+    "ga": 128
+  },
   "Midtjylland": {
     "elo": 1506.4,
     "attack": 1.142,
@@ -1782,14 +1790,6 @@
     "played": 4,
     "gf": 11,
     "ga": 6
-  },
-  "Sheffield United FC": {
-    "elo": 1503.7,
-    "attack": 0.944,
-    "defense": 0.917,
-    "played": 96,
-    "gf": 137,
-    "ga": 105
   },
   "1. FC Köln": {
     "elo": 1503.6,
@@ -2007,6 +2007,14 @@
     "gf": 189,
     "ga": 120
   },
+  "Swansea City AFC": {
+    "elo": 1501.3,
+    "attack": 0.786,
+    "defense": 1.04,
+    "played": 92,
+    "gf": 108,
+    "ga": 115
+  },
   "FC Basel 1893": {
     "elo": 1501.2,
     "attack": 0.997,
@@ -2023,13 +2031,13 @@
     "gf": 8,
     "ga": 9
   },
-  "Lincoln City FC": {
-    "elo": 1501.1,
-    "attack": 1.0,
-    "defense": 1.0,
-    "played": null,
-    "gf": null,
-    "ga": null
+  "Birmingham City FC": {
+    "elo": 1501.2,
+    "attack": 0.835,
+    "defense": 1.014,
+    "played": 46,
+    "gf": 57,
+    "ga": 56
   },
   "Dundalk": {
     "elo": 1500.9,
@@ -2102,14 +2110,6 @@
     "played": null,
     "gf": null,
     "ga": null
-  },
-  "Charlton Athletic FC": {
-    "elo": 1500.2,
-    "attack": 0.667,
-    "defense": 1.047,
-    "played": 46,
-    "gf": 44,
-    "ga": 58
   },
   "Brighton & Hove Albion": {
     "elo": 1500.2,
@@ -2287,6 +2287,14 @@
     "gf": 3,
     "ga": 4
   },
+  "Lincoln City FC": {
+    "elo": 1499.6,
+    "attack": 1.0,
+    "defense": 1.0,
+    "played": null,
+    "gf": null,
+    "ga": null
+  },
   "CSKA Sofia": {
     "elo": 1499.5,
     "attack": 0.714,
@@ -2334,14 +2342,6 @@
     "played": 2,
     "gf": 3,
     "ga": 4
-  },
-  "Swansea City AFC": {
-    "elo": 1499.3,
-    "attack": 0.786,
-    "defense": 1.04,
-    "played": 92,
-    "gf": 108,
-    "ga": 115
   },
   "SBV Excelsior": {
     "elo": 1499.1,
@@ -2478,6 +2478,14 @@
     "played": 34,
     "gf": 34,
     "ga": 56
+  },
+  "Stoke City FC": {
+    "elo": 1497.6,
+    "attack": 0.705,
+    "defense": 1.066,
+    "played": 92,
+    "gf": 96,
+    "ga": 118
   },
   "Mornar": {
     "elo": 1497.5,
@@ -2751,6 +2759,14 @@
     "gf": 43,
     "ga": 45
   },
+  "Watford FC": {
+    "elo": 1492.6,
+    "attack": 0.773,
+    "defense": 1.135,
+    "played": 92,
+    "gf": 106,
+    "ga": 126
+  },
   "FC Santa Coloma": {
     "elo": 1492.5,
     "attack": 0.814,
@@ -2959,14 +2975,6 @@
     "gf": 2,
     "ga": 4
   },
-  "Watford FC": {
-    "elo": 1491.2,
-    "attack": 0.773,
-    "defense": 1.135,
-    "played": 92,
-    "gf": 106,
-    "ga": 126
-  },
   "Ararat-Armenia": {
     "elo": 1491.1,
     "attack": 1.146,
@@ -3167,14 +3175,6 @@
     "gf": 116,
     "ga": 88
   },
-  "Birmingham City FC": {
-    "elo": 1490.0,
-    "attack": 0.835,
-    "defense": 1.014,
-    "played": 46,
-    "gf": 57,
-    "ga": 56
-  },
   "Gjilani": {
     "elo": 1489.9,
     "attack": 0.903,
@@ -3319,14 +3319,6 @@
     "gf": null,
     "ga": null
   },
-  "Burnley FC": {
-    "elo": 1488.3,
-    "attack": 0.849,
-    "defense": 0.909,
-    "played": 84,
-    "gf": 107,
-    "ga": 91
-  },
   "Lecce": {
     "elo": 1488.3,
     "attack": 1.0,
@@ -3430,14 +3422,6 @@
     "played": 2,
     "gf": 1,
     "ga": 4
-  },
-  "Southampton FC": {
-    "elo": 1486.9,
-    "attack": 0.853,
-    "defense": 1.366,
-    "played": 86,
-    "gf": 110,
-    "ga": 143
   },
   "Virtus": {
     "elo": 1486.8,
@@ -3759,14 +3743,6 @@
     "gf": 5,
     "ga": 8
   },
-  "Queens Park Rangers FC": {
-    "elo": 1481.2,
-    "attack": 0.827,
-    "defense": 1.221,
-    "played": 92,
-    "gf": 114,
-    "ga": 136
-  },
   "Dinamo Batumi": {
     "elo": 1481.1,
     "attack": 0.702,
@@ -3783,14 +3759,6 @@
     "gf": 1,
     "ga": 4
   },
-  "Portsmouth FC": {
-    "elo": 1481.0,
-    "attack": 0.779,
-    "defense": 1.212,
-    "played": 92,
-    "gf": 107,
-    "ga": 135
-  },
   "GAP Connah S Quay FC": {
     "elo": 1480.9,
     "attack": 0.629,
@@ -3799,13 +3767,13 @@
     "gf": 1,
     "ga": 6
   },
-  "Preston North End FC": {
+  "Burnley FC": {
     "elo": 1480.8,
-    "attack": 0.752,
-    "defense": 1.092,
-    "played": 92,
-    "gf": 103,
-    "ga": 121
+    "attack": 0.849,
+    "defense": 0.909,
+    "played": 84,
+    "gf": 107,
+    "ga": 91
   },
   "Vikingur Gota": {
     "elo": 1480.7,
@@ -3911,6 +3879,14 @@
     "gf": null,
     "ga": null
   },
+  "Preston North End FC": {
+    "elo": 1480.3,
+    "attack": 0.752,
+    "defense": 1.092,
+    "played": 92,
+    "gf": 103,
+    "ga": 121
+  },
   "OGC Nice": {
     "elo": 1480.3,
     "attack": 0.999,
@@ -3999,6 +3975,14 @@
     "gf": 1,
     "ga": 4
   },
+  "Portsmouth FC": {
+    "elo": 1479.6,
+    "attack": 0.779,
+    "defense": 1.212,
+    "played": 92,
+    "gf": 107,
+    "ga": 135
+  },
   "Linfield": {
     "elo": 1479.1,
     "attack": 1.054,
@@ -4038,6 +4022,22 @@
     "played": 8,
     "gf": 8,
     "ga": 12
+  },
+  "Southampton FC": {
+    "elo": 1478.9,
+    "attack": 0.853,
+    "defense": 1.366,
+    "played": 86,
+    "gf": 110,
+    "ga": 143
+  },
+  "Queens Park Rangers FC": {
+    "elo": 1478.8,
+    "attack": 0.827,
+    "defense": 1.221,
+    "played": 92,
+    "gf": 114,
+    "ga": 136
   },
   "Makedonija GjP": {
     "elo": 1478.7,
@@ -4327,14 +4327,6 @@
     "gf": 3,
     "ga": 14
   },
-  "Blackburn Rovers FC": {
-    "elo": 1470.8,
-    "attack": 0.698,
-    "defense": 0.946,
-    "played": 92,
-    "gf": 95,
-    "ga": 104
-  },
   "Panevėžys": {
     "elo": 1470.6,
     "attack": 0.638,
@@ -4583,6 +4575,14 @@
     "gf": 45,
     "ga": 61
   },
+  "Bristol City FC": {
+    "elo": 1459.9,
+    "attack": 0.837,
+    "defense": 1.061,
+    "played": 94,
+    "gf": 118,
+    "ga": 120
+  },
   "Qarabag": {
     "elo": 1459.8,
     "attack": 0.918,
@@ -4591,6 +4591,14 @@
     "gf": 30,
     "ga": 42
   },
+  "Blackburn Rovers FC": {
+    "elo": 1459.6,
+    "attack": 0.698,
+    "defense": 0.946,
+    "played": 92,
+    "gf": 95,
+    "ga": 104
+  },
   "Zimbru": {
     "elo": 1458.6,
     "attack": 0.634,
@@ -4598,14 +4606,6 @@
     "played": 6,
     "gf": 3,
     "ga": 16
-  },
-  "Bristol City FC": {
-    "elo": 1457.5,
-    "attack": 0.837,
-    "defense": 1.061,
-    "played": 94,
-    "gf": 118,
-    "ga": 120
   },
   "Maccabi Petah Tikva": {
     "elo": 1457.3,
