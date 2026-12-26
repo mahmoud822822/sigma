@@ -1,0 +1,1589 @@
+{
+  "owner": "🧠 Mahmoud Emad",
+  "tabs": [
+    "today",
+    "live",
+    "market",
+    "minds",
+    "accuracy",
+    "archive",
+    "admin"
+  ],
+  "cards": [
+    {
+      "id": "D01",
+      "name": "Match Command Center",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        20,
+        38
+      ],
+      "purpose": "one match all perspectives and reasons",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D02",
+      "name": "Probability Heatmap",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        4,
+        12,
+        13
+      ],
+      "purpose": "market probabilities heatmap",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D03",
+      "name": "Market Board",
+      "tab": "market",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        9,
+        12,
+        13
+      ],
+      "purpose": "all markets ranked with abstain reasons",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D04",
+      "name": "Odds Movement",
+      "tab": "market",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        34,
+        47
+      ],
+      "purpose": "opening current closing movement or NEED_SOURCE",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D05",
+      "name": "Live Momentum Curve",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        17,
+        35,
+        36
+      ],
+      "purpose": "momentum and pressure curve",
+      "evidence_needed": "verified source url, timestamp, quoted claim",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D06",
+      "name": "Turning Points Timeline",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        15,
+        35
+      ],
+      "purpose": "goals red cards odds jumps and momentum shifts",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D07",
+      "name": "Alert Inbox",
+      "tab": "live",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        16,
+        18,
+        19,
+        35
+      ],
+      "purpose": "event alerts with priority and fingerprint",
+      "evidence_needed": "alert fingerprint, context, dispatch or dry-run log, outcome",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D08",
+      "name": "Council Votes and Dissent",
+      "tab": "minds",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        25,
+        28
+      ],
+      "purpose": "mind votes dissent and prime decision",
+      "evidence_needed": "provider response or manual packet hash, verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D09",
+      "name": "Source Health and Freshness",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        2,
+        33
+      ],
+      "purpose": "source delay correctness and freshness",
+      "evidence_needed": "source url, license or schema snapshot, fetched_at, hash",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D10",
+      "name": "Accuracy by Market",
+      "tab": "accuracy",
+      "status": "existing",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        21
+      ],
+      "purpose": "correct percentage and sample per market",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "pending_evidence_audit"
+    },
+    {
+      "id": "D100",
+      "name": "Payload Diet per Card",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        140,
+        131
+      ],
+      "purpose": "per card kb requests render time",
+      "evidence_needed": "admin audit log and evidence links",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D11",
+      "name": "Calibration Curve",
+      "tab": "accuracy",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        10,
+        53
+      ],
+      "purpose": "predicted probability versus actual rate",
+      "evidence_needed": "locked predictions, settled outcomes, sample_count",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D12",
+      "name": "Autopsy and Error Patterns",
+      "tab": "accuracy",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        22,
+        50
+      ],
+      "purpose": "why picks failed and repeated error patterns",
+      "evidence_needed": "locked settled predictions and sample_count",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D13",
+      "name": "Golden Slip and Risk",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        37,
+        11
+      ],
+      "purpose": "simple slip correlation and risk guard",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D14",
+      "name": "League Power Rankings",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        3,
+        42
+      ],
+      "purpose": "elo power and league strength",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D15",
+      "name": "Team DNA Matchup",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        42,
+        41
+      ],
+      "purpose": "style matchup strengths and weaknesses",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D16",
+      "name": "Similar Matches",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        41
+      ],
+      "purpose": "historical analogs and base rates",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D17",
+      "name": "Lineup Injury Impact",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        7,
+        8
+      ],
+      "purpose": "confirmed lineup injuries and impact",
+      "evidence_needed": "confirmed lineup or official squad source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D18",
+      "name": "News Impact Feed",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        8,
+        49
+      ],
+      "purpose": "verified news and probability impact",
+      "evidence_needed": "verified source url, timestamp, quoted claim",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D19",
+      "name": "Schedule Rest and Travel",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        43,
+        6
+      ],
+      "purpose": "rest travel and congestion",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D20",
+      "name": "Referee Venue Weather",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        44,
+        13
+      ],
+      "purpose": "referee venue weather context",
+      "evidence_needed": "verified venue referee or weather source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D21",
+      "name": "Set Pieces and Penalties",
+      "tab": "market",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        45,
+        5
+      ],
+      "purpose": "set piece and penalty probabilities",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line and terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D22",
+      "name": "Corners Cards Shots Lab",
+      "tab": "market",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        13,
+        44
+      ],
+      "purpose": "corners cards shots fouls and offsides",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line and terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D23",
+      "name": "ABSTAIN Reasons",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        11,
+        38
+      ],
+      "purpose": "why no safe bet",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D24",
+      "name": "Data Coverage NEED_SOURCE",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        32,
+        33
+      ],
+      "purpose": "missing leagues fields and sources",
+      "evidence_needed": "source url, license or schema snapshot, fetched_at, hash",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D25",
+      "name": "AI Providers and Quota",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        25,
+        39
+      ],
+      "purpose": "provider status quota cache and fallback",
+      "evidence_needed": "provider response or manual packet hash, verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D26",
+      "name": "Release Version Ownership",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        40,
+        60
+      ],
+      "purpose": "version changelog rollback and owner proof",
+      "evidence_needed": "drill log, last good commit, restore test result",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D27",
+      "name": "Player Availability Impact",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        61,
+        7
+      ],
+      "purpose": "key absences minutes and return impact",
+      "evidence_needed": "confirmed lineup or official squad source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D28",
+      "name": "Formation Matchup",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        62,
+        63,
+        64
+      ],
+      "purpose": "formation pressing and transition matchup",
+      "evidence_needed": "confirmed lineup or official squad source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D29",
+      "name": "Game Script Timeline",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        66,
+        65,
+        36
+      ],
+      "purpose": "first goal late goal and score-state script",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D30",
+      "name": "Motivation and Table Stakes",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        70,
+        71
+      ],
+      "purpose": "title europe relegation rotation motivation",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D31",
+      "name": "Derby Context",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        69,
+        13
+      ],
+      "purpose": "derby tempo cards and caution",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D32",
+      "name": "Manager Rotation Watch",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        72,
+        73,
+        74
+      ],
+      "purpose": "coach change transfers youth lineup",
+      "evidence_needed": "confirmed lineup or official squad source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D33",
+      "name": "Public Model Market Split",
+      "tab": "market",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        78,
+        9,
+        76
+      ],
+      "purpose": "public model and market opinions separated",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D34",
+      "name": "Press Social Sentiment",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        79,
+        78
+      ],
+      "purpose": "verified press and sentiment signals",
+      "evidence_needed": "verified source url, timestamp, quoted claim",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D35",
+      "name": "Live Latency Verification",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        77,
+        35
+      ],
+      "purpose": "feed delay var and event verification",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D36",
+      "name": "Model Drift Monitor",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        80,
+        53
+      ],
+      "purpose": "drift decay and league regime change",
+      "evidence_needed": "admin audit log and evidence links",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D37",
+      "name": "Regression Tests",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        32,
+        40
+      ],
+      "purpose": "golden tests schema and release checks",
+      "evidence_needed": "source url, license or schema snapshot, fetched_at, hash",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D38",
+      "name": "Decision Journal",
+      "tab": "accuracy",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        54,
+        22
+      ],
+      "purpose": "locked decisions reasons and postmortem",
+      "evidence_needed": "locked settled predictions and sample_count",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D39",
+      "name": "Watchlist Compare",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        55
+      ],
+      "purpose": "favorite matches teams and compare tray",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D40",
+      "name": "Share Print Slip Studio",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        38,
+        37
+      ],
+      "purpose": "share image and print slip",
+      "evidence_needed": "source timestamp, locked state, stripped unverified fields",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D41",
+      "name": "Team League Explorer",
+      "tab": "archive",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        42,
+        14
+      ],
+      "purpose": "team league history dna and rankings",
+      "evidence_needed": "archived real rows with lineage and timestamps",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D42",
+      "name": "Archive Search Replay",
+      "tab": "archive",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        23,
+        41
+      ],
+      "purpose": "search old matches predictions and outcomes",
+      "evidence_needed": "archived real rows with lineage and timestamps",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D43",
+      "name": "Data Coverage Map",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        81,
+        32
+      ],
+      "purpose": "league field and source coverage map",
+      "evidence_needed": "source url, license or schema snapshot, fetched_at, hash",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D44",
+      "name": "Alias Manager",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        82,
+        1
+      ],
+      "purpose": "team aliases and identity variants",
+      "evidence_needed": "two identity anchors, source urls, quarantine reason if unsure",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D45",
+      "name": "Player Explorer",
+      "tab": "archive",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        83,
+        61
+      ],
+      "purpose": "player availability and history",
+      "evidence_needed": "confirmed lineup or official squad source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D46",
+      "name": "Venue Referee Explorer",
+      "tab": "archive",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        84,
+        44
+      ],
+      "purpose": "venue referee and weather history",
+      "evidence_needed": "verified venue referee or weather source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D47",
+      "name": "Backfill Progress",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        85,
+        23
+      ],
+      "purpose": "historical backfill progress",
+      "evidence_needed": "admin audit log and evidence links",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D48",
+      "name": "Data Lineage Viewer",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        89,
+        32
+      ],
+      "purpose": "source lineage for every number",
+      "evidence_needed": "source url, license or schema snapshot, fetched_at, hash",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D49",
+      "name": "Bayesian Update",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        91,
+        3
+      ],
+      "purpose": "strength update after results",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D50",
+      "name": "Monte Carlo Distribution",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        92,
+        4
+      ],
+      "purpose": "score and market distribution",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D51",
+      "name": "Ensemble Weights",
+      "tab": "minds",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        96,
+        25
+      ],
+      "purpose": "mind and model weights",
+      "evidence_needed": "mind inputs, outputs, evidence and verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D52",
+      "name": "Feature Importance",
+      "tab": "minds",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        98,
+        38
+      ],
+      "purpose": "important features and leakage warnings",
+      "evidence_needed": "mind inputs, outputs, evidence and verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D53",
+      "name": "Live Pressure",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        101,
+        17
+      ],
+      "purpose": "live pressure index",
+      "evidence_needed": "verified source url, timestamp, quoted claim",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D54",
+      "name": "Field Tilt",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        102,
+        17
+      ],
+      "purpose": "territory tilt proxy",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D55",
+      "name": "Next Goal Timing",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        107,
+        36
+      ],
+      "purpose": "next goal timing curve",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D56",
+      "name": "Comeback Probability",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        108,
+        36
+      ],
+      "purpose": "comeback and collapse probability",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D57",
+      "name": "Substitution Impact",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        104,
+        61
+      ],
+      "purpose": "substitution tempo and threat impact",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D58",
+      "name": "Margin Removed Market",
+      "tab": "market",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        112,
+        9
+      ],
+      "purpose": "market probabilities after margin removal",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D59",
+      "name": "Fair Price Comparator",
+      "tab": "market",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        113,
+        11
+      ],
+      "purpose": "model fair price versus real odds or abstain",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D60",
+      "name": "Arbitrage Middle Watch",
+      "tab": "market",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P2",
+      "source_minds": [
+        117,
+        76
+      ],
+      "purpose": "arbitrage middle watch locked to real odds",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D61",
+      "name": "Bankroll Risk Simulator",
+      "tab": "market",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        119,
+        37
+      ],
+      "purpose": "exposure and drawdown simulation",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line and terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D62",
+      "name": "Prompt Library",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        121,
+        25
+      ],
+      "purpose": "versioned prompts by mind",
+      "evidence_needed": "provider response or manual packet hash, verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D63",
+      "name": "Evidence Checker",
+      "tab": "minds",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        123,
+        24
+      ],
+      "purpose": "claims evidence and source verification",
+      "evidence_needed": "verified source url, timestamp, quoted claim",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D64",
+      "name": "Contradiction Board",
+      "tab": "minds",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        124,
+        28
+      ],
+      "purpose": "mind contradictions and dissent",
+      "evidence_needed": "mind inputs, outputs, evidence and verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D65",
+      "name": "Manual Packet Builder",
+      "tab": "minds",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        127,
+        25
+      ],
+      "purpose": "manual ai review packets",
+      "evidence_needed": "mind inputs, outputs, evidence and verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D66",
+      "name": "PWA Offline Status",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        131,
+        59
+      ],
+      "purpose": "offline cache and stale status",
+      "evidence_needed": "cached real json, timestamp, size, expiry",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D67",
+      "name": "Voice Ask Sigma",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        56,
+        55
+      ],
+      "purpose": "arabic voice ask and answer",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D68",
+      "name": "Admin Approval Queue",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        135,
+        58
+      ],
+      "purpose": "sensitive change approvals",
+      "evidence_needed": "admin audit log and evidence links",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D69",
+      "name": "Audit Log",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        136,
+        54
+      ],
+      "purpose": "decisions overrides and audit trail",
+      "evidence_needed": "admin audit log and evidence links",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D70",
+      "name": "Canary Release",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        138,
+        40
+      ],
+      "purpose": "canary version and rollback status",
+      "evidence_needed": "drill log, last good commit, restore test result",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D71",
+      "name": "Quarantine Inbox",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        141,
+        144
+      ],
+      "purpose": "blocked identity category status stale rows",
+      "evidence_needed": "two identity anchors, source urls, quarantine reason if unsure",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D72",
+      "name": "Table Truth Check",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        148,
+        70
+      ],
+      "purpose": "recomputed standings versus source table",
+      "evidence_needed": "source url, license or schema snapshot, fetched_at, hash",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D73",
+      "name": "Competition Pyramid Map",
+      "tab": "archive",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        142,
+        81
+      ],
+      "purpose": "tier promotion relegation playoff links",
+      "evidence_needed": "archived real rows with lineage and timestamps",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D74",
+      "name": "Brier RPS Decomposition",
+      "tab": "accuracy",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        156,
+        21
+      ],
+      "purpose": "reliability resolution uncertainty by market",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D75",
+      "name": "Internal Market Coherence",
+      "tab": "market",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        150,
+        167
+      ],
+      "purpose": "coherence across markets from one score matrix",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line, market terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D76",
+      "name": "Event Chain Replay",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        163,
+        157
+      ],
+      "purpose": "matched live sequence and archive outcomes",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D77",
+      "name": "Dead Zone Clock",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        159,
+        101
+      ],
+      "purpose": "minutes since last shot or corner",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D78",
+      "name": "Added Time Estimate",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        160,
+        77
+      ],
+      "purpose": "estimated added minutes with stoppage reasons",
+      "evidence_needed": "timestamped live snapshots and verified events",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D79",
+      "name": "Alert Context Hit Rate",
+      "tab": "live",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        162,
+        18
+      ],
+      "purpose": "alert precision by context",
+      "evidence_needed": "alert fingerprint, context, dispatch or dry-run log, outcome",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D80",
+      "name": "Cash Out Offer Reality",
+      "tab": "market",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        171,
+        169
+      ],
+      "purpose": "real cash out offer beside locked price",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line and terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D81",
+      "name": "Slip Fragility Leave One Out",
+      "tab": "market",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        37,
+        119
+      ],
+      "purpose": "leg most reducing combined model probability",
+      "evidence_needed": "real odds snapshot, source, fetched_at, line and terms",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D82",
+      "name": "Post Settlement Correction Timeline",
+      "tab": "accuracy",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        172,
+        48
+      ],
+      "purpose": "corrected result and settlement versions",
+      "evidence_needed": "locked predictions, settled outcomes, sample_count",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D83",
+      "name": "Fact Opinion Rumor Tri Column",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        173,
+        20
+      ],
+      "purpose": "fact opinion rumor separated",
+      "evidence_needed": "verified source url, timestamp, quoted claim",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D84",
+      "name": "Claim Lifecycle Timeline",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        179,
+        8
+      ],
+      "purpose": "rumored reported denied confirmed timeline",
+      "evidence_needed": "verified source url, timestamp, quoted claim",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D85",
+      "name": "Quote In Context",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        79,
+        174
+      ],
+      "purpose": "question full answer original and translation",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D86",
+      "name": "Bench Role Cover",
+      "tab": "today",
+      "status": "missing",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        180,
+        7
+      ],
+      "purpose": "bench cover by position",
+      "evidence_needed": "confirmed lineup or official squad source, timestamp",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D87",
+      "name": "Manual Return Inbox",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        182,
+        127
+      ],
+      "purpose": "external ai answers parsed verified rejected",
+      "evidence_needed": "admin audit log and evidence links",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D88",
+      "name": "Memory Quarantine Queue",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        183,
+        50
+      ],
+      "purpose": "quarantined lessons with evidence",
+      "evidence_needed": "admin audit log and evidence links",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D89",
+      "name": "Fallback Circuit Breaker Board",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        188,
+        181
+      ],
+      "purpose": "provider breaker state and retry time",
+      "evidence_needed": "provider response or manual packet hash, verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D90",
+      "name": "Agent Replay Variance Board",
+      "tab": "minds",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P1",
+      "source_minds": [
+        187,
+        28
+      ],
+      "purpose": "same packet replay agreement variance abstain",
+      "evidence_needed": "provider response or manual packet hash, verifier verdict",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D91",
+      "name": "Since Last Visit Changes",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P0",
+      "source_minds": [
+        192,
+        189
+      ],
+      "purpose": "followed match changes since last open",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D92",
+      "name": "Glance Match Card",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        55,
+        35
+      ],
+      "purpose": "huge time score status abstain glance card",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D93",
+      "name": "Arabic Listen Summary",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        56,
+        38
+      ],
+      "purpose": "spoken arabic match summary",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D94",
+      "name": "One Hand Reach Layout",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        55,
+        190
+      ],
+      "purpose": "thumb zone tabs filters actions",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D95",
+      "name": "Offline Match Pack Picker",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P1",
+      "source_minds": [
+        193,
+        59
+      ],
+      "purpose": "league day packs size expiry delete",
+      "evidence_needed": "cached real json, timestamp, size, expiry",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D96",
+      "name": "Watchlist Transfer Code",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        189,
+        139
+      ],
+      "purpose": "export import favorites by code or qr",
+      "evidence_needed": "source timestamp, locked state, stripped unverified fields",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D97",
+      "name": "Card Order Pin Studio",
+      "tab": "today",
+      "status": "partial",
+      "visibility": "user",
+      "priority": "P2",
+      "source_minds": [
+        194,
+        55
+      ],
+      "purpose": "pin hide reorder cards",
+      "evidence_needed": "verified fixture, source timestamp, freshness badge",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D98",
+      "name": "Free Tier Burndown Forecast",
+      "tab": "admin",
+      "status": "missing",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        39,
+        140
+      ],
+      "purpose": "actions supabase cache usage and exhaustion forecast",
+      "evidence_needed": "cached real json, timestamp, size, expiry",
+      "evidence_status": "not_claimed_existing"
+    },
+    {
+      "id": "D99",
+      "name": "Kill Switch Rollback Console",
+      "tab": "admin",
+      "status": "partial",
+      "visibility": "admin",
+      "priority": "P0",
+      "source_minds": [
+        40,
+        138
+      ],
+      "purpose": "disable mind card source and restore last good",
+      "evidence_needed": "source url, license or schema snapshot, fetched_at, hash",
+      "evidence_status": "not_claimed_existing"
+    }
+  ],
+  "experience_features": [
+    "watchlist",
+    "compare_tray",
+    "share_card_image",
+    "print_slip",
+    "team_search",
+    "league_filters",
+    "date_chips",
+    "sticky_filter_fix",
+    "offline_cache",
+    "pwa_install",
+    "notification_settings",
+    "font_size_accessibility",
+    "admin_only_technical_panels",
+    "saved_filters",
+    "favorite_leagues",
+    "match_reminders",
+    "kickoff_countdown",
+    "swipe_day_navigation",
+    "pull_to_refresh",
+    "skeleton_loading",
+    "empty_state_reasons",
+    "error_retry",
+    "data_freshness_badge",
+    "confidence_interval_toggle",
+    "simple_advanced_mode",
+    "voice_ask_sigma",
+    "arabic_search_aliases",
+    "keyboard_shortcuts",
+    "rtl_ltr_toggle",
+    "compact_density",
+    "high_contrast",
+    "reduced_motion",
+    "export_csv_json",
+    "import_watchlist",
+    "qr_share",
+    "deep_links",
+    "install_prompt",
+    "background_sync_badge"
+  ],
+  "rules": [
+    "football_only_user_ui",
+    "admin_technical_hidden",
+    "show_source_freshness",
+    "show_abstain_reason",
+    "no_fake_numbers",
+    "mobile_first",
+    "manual_select_accuracy_items"
+  ],
+  "truth_policy": {
+    "real_inputs_only": true,
+    "invented_numbers_forbidden": true,
+    "missing_source_status": "NEED_SOURCE",
+    "weak_or_incomplete_signal": "ABSTAIN",
+    "probability_is_model_estimate_not_fact": true,
+    "odds_require_real_snapshot": true,
+    "news_require_verified_source": true,
+    "lineup_require_confirmed_source": true,
+    "live_require_verified_event": true,
+    "status_existing_requires_evidence": true,
+    "evidence_required": [
+      "source",
+      "source_url_or_file",
+      "fetched_at",
+      "verified_at",
+      "sample_count",
+      "lineage"
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "owner": "🧠 Mahmoud Emad",
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Truth Identity Alerts",
+      "items": [
+        "identity_unification",
+        "alerts_dry_run",
+        "odds_snapshots",
+        "live_event_diff",
+        "data_contracts",
+        "source_scores"
+      ]
+    },
+    {
+      "id": "P1",
+      "name": "Council and Ingestion",
+      "items": [
+        "model_router",
+        "council_debate",
+        "news_lineup_ingestion",
+        "locked_ledger",
+        "settlement_auditor",
+        "context_packer"
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Display Experience",
+      "items": [
+        "display_cards_ui",
+        "watchlist_compare",
+        "share_print_studio",
+        "pwa_offline",
+        "notification_settings",
+        "arabic_search"
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "Learning and Drift",
+      "items": [
+        "shadow_models",
+        "walk_forward_backtests",
+        "memory_graph",
+        "drift_monitor",
+        "autopsy_patterns",
+        "regression_tests"
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Live Market Intelligence",
+      "items": [
+        "live_pressure",
+        "next_goal",
+        "odds_normalizer",
+        "margin_removal",
+        "steam_reverse_line",
+        "settlement_ledger"
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Council Product Scale",
+      "items": [
+        "evidence_checker",
+        "contradiction_board",
+        "manual_packets",
+        "pwa_offline",
+        "share_print",
+        "canary_release"
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Truth Data Modeling",
+      "items": [
+        "id_crosswalk",
+        "category_firewall",
+        "raw_hash_vault",
+        "hierarchical_model",
+        "conformal_abstain",
+        "placebo_validator"
+      ]
+    },
+    {
+      "id": "P7",
+      "name": "Live Market Council Product",
+      "items": [
+        "event_sequence",
+        "alert_precision",
+        "false_consensus_guard",
+        "rumor_genealogy",
+        "memory_quarantine",
+        "watchlist_rules",
+        "hash_chained_ledger",
+        "kill_switch"
+      ]
+    }
+  ],
+  "rules": [
+    "real_data_only",
+    "abstain_when_weak",
+    "no_value_claim_while_locked_settled_0",
+    "free_first",
+    "admin_technical_hidden",
+    "branch_pr_tests_before_main"
+  ],
+  "free_stack": [
+    "github_pages_static",
+    "github_actions_scheduled",
+    "supabase_free",
+    "termux_local",
+    "browser_notifications",
+    "telegram_bot",
+    "free_ai_quota",
+    "manual_ai_packets",
+    "open_data_license_checked",
+    "client_side_charts",
+    "localstorage_indexeddb",
+    "static_json_cache"
+  ],
+  "council_experts": [
+    "data_universe",
+    "modeling",
+    "live_intelligence",
+    "market",
+    "context",
+    "ai_council",
+    "product_display",
+    "truth_ops"
+  ],
+  "truth_policy": {
+    "real_inputs_only": true,
+    "invented_numbers_forbidden": true,
+    "missing_source_status": "NEED_SOURCE",
+    "weak_or_incomplete_signal": "ABSTAIN",
+    "probability_is_model_estimate_not_fact": true,
+    "odds_require_real_snapshot": true,
+    "news_require_verified_source": true,
+    "lineup_require_confirmed_source": true,
+    "live_require_verified_event": true,
+    "status_existing_requires_evidence": true,
+    "evidence_required": [
+      "source",
+      "source_url_or_file",
+      "fetched_at",
+      "verified_at",
+      "sample_count",
+      "lineage"
+    ]
+  }
+}
