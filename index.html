@@ -3371,5 +3371,139 @@ function renderDedupeReport262(allMatches) {
 })();
 </script>
 
+
+<!-- BUILD264_COUNCIL_UI -->
+<style>
+#sigma-council-btn264{position:fixed;left:12px;bottom:92px;z-index:9998;border:1px solid rgba(96,165,250,.6);background:rgba(2,12,27,.95);color:#e5e7eb;border-radius:999px;padding:11px 15px;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+#sigma-council264{display:none;position:fixed;inset:0;z-index:9999;background:rgba(2,6,23,.98);color:#e5e7eb;overflow:auto;padding:16px;direction:rtl}
+#sigma-council264 .sc264-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#sigma-council264 h2{margin:0;font-size:24px}
+#sigma-council264 .sc264-close{border:0;border-radius:999px;padding:10px 14px;font-weight:900;background:#0284c7;color:white}
+#sigma-council264 .sc264-truth{margin:14px 0;padding:13px;border:1px solid rgba(34,197,94,.45);border-radius:16px;background:rgba(5,46,22,.55);line-height:1.8}
+#sigma-council264 .sc264-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+#sigma-council264 .sc264-stat{padding:13px;border-radius:16px;background:rgba(15,23,42,.95);border:1px solid rgba(96,165,250,.25)}
+#sigma-council264 .sc264-stat b{display:block;font-size:26px}
+#sigma-council264 .sc264-controls{display:grid;gap:10px;margin:14px 0}
+#sigma-council264 input,#sigma-council264 select{width:100%;box-sizing:border-box;padding:12px;border-radius:13px;border:1px solid rgba(148,163,184,.35);background:#020617;color:#e5e7eb}
+#sigma-council264 .sc264-filters{display:flex;gap:8px;overflow:auto;padding-bottom:4px}
+#sigma-council264 .sc264-filters button{white-space:nowrap;border:1px solid rgba(96,165,250,.35);background:#0f172a;color:#e5e7eb;border-radius:999px;padding:9px 12px;font-weight:800}
+#sigma-council264 .sc264-filters button.active{background:#0284c7;color:white}
+#sigma-council264 .sc264-card{padding:13px;margin:10px 0;border-radius:16px;background:rgba(15,23,42,.92);border:1px solid rgba(148,163,184,.22);line-height:1.65}
+#sigma-council264 .sc264-card h3{margin:0 0 6px;font-size:17px}
+#sigma-council264 .sc264-badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:900;margin-inline-end:6px}
+#sigma-council264 .existing{background:#14532d;color:#bbf7d0}
+#sigma-council264 .partial{background:#713f12;color:#fde68a}
+#sigma-council264 .missing{background:#450a0a;color:#fecaca}
+#sigma-council264 .sc264-meta{color:#93c5fd;font-size:13px}
+#sigma-council264 .sc264-evidence{color:#cbd5e1;font-size:13px}
+#sigma-council264 .sc264-chip{display:inline-block;margin:3px;padding:5px 9px;border-radius:999px;background:#172554;color:#bfdbfe;font-size:12px;font-weight:800}
+#sigma-council264 .sc264-more{width:100%;padding:13px;border:0;border-radius:14px;background:#0284c7;color:white;font-weight:900;margin:12px 0}
+#sigma-council264 .sc264-sign{text-align:center;color:#93c5fd;padding:22px 0 8px;font-weight:900}
+</style>
+<script>
+(function(){
+if(window.__sigmaCouncil264)return;
+window.__sigmaCouncil264=true;
+var btn=document.createElement("button");
+btn.id="sigma-council-btn264";btn.type="button";btn.textContent="🧠 مجلس سيجما";
+var panel=document.createElement("section");
+panel.id="sigma-council264";
+panel.innerHTML='<div class="sc264-head"><h2>🧠 مجلس سيجما</h2><button class="sc264-close" id="sc264-close" type="button">إغلاق</button></div>'
++'<div class="sc264-truth"><b>كله حقيقي 100٪</b><br>الناقص يبقى NEED_SOURCE، والإشارة الضعيفة ABSTAIN، والاحتمال تقدير موديل مش حقيقة. الموجود فعليًا بس هو اللي مكتوب عليه موجود.</div>'
++'<div id="sc264-body">اضغط للتحميل من ملفات المجلس الحقيقية.</div>'
++'<div class="sc264-sign">🧠 Mahmoud Emad</div>';
+document.body.appendChild(btn);
+document.body.appendChild(panel);
+var bodyEl=panel.querySelector("#sc264-body");
+var loaded=false,items=[],filter="all",query="",domain="all",limit=120;
+function esc(x){return String(x==null?"":x).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function statusAr(s){return s==="existing"?"موجود فعليًا":s==="partial"?"جزئي":"ناقص · NEED_SOURCE";}
+function providerCount(p){if(Array.isArray(p))return p.length;if(p&&Array.isArray(p.providers))return p.providers.length;if(p&&typeof p==="object")return Object.keys(p).filter(function(k){return k!=="truth_policy";}).length;return 0;}
+async function getJson(path){var r=await fetch(path+"?v=264",{cache:"no-cache"});if(!r.ok)throw new Error(path+" "+r.status);return r.json();}
+function filtered(){return items.filter(function(x){
+  if(filter==="mind"&&x.kind!=="mind")return false;
+  if(filter==="display"&&x.kind!=="display")return false;
+  if(["existing","partial","missing"].indexOf(filter)>=0&&x.status!==filter)return false;
+  if(domain!=="all"&&x.domain!==domain)return false;
+  if(query){var hay=(x.id+" "+x.name+" "+x.purpose+" "+x.evidence+" "+x.domain).toLowerCase();if(hay.indexOf(query)<0)return false;}
+  return true;
+});}
+function renderList(){
+  var listEl=panel.querySelector("#sc264-list");
+  var countEl=panel.querySelector("#sc264-count");
+  if(!listEl)return;
+  var rows=filtered();
+  countEl.textContent="المعروض "+Math.min(limit,rows.length)+" من "+rows.length;
+  listEl.innerHTML=rows.slice(0,limit).map(function(x){
+    return '<article class="sc264-card"><h3>'+esc(x.name)+'</h3>'
+    +'<span class="sc264-badge '+esc(x.status)+'">'+esc(statusAr(x.status))+'</span>'
+    +'<span class="sc264-badge partial">'+esc(x.type)+'</span>'
+    +'<div class="sc264-meta">#'+esc(x.id)+' · '+esc(x.domain)+' · '+esc(x.meta)+'</div>'
+    +'<div>'+esc(x.purpose)+'</div>'
+    +'<div class="sc264-evidence"><b>الدليل المطلوب:</b> '+esc(x.evidence||"NEED_SOURCE")+'</div></article>';
+  }).join("")+(rows.length>limit?'<button class="sc264-more" id="sc264-more" type="button">عرض المزيد</button>':"");
+}
+async function load(){
+  if(loaded)return;
+  bodyEl.innerHTML="جاري تحميل المجلس الحقيقي...";
+  try{
+    var arr=await Promise.all([
+      getJson("data/minds.json"),
+      getJson("data/display_cards.json"),
+      getJson("data/roadmap.json"),
+      getJson("data/providers.json")
+    ]);
+    var minds=arr[0],display=arr[1],roadmap=arr[2],providers=arr[3];
+    var core=minds.specialists||[],support=minds.support_cards||[],cards=display.cards||[];
+    items=[];
+    core.forEach(function(x){items.push({kind:"mind",type:"عقل أساسي",id:x.id,name:x.name,status:x.status||"missing",domain:x.domain||"core",purpose:x.purpose||"",evidence:x.evidence_needed||"",meta:(x.activation||"")+" · "+(x.free_path||"")});});
+    support.forEach(function(x){items.push({kind:"mind",type:"عقل دعم",id:x.id,name:x.name,status:x.status||"missing",domain:x.domain||"support",purpose:x.purpose||"",evidence:x.evidence_needed||"",meta:(x.activation||"")+" · "+(x.free_path||"")});});
+    cards.forEach(function(x){items.push({kind:"display",type:"كارت عرض",id:x.id,name:x.name,status:x.status||"missing",domain:x.tab||"display",purpose:x.purpose||"",evidence:x.evidence_needed||"",meta:(x.priority||"")+" · "+(x.visibility||"")+" · minds "+((x.source_minds||[]).join(","))});});
+    var counts={existing:0,partial:0,missing:0};
+    items.forEach(function(x){counts[x.status]=(counts[x.status]||0)+1;});
+    var domains=Array.from(new Set(items.map(function(x){return x.domain;}))).sort();
+    var phases=(roadmap.phases||[]).map(function(p){return '<span class="sc264-chip">'+esc(p.id)+" · "+esc(p.name)+'</span>';}).join("");
+    bodyEl.innerHTML=
+      '<div class="sc264-grid">'
+      +'<div class="sc264-stat"><b>'+(1+core.length+support.length+cards.length)+'</b>إجمالي المكونات مع Prime</div>'
+      +'<div class="sc264-stat"><b>'+(core.length+support.length)+'</b>عقل</div>'
+      +'<div class="sc264-stat"><b>'+cards.length+'</b>كارت عرض</div>'
+      +'<div class="sc264-stat"><b>'+providerCount(providers)+'</b>مزود/قسم مزودين</div>'
+      +'<div class="sc264-stat"><b>'+counts.existing+'</b>موجود فعليًا</div>'
+      +'<div class="sc264-stat"><b>'+counts.partial+'</b>جزئي</div>'
+      +'<div class="sc264-stat"><b>'+counts.missing+'</b>ناقص · NEED_SOURCE</div>'
+      +'<div class="sc264-stat"><b>'+(minds.truth_policy&&minds.truth_policy.real_inputs_only?"100٪":"NEED_SOURCE")+'</b>قفل الحقيقة</div>'
+      +'</div><div>'+phases+'</div>'
+      +'<div class="sc264-controls"><input id="sc264-search" type="search" placeholder="ابحث باسم عقل أو كارت أو دليل...">'
+      +'<select id="sc264-domain"><option value="all">كل الدومينات والتبويبات</option>'
+      +domains.map(function(d){return '<option value="'+esc(d)+'">'+esc(d)+'</option>';}).join("")
+      +'</select><div class="sc264-filters">'
+      +[["all","الكل"],["existing","موجود"],["partial","جزئي"],["missing","ناقص"],["mind","عقول"],["display","كروت عرض"]].map(function(f){
+          return '<button type="button" data-sc264-filter="'+f[0]+'" class="'+(filter===f[0]?"active":"")+'">'+f[1]+'</button>';
+        }).join("")
+      +'</div><div id="sc264-count" class="sc264-meta"></div></div><div id="sc264-list"></div>';
+    loaded=true;
+    renderList();
+  }catch(e){
+    bodyEl.innerHTML='<div class="sc264-card"><b>NEED_SOURCE</b><br>تعذر تحميل ملفات المجلس: '+esc(e.message)+'</div>';
+  }
+}
+btn.onclick=function(){panel.style.display="block";load();};
+panel.addEventListener("click",function(e){
+  if(e.target.id==="sc264-close")panel.style.display="none";
+  if(e.target.id==="sc264-more"){limit+=120;renderList();}
+  var f=e.target.getAttribute&&e.target.getAttribute("data-sc264-filter");
+  if(f){filter=f;limit=120;panel.querySelectorAll("[data-sc264-filter]").forEach(function(b){b.classList.toggle("active",b.getAttribute("data-sc264-filter")===filter);});renderList();}
+});
+panel.addEventListener("input",function(e){
+  if(e.target.id==="sc264-search"){query=e.target.value.trim().toLowerCase();limit=120;renderList();}
+});
+panel.addEventListener("change",function(e){
+  if(e.target.id==="sc264-domain"){domain=e.target.value;limit=120;renderList();}
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")panel.style.display="none";});
+})();
+</script>
+
 </body>
 </html>
