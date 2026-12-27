@@ -3372,138 +3372,186 @@ function renderDedupeReport262(allMatches) {
 </script>
 
 
-<!-- BUILD264_COUNCIL_UI -->
+<!-- BUILD265_SIGMA_DESIGN_SYSTEM -->
 <style>
-#sigma-council-btn264{position:fixed;left:12px;bottom:92px;z-index:9998;border:1px solid rgba(96,165,250,.6);background:rgba(2,12,27,.95);color:#e5e7eb;border-radius:999px;padding:11px 15px;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.45)}
-#sigma-council264{display:none;position:fixed;inset:0;z-index:9999;background:rgba(2,6,23,.98);color:#e5e7eb;overflow:auto;padding:16px;direction:rtl}
-#sigma-council264 .sc264-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
-#sigma-council264 h2{margin:0;font-size:24px}
-#sigma-council264 .sc264-close{border:0;border-radius:999px;padding:10px 14px;font-weight:900;background:#0284c7;color:white}
-#sigma-council264 .sc264-truth{margin:14px 0;padding:13px;border:1px solid rgba(34,197,94,.45);border-radius:16px;background:rgba(5,46,22,.55);line-height:1.8}
-#sigma-council264 .sc264-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
-#sigma-council264 .sc264-stat{padding:13px;border-radius:16px;background:rgba(15,23,42,.95);border:1px solid rgba(96,165,250,.25)}
-#sigma-council264 .sc264-stat b{display:block;font-size:26px}
-#sigma-council264 .sc264-controls{display:grid;gap:10px;margin:14px 0}
-#sigma-council264 input,#sigma-council264 select{width:100%;box-sizing:border-box;padding:12px;border-radius:13px;border:1px solid rgba(148,163,184,.35);background:#020617;color:#e5e7eb}
-#sigma-council264 .sc264-filters{display:flex;gap:8px;overflow:auto;padding-bottom:4px}
-#sigma-council264 .sc264-filters button{white-space:nowrap;border:1px solid rgba(96,165,250,.35);background:#0f172a;color:#e5e7eb;border-radius:999px;padding:9px 12px;font-weight:800}
-#sigma-council264 .sc264-filters button.active{background:#0284c7;color:white}
-#sigma-council264 .sc264-card{padding:13px;margin:10px 0;border-radius:16px;background:rgba(15,23,42,.92);border:1px solid rgba(148,163,184,.22);line-height:1.65}
-#sigma-council264 .sc264-card h3{margin:0 0 6px;font-size:17px}
-#sigma-council264 .sc264-badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:12px;font-weight:900;margin-inline-end:6px}
-#sigma-council264 .existing{background:#14532d;color:#bbf7d0}
-#sigma-council264 .partial{background:#713f12;color:#fde68a}
-#sigma-council264 .missing{background:#450a0a;color:#fecaca}
-#sigma-council264 .sc264-meta{color:#93c5fd;font-size:13px}
-#sigma-council264 .sc264-evidence{color:#cbd5e1;font-size:13px}
-#sigma-council264 .sc264-chip{display:inline-block;margin:3px;padding:5px 9px;border-radius:999px;background:#172554;color:#bfdbfe;font-size:12px;font-weight:800}
-#sigma-council264 .sc264-more{width:100%;padding:13px;border:0;border-radius:14px;background:#0284c7;color:white;font-weight:900;margin:12px 0}
-#sigma-council264 .sc264-sign{text-align:center;color:#93c5fd;padding:22px 0 8px;font-weight:900}
+#b265{position:fixed;left:12px;bottom:92px;z-index:9998;display:flex;gap:8px;align-items:center;border:1px solid #4ade80aa;background:linear-gradient(135deg,#02140fee,#020c1bee);color:#ecfdf5;border-radius:999px;padding:11px 15px;font-weight:900;box-shadow:0 12px 34px #0008}
+#b265 i{width:9px;height:9px;border-radius:50%;background:#4ade80;animation:pu265 1.8s infinite}
+@keyframes pu265{70%{box-shadow:0 0 0 9px #4ade8000}}
+#p265{display:none;position:fixed;inset:0;z-index:9999;overflow:auto;direction:rtl;color:#e5e7eb;background:radial-gradient(circle at 85% -10%,#22c55e38,transparent 34%),radial-gradient(circle at 0 20%,#38bdf829,transparent 32%),linear-gradient(#020617,#03130f 55%,#020617)}
+#p265 *{box-sizing:border-box}
+#p265 .top{position:sticky;top:0;z-index:20;padding:14px 14px 10px;background:#020617eb;backdrop-filter:blur(14px);border-bottom:1px solid #4ade8038}
+#p265 .head{display:flex;align-items:center;gap:12px}
+#p265 .orb{width:54px;height:54px;flex:0 0 54px;display:grid;place-items:center;font-size:28px;border-radius:50%;background:conic-gradient(from 40deg,#14532d,#0284c7,#facc15,#14532d);box-shadow:0 0 0 3px #facc1540,0 12px 30px #0007}
+#p265 h2{margin:0;font-size:23px}#p265 .sub{color:#a7f3d0;font-size:13px;margin-top:3px}
+#p265 .act{margin-inline-start:auto;display:flex;gap:8px}
+#p265 .act button{border:1px solid #7dd3fc66;background:#082f49;color:#fff;border-radius:999px;padding:9px 12px;font-weight:900}
+#p265 .nav,#p265 .chips,#p265 .pipe{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+#p265 .nav{padding:12px 2px 2px;scroll-snap-type:x mandatory}
+#p265 .nav button,#p265 .chips button{white-space:nowrap;border:1px solid #4ade8059;background:#064e3b8c;color:#ecfdf5;border-radius:999px;padding:9px 13px;font-weight:900}
+#p265 .wrap{padding:14px;max-width:1180px;margin:auto}
+#p265 .truth{padding:14px;border:1px solid #4ade8080;border-radius:20px;background:linear-gradient(135deg,#052e16d1,#082f49b8);line-height:1.85}
+#p265 .sec{margin:22px 0;scroll-margin-top:132px}#p265 .sec>h3{font-size:20px;margin:0 0 12px}
+#p265 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:760px){#p265 .grid{grid-template-columns:repeat(4,1fr)}#p265 .cards{grid-template-columns:repeat(2,1fr)!important}}
+#p265 .stat{padding:14px;border-radius:19px;background:linear-gradient(160deg,#0f172af5,#062820e6);border:1px solid #7dd3fc38}
+#p265 .stat b{display:block;font-size:27px;color:#fde68a}#p265 .stat span{color:#cbd5e1;font-size:13px}
+#p265 .sb{display:flex;height:18px;overflow:hidden;border-radius:999px;margin:14px 0 8px;background:#1e293b}#p265 .sb i{display:block}
+#p265 .legend{display:flex;flex-wrap:wrap;gap:10px;color:#cbd5e1;font-size:13px}
+#p265 .pipe{padding:4px 2px 10px;scroll-snap-type:x mandatory}
+#p265 .node{scroll-snap-align:start;min-width:126px;padding:14px;border-radius:20px;text-align:center;background:#0f172af0;border:1px solid #4ade804d}
+#p265 .node .ic{font-size:28px;display:block;margin-bottom:7px}#p265 .node b{display:block}#p265 .node span{font-size:12px;color:#a7f3d0}
+#p265 .arr{align-self:center;color:#facc15;font-size:24px;font-weight:900}
+#p265 .dom{padding:12px 14px;margin:9px 0;border-radius:17px;background:#0f172ae6;border:1px solid #94a3b833}
+#p265 .dh{display:flex;justify-content:space-between;font-weight:900}
+#p265 .bar{height:10px;border-radius:999px;background:#1e293b;overflow:hidden;margin:9px 0}#p265 .bar i{display:block;height:100%}
+#p265 .small{font-size:12px;color:#94a3b8}
+#p265 .ctl{position:sticky;top:126px;z-index:15;padding:12px;border-radius:20px;background:#020617f0;backdrop-filter:blur(12px);border:1px solid #7dd3fc47}
+#p265 input,#p265 select{width:100%;padding:12px;border-radius:14px;border:1px solid #94a3b859;background:#020617;color:#e5e7eb}
+#p265 .sels{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:9px}
+#p265 .chips{padding:11px 1px 2px}#p265 .chips button{border-color:#7dd3fc59;background:#0f172a;color:#e5e7eb}
+#p265 .chips button.on{background:linear-gradient(135deg,#15803d,#0284c7);color:#fff;border-color:transparent}
+#p265 .grp{margin:20px 0 10px;padding:10px 13px;border-radius:15px;background:#064e3b9e;border:1px solid #4ade8047;font-weight:900}
+#p265 .cards{display:grid;grid-template-columns:1fr;gap:11px}
+#p265 .card{position:relative;overflow:hidden;padding:15px;border-radius:20px;background:linear-gradient(160deg,#0f172af7,#031914f0);border:1px solid #94a3b838;line-height:1.65}
+#p265 .card:before{content:"";position:absolute;top:0;right:0;left:0;height:4px;background:var(--c,#38bdf8)}
+#p265 .ch{display:flex;gap:11px;align-items:flex-start}
+#p265 .icon{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;font-size:22px;border-radius:15px;background:#ffffff12;border:1px solid var(--c,#38bdf8)}
+#p265 .card h4{margin:0;font-size:16px;line-height:1.35}
+#p265 .bd{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:900;margin:5px 0 0 5px}
+#p265 .existing{background:#14532d;color:#bbf7d0}#p265 .partial{background:#713f12;color:#fde68a}#p265 .missing{background:#450a0a;color:#fecaca}#p265 .type{background:#172554;color:#bfdbfe}
+#p265 .mt{color:#7dd3fc;font-size:12px;margin-top:8px;word-break:break-word}
+#p265 .ev{margin-top:10px;padding:10px;border-radius:13px;background:#020617b8;border:1px dashed #facc1559;font-size:12px}
+#p265 .lv .cards{grid-template-columns:1fr!important}#p265 .lv .pp,#p265 .lv .ev{display:none}
+#p265 .cp .card{padding:10px;border-radius:15px}#p265 .cp .icon{width:34px;height:34px;flex-basis:34px;font-size:17px}
+#p265 .chip{display:inline-block;margin:3px;padding:6px 10px;border-radius:999px;background:#172554;color:#bfdbfe;font-size:12px;font-weight:800}
+#p265 .tl{border-inline-start:3px solid #4ade8073;padding-inline-start:16px}
+#p265 .ph{position:relative;padding:13px;margin:12px 0;border-radius:17px;background:#0f172aeb;border:1px solid #94a3b838}
+#p265 .ph:before{content:"";position:absolute;inset-inline-start:-24px;top:20px;width:13px;height:13px;border-radius:50%;background:#facc15}
+#p265 .more{width:100%;padding:14px;border:0;border-radius:15px;background:linear-gradient(135deg,#15803d,#0284c7);color:#fff;font-weight:900;margin:14px 0}
+#p265 .sign{text-align:center;color:#fde68a;padding:26px 0 10px;font-weight:900}
 </style>
 <script>
-(function(){
-if(window.__sigmaCouncil264)return;
-window.__sigmaCouncil264=true;
-var btn=document.createElement("button");
-btn.id="sigma-council-btn264";btn.type="button";btn.textContent="🧠 مجلس سيجما";
-var panel=document.createElement("section");
-panel.id="sigma-council264";
-panel.innerHTML='<div class="sc264-head"><h2>🧠 مجلس سيجما</h2><button class="sc264-close" id="sc264-close" type="button">إغلاق</button></div>'
-+'<div class="sc264-truth"><b>كله حقيقي 100٪</b><br>الناقص يبقى NEED_SOURCE، والإشارة الضعيفة ABSTAIN، والاحتمال تقدير موديل مش حقيقة. الموجود فعليًا بس هو اللي مكتوب عليه موجود.</div>'
-+'<div id="sc264-body">اضغط للتحميل من ملفات المجلس الحقيقية.</div>'
-+'<div class="sc264-sign">🧠 Mahmoud Emad</div>';
-document.body.appendChild(btn);
-document.body.appendChild(panel);
-var bodyEl=panel.querySelector("#sc264-body");
-var loaded=false,items=[],filter="all",query="",domain="all",limit=120;
-function esc(x){return String(x==null?"":x).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
-function statusAr(s){return s==="existing"?"موجود فعليًا":s==="partial"?"جزئي":"ناقص · NEED_SOURCE";}
-function providerCount(p){if(Array.isArray(p))return p.length;if(p&&Array.isArray(p.providers))return p.providers.length;if(p&&typeof p==="object")return Object.keys(p).filter(function(k){return k!=="truth_policy";}).length;return 0;}
-async function getJson(path){var r=await fetch(path+"?v=264",{cache:"no-cache"});if(!r.ok)throw new Error(path+" "+r.status);return r.json();}
-function filtered(){return items.filter(function(x){
-  if(filter==="mind"&&x.kind!=="mind")return false;
-  if(filter==="display"&&x.kind!=="display")return false;
-  if(["existing","partial","missing"].indexOf(filter)>=0&&x.status!==filter)return false;
-  if(domain!=="all"&&x.domain!==domain)return false;
-  if(query){var hay=(x.id+" "+x.name+" "+x.purpose+" "+x.evidence+" "+x.domain).toLowerCase();if(hay.indexOf(query)<0)return false;}
-  return true;
-});}
-function renderList(){
-  var listEl=panel.querySelector("#sc264-list");
-  var countEl=panel.querySelector("#sc264-count");
-  if(!listEl)return;
-  var rows=filtered();
-  countEl.textContent="المعروض "+Math.min(limit,rows.length)+" من "+rows.length;
-  listEl.innerHTML=rows.slice(0,limit).map(function(x){
-    return '<article class="sc264-card"><h3>'+esc(x.name)+'</h3>'
-    +'<span class="sc264-badge '+esc(x.status)+'">'+esc(statusAr(x.status))+'</span>'
-    +'<span class="sc264-badge partial">'+esc(x.type)+'</span>'
-    +'<div class="sc264-meta">#'+esc(x.id)+' · '+esc(x.domain)+' · '+esc(x.meta)+'</div>'
-    +'<div>'+esc(x.purpose)+'</div>'
-    +'<div class="sc264-evidence"><b>الدليل المطلوب:</b> '+esc(x.evidence||"NEED_SOURCE")+'</div></article>';
-  }).join("")+(rows.length>limit?'<button class="sc264-more" id="sc264-more" type="button">عرض المزيد</button>':"");
-}
-async function load(){
-  if(loaded)return;
-  bodyEl.innerHTML="جاري تحميل المجلس الحقيقي...";
-  try{
-    var arr=await Promise.all([
-      getJson("data/minds.json"),
-      getJson("data/display_cards.json"),
-      getJson("data/roadmap.json"),
-      getJson("data/providers.json")
-    ]);
-    var minds=arr[0],display=arr[1],roadmap=arr[2],providers=arr[3];
-    var core=minds.specialists||[],support=minds.support_cards||[],cards=display.cards||[];
-    items=[];
-    core.forEach(function(x){items.push({kind:"mind",type:"عقل أساسي",id:x.id,name:x.name,status:x.status||"missing",domain:x.domain||"core",purpose:x.purpose||"",evidence:x.evidence_needed||"",meta:(x.activation||"")+" · "+(x.free_path||"")});});
-    support.forEach(function(x){items.push({kind:"mind",type:"عقل دعم",id:x.id,name:x.name,status:x.status||"missing",domain:x.domain||"support",purpose:x.purpose||"",evidence:x.evidence_needed||"",meta:(x.activation||"")+" · "+(x.free_path||"")});});
-    cards.forEach(function(x){items.push({kind:"display",type:"كارت عرض",id:x.id,name:x.name,status:x.status||"missing",domain:x.tab||"display",purpose:x.purpose||"",evidence:x.evidence_needed||"",meta:(x.priority||"")+" · "+(x.visibility||"")+" · minds "+((x.source_minds||[]).join(","))});});
-    var counts={existing:0,partial:0,missing:0};
-    items.forEach(function(x){counts[x.status]=(counts[x.status]||0)+1;});
-    var domains=Array.from(new Set(items.map(function(x){return x.domain;}))).sort();
-    var phases=(roadmap.phases||[]).map(function(p){return '<span class="sc264-chip">'+esc(p.id)+" · "+esc(p.name)+'</span>';}).join("");
-    bodyEl.innerHTML=
-      '<div class="sc264-grid">'
-      +'<div class="sc264-stat"><b>'+(1+core.length+support.length+cards.length)+'</b>إجمالي المكونات مع Prime</div>'
-      +'<div class="sc264-stat"><b>'+(core.length+support.length)+'</b>عقل</div>'
-      +'<div class="sc264-stat"><b>'+cards.length+'</b>كارت عرض</div>'
-      +'<div class="sc264-stat"><b>'+providerCount(providers)+'</b>مزود/قسم مزودين</div>'
-      +'<div class="sc264-stat"><b>'+counts.existing+'</b>موجود فعليًا</div>'
-      +'<div class="sc264-stat"><b>'+counts.partial+'</b>جزئي</div>'
-      +'<div class="sc264-stat"><b>'+counts.missing+'</b>ناقص · NEED_SOURCE</div>'
-      +'<div class="sc264-stat"><b>'+(minds.truth_policy&&minds.truth_policy.real_inputs_only?"100٪":"NEED_SOURCE")+'</b>قفل الحقيقة</div>'
-      +'</div><div>'+phases+'</div>'
-      +'<div class="sc264-controls"><input id="sc264-search" type="search" placeholder="ابحث باسم عقل أو كارت أو دليل...">'
-      +'<select id="sc264-domain"><option value="all">كل الدومينات والتبويبات</option>'
-      +domains.map(function(d){return '<option value="'+esc(d)+'">'+esc(d)+'</option>';}).join("")
-      +'</select><div class="sc264-filters">'
-      +[["all","الكل"],["existing","موجود"],["partial","جزئي"],["missing","ناقص"],["mind","عقول"],["display","كروت عرض"]].map(function(f){
-          return '<button type="button" data-sc264-filter="'+f[0]+'" class="'+(filter===f[0]?"active":"")+'">'+f[1]+'</button>';
-        }).join("")
-      +'</div><div id="sc264-count" class="sc264-meta"></div></div><div id="sc264-list"></div>';
-    loaded=true;
-    renderList();
-  }catch(e){
-    bodyEl.innerHTML='<div class="sc264-card"><b>NEED_SOURCE</b><br>تعذر تحميل ملفات المجلس: '+esc(e.message)+'</div>';
-  }
-}
-btn.onclick=function(){panel.style.display="block";load();};
-panel.addEventListener("click",function(e){
-  if(e.target.id==="sc264-close")panel.style.display="none";
-  if(e.target.id==="sc264-more"){limit+=120;renderList();}
-  var f=e.target.getAttribute&&e.target.getAttribute("data-sc264-filter");
-  if(f){filter=f;limit=120;panel.querySelectorAll("[data-sc264-filter]").forEach(function(b){b.classList.toggle("active",b.getAttribute("data-sc264-filter")===filter);});renderList();}
+(function(){if(window.__s265)return;window.__s265=1;
+var btn=document.createElement('button');btn.id='b265';btn.type='button';
+btn.innerHTML='<i></i><span>🧠 مجلس سيجما</span>';
+var panel=document.createElement('section');panel.id='p265';
+panel.innerHTML='<div class="top"><div class="head"><div class="orb">🧠</div><div><h2>SIGMA COUNCIL</h2><div class="sub">نظام عقول كرة القدم · حقيقي 100٪ · Prime يدير الكل</div></div><div class="act"><button id="refresh265" type="button">تحديث</button><button id="close265" type="button">إغلاق</button></div></div><nav class="nav"><button data-t="ov265">⚽ النظام</button><button data-t="pipe265">🧭 المسار</button><button data-t="map265">🗺️ الخريطة</button><button data-t="exp265">🔎 المستكشف</button><button data-t="ready265">🔴 اللايف والسوق</button><button data-t="truth265">🛡️ الحقيقة</button><button data-t="road265">🛣️ الطريق</button></nav></div><div class="wrap"><div class="truth"><b>كله حقيقي 100٪</b><br>الناقص NEED_SOURCE · الضعيف ABSTAIN · الاحتمال تقدير موديل · الأودز واللايف والتشكيل والأخبار بمصدر موثق بس.</div><div id="body265">اضغط للتحميل من ملفات سيجما الحقيقية.</div><div class="sign">🧠 Mahmoud Emad</div></div>';
+document.body.appendChild(btn);document.body.appendChild(panel);
+var bodyEl=panel.querySelector('#body265'),loaded=false,items=[],limit=120;
+var prefs={filter:'all',domain:'all',sort:'system',view:'cards',density:'comfortable',query:''};
+try{Object.assign(prefs,JSON.parse(localStorage.getItem('s265Prefs')||'{}'))}catch(e){}
+function save(){try{localStorage.setItem('s265Prefs',JSON.stringify(prefs))}catch(e){}}
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function stAr(s){return s==='existing'?'موجود فعليًا':s==='partial'?'جزئي':'ناقص · NEED_SOURCE'}
+var META={data:['🗄️',[STRIPPED]
+function meta(d){return META[d]||['⚙️','#94a3b8',d||'عام']}
+async function getJ(p,opt){try{var r=await fetch(p+'?v=265',{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return await r.json()}catch(e){if(opt)return null;throw e}}
+function sum(o){if(!o)return'NEED_SOURCE';if(Array.isArray(o))return'rows: '+o.length;if(typeof o==='object')return Object.keys(o).slice(0,9).map(function(k){var v=o[k];return k+': '+(Array.isArray(v)?v.length:v&&typeof v==='object'?'object':String(v).slice(0,42))}).join(' · ');return String(o)}
+function prov(p){var a=[];if(Array.isArray(p))a=p;else if(p&&Array.isArray(p.providers))a=p.providers;else if(p&&typeof p==='object')return Object.keys(p).filter(function(k){return k!=='truth_policy'});return a.map(function(x){return typeof x==='string'?x:x.name||x.id||x.provider||'provider'})}
+function idN(x){return parseInt(String(x.id).replace(/\D/g,''),10)||0}
+function sR(s){return s==='existing'?0:s==='partial'?1:2}
+function pR(x){return x.priority==='P0'?0:x.priority==='P1'?1:x.priority==='P2'?2:3}
+function filtered(){var rows=items.filter(function(x){
+if(prefs.filter==='mind'&&x.kind!=='mind')return false;
+if(prefs.filter==='display'&&x.kind!=='display')return false;
+if(['existing','partial','missing'].indexOf(prefs.filter)>=0&&x.status!==prefs.filter)return false;
+if(prefs.domain!=='all'&&x.domain!==prefs.domain)return false;
+if(prefs.query&&(x.id+' '+x.name+' '+x.purpose+' '+x.evidence+' '+x.domain+' '+x.type).toLowerCase().indexOf(prefs.query)<0)return false;
+return true});
+rows.sort(function(a,b){if(prefs.sort==='name')return a.name.localeCompare(b.name);if(prefs.sort==='id')return idN(a)-idN(b);if(prefs.sort==='priority')return pR(a)-pR(b)||sR(a.status)-sR(b.status)||idN(a)-idN(b);return sR(a.status)-sR(b.status)||pR(a)-pR(b)||idN(a)-idN(b)});
+return rows}
+function card(x){var m=meta(x.domain);return'<article class="card" style="--c:'+m[1]+'"><div class="ch"><div class="icon">'+m[0]+'</div><div><h4>'+esc(x.name)+'</h4><span class="bd '+esc(x.status)+'">'+stAr(x.status)+'</span><span class="bd type">'+esc(x.type)+'</span></div></div><div class="mt">#'+esc(x.id)+' · '+esc(m[2])+' · '+esc(x.meta)+'</div><div class="pp">'+esc(x.purpose)+'</div><div class="ev"><b>الدليل المطلوب:</b> '+esc(x.evidence||'NEED_SOURCE')+'</div></article>'}
+function renderList(){var el=panel.querySelector('#list265'),ct=panel.querySelector('#count265');if(!el)return;
+var rows=filtered(),shown=rows.slice(0,limit),html='',last='';
+ct.textContent='المعروض '+shown.length+' من '+rows.length+' · الفلاتر محفوظة على جهازك';
+shown.forEach(function(x){var g=(x.kind==='display'?'كروت · ':'عقول · ')+meta(x.domain)[2];
+if(g!==last){if(last)html+='</div>';var gc=rows.filter(function(y){return((y.kind==='display'?'كروت · ':'عقول · ')+meta(y.domain)[2])===g}).length;
+html+='<div class="grp">'+meta(x.domain)[0]+' '+esc(g)+' · '+gc+'</div><div class="cards">';last=g}
+html+=card(x)});
+if(last)html+='</div>';
+if(rows.length>limit)html+='<button class="more" id="more265" type="button">عرض المزيد · باقي '+(rows.length-limit)+'</button>';
+el.innerHTML=html||'<div class="card">لا توجد نتائج مطابقة.</div>';
+el.className=(prefs.view==='list'?'lv ':'')+(prefs.density==='compact'?'cp':'')}
+async function load(){if(loaded)return;
+bodyEl.innerHTML='<div class="card">جاري تحميل نظام سيجما الحقيقي...</div>';
+try{var a=await Promise.all([getJ('data/minds.json'),getJ('data/display_cards.json'),getJ('data/roadmap.json'),getJ('data/providers.json'),getJ('data/accuracy_card.json',1),getJ('data/sigma_live_state.json',1)]);
+var minds=a[0],disp=a[1],road=a[2],provs=a[3],acc=a[4],live=a[5];
+var core=minds.specialists||[],sup=minds.support_cards||[],cards=disp.cards||[];items=[];
+core.forEach(function(x){items.push({kind:'mind',type:'عقل أساسي',id:x.id,name:x.name,status:x.status||'missing',domain:x.domain||'core',purpose:x.purpose||'',evidence:x.evidence_needed||'',meta:(x.activation||'')+' · '+(x.free_path||''),priority:''})});
+sup.forEach(function(x){items.push({kind:'mind',type:'عقل دعم',id:x.id,name:x.name,status:x.status||'missing',domain:x.domain||'support',purpose:x.purpose||'',evidence:x.evidence_needed||'',meta:(x.activation||'')+' · '+(x.free_path||''),priority:''})});
+cards.forEach(function(x){items.push({kind:'display',type:'كارت عرض',id:x.id,name:x.name,status:x.status||'missing',domain:x.tab||'display',purpose:x.purpose||'',evidence:x.evidence_needed||'',meta:(x.priority||'')+' · '+(x.visibility||'')+' · minds '+((x.source_minds||[]).join(',')),priority:x.priority||''})});
+var counts={existing:0,partial:0,missing:0};items.forEach(function(x){counts[x.status]++});
+var total=1+core.length+sup.length+cards.length;
+btn.innerHTML='<i></i><span>🧠 مجلس سيجما · '+total+'</span>';
+function pct(n){return items.length?Math.round(n*100/items.length):0}
+var domains={};items.forEach(function(x){if(!domains[x.domain])domains[x.domain]={total:0,existing:0,partial:0,missing:0};domains[x.domain].total++;domains[x.domain][x.status]++});
+var dRows=Object.keys(domains).sort(function(x,y){return domains[y].total-domains[x].total});
+var maxD=Math.max.apply(null,dRows.map(function(d){return domains[d].total}));
+var exist=items.filter(function(x){return x.status==='existing'}).map(function(x){return'<span class="chip">✅ '+esc(x.name)+'</span>'}).join('');
+var pipe=[['🌐','المصادر','حقيقي فقط'],['🪪','الهوية','منع التكرار'],['🧠','العقول',(core.length+sup.length)+' عقل'],['👑','Prime','يدير ويجمع'],['🃏','الكروت',cards.length+' كارت'],['🔴','اللايف والتنبيه','بحدث موثق'],['🎯','الدقة','عينة حقيقية'],['🗂️','الأرشيف','يتعلم منه']].map(function(n,i){return(i?'<div class="arr">‹</div>':'')+'<div class="node"><span class="ic">'+n[0]+'</span><b>'+n[1]+'</b><span>'+n[2]+'</span></div>'}).join('');
+var domHtml=dRows.map(function(d){var v=domains[d],m=meta(d);return'<div class="dom"><div class="dh"><span>'+m[0]+' '+esc(m[2])+'</span><span>'+v.total+'</span></div><div class="bar"><i style="width:'+Math.round(v.total*100/maxD)+'%;background:'+m[1]+'"></i></div><div class="small">موجود '+v.existing+' · جزئي '+v.partial+' · ناقص '+v.missing+'</div></div>'}).join('');
+var ready=['live','market','context'].map(function(d){var v=domains[d]||{total:0,existing:0,partial:0,missing:0},m=meta(d);return'<div class="stat"><b>'+m[0]+' '+v.total+'</b><span>'+m[2]+' · موجود '+v.existing+' · جزئي '+v.partial+' · NEED_SOURCE '+v.missing+'</span></div>'}).join('');
+var accM=acc&&Array.isArray(acc.markets)?acc.markets:[];
+var accS=accM.reduce(function(s,m){return s+(Number(m.total)||0)},0);
+var tp=minds.truth_policy||{};
+var truth=[['مدخلات حقيقية فقط',tp.real_inputs_only],['منع اختراع الأرقام',tp.invented_numbers_forbidden],['الأودز بـSnapshot حقيقي',tp.odds_require_real_snapshot],['الأخبار بمصدر موثق',tp.news_require_verified_source],['التشكيل مؤكد',tp.lineup_require_confirmed_source],['اللايف بحدث موثق',tp.live_require_verified_event]].map(function(r){return'<span class="chip">'+(r[1]?'✅':'⛔ NEED_SOURCE')+' '+esc(r[0])+'</span>'}).join('');
+var phases=(road.phases||[]).map(function(p){return'<div class="ph"><b>'+esc(p.id)+' · '+esc(p.name)+'</b><div>'+(p.items||[]).map(function(i){return'<span class="chip">'+esc(i)+'</span>'}).join('')+'</div></div>'}).join('');
+var provHtml=prov(provs).map(function(n){return'<span class="chip">🤖 '+esc(n)+'</span>'}).join('')||'<span class="chip">NEED_SOURCE</span>';
+var fBtns=[['all','الكل'],['mind','🧠 عقول'],['display','🃏 كروت'],['existing','✅ موجود'],['partial','🟡 جزئي'],['missing','🔴 ناقص']].map(function(f){return'<button type="button" data-f="'+f[0]+'" class="'+(prefs.filter===f[0]?'on':'')+'">'+f[1]+'</button>'}).join('');
+bodyEl.innerHTML=
+'<section class="sec" id="ov265"><h3>⚽ نظرة النظام</h3><div class="grid">'
++'<div class="stat"><b>'+total+'</b><span>مكوّن مع Prime</span></div>'
++'<div class="stat"><b>'+(core.length+sup.length)+'</b><span>عقل</span></div>'
++'<div class="stat"><b>'+cards.length+'</b><span>كارت عرض</span></div>'
++'<div class="stat"><b>'+prov(provs).length+'</b><span>مزود/قسم</span></div></div>'
++'<div class="sb"><i style="width:'+pct(counts.existing)+'%;background:#22c55e"></i><i style="width:'+pct(counts.partial)+'%;background:#facc15"></i><i style="width:'+pct(counts.missing)+'%;background:#ef4444"></i></div>'
++'<div class="legend"><span>🟢 موجود '+counts.existing+'</span><span>🟡 جزئي '+counts.partial+'</span><span>🔴 ناقص '+counts.missing+'</span></div>'
++'<div style="margin-top:12px"><b>الموجود فعليًا فقط:</b><br>'+exist+'</div></section>'
++'<section class="sec" id="pipe265"><h3>🧭 مسار سيجما</h3><div class="pipe">'+pipe+'</div></section>'
++'<section class="sec" id="map265"><h3>🗺️ خريطة الدومينات</h3>'+domHtml+'</section>'
++'<section class="sec" id="exp265"><h3>🔎 مستكشف العقول والكروت</h3><div class="ctl">'
++'<input id="search265" type="search" placeholder="ابحث باسم عقل، كارت، دومين، أو دليل..." value="'+esc(prefs.query)+'">'
++'<div class="sels"><select id="domain265"><option value="all">كل الدومينات</option>'
++dRows.map(function(d){return'<option value="'+esc(d)+'" '+(prefs.domain===d?'selected':'')+'>'+meta(d)[0]+' '+esc(meta(d)[2])+'</option>'}).join('')
++'</select><select id="sort265">'
++[['system','ترتيب النظام'],['priority','الأولوية'],['name','الاسم'],['id','الرقم']].map(function(o){return'<option value="'+o[0]+'" '+(prefs.sort===o[0]?'selected':'')+'>'+o[1]+'</option>'}).join('')
++'</select></div><div class="chips">'+fBtns
++'<button type="button" data-v="cards" class="'+(prefs.view==='cards'?'on':'')+'">▦ كروت</button>'
++'<button type="button" data-v="list" class="'+(prefs.view==='list'?'on':'')+'">☰ قائمة</button>'
++'<button type="button" data-d="comfortable" class="'+(prefs.density==='comfortable'?'on':'')+'">مريح</button>'
++'<button type="button" data-d="compact" class="'+(prefs.density==='compact'?'on':'')+'">مضغوط</button></div>'
++'<div id="count265" class="small"></div></div><div id="list265"></div></section>'
++'<section class="sec" id="ready265"><h3>🔴 جاهزية اللايف والسوق والسياق</h3><div class="grid">'+ready
++'<div class="stat"><b>🎯 '+accM.length+'</b><span>سوق دقة · عينات '+accS+'</span></div></div>'
++'<div class="card" style="--c:#fb7185;margin-top:11px"><b>ملف حالة اللايف الحقيقي</b><div class="mt">data/sigma_live_state.json</div><div>'+esc(sum(live))+'</div></div>'
++'<div class="card" style="--c:#f59e0b;margin-top:11px"><b>ملف الدقة الحقيقي</b><div class="mt">data/accuracy_card.json</div><div>'+esc(sum(acc))+'</div></div></section>'
++'<section class="sec" id="truth265"><h3>🛡️ الحقيقة والدليل</h3><div>'+truth+'</div>'
++'<div class="card" style="--c:#22c55e;margin-top:11px"><b>الدليل قبل كلمة موجود</b><div>source · source_url_or_file · fetched_at · verified_at · sample_count · lineage</div></div></section>'
++'<section class="sec" id="road265"><h3>🛣️ خارطة الطريق</h3><div class="tl">'+phases+'</div>'
++'<h3 style="margin-top:22px">🤖 المزودون</h3><div>'+provHtml+'</div></section>';
+loaded=true;renderList();
+}catch(e){bodyEl.innerHTML='<div class="card"><b>NEED_SOURCE</b><br>تعذر تحميل ملفات المجلس: '+esc(e.message)+'</div>'}}
+btn.onclick=function(){panel.style.display='block';load()};
+panel.addEventListener('click',function(e){
+if(e.target.id==='close265')panel.style.display='none';
+if(e.target.id==='refresh265'){loaded=false;load()}
+if(e.target.id==='more265'){limit+=120;renderList()}
+var t=e.target.getAttribute&&e.target.getAttribute('data-t');
+if(t){var el=panel.querySelector('#'+t);if(el)el.scrollIntoView({behavior:'smooth'})}
+var f=e.target.getAttribute&&e.target.getAttribute('data-f');
+if(f){prefs.filter=f;limit=120;save();panel.querySelectorAll('[data-f]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-f')===f)});renderList()}
+var v=e.target.getAttribute&&e.target.getAttribute('data-v');
+if(v){prefs.view=v;save();panel.querySelectorAll('[data-v]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-v')===v)});renderList()}
+var d=e.target.getAttribute&&e.target.getAttribute('data-d');
+if(d){prefs.density=d;save();panel.querySelectorAll('[data-d]').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-d')===d)});renderList()}
 });
-panel.addEventListener("input",function(e){
-  if(e.target.id==="sc264-search"){query=e.target.value.trim().toLowerCase();limit=120;renderList();}
+panel.addEventListener('input',function(e){if(e.target.id==='search265'){prefs.query=e.target.value.trim().toLowerCase();limit=120;save();renderList()}});
+panel.addEventListener('change',function(e){
+if(e.target.id==='domain265'){prefs.domain=e.target.value;limit=120;save();renderList()}
+if(e.target.id==='sort265'){prefs.sort=e.target.value;limit=120;save();renderList()}
 });
-panel.addEventListener("change",function(e){
-  if(e.target.id==="sc264-domain"){domain=e.target.value;limit=120;renderList();}
-});
-document.addEventListener("keydown",function(e){if(e.key==="Escape")panel.style.display="none";});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')panel.style.display='none'});
 })();
 </script>
-
 </body>
 </html>
