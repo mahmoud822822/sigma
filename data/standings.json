@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T12:58:23.122243+00:00",
+ "generated_at": "2026-12-27T19:33:57.478966+00:00",
  "season": 2026,
  "leagues": {
   "English Premier League": {
    "source": "espn:eng.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -101,6 +101,19 @@
     },
     {
      "rank": 8,
+     "team": "Chelsea",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+     "played": 17,
+     "wins": 8,
+     "draws": 2,
+     "losses": 7,
+     "gf": 33,
+     "ga": 30,
+     "gd": 3,
+     "points": 26
+    },
+    {
+     "rank": 9,
      "team": "Hull City",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
      "played": 17,
@@ -113,7 +126,7 @@
      "points": 25
     },
     {
-     "rank": 9,
+     "rank": 10,
      "team": "Newcastle United",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
      "played": 17,
@@ -124,19 +137,6 @@
      "ga": 23,
      "gd": 3,
      "points": 25
-    },
-    {
-     "rank": 10,
-     "team": "Chelsea",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-     "played": 16,
-     "wins": 7,
-     "draws": 2,
-     "losses": 7,
-     "gf": 30,
-     "ga": 29,
-     "gd": 1,
-     "points": 23
     },
     {
      "rank": 11,
@@ -168,13 +168,13 @@
      "rank": 13,
      "team": "Nottingham Forest",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-     "played": 16,
+     "played": 17,
      "wins": 4,
      "draws": 6,
-     "losses": 6,
+     "losses": 7,
      "gf": 17,
-     "ga": 21,
-     "gd": -4,
+     "ga": 23,
+     "gd": -6,
      "points": 18
     },
     {
@@ -207,17 +207,30 @@
      "rank": 16,
      "team": "Coventry City",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-     "played": 16,
+     "played": 17,
      "wins": 5,
      "draws": 1,
-     "losses": 10,
-     "gf": 17,
-     "ga": 34,
-     "gd": -17,
+     "losses": 11,
+     "gf": 18,
+     "ga": 37,
+     "gd": -19,
      "points": 16
     },
     {
      "rank": 17,
+     "team": "Manchester United",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+     "played": 17,
+     "wins": 3,
+     "draws": 5,
+     "losses": 9,
+     "gf": 23,
+     "ga": 35,
+     "gd": -12,
+     "points": 14
+    },
+    {
+     "rank": 18,
      "team": "Fulham",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
      "played": 17,
@@ -230,7 +243,7 @@
      "points": 13
     },
     {
-     "rank": 18,
+     "rank": 19,
      "team": "Ipswich Town",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
      "played": 17,
@@ -243,7 +256,7 @@
      "points": 13
     },
     {
-     "rank": 19,
+     "rank": 20,
      "team": "Crystal Palace",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
      "played": 16,
@@ -254,26 +267,13 @@
      "ga": 38,
      "gd": -16,
      "points": 12
-    },
-    {
-     "rank": 20,
-     "team": "Manchester United",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-     "played": 16,
-     "wins": 2,
-     "draws": 5,
-     "losses": 9,
-     "gf": 21,
-     "ga": 35,
-     "gd": -14,
-     "points": 11
     }
    ]
   },
   "English Championship": {
    "source": "espn:eng.2",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -593,7 +593,7 @@
   "Spanish La Liga": {
    "source": "espn:esp.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -861,7 +861,7 @@
   "Italian Serie A": {
    "source": "espn:ita.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -1129,7 +1129,7 @@
   "German Bundesliga": {
    "source": "espn:ger.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -1371,7 +1371,7 @@
   "German 2. Bundesliga": {
    "source": "espn:ger.2",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -1613,7 +1613,7 @@
   "French Ligue 1": {
    "source": "espn:fra.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -1855,7 +1855,7 @@
   "Dutch Eredivisie": {
    "source": "espn:ned.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -2097,7 +2097,7 @@
   "Portuguese Primeira Liga": {
    "source": "espn:por.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -2143,14 +2143,14 @@
      "rank": 4,
      "team": "Santa Clara",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-     "played": 15,
-     "wins": 7,
+     "played": 16,
+     "wins": 8,
      "draws": 5,
      "losses": 3,
-     "gf": 21,
+     "gf": 25,
      "ga": 13,
-     "gd": 8,
-     "points": 26
+     "gd": 12,
+     "points": 29
     },
     {
      "rank": 5,
@@ -2273,13 +2273,13 @@
      "rank": 14,
      "team": "Estrela",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-     "played": 15,
+     "played": 16,
      "wins": 3,
      "draws": 6,
-     "losses": 6,
+     "losses": 7,
      "gf": 22,
-     "ga": 27,
-     "gd": -5,
+     "ga": 31,
+     "gd": -9,
      "points": 15
     },
     {
@@ -2339,7 +2339,7 @@
   "Turkish Super Lig": {
    "source": "espn:tur.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -2581,7 +2581,7 @@
   "Saudi Pro League": {
    "source": "espn:ksa.1",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -2823,7 +2823,7 @@
   "Egyptian Premier League": {
    "source": "pitchapi-computed:l_46aZMC",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -2905,6 +2905,19 @@
      "rank": 6
     },
     {
+     "team": "Al Sharkeyah-ENPPI",
+     "played": 13,
+     "wins": 6,
+     "draws": 2,
+     "losses": 5,
+     "gf": 18,
+     "ga": 19,
+     "gd": -1,
+     "points": 20,
+     "badge": "https://cdn.pitchapi.dev/images/teams/c96ae0fcb8b3579444bc80fa282c7fdf88b40ca3f2bc9ee5e341355f00351a7c.webp",
+     "rank": 7
+    },
+    {
      "team": "ZED FC",
      "played": 12,
      "wins": 5,
@@ -2915,7 +2928,7 @@
      "gd": 2,
      "points": 18,
      "badge": "https://cdn.pitchapi.dev/images/teams/1a412cd1cc495fb6244a811548cd0578a21459751794b51b5cd05b3cc67c943e.webp",
-     "rank": 7
+     "rank": 8
     },
     {
      "team": "Al Masry SC",
@@ -2928,19 +2941,6 @@
      "gd": 3,
      "points": 17,
      "badge": "https://cdn.pitchapi.dev/images/teams/8b65cc2fda19f1662b7ec2a92ad232daa37c0a155747f7a51133041b3eb4efda.webp",
-     "rank": 8
-    },
-    {
-     "team": "Al Sharkeyah-ENPPI",
-     "played": 12,
-     "wins": 5,
-     "draws": 2,
-     "losses": 5,
-     "gf": 17,
-     "ga": 19,
-     "gd": -2,
-     "points": 17,
-     "badge": "https://cdn.pitchapi.dev/images/teams/c96ae0fcb8b3579444bc80fa282c7fdf88b40ca3f2bc9ee5e341355f00351a7c.webp",
      "rank": 9
     },
     {
@@ -2958,13 +2958,13 @@
     },
     {
      "team": "National Bank",
-     "played": 12,
+     "played": 13,
      "wins": 4,
      "draws": 4,
-     "losses": 4,
+     "losses": 5,
      "gf": 15,
-     "ga": 14,
-     "gd": 1,
+     "ga": 15,
+     "gd": 0,
      "points": 16,
      "badge": "https://cdn.pitchapi.dev/images/teams/4202b1b6b2dcfd7d5ee9bf2867cb80f1ca1e063c15504ca9e0eb1737f4c4d59d.webp",
      "rank": 11
@@ -3091,7 +3091,7 @@
   "UEFA Champions League": {
    "source": "espn:uefa.champions",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
@@ -3567,7 +3567,7 @@
   "UEFA Europa League": {
    "source": "espn:uefa.europa",
    "season": 2026,
-   "fetched_at": "2026-12-27T12:58:23.122243+00:00",
+   "fetched_at": "2026-12-27T19:33:57.478966+00:00",
    "stale": false,
    "teams": [
     {
