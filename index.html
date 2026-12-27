@@ -831,6 +831,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     rawNote: function () { return RAW_MODEL_NOTE; },
     ensureAbstain: ensureAbstain,
     dedupeMatches: dedupeMatches,
+    dedupePicks263: dedupePicks263,
     getDedupeReport: function () { return lastDedupeReport.slice(); },
     build: build,
     sanitizeContext: sanitizeContext,
@@ -1608,7 +1609,7 @@ button:focus-visible,input:focus-visible{outline:2px solid #7cc7ff;outline-offse
     }
     var normal = [];
     var saturatedPicks = [];
-    picks = dedupePicks263(picks, true);
+    picks = window.SIGMA_UNIFIED_261.dedupePicks263(picks, true);
     picks.forEach(function (p) {
       var sat = window.SIGMA_UNIFIED_261.saturationInfo(p);
       if ((sat.saturated||sat.trivial)) saturatedPicks.push(p); else normal.push(p);
@@ -2165,7 +2166,7 @@ function renderDedupeReport262(allMatches) {
         matchPassesMarket261(m, market, minConf) &&
         minOk;
     });
-    matches = dedupePicks263(matches, false);
+    matches = window.SIGMA_UNIFIED_261.dedupePicks263(matches, false);
     var shown = matches.slice(0, 60);
     if (!shown.length) {
       box.textContent = 'لا توجد ماتشات مطابقة للبحث أو الفلاتر الحالية.';
@@ -3372,12 +3373,14 @@ function renderDedupeReport262(allMatches) {
 </script>
 
 
+<!-- BUILD266_COUNCIL_FIX -->
 <!-- BUILD265_SIGMA_DESIGN_SYSTEM -->
 <style>
-#b265{position:fixed;left:12px;bottom:92px;z-index:9998;display:flex;gap:8px;align-items:center;border:1px solid #4ade80aa;background:linear-gradient(135deg,#02140fee,#020c1bee);color:#ecfdf5;border-radius:999px;padding:11px 15px;font-weight:900;box-shadow:0 12px 34px #0008}
+html,body{max-width:100vw}body{overflow-x:clip}#p265{width:100vw;max-width:100vw}
+#b265{position:fixed;left:12px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:2147483644;opacity:1!important;visibility:visible!important;transform:none!important;pointer-events:auto!important;max-width:calc(100vw - 24px);display:flex;gap:8px;align-items:center;border:1px solid #4ade80aa;background:linear-gradient(135deg,#02140fee,#020c1bee);color:#ecfdf5;border-radius:999px;padding:11px 15px;font-weight:900;box-shadow:0 12px 34px #0008}
 #b265 i{width:9px;height:9px;border-radius:50%;background:#4ade80;animation:pu265 1.8s infinite}
 @keyframes pu265{70%{box-shadow:0 0 0 9px #4ade8000}}
-#p265{display:none;position:fixed;inset:0;z-index:9999;overflow:auto;direction:rtl;color:#e5e7eb;background:radial-gradient(circle at 85% -10%,#22c55e38,transparent 34%),radial-gradient(circle at 0 20%,#38bdf829,transparent 32%),linear-gradient(#020617,#03130f 55%,#020617)}
+#p265{display:none;position:fixed;inset:0;z-index:2147483645;overflow:auto;direction:rtl;color:#e5e7eb;background:radial-gradient(circle at 85% -10%,#22c55e38,transparent 34%),radial-gradient(circle at 0 20%,#38bdf829,transparent 32%),linear-gradient(#020617,#03130f 55%,#020617)}
 #p265 *{box-sizing:border-box}
 #p265 .top{position:sticky;top:0;z-index:20;padding:14px 14px 10px;background:#020617eb;backdrop-filter:blur(14px);border-bottom:1px solid #4ade8038}
 #p265 .head{display:flex;align-items:center;gap:12px}
@@ -3443,7 +3446,7 @@ try{Object.assign(prefs,JSON.parse(localStorage.getItem('s265Prefs')||'{}'))}cat
 function save(){try{localStorage.setItem('s265Prefs',JSON.stringify(prefs))}catch(e){}}
 function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function stAr(s){return s==='existing'?'موجود فعليًا':s==='partial'?'جزئي':'ناقص · NEED_SOURCE'}
-var META={data:['🗄️',[STRIPPED]
+var META={"football_core":["⚽","#22c55e","قلب كرة القدم"],"live_alerts_learning":["🔔","#f87171","التعلم والتنبيهات الحية"],"ai_council":["✨","#a78bfa","مجلس الذكاء الاصطناعي"],"core":["🧠","#f59e0b","العقول الأساسية"],"support":["🧩","#a3a380","عقول داعمة"],"data":["🧭","#38bdf8","البيانات"],"model":["⚖️","#34d399","النماذج"],"live":["🔴","#ef4444","المباشر"],"market":["📊","#fbbf24","السوق"],"ai":["🦾","#c084fc","الذكاء الاصطناعي"],"ops":["⚙️","#fb923c","التشغيل"],"context":["🌐","#22d3ee","السياق"],"product":["📱","#f472b6","المنتج"],"truth":["🛡️","#2dd4bf","الحقيقة والتحقق"],"today":["📅","#60a5fa","اليوم"],"minds":["👥","#e879f9","المجلس"],"admin":["🔐","#f43f5e","الإدارة"],"accuracy":["🎯","#4ade80","الدقة"],"archive":["🗄️","#9ca3af","الأرشيف"],"display":["🖥️","#818cf8","العرض"]};
 function meta(d){return META[d]||['⚙️','#94a3b8',d||'عام']}
 async function getJ(p,opt){try{var r=await fetch(p+'?v=265',{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return await r.json()}catch(e){if(opt)return null;throw e}}
 function sum(o){if(!o)return'NEED_SOURCE';if(Array.isArray(o))return'rows: '+o.length;if(typeof o==='object')return Object.keys(o).slice(0,9).map(function(k){var v=o[k];return k+': '+(Array.isArray(v)?v.length:v&&typeof v==='object'?'object':String(v).slice(0,42))}).join(' · ');return String(o)}
@@ -3477,7 +3480,7 @@ bodyEl.innerHTML='<div class="card">جاري تحميل نظام سيجما ال
 try{var a=await Promise.all([getJ('data/minds.json'),getJ('data/display_cards.json'),getJ('data/roadmap.json'),getJ('data/providers.json'),getJ('data/accuracy_card.json',1),getJ('data/sigma_live_state.json',1)]);
 var minds=a[0],disp=a[1],road=a[2],provs=a[3],acc=a[4],live=a[5];
 var core=minds.specialists||[],sup=minds.support_cards||[],cards=disp.cards||[];items=[];
-core.forEach(function(x){items.push({kind:'mind',type:'عقل أساسي',id:x.id,name:x.name,status:x.status||'missing',domain:x.domain||'core',purpose:x.purpose||'',evidence:x.evidence_needed||'',meta:(x.activation||'')+' · '+(x.free_path||''),priority:''})});
+core.forEach(function(x){items.push({kind:'mind',type:'عقل أساسي',id:x.id,name:x.name,status:x.status||'missing',domain:x.layer||x.domain||'core',purpose:x.purpose||'',evidence:x.evidence_needed||'',meta:(x.activation||'')+' · '+(x.free_path||''),priority:''})});
 sup.forEach(function(x){items.push({kind:'mind',type:'عقل دعم',id:x.id,name:x.name,status:x.status||'missing',domain:x.domain||'support',purpose:x.purpose||'',evidence:x.evidence_needed||'',meta:(x.activation||'')+' · '+(x.free_path||''),priority:''})});
 cards.forEach(function(x){items.push({kind:'display',type:'كارت عرض',id:x.id,name:x.name,status:x.status||'missing',domain:x.tab||'display',purpose:x.purpose||'',evidence:x.evidence_needed||'',meta:(x.priority||'')+' · '+(x.visibility||'')+' · minds '+((x.source_minds||[]).join(',')),priority:x.priority||''})});
 var counts={existing:0,partial:0,missing:0};items.forEach(function(x){counts[x.status]++});
