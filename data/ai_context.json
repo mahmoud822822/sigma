@@ -1,70 +1,7 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-27T19:50:14.358383+00:00",
+  "generated_at": "2026-12-28T01:12:32.287311+00:00",
   "matches": [
-    {
-      "match": "Al Ahly SC × Al Ittihad Alexandria",
-      "kickoff": "2026-12-28 00:00 القاهرة",
-      "kickoff_iso": "2026-12-27T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "cards_simple.json",
-      "probability_saturated": true
-    },
-    {
-      "match": "Al Mokawloon Al Arab × Abo Qir Semad",
-      "kickoff": "2026-12-28 00:00 القاهرة",
-      "kickoff_iso": "2026-12-27T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "cards_simple.json",
-      "probability_saturated": true
-    },
-    {
-      "match": "CS Marítimo × Sporting Clube de Braga",
-      "kickoff": "2026-12-28 00:00 القاهرة",
-      "kickoff_iso": "2026-12-27T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "cards_simple.json",
-      "probability_saturated": true
-    },
-    {
-      "match": "El Gouna FC × Ghazl Al Mahalla",
-      "kickoff": "2026-12-28 00:00 القاهرة",
-      "kickoff_iso": "2026-12-27T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "cards_simple.json",
-      "probability_saturated": true
-    },
-    {
-      "match": "FC Porto × CD Nacional",
-      "kickoff": "2026-12-28 00:00 القاهرة",
-      "kickoff_iso": "2026-12-27T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "cards_simple.json",
-      "probability_saturated": true
-    },
-    {
-      "match": "Gil Vicente FC × FC Arouca",
-      "kickoff": "2026-12-28 00:00 القاهرة",
-      "kickoff_iso": "2026-12-27T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "cards_simple.json",
-      "probability_saturated": true
-    },
-    {
-      "match": "Olympic El Qanah FC × Suez Petrojet",
-      "kickoff": "2026-12-28 00:00 القاهرة",
-      "kickoff_iso": "2026-12-27T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "fixtures_live.json",
-      "probability_saturated": false
-    },
     {
       "match": "Birmingham City FC × Cardiff City FC",
       "kickoff": "2026-12-29 00:00 القاهرة",
@@ -1441,6 +1378,69 @@
       "max_probability": null,
       "source_file": "cards_simple.json",
       "probability_saturated": true
+    },
+    {
+      "match": "SC Paderborn 07 vs RB Leipzig",
+      "kickoff": "2027-01-09 00:00 القاهرة",
+      "kickoff_iso": "2027-01-08T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "sigma_learning_report.json",
+      "probability_saturated": false
+    },
+    {
+      "match": "SC Paderborn 07 × RB Leipzig",
+      "kickoff": "2027-01-09 00:00 القاهرة",
+      "kickoff_iso": "2027-01-08T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "Sparta Rotterdam × SBV Excelsior",
+      "kickoff": "2027-01-09 00:00 القاهرة",
+      "kickoff_iso": "2027-01-08T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "TSG 1899 Hoffenheim × SV 07 Elversberg",
+      "kickoff": "2027-01-09 00:00 القاهرة",
+      "kickoff_iso": "2027-01-08T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "TSG Hoffenheim vs SV 07 Elversberg",
+      "kickoff": "2027-01-09 00:00 القاهرة",
+      "kickoff_iso": "2027-01-08T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "sigma_learning_report.json",
+      "probability_saturated": false
+    },
+    {
+      "match": "TSG Hoffenheim × SV 07 Elversberg",
+      "kickoff": "2027-01-09 00:00 القاهرة",
+      "kickoff_iso": "2027-01-08T22:00:00+00:00",
+      "market": "1-1",
+      "max_probability": 75.1,
+      "source_file": "predictions_2027.json",
+      "probability_saturated": false
+    },
+    {
+      "match": "Valencia CF × Málaga CF",
+      "kickoff": "2027-01-09 00:00 القاهرة",
+      "kickoff_iso": "2027-01-08T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "fixtures_live.json",
+      "probability_saturated": false
     }
   ],
   "strong_picks": [
@@ -1458,7 +1458,7 @@
       "match": "Arsenal FC × Ipswich Town FC",
       "market": "فوز الأرض",
       "family": "winner",
-      "probability": 79.6,
+      "probability": 79.7,
       "kickoff": "2027-01-02",
       "kickoff_iso": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
@@ -1671,144 +1671,29 @@
         "source_file": "predictions_2027_clean.json"
       },
       {
-        "match": "El Gouna FC × Ghazl Al Mahalla",
-        "market": "تحت 2.5 أهداف",
-        "family": "under25",
-        "probability": 67.0,
-        "kickoff": "2026-12-28",
-        "kickoff_iso": "2026-12-28",
-        "league": "Egyptian Premier League",
+        "match": "Aston Villa FC × Liverpool FC",
+        "market": "فوق 2.5 أهداف",
+        "family": "over25",
+        "probability": 72.5,
+        "kickoff": "2026-12-30",
+        "kickoff_iso": "2026-12-30",
+        "league": "English Premier League",
         "source_file": "predictions_2027_clean.json"
       }
     ],
-    "combined_probability": 40.0,
+    "combined_probability": 43.3,
     "status": "eligible"
   },
   "owner": "🧠 Mahmoud Emad",
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
-    "today_cairo": "2026-12-27",
-    "matches_total": 3734,
-    "upcoming": 3734,
-    "candidates_7d": 65,
-    "strong_matches_7d": 25
+    "today_cairo": "2026-12-28",
+    "matches_total": 3761,
+    "upcoming": 3761,
+    "candidates_7d": 67,
+    "strong_matches_7d": 26
   },
   "canonical_matches": [
-    {
-      "match": "Al Sharkeyah-ENPPI × National Bank",
-      "home": "Al Sharkeyah-ENPPI",
-      "away": "National Bank",
-      "date": "2026-12-27",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.584,
-        "away": 1.117
-      },
-      "confidence": 48.2,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Pyramids FC × Zamalek SC",
-      "home": "Pyramids FC",
-      "away": "Zamalek SC",
-      "date": "2026-12-27",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 49.3,
-        "draw": 26.6,
-        "away": 24.1,
-        "over_1_5": 68.6,
-        "over_2_5": 42.4,
-        "under_3_5": 78.4,
-        "btts": 46.2
-      },
-      "lambda": {
-        "home": 1.45,
-        "away": 0.926
-      },
-      "confidence": 49.3,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al Sharkeyah-ENPPI × National Bank",
-      "home": "Al Sharkeyah-ENPPI",
-      "away": "National Bank",
-      "date": "2026-12-27",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.584,
-        "away": 1.117
-      },
-      "confidence": 48.2,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Crystal Palace FC × Arsenal FC",
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "date": "2026-12-27",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 20.1,
-        "draw": 25.2,
-        "away": 54.7,
-        "over_1_5": 70.0,
-        "over_2_5": 44.1,
-        "under_3_5": 77.0,
-        "btts": 45.7
-      },
-      "lambda": {
-        "home": 0.853,
-        "away": 1.588
-      },
-      "confidence": 54.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Pyramids FC × Zamalek SC",
-      "home": "Pyramids FC",
-      "away": "Zamalek SC",
-      "date": "2026-12-27",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 49.3,
-        "draw": 26.6,
-        "away": 24.1,
-        "over_1_5": 68.6,
-        "over_2_5": 42.4,
-        "under_3_5": 78.4,
-        "btts": 46.2
-      },
-      "lambda": {
-        "home": 1.45,
-        "away": 0.926
-      },
-      "confidence": 49.3,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
     {
       "match": "Al Ahly SC × Al Ittihad Alexandria",
       "home": "Al Ahly SC",
@@ -3104,19 +2989,19 @@
       "date": "2026-12-30",
       "league": "English Premier League",
       "probabilities": {
-        "home": 20.3,
+        "home": 20.2,
         "draw": 24.3,
-        "away": 55.4,
+        "away": 55.5,
         "over_1_5": 72.7,
         "over_2_5": 47.4,
         "under_3_5": 74.3,
         "btts": 48.2
       },
       "lambda": {
-        "home": 0.901,
-        "away": 1.668
+        "home": 0.9,
+        "away": 1.67
       },
-      "confidence": 55.4,
+      "confidence": 55.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3288,19 +3173,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 20.3,
+        "home": 20.2,
         "draw": 24.3,
-        "away": 55.4,
+        "away": 55.5,
         "over_1_5": 72.7,
         "over_2_5": 47.4,
         "under_3_5": 74.3,
         "btts": 48.2
       },
       "lambda": {
-        "home": 0.901,
-        "away": 1.668
+        "home": 0.9,
+        "away": 1.67
       },
-      "confidence": 55.4,
+      "confidence": 55.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4944,19 +4829,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 79.6,
+        "home": 79.7,
         "draw": 13.5,
         "away": 6.9,
         "over_1_5": 84.0,
         "over_2_5": 63.8,
-        "under_3_5": 58.4,
+        "under_3_5": 58.3,
         "btts": 44.5
       },
       "lambda": {
-        "home": 2.636,
-        "away": 0.653
+        "home": 2.64,
+        "away": 0.652
       },
-      "confidence": 79.6,
+      "confidence": 79.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6132,6 +6017,236 @@
       "confidence": 69.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Pyramids FC × Al Mokawloon Al Arab",
+      "home": "Pyramids FC",
+      "away": "Al Mokawloon Al Arab",
+      "date": "2027-01-04",
+      "league": "Egyptian Premier League",
+      "probabilities": {
+        "home": 64.6,
+        "draw": 21.2,
+        "away": 14.2,
+        "over_1_5": 74.8,
+        "over_2_5": 50.2,
+        "under_3_5": 71.8,
+        "btts": 45.7
+      },
+      "lambda": {
+        "home": 1.918,
+        "away": 0.766
+      },
+      "confidence": 64.6,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Smouha SC × Modern Sport FC",
+      "home": "Smouha SC",
+      "away": "Modern Sport FC",
+      "date": "2027-01-04",
+      "league": "Egyptian Premier League",
+      "probabilities": {
+        "home": 33.3,
+        "draw": 30.7,
+        "away": 35.9,
+        "over_1_5": 59.7,
+        "over_2_5": 32.6,
+        "under_3_5": 85.5,
+        "btts": 40.2
+      },
+      "lambda": {
+        "home": 0.981,
+        "away": 1.03
+      },
+      "confidence": 35.9,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Zamalek SC × Wadi Degla FC",
+      "home": "Zamalek SC",
+      "away": "Wadi Degla FC",
+      "date": "2027-01-04",
+      "league": "Egyptian Premier League",
+      "probabilities": {
+        "home": 62.5,
+        "draw": 21.6,
+        "away": 15.9,
+        "over_1_5": 76.2,
+        "over_2_5": 52.0,
+        "under_3_5": 70.1,
+        "btts": 48.6
+      },
+      "lambda": {
+        "home": 1.914,
+        "away": 0.844
+      },
+      "confidence": 62.5,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "GD Estoril Praia × CS Marítimo",
+      "home": "GD Estoril Praia",
+      "away": "CS Marítimo",
+      "date": "2027-01-04",
+      "league": "Portuguese Primeira Liga",
+      "probabilities": {
+        "home": 40.5,
+        "draw": 24.0,
+        "away": 35.5,
+        "over_1_5": 80.8,
+        "over_2_5": 58.8,
+        "under_3_5": 63.6,
+        "btts": 61.1
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.467
+      },
+      "confidence": 40.5,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Real Betis Balompié × Deportivo Alavés",
+      "home": "Real Betis Balompié",
+      "away": "Deportivo Alavés",
+      "date": "2027-01-04",
+      "league": "Spanish La Liga",
+      "probabilities": {
+        "home": 59.0,
+        "draw": 22.9,
+        "away": 18.1,
+        "over_1_5": 74.6,
+        "over_2_5": 50.0,
+        "under_3_5": 72.0,
+        "btts": 48.8
+      },
+      "lambda": {
+        "home": 1.793,
+        "away": 0.88
+      },
+      "confidence": 59.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "GD Estoril Praia × CS Marítimo",
+      "home": "GD Estoril Praia",
+      "away": "CS Marítimo",
+      "date": "2027-01-04",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 40.5,
+        "draw": 24.0,
+        "away": 35.5,
+        "over_1_5": 80.8,
+        "over_2_5": 58.8,
+        "under_3_5": 63.6,
+        "btts": 61.1
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.467
+      },
+      "confidence": 40.5,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Pyramids FC × Al Mokawloon Al Arab",
+      "home": "Pyramids FC",
+      "away": "Al Mokawloon Al Arab",
+      "date": "2027-01-04",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 64.6,
+        "draw": 21.2,
+        "away": 14.2,
+        "over_1_5": 74.8,
+        "over_2_5": 50.2,
+        "under_3_5": 71.8,
+        "btts": 45.7
+      },
+      "lambda": {
+        "home": 1.918,
+        "away": 0.766
+      },
+      "confidence": 64.6,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Real Betis Balompié × Deportivo Alavés",
+      "home": "Real Betis Balompié",
+      "away": "Deportivo Alavés",
+      "date": "2027-01-04",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 59.0,
+        "draw": 22.9,
+        "away": 18.1,
+        "over_1_5": 74.6,
+        "over_2_5": 50.0,
+        "under_3_5": 72.0,
+        "btts": 48.8
+      },
+      "lambda": {
+        "home": 1.793,
+        "away": 0.88
+      },
+      "confidence": 59.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Smouha SC × Modern Sport FC",
+      "home": "Smouha SC",
+      "away": "Modern Sport FC",
+      "date": "2027-01-04",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 33.3,
+        "draw": 30.7,
+        "away": 35.9,
+        "over_1_5": 59.7,
+        "over_2_5": 32.6,
+        "under_3_5": 85.5,
+        "btts": 40.2
+      },
+      "lambda": {
+        "home": 0.981,
+        "away": 1.03
+      },
+      "confidence": 35.9,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Zamalek SC × Wadi Degla FC",
+      "home": "Zamalek SC",
+      "away": "Wadi Degla FC",
+      "date": "2027-01-04",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 62.5,
+        "draw": 21.6,
+        "away": 15.9,
+        "over_1_5": 76.2,
+        "over_2_5": 52.0,
+        "under_3_5": 70.1,
+        "btts": 48.6
+      },
+      "lambda": {
+        "home": 1.914,
+        "away": 0.844
+      },
+      "confidence": 62.5,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
     }
   ],
   "truth_rules": [
@@ -6141,11 +6256,11 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-27T19:50:14.358383+00:00",
-    "raw_matches": 14790,
-    "contaminated_excluded": 2295,
-    "upcoming_raw": 540,
-    "upcoming_deduped": 530,
+    "generated_at": "2026-12-28T01:12:32.287311+00:00",
+    "raw_matches": 14806,
+    "contaminated_excluded": 2304,
+    "upcoming_raw": 560,
+    "upcoming_deduped": 549,
     "context_matches": 160,
     "strong_eligible": 20,
     "golden_eligible": 3,

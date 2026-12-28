@@ -1,19 +1,19 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-27T19:50:22.957521+00:00",
+  "generated_at": "2026-12-28T01:12:37.341745+00:00",
   "owner": "🧠 Mahmoud Emad",
   "archive_main": {
     "main": {
-      "n": 55,
-      "hits": 46,
+      "n": 58,
+      "hits": 49,
       "void": 0,
-      "rate": 0.8364,
+      "rate": 0.8448,
       "wilson95": [
-        0.7174,
-        0.9114
+        0.7307,
+        0.9162
       ],
-      "avg_prob": 0.9065,
-      "brier": 0.139
+      "avg_prob": 0.9064,
+      "brier": 0.1323
     },
     "main_on_opportunity_diff": {
       "n": 4,
@@ -28,40 +28,40 @@
       "brier": 0.3813
     },
     "main_on_safest_diff": {
-      "n": 55,
-      "hits": 43,
+      "n": 58,
+      "hits": 46,
       "void": 0,
-      "rate": 0.7818,
+      "rate": 0.7931,
       "wilson95": [
-        0.6563,
-        0.8705
+        0.6723,
+        0.8775
       ],
-      "avg_prob": 0.8597,
-      "brier": 0.1757
+      "avg_prob": 0.8605,
+      "brier": 0.1674
     },
     "main_roles_v1": {
-      "n": 55,
-      "hits": 43,
+      "n": 58,
+      "hits": 46,
       "void": 0,
-      "rate": 0.7818,
+      "rate": 0.7931,
       "wilson95": [
-        0.6563,
-        0.8705
+        0.6723,
+        0.8775
       ],
-      "avg_prob": 0.8597,
-      "brier": 0.1757
+      "avg_prob": 0.8605,
+      "brier": 0.1674
     },
     "opportunity": {
-      "n": 55,
-      "hits": 44,
+      "n": 58,
+      "hits": 47,
       "void": 0,
-      "rate": 0.8,
+      "rate": 0.8103,
       "wilson95": [
-        0.6763,
-        0.8845
+        0.6915,
+        0.8907
       ],
-      "avg_prob": 0.8578,
-      "brier": 0.1629
+      "avg_prob": 0.8587,
+      "brier": 0.1553
     },
     "opportunity_diff": {
       "n": 4,
@@ -76,28 +76,28 @@
       "brier": 0.205
     },
     "safest": {
-      "n": 55,
-      "hits": 49,
+      "n": 58,
+      "hits": 52,
       "void": 0,
-      "rate": 0.8909,
+      "rate": 0.8966,
       "wilson95": [
-        0.7817,
-        0.949
+        0.7921,
+        0.9517
       ],
-      "avg_prob": 0.9337,
-      "brier": 0.1005
+      "avg_prob": 0.9334,
+      "brier": 0.0956
     },
     "safest_diff": {
-      "n": 55,
-      "hits": 49,
+      "n": 58,
+      "hits": 52,
       "void": 0,
-      "rate": 0.8909,
+      "rate": 0.8966,
       "wilson95": [
-        0.7817,
-        0.949
+        0.7921,
+        0.9517
       ],
-      "avg_prob": 0.9337,
-      "brier": 0.1005
+      "avg_prob": 0.9334,
+      "brier": 0.0956
     }
   },
   "legacy_winner": {
@@ -1079,25 +1079,25 @@
   },
   "locked_settled": 0,
   "value_status": "no_odds",
-  "legacy_market_correct": 533,
-  "legacy_market_sample": 725,
-  "legacy_market_accuracy": 73.5,
+  "legacy_market_correct": 566,
+  "legacy_market_sample": 766,
+  "legacy_market_accuracy": 73.9,
   "markets": [
     {
       "market": "winner",
       "label": "الفائز",
-      "correct": 9,
-      "total": 17,
-      "accuracy": 52.9,
+      "correct": 10,
+      "total": 20,
+      "accuracy": 50.0,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "small_sample"
     },
     {
       "market": "goals_combined",
       "label": "أكثر/أقل أهداف",
-      "correct": 198,
-      "total": 248,
-      "accuracy": 79.8,
+      "correct": 209,
+      "total": 260,
+      "accuracy": 80.4,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
@@ -1140,9 +1140,9 @@
     {
       "market": "btts_yes",
       "label": "كلا الفريقين يسجلا (BTTS)",
-      "correct": 36,
-      "total": 69,
-      "accuracy": 52.2,
+      "correct": 38,
+      "total": 73,
+      "accuracy": 52.1,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
@@ -1158,45 +1158,45 @@
     {
       "market": "double_chance",
       "label": "فرصة مزدوجة",
-      "correct": 62,
-      "total": 79,
-      "accuracy": 78.5,
+      "correct": 65,
+      "total": 82,
+      "accuracy": 79.3,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
     {
       "market": "corners",
       "label": "ركنيات",
-      "correct": 22,
-      "total": 39,
-      "accuracy": 56.4,
+      "correct": 23,
+      "total": 42,
+      "accuracy": 54.8,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
     {
       "market": "cards",
       "label": "كروت",
-      "correct": 16,
-      "total": 26,
-      "accuracy": 61.5,
+      "correct": 18,
+      "total": 28,
+      "accuracy": 64.3,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "small_sample"
     },
     {
       "market": "handicap",
       "label": "هانديكاب",
-      "correct": 94,
-      "total": 110,
-      "accuracy": 85.5,
+      "correct": 100,
+      "total": 116,
+      "accuracy": 86.2,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
     {
       "market": "team_goals",
       "label": "أهداف فريق",
-      "correct": 82,
-      "total": 115,
-      "accuracy": 71.3,
+      "correct": 89,
+      "total": 123,
+      "accuracy": 72.4,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
