@@ -490,6 +490,300 @@
     "_source_file": "predictions.json",
     "_archived_at": "2026-12-28T02:49:40+02:00",
     "_archive_hash": "5a3b0d271595632270313d64835513d31bc62163"
+   },
+   {
+    "id": "2026-12-28-almokawloonalarab-aboqirsemad",
+    "date": "2026-12-28",
+    "time": "17:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Al Mokawloon Al Arab",
+    "away": "Abo Qir Semad",
+    "homeAr": "Al Mokawloon Al Arab",
+    "awayAr": "Abo Qir Semad",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/410e6a5d5c9ce4d52cc63e80903366a5738151f2d31fe5c7d3a1dffcb546fb02.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/4fc357062573f66bd0391d3b55529200dda743326a7a05089e43604332371483.webp",
+    "probs": [
+     48.2,
+     25.0,
+     26.8
+    ],
+    "over25": 50.7,
+    "btts": 53.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 70.2,
+    "score": "1-1",
+    "confidence": 48.2,
+    "expectedGoals": [
+     1.584,
+     1.117
+    ],
+    "elo": [
+     1500.0,
+     1500.0
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.5%)",
+    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.584 vs 1.117; Over 2.5 50.7%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 93.5,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Abo Qir Semad +1.5",
+     "prob": 87.5,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "f2ec2c771e923dcb4248101cd1180651e98fb5f7"
+   },
+   {
+    "id": "2026-12-28-elgounafc-ghazlalmahalla",
+    "date": "2026-12-28",
+    "time": "17:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "El Gouna FC",
+    "away": "Ghazl Al Mahalla",
+    "homeAr": "El Gouna FC",
+    "awayAr": "Ghazl Al Mahalla",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/42a1f4eaaa2684ef16155c09d1f252ed9f6cd4e2a873004386e9b73464afff93.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/88f10dbb81f6e8d8d95cb66991bd0d5a8a88c1b303081e3d907b11914a8cfea3.webp",
+    "probs": [
+     31.2,
+     30.5,
+     38.3
+    ],
+    "over25": 33.0,
+    "btts": 40.3,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 80.7,
+    "score": "0-1",
+    "confidence": 38.3,
+    "expectedGoals": [
+     0.943,
+     1.08
+    ],
+    "elo": [
+     1463.1,
+     1500.0
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (90.8%)",
+    "evidenceEn": "Elo 1463.1 vs 1500.0; xG 0.943 vs 1.08; Over 2.5 33.0%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 90.8,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Ghazl Al Mahalla +1.5",
+     "prob": 84.8,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "7b97755951a7e33c4412378894d8c5c7b4cd6ecd"
+   },
+   {
+    "id": "2026-12-28-alahlysc-alittihadalexandria",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Al Ahly SC",
+    "away": "Al Ittihad Alexandria",
+    "homeAr": "Al Ahly SC",
+    "awayAr": "Al Ittihad Alexandria",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/17ad3c468b9c4c76f5821d61f40099f7005a99b18275aea29d14f48db9bfbe74.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/f414533f944c879ad45e32ef4d0a9b34c0d5f3ee83dfe66011498d2e45a960e4.webp",
+    "probs": [
+     76.5,
+     15.2,
+     8.3
+    ],
+    "over25": 61.0,
+    "btts": 45.4,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 73.9,
+    "score": "2-0",
+    "confidence": 76.5,
+    "expectedGoals": [
+     2.47,
+     0.685
+    ],
+    "elo": [
+     1724.4,
+     1500.0
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.0%)",
+    "evidenceEn": "Elo 1724.4 vs 1500.0; xG 2.47 vs 0.685; Over 2.5 61.0%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 94.0,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هدف على الأقل من Al Ahly SC",
+     "prob": 82.8,
+     "kind": "team_goals"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "3e92d8f7ecff83430ff05910281c1decd0c60271"
+   },
+   {
+    "id": "2026-12-28-csmaritimo-sportingclubedebraga",
+    "date": "2026-12-28",
+    "time": "20:00",
+    "league": "Portuguese Primeira Liga",
+    "leagueAr": "الدوري البرتغالي",
+    "home": "CS Marítimo",
+    "away": "Sporting Clube de Braga",
+    "homeAr": "CS Marítimo",
+    "awayAr": "Sporting Clube de Braga",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+    "probs": [
+     36.5,
+     26.5,
+     37.0
+    ],
+    "over25": 47.7,
+    "btts": 52.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 75.5,
+    "score": "1-1",
+    "confidence": 37.0,
+    "expectedGoals": [
+     1.284,
+     1.297
+    ],
+    "elo": [
+     1490.3,
+     1508.3
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+    "evidenceEn": "Elo 1490.3 vs 1508.3; xG 1.284 vs 1.297; Over 2.5 47.7%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.6,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب CS Marítimo +1.5",
+     "prob": 85.3,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "2fb6597dfb57affa91035d7f0f87b2daa4043c67"
+   },
+   {
+    "id": "2026-12-28-gilvicentefc-fcarouca",
+    "date": "2026-12-28",
+    "time": "20:45",
+    "league": "Portuguese Primeira Liga",
+    "leagueAr": "الدوري البرتغالي",
+    "home": "Gil Vicente FC",
+    "away": "FC Arouca",
+    "homeAr": "Gil Vicente FC",
+    "awayAr": "FC Arouca",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
+    "probs": [
+     45.1,
+     25.6,
+     29.3
+    ],
+    "over25": 49.8,
+    "btts": 53.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 78.5,
+    "score": "1-1",
+    "confidence": 45.1,
+    "expectedGoals": [
+     1.506,
+     1.162
+    ],
+    "elo": [
+     1487.1,
+     1491.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+    "evidenceEn": "Elo 1487.1 vs 1491.6; xG 1.506 vs 1.162; Over 2.5 49.8%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.0,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Gil Vicente FC +1.5",
+     "prob": 88.7,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "e3cf984bbd24b8b35d448685618a0d1c5b15c46f"
+   },
+   {
+    "id": "2026-12-28-fcporto-cdnacional",
+    "date": "2026-12-28",
+    "time": "22:45",
+    "league": "Portuguese Primeira Liga",
+    "leagueAr": "الدوري البرتغالي",
+    "home": "FC Porto",
+    "away": "CD Nacional",
+    "homeAr": "FC Porto",
+    "awayAr": "CD Nacional",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
+    "probs": [
+     78.1,
+     15.3,
+     6.6
+    ],
+    "over25": 54.0,
+    "btts": 36.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 72.6,
+    "score": "2-0",
+    "confidence": 78.1,
+    "expectedGoals": [
+     2.324,
+     0.518
+    ],
+    "elo": [
+     1533.4,
+     1492.9
+    ],
+    "evidenceAr": "الأأمن: هانديكاب FC Porto +1.5 (95.4%)",
+    "evidenceEn": "Elo 1533.4 vs 1492.9; xG 2.324 vs 0.518; Over 2.5 54.0%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "هانديكاب FC Porto +1.5",
+     "prob": 95.4,
+     "kind": "handicap"
+    },
+    "opportunity": {
+     "label": "هدف على الأقل من FC Porto",
+     "prob": 85.8,
+     "kind": "team_goals"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "d9aeed152ba0d2e99049e834e5f58cffd923078f"
    }
   ],
   "matches.json": [
@@ -14257,6 +14551,590 @@
     "_source_file": "data/cards_simple.json",
     "_archived_at": "2026-12-23T01:25:06+02:00",
     "_archive_hash": "27c85cb7f30a93b56e4b31a76bc6c9c215e49816"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "20:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "Al Ahly SC",
+    "away": "Al Ittihad Alexandria",
+    "choices": [
+     {
+      "label": "هدف على الأقل من Al Ahly SC",
+      "prob": 86.9,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: ممتاز (88.2/100)، مخاطرة منخفضة، أودز عادل 1.15.",
+      "ai_score": 88.2,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.15
+     },
+     {
+      "label": "هانديكاب Al Ahly SC +1.5",
+      "prob": 94.2,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: ممتاز (77.6/100)، مخاطرة منخفضة، أودز عادل 1.06.",
+      "ai_score": 77.6,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.06
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 81.5,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: ممتاز (75.5/100)، مخاطرة منخفضة، أودز عادل 1.23.",
+      "ai_score": 75.5,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.23
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 80.2,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 3.01، وخط 1.5 أأمن من 2.5. رأي الذكاء: جيد (74.2/100)، مخاطرة منخفضة، أودز عادل 1.25.",
+      "ai_score": 74.2,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.25
+     },
+     {
+      "label": "فرصة مزدوجة Al Ahly SC أو تعادل",
+      "prob": 82.8,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Al Ahly SC بفرق 260. رأي الذكاء: جيد (74.0/100)، مخاطرة منخفضة، أودز عادل 1.21.",
+      "ai_score": 74.0,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.21
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 95.0,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: جيد (70.6/100)، مخاطرة منخفضة، أودز عادل 1.05.",
+      "ai_score": 70.6,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.05
+     },
+     {
+      "label": "فوز Al Ahly SC",
+      "prob": 62.1,
+      "kind": "win",
+      "reason": "الأهداف المتوقعة 2.04 مقابل 0.97. Elo أعلى عند Al Ahly SC بفرق 260. رأي الذكاء: جيد (69.3/100)، مخاطرة متوسطة، أودز عادل 1.61.",
+      "ai_score": 69.3,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.61
+     },
+     {
+      "label": "هدفان على الأقل من Al Ahly SC",
+      "prob": 60.4,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: حذر (61.6/100)، مخاطرة متوسطة، أودز عادل 1.66.",
+      "ai_score": 61.6,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.66
+     },
+     {
+      "label": "هدف على الأقل من Al Ittihad Alexandria",
+      "prob": 62.1,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: حذر (60.1/100)، مخاطرة متوسطة، أودز عادل 1.61.",
+      "ai_score": 60.1,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.61
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 64.6,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 3.01، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: حذر (58.6/100)، مخاطرة متوسطة، أودز عادل 1.55.",
+      "ai_score": 58.6,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.55
+     },
+     {
+      "label": "هانديكاب Al Ittihad Alexandria +1.5",
+      "prob": 61.8,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: حذر (57.8/100)، مخاطرة متوسطة، أودز عادل 1.62.",
+      "ai_score": 57.8,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.62
+     },
+     {
+      "label": "الفريقان يسجلان: نعم",
+      "prob": 54.0,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 2.04 مقابل 0.97. رأي الذكاء: ضعيف (54.0/100)، مخاطرة عالية، أودز عادل 1.85.",
+      "ai_score": 54.0,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.85
+     }
+    ],
+    "bet": "هدف على الأقل من Al Ahly SC",
+    "prob": 86.9,
+    "kind": "team_goals",
+    "status": "آمن",
+    "cls": "safe",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 86.9%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (88.2/100)، مخاطرة منخفضة، أودز عادل 1.15."
+    ],
+    "risk": "منخفضة",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "110c55a9895110836e035b58a8008d665af54af2"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "Al Mokawloon Al Arab",
+    "away": "Abo Qir Semad",
+    "choices": [
+     {
+      "label": "هانديكاب Al Mokawloon Al Arab +1.5",
+      "prob": 88.0,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.02 مقابل 0.96. رأي الذكاء: ممتاز (84.1/100)، مخاطرة منخفضة، أودز عادل 1.14.",
+      "ai_score": 84.1,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.14
+     },
+     {
+      "label": "هانديكاب Abo Qir Semad +1.5",
+      "prob": 86.2,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.02 مقابل 0.96. رأي الذكاء: ممتاز (82.2/100)، مخاطرة منخفضة، أودز عادل 1.16.",
+      "ai_score": 82.2,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.16
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 86.2,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 1.97، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: ممتاز (80.2/100)، مخاطرة منخفضة، أودز عادل 1.16.",
+      "ai_score": 80.2,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.16
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 86.1,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.02 مقابل 0.96. رأي الذكاء: ممتاز (80.1/100)، مخاطرة منخفضة، أودز عادل 1.16.",
+      "ai_score": 80.1,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.16
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 95.0,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.02 مقابل 0.96. رأي الذكاء: جيد (70.6/100)، مخاطرة منخفضة، أودز عادل 1.05.",
+      "ai_score": 70.6,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.05
+     },
+     {
+      "label": "أقل من 2.5 هدف",
+      "prob": 68.4,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 1.97، والماتش شكله مقفول. رأي الذكاء: حذر (62.4/100)، مخاطرة متوسطة، أودز عادل 1.46.",
+      "ai_score": 62.4,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.46
+     },
+     {
+      "label": "هدف على الأقل من Al Mokawloon Al Arab",
+      "prob": 63.8,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.02 مقابل 0.96. رأي الذكاء: حذر (61.9/100)، مخاطرة متوسطة، أودز عادل 1.57.",
+      "ai_score": 61.9,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.57
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 60.7,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.02 مقابل 0.96. رأي الذكاء: حذر (60.7/100)، مخاطرة متوسطة، أودز عادل 1.65.",
+      "ai_score": 60.7,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.65
+     },
+     {
+      "label": "هدف على الأقل من Abo Qir Semad",
+      "prob": 61.5,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.02 مقابل 0.96. رأي الذكاء: حذر (59.5/100)، مخاطرة متوسطة، أودز عادل 1.63.",
+      "ai_score": 59.5,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.63
+     },
+     {
+      "label": "فرصة مزدوجة Al Mokawloon Al Arab أو تعادل",
+      "prob": 67.1,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Al Mokawloon Al Arab بفرق 4. رأي الذكاء: حذر (55.2/100)، مخاطرة متوسطة، أودز عادل 1.49.",
+      "ai_score": 55.2,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.49
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 58.6,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 1.97، وخط 1.5 أأمن من 2.5. رأي الذكاء: ضعيف (52.6/100)، مخاطرة عالية، أودز عادل 1.71.",
+      "ai_score": 52.6,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.71
+     },
+     {
+      "label": "فرصة مزدوجة Abo Qir Semad أو تعادل",
+      "prob": 64.0,
+      "kind": "dc",
+      "reason": "بيغطي فوز الضيف أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Al Mokawloon Al Arab بفرق 4. رأي الذكاء: ضعيف (52.0/100)، مخاطرة متوسطة، أودز عادل 1.56.",
+      "ai_score": 52.0,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.56
+     }
+    ],
+    "bet": "هانديكاب Al Mokawloon Al Arab +1.5",
+    "prob": 88.0,
+    "kind": "handicap",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 88.0%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (84.1/100)، مخاطرة منخفضة، أودز عادل 1.14."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "28303c0bff55bc192b43d3521df043efadfe7210"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "El Gouna FC",
+    "away": "Ghazl Al Mahalla",
+    "choices": [
+     {
+      "label": "هانديكاب Ghazl Al Mahalla +1.5",
+      "prob": 86.6,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.09 مقابل 1.16. رأي الذكاء: ممتاز (83.1/100)، مخاطرة منخفضة، أودز عادل 1.15.",
+      "ai_score": 83.1,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.15
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 89.4,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.09 مقابل 1.16. رأي الذكاء: ممتاز (81.7/100)، مخاطرة منخفضة، أودز عادل 1.12.",
+      "ai_score": 81.7,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.12
+     },
+     {
+      "label": "هانديكاب El Gouna FC +1.5",
+      "prob": 84.4,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.09 مقابل 1.16. رأي الذكاء: ممتاز (80.4/100)، مخاطرة منخفضة، أودز عادل 1.18.",
+      "ai_score": 80.4,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.18
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 92.2,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.09 مقابل 1.16. رأي الذكاء: ممتاز (76.8/100)، مخاطرة منخفضة، أودز عادل 1.08.",
+      "ai_score": 76.8,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.08
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 81.0,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.25، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: ممتاز (75.0/100)، مخاطرة منخفضة، أودز عادل 1.23.",
+      "ai_score": 75.0,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.23
+     },
+     {
+      "label": "هدف على الأقل من Ghazl Al Mahalla",
+      "prob": 68.6,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.09 مقابل 1.16. رأي الذكاء: جيد (67.1/100)، مخاطرة متوسطة، أودز عادل 1.46.",
+      "ai_score": 67.1,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.46
+     },
+     {
+      "label": "هدف على الأقل من El Gouna FC",
+      "prob": 66.3,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.09 مقابل 1.16. رأي الذكاء: حذر (64.3/100)، مخاطرة متوسطة، أودز عادل 1.51.",
+      "ai_score": 64.3,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.51
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 65.7,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.25، وخط 1.5 أأمن من 2.5. رأي الذكاء: حذر (59.7/100)، مخاطرة متوسطة، أودز عادل 1.52.",
+      "ai_score": 59.7,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.52
+     },
+     {
+      "label": "أقل من 2.5 هدف",
+      "prob": 61.0,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.25، والماتش شكله مقفول. رأي الذكاء: حذر (55.0/100)، مخاطرة متوسطة، أودز عادل 1.64.",
+      "ai_score": 55.0,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.64
+     },
+     {
+      "label": "فرصة مزدوجة Ghazl Al Mahalla أو تعادل",
+      "prob": 66.1,
+      "kind": "dc",
+      "reason": "بيغطي فوز الضيف أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Ghazl Al Mahalla بفرق 43. رأي الذكاء: ضعيف (54.6/100)، مخاطرة متوسطة، أودز عادل 1.51.",
+      "ai_score": 54.6,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.51
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 54.5,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.09 مقابل 1.16. رأي الذكاء: ضعيف (54.5/100)، مخاطرة عالية، أودز عادل 1.83.",
+      "ai_score": 54.5,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.83
+     },
+     {
+      "label": "فرصة مزدوجة El Gouna FC أو تعادل",
+      "prob": 62.6,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Ghazl Al Mahalla بفرق 43. رأي الذكاء: ضعيف (50.6/100)، مخاطرة متوسطة، أودز عادل 1.6.",
+      "ai_score": 50.6,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.6
+     }
+    ],
+    "bet": "هانديكاب Ghazl Al Mahalla +1.5",
+    "prob": 86.6,
+    "kind": "handicap",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 86.6%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (83.1/100)، مخاطرة منخفضة، أودز عادل 1.15."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "3d7ef4a898b23cbe442caa66e4d4c2b217806a7b"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "22:45",
+    "league": "الدوري البرتغالي",
+    "league_key": "Portuguese Primeira Liga",
+    "home": "FC Porto",
+    "away": "CD Nacional",
+    "choices": [
+     {
+      "label": "هدف على الأقل من FC Porto",
+      "prob": 85.8,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: ممتاز (84.3/100)، مخاطرة منخفضة، أودز عادل 1.17.",
+      "ai_score": 84.3,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.17
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 85.1,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: ممتاز (79.1/100)، مخاطرة منخفضة، أودز عادل 1.18.",
+      "ai_score": 79.1,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.18
+     },
+     {
+      "label": "فرصة مزدوجة FC Porto أو تعادل",
+      "prob": 84.9,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند FC Porto بفرق 40. رأي الذكاء: جيد (73.4/100)، مخاطرة منخفضة، أودز عادل 1.18.",
+      "ai_score": 73.4,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.18
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 93.8,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: جيد (73.2/100)، مخاطرة منخفضة، أودز عادل 1.07.",
+      "ai_score": 73.2,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.07
+     },
+     {
+      "label": "هانديكاب FC Porto +1.5",
+      "prob": 95.4,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: جيد (72.2/100)، مخاطرة منخفضة، أودز عادل 1.05.",
+      "ai_score": 72.2,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.05
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 76.6,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.78، وخط 1.5 أأمن من 2.5. رأي الذكاء: جيد (70.6/100)، مخاطرة منخفضة، أودز عادل 1.31.",
+      "ai_score": 70.6,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.31
+     },
+     {
+      "label": "فوز FC Porto",
+      "prob": 63.8,
+      "kind": "win",
+      "reason": "الأهداف المتوقعة 1.95 مقابل 0.83. Elo أعلى عند FC Porto بفرق 40. رأي الذكاء: جيد (68.3/100)، مخاطرة متوسطة، أودز عادل 1.57.",
+      "ai_score": 68.3,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.57
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 69.6,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.78، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: حذر (63.6/100)، مخاطرة متوسطة، أودز عادل 1.44.",
+      "ai_score": 63.6,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.44
+     },
+     {
+      "label": "هانديكاب CD Nacional +1.5",
+      "prob": 61.1,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: حذر (57.1/100)، مخاطرة متوسطة، أودز عادل 1.64.",
+      "ai_score": 57.1,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.64
+     },
+     {
+      "label": "هدفان على الأقل من FC Porto",
+      "prob": 58.1,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: حذر (56.6/100)، مخاطرة عالية، أودز عادل 1.72.",
+      "ai_score": 56.6,
+      "ai_verdict": "حذر",
+      "ai_risk": "عالية",
+      "fair_odds": 1.72
+     },
+     {
+      "label": "هدف على الأقل من CD Nacional",
+      "prob": 56.3,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: ضعيف (54.3/100)، مخاطرة عالية، أودز عادل 1.78.",
+      "ai_score": 54.3,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.78
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 51.7,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.95 مقابل 0.83. رأي الذكاء: ضعيف (51.7/100)، مخاطرة عالية، أودز عادل 1.93.",
+      "ai_score": 51.7,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.93
+     }
+    ],
+    "bet": "هدف على الأقل من FC Porto",
+    "prob": 85.8,
+    "kind": "team_goals",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: FOOTBALL_DATA",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 85.8%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (84.3/100)، مخاطرة منخفضة، أودز عادل 1.17."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "43e35b144fd9853c10a6098e771a7af9d1d30f18"
    }
   ],
   "data/predictions_next_year.json": [
@@ -14763,10 +15641,706 @@
     "_source_file": "data/predictions_next_year.json",
     "_archived_at": "2026-12-23T00:58:51+02:00",
     "_archive_hash": "bb4695d81fbc719c0477c2ce657e4ef1f842a041"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "22:45",
+    "league": "الدوري البرتغالي",
+    "league_raw": "الدوري البرتغالي",
+    "home": "FC Porto",
+    "away": "CD Nacional",
+    "source": "football-data.org",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "2-0",
+    "confidence": 78.1,
+    "probabilities": {
+     "home": 78.1,
+     "draw": 15.3,
+     "away": 6.6,
+     "over_1_5": 77.6,
+     "over_2_5": 54.0,
+     "under_3_5": 68.3,
+     "btts": 36.5
+    },
+    "lambda": {
+     "home": 2.322,
+     "away": 0.518
+    },
+    "elo": {
+     "home": 1533.4,
+     "away": 1492.9
+    },
+    "highest_model_prob": {
+     "label": "فوز FC Porto",
+     "probability": 78.1
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز FC Porto بنسبة 78.1%",
+      "reason": "Elo FC Porto 1533 مقابل CD Nacional 1493"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 2.32 - 0.52، Over 2.5 بنسبة 54.0%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.229/0.692، دفاع 0.693/1.154",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي فوز FC Porto بنسبة 78.1% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "949fc23a3543828d58a58b2cd5ffc7e5ad1daf35"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "20:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "Al Ahly SC",
+    "away": "Al Ittihad Alexandria",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "2-0",
+    "confidence": 76.5,
+    "probabilities": {
+     "home": 76.5,
+     "draw": 15.2,
+     "away": 8.3,
+     "over_1_5": 82.2,
+     "over_2_5": 61.0,
+     "under_3_5": 61.4,
+     "btts": 45.4
+    },
+    "lambda": {
+     "home": 2.468,
+     "away": 0.685
+    },
+    "elo": {
+     "home": 1724.4,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 82.2
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al Ahly SC بنسبة 76.5%",
+      "reason": "Elo Al Ahly SC 1724 مقابل Al Ittihad Alexandria 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 2.47 - 0.69، Over 2.5 بنسبة 61.0%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.389/1.0، دفاع 0.688/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 82.2% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "569a998fb87a421884a40e38b94249dc4f978a7b"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "Al Mokawloon Al Arab",
+    "away": "Abo Qir Semad",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.1,
+    "probabilities": {
+     "home": 48.1,
+     "draw": 25.0,
+     "away": 26.9,
+     "over_1_5": 75.1,
+     "over_2_5": 50.7,
+     "under_3_5": 71.4,
+     "btts": 53.5
+    },
+    "lambda": {
+     "home": 1.583,
+     "away": 1.118
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 75.1
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Mokawloon Al Arab بنسبة 48.1%",
+      "reason": "Elo Al Mokawloon Al Arab 1500 مقابل Abo Qir Semad 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.1% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "8eb0cd19be58d837cce574834bd3969a9d83b5f7"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "El Gouna FC",
+    "away": "Ghazl Al Mahalla",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "0-1",
+    "confidence": 38.3,
+    "probabilities": {
+     "home": 31.1,
+     "draw": 30.5,
+     "away": 38.3,
+     "over_1_5": 60.0,
+     "over_2_5": 33.0,
+     "under_3_5": 85.3,
+     "btts": 40.3
+    },
+    "lambda": {
+     "home": 0.943,
+     "away": 1.081
+    },
+    "elo": {
+     "home": 1463.1,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Under 3.5",
+     "probability": 85.3
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Ghazl Al Mahalla بنسبة 38.3%",
+      "reason": "Elo El Gouna FC 1463 مقابل Ghazl Al Mahalla 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 0.94 - 1.08، Over 2.5 بنسبة 33.0%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 0.614/1.0، دفاع 0.938/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 85.3% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "1f88c21401605c29967a8281843ae420f6a4b3b7"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "Al Ahly SC",
+    "away": "Al Ittihad Alexandria",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "2-0",
+    "confidence": 76.5,
+    "probabilities": {
+     "home": 76.5,
+     "draw": 15.2,
+     "away": 8.3,
+     "over_1_5": 82.2,
+     "over_2_5": 61.0,
+     "under_3_5": 61.4,
+     "btts": 45.4
+    },
+    "lambda": {
+     "home": 2.468,
+     "away": 0.685
+    },
+    "elo": {
+     "home": 1724.4,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 82.2
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al Ahly SC بنسبة 76.5%",
+      "reason": "Elo Al Ahly SC 1724 مقابل Al Ittihad Alexandria 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 2.47 - 0.69، Over 2.5 بنسبة 61.0%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.389/1.0، دفاع 0.688/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 82.2% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "e516de59252c069e6dac6cf3ce0265972fde0153"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "Al Mokawloon Al Arab",
+    "away": "Abo Qir Semad",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.1,
+    "probabilities": {
+     "home": 48.1,
+     "draw": 25.0,
+     "away": 26.9,
+     "over_1_5": 75.1,
+     "over_2_5": 50.7,
+     "under_3_5": 71.4,
+     "btts": 53.5
+    },
+    "lambda": {
+     "home": 1.583,
+     "away": 1.118
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 75.1
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Mokawloon Al Arab بنسبة 48.1%",
+      "reason": "Elo Al Mokawloon Al Arab 1500 مقابل Abo Qir Semad 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.1% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "a24fdd283f0b57a69dd50ed6955f2c16ab6f584a"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "El Gouna FC",
+    "away": "Ghazl Al Mahalla",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "0-1",
+    "confidence": 38.3,
+    "probabilities": {
+     "home": 31.1,
+     "draw": 30.5,
+     "away": 38.3,
+     "over_1_5": 60.0,
+     "over_2_5": 33.0,
+     "under_3_5": 85.3,
+     "btts": 40.3
+    },
+    "lambda": {
+     "home": 0.943,
+     "away": 1.081
+    },
+    "elo": {
+     "home": 1463.1,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Under 3.5",
+     "probability": 85.3
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Ghazl Al Mahalla بنسبة 38.3%",
+      "reason": "Elo El Gouna FC 1463 مقابل Ghazl Al Mahalla 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 0.94 - 1.08، Over 2.5 بنسبة 33.0%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 0.614/1.0، دفاع 0.938/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 85.3% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "261fb386950c26f7966faaec7df15e016a252f8f"
+   },
+   {
+    "date": "2026-12-28",
+    "time": "22:45",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "FC Porto",
+    "away": "CD Nacional",
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "SOURCE_MISSING",
+    "verified": false,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "2-0",
+    "confidence": 78.1,
+    "probabilities": {
+     "home": 78.1,
+     "draw": 15.3,
+     "away": 6.6,
+     "over_1_5": 77.6,
+     "over_2_5": 54.0,
+     "under_3_5": 68.3,
+     "btts": 36.5
+    },
+    "lambda": {
+     "home": 2.322,
+     "away": 0.518
+    },
+    "elo": {
+     "home": 1533.4,
+     "away": 1492.9
+    },
+    "highest_model_prob": {
+     "label": "فوز FC Porto",
+     "probability": 78.1
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز FC Porto بنسبة 78.1%",
+      "reason": "Elo FC Porto 1533 مقابل CD Nacional 1493"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 2.32 - 0.52، Over 2.5 بنسبة 54.0%",
+      "reason": "متوسط أهداف التاريخ 1.506 للبيت و 1.175 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.229/0.692، دفاع 0.693/1.154",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، بدون مصدر موثق",
+      "reason": "حالة المصدر: SOURCE_MISSING"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي فوز FC Porto بنسبة 78.1% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-29T00:13:22+02:00",
+    "_archive_hash": "b9efdd45dc939cbf15df1e9a068e9cc4fa3ab862"
    }
   ]
  },
- "updated_at": "2026-12-28T13:02:43+02:00",
- "today": "2026-12-28",
- "total_rows": 509
+ "updated_at": "2026-12-29T00:13:22+02:00",
+ "today": "2026-12-29",
+ "total_rows": 527
 }

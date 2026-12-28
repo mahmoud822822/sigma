@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T11:04:08.681227+00:00",
+ "generated_at": "2026-12-28T22:14:45.462493+00:00",
  "season": 2026,
  "leagues": {
   "English Premier League": {
    "source": "espn:eng.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -273,7 +273,7 @@
   "English Championship": {
    "source": "espn:eng.2",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -593,7 +593,7 @@
   "Spanish La Liga": {
    "source": "espn:esp.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -861,7 +861,7 @@
   "Italian Serie A": {
    "source": "espn:ita.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -1129,7 +1129,7 @@
   "German Bundesliga": {
    "source": "espn:ger.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -1371,7 +1371,7 @@
   "German 2. Bundesliga": {
    "source": "espn:ger.2",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -1613,7 +1613,7 @@
   "French Ligue 1": {
    "source": "espn:fra.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -1855,7 +1855,7 @@
   "Dutch Eredivisie": {
    "source": "espn:ned.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -2097,7 +2097,7 @@
   "Portuguese Primeira Liga": {
    "source": "espn:por.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -2154,42 +2154,42 @@
     },
     {
      "rank": 5,
-     "team": "Gil Vicente",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
-     "played": 15,
-     "wins": 7,
+     "team": "Braga",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+     "played": 16,
+     "wins": 8,
      "draws": 3,
      "losses": 5,
-     "gf": 15,
-     "ga": 14,
-     "gd": 1,
-     "points": 24
+     "gf": 24,
+     "ga": 19,
+     "gd": 5,
+     "points": 27
     },
     {
      "rank": 6,
-     "team": "Braga",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-     "played": 15,
+     "team": "Gil Vicente",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
+     "played": 16,
      "wins": 7,
-     "draws": 3,
+     "draws": 4,
      "losses": 5,
-     "gf": 22,
-     "ga": 19,
-     "gd": 3,
-     "points": 24
+     "gf": 16,
+     "ga": 15,
+     "gd": 1,
+     "points": 25
     },
     {
      "rank": 7,
      "team": "Arouca",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-     "played": 15,
+     "played": 16,
      "wins": 6,
-     "draws": 5,
+     "draws": 6,
      "losses": 4,
-     "gf": 17,
-     "ga": 13,
+     "gf": 18,
+     "ga": 14,
      "gd": 4,
-     "points": 23
+     "points": 24
     },
     {
      "rank": 8,
@@ -2312,13 +2312,13 @@
      "rank": 17,
      "team": "Maritimo",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-     "played": 14,
+     "played": 15,
      "wins": 2,
      "draws": 3,
-     "losses": 9,
+     "losses": 10,
      "gf": 14,
-     "ga": 29,
-     "gd": -15,
+     "ga": 31,
+     "gd": -17,
      "points": 9
     },
     {
@@ -2339,7 +2339,7 @@
   "Turkish Super Lig": {
    "source": "espn:tur.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -2581,7 +2581,7 @@
   "Saudi Pro League": {
    "source": "espn:ksa.1",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -2823,7 +2823,7 @@
   "Egyptian Premier League": {
    "source": "pitchapi-computed:l_46aZMC",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -2841,14 +2841,14 @@
     },
     {
      "team": "Al Ahly SC",
-     "played": 12,
-     "wins": 8,
+     "played": 13,
+     "wins": 9,
      "draws": 3,
      "losses": 1,
-     "gf": 23,
+     "gf": 26,
      "ga": 12,
-     "gd": 11,
-     "points": 27,
+     "gd": 14,
+     "points": 30,
      "badge": "https://cdn.pitchapi.dev/images/teams/17ad3c468b9c4c76f5821d61f40099f7005a99b18275aea29d14f48db9bfbe74.webp",
      "rank": 2
     },
@@ -2867,13 +2867,13 @@
     },
     {
      "team": "Al Ittihad Alexandria",
-     "played": 12,
+     "played": 13,
      "wins": 6,
      "draws": 4,
-     "losses": 2,
+     "losses": 3,
      "gf": 16,
-     "ga": 9,
-     "gd": 7,
+     "ga": 12,
+     "gd": 4,
      "points": 22,
      "badge": "https://cdn.pitchapi.dev/images/teams/f414533f944c879ad45e32ef4d0a9b34c0d5f3ee83dfe66011498d2e45a960e4.webp",
      "rank": 4
@@ -2918,6 +2918,19 @@
      "rank": 7
     },
     {
+     "team": "Al Mokawloon Al Arab",
+     "played": 13,
+     "wins": 5,
+     "draws": 4,
+     "losses": 4,
+     "gf": 16,
+     "ga": 13,
+     "gd": 3,
+     "points": 19,
+     "badge": "https://cdn.pitchapi.dev/images/teams/410e6a5d5c9ce4d52cc63e80903366a5738151f2d31fe5c7d3a1dffcb546fb02.webp",
+     "rank": 8
+    },
+    {
      "team": "ZED FC",
      "played": 12,
      "wins": 5,
@@ -2928,7 +2941,7 @@
      "gd": 2,
      "points": 18,
      "badge": "https://cdn.pitchapi.dev/images/teams/1a412cd1cc495fb6244a811548cd0578a21459751794b51b5cd05b3cc67c943e.webp",
-     "rank": 8
+     "rank": 9
     },
     {
      "team": "Al Masry SC",
@@ -2941,19 +2954,6 @@
      "gd": 3,
      "points": 17,
      "badge": "https://cdn.pitchapi.dev/images/teams/8b65cc2fda19f1662b7ec2a92ad232daa37c0a155747f7a51133041b3eb4efda.webp",
-     "rank": 9
-    },
-    {
-     "team": "Al Mokawloon Al Arab",
-     "played": 12,
-     "wins": 4,
-     "draws": 4,
-     "losses": 4,
-     "gf": 15,
-     "ga": 13,
-     "gd": 2,
-     "points": 16,
-     "badge": "https://cdn.pitchapi.dev/images/teams/410e6a5d5c9ce4d52cc63e80903366a5738151f2d31fe5c7d3a1dffcb546fb02.webp",
      "rank": 10
     },
     {
@@ -2984,14 +2984,14 @@
     },
     {
      "team": "Ghazl Al Mahalla",
-     "played": 12,
-     "wins": 3,
+     "played": 13,
+     "wins": 4,
      "draws": 3,
      "losses": 6,
-     "gf": 10,
+     "gf": 11,
      "ga": 16,
-     "gd": -6,
-     "points": 12,
+     "gd": -5,
+     "points": 15,
      "badge": "https://cdn.pitchapi.dev/images/teams/88f10dbb81f6e8d8d95cb66991bd0d5a8a88c1b303081e3d907b11914a8cfea3.webp",
      "rank": 13
     },
@@ -3010,14 +3010,14 @@
     },
     {
      "team": "Olympic El Qanah FC",
-     "played": 12,
+     "played": 13,
      "wins": 1,
-     "draws": 7,
+     "draws": 8,
      "losses": 4,
      "gf": 13,
      "ga": 18,
      "gd": -5,
-     "points": 10,
+     "points": 11,
      "badge": "https://cdn.pitchapi.dev/images/teams/4bd310af6f662d19a14eb5857af0d599318831c173a9d7be045de1f6ec8a97b1.webp",
      "rank": 15
     },
@@ -3036,27 +3036,27 @@
     },
     {
      "team": "Abo Qir Semad",
-     "played": 12,
+     "played": 13,
      "wins": 2,
      "draws": 4,
-     "losses": 6,
+     "losses": 7,
      "gf": 5,
-     "ga": 13,
-     "gd": -8,
+     "ga": 14,
+     "gd": -9,
      "points": 10,
      "badge": "https://cdn.pitchapi.dev/images/teams/4fc357062573f66bd0391d3b55529200dda743326a7a05089e43604332371483.webp",
      "rank": 17
     },
     {
      "team": "Suez Petrojet",
-     "played": 12,
+     "played": 13,
      "wins": 2,
-     "draws": 3,
+     "draws": 4,
      "losses": 7,
      "gf": 13,
      "ga": 23,
      "gd": -10,
-     "points": 9,
+     "points": 10,
      "badge": "https://cdn.pitchapi.dev/images/teams/31d50e5f89d6a222de073925020ee5d589b8827f96c863d9ecf19c88d201bb67.webp",
      "rank": 18
     },
@@ -3075,13 +3075,13 @@
     },
     {
      "team": "El Gouna FC",
-     "played": 12,
+     "played": 13,
      "wins": 0,
      "draws": 4,
-     "losses": 8,
+     "losses": 9,
      "gf": 9,
-     "ga": 22,
-     "gd": -13,
+     "ga": 23,
+     "gd": -14,
      "points": 4,
      "badge": "https://cdn.pitchapi.dev/images/teams/42a1f4eaaa2684ef16155c09d1f252ed9f6cd4e2a873004386e9b73464afff93.webp",
      "rank": 20
@@ -3091,7 +3091,7 @@
   "UEFA Champions League": {
    "source": "espn:uefa.champions",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
@@ -3567,7 +3567,7 @@
   "UEFA Europa League": {
    "source": "espn:uefa.europa",
    "season": 2026,
-   "fetched_at": "2026-12-28T11:04:08.681227+00:00",
+   "fetched_at": "2026-12-28T22:14:45.462493+00:00",
    "stale": false,
    "teams": [
     {
