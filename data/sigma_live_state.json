@@ -3,15 +3,15 @@
   "elo_teams": 617,
   "pending_count": 10,
   "past_no_score_count": 19,
-  "predictions_count": 5660,
+  "predictions_count": 5673,
   "by_year": {
     "2026": 132,
-    "2027": 5528
+    "2027": 5541
   },
   "leagues": {
     "الدوري البرتغالي": 171,
     "الدوري المصري": 55,
-    "غير معروف - NEED_SOURCE": 1972,
+    "غير معروف - NEED_SOURCE": 1985,
     "Championship": 276,
     "ELC": 83,
     "England": 63,
@@ -43,7 +43,7 @@
   "missing_leagues_need_source": [
     "دوري المؤتمر الأوروبي"
   ],
-  "data_hash": "1cdd895158823ea857752478ff887338502f10221bc642427d5ce6d84c50acbf",
-  "updated_at": "2026-12-28T00:49:25",
+  "data_hash": "ef496571ea8fd3f7528275e4f7caaadb0a8f1c64bcf8fec76574b796865f4a22",
+  "updated_at": "2026-12-28T11:02:32",
   "auto_update": "sigma_auto_update_2027.py every 3 hours by GitHub Actions"
 }

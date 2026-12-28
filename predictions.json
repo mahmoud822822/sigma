@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:51:34+02:00",
+ "generated_at": "2026-12-28T13:04:16+02:00",
  "today": "2026-12-28",
  "window_end": "2027-01-27",
  "count": 478,
@@ -328,6 +328,52 @@
    "source": "SOURCE_NAMED_PITCHAPI"
   },
   {
+   "id": "2026-12-29-talaeaelgaish-ceramicacleopatra",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "league": "Egyptian Premier League",
+   "leagueAr": "الدوري المصري",
+   "home": "Tala'ea El Gaish",
+   "away": "Ceramica Cleopatra",
+   "homeAr": "Tala'ea El Gaish",
+   "awayAr": "Ceramica Cleopatra",
+   "homeBadge": "https://cdn.pitchapi.dev/images/teams/21024b2897c1b5eea80737903b7f7b8501523453d653f7841c5a71aa9fed99c3.webp",
+   "awayBadge": "https://cdn.pitchapi.dev/images/teams/e1dd37eed0b0fdd74d49c6a029e91e183fc85fde09539688b25a196c804be37e.webp",
+   "probs": [
+    48.7,
+    24.6,
+    26.7
+   ],
+   "over25": 52.4,
+   "btts": 54.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 88.2,
+   "score": "1-1",
+   "confidence": 48.7,
+   "expectedGoals": [
+    1.63,
+    1.142
+   ],
+   "elo": [
+    1500.0,
+    1531.4
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.7%)",
+   "evidenceEn": "Elo 1500.0 vs 1531.4; xG 1.63 vs 1.142; Over 2.5 52.4%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 90.7,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "ركنيات أقل من 11.5",
+    "prob": 88.2,
+    "kind": "corners"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
    "id": "2026-12-29-wadideglafc-asyutpetroleum",
    "date": "2026-12-29",
    "time": "17:00",
@@ -416,52 +462,6 @@
     "label": "هانديكاب Modern Sport FC +1.5",
     "prob": 89.2,
     "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_PITCHAPI"
-  },
-  {
-   "id": "2026-12-29-talaeaelgaish-ceramicacleopatra",
-   "date": "2026-12-29",
-   "time": "20:00",
-   "league": "Egyptian Premier League",
-   "leagueAr": "الدوري المصري",
-   "home": "Tala'ea El Gaish",
-   "away": "Ceramica Cleopatra",
-   "homeAr": "Tala'ea El Gaish",
-   "awayAr": "Ceramica Cleopatra",
-   "homeBadge": "https://cdn.pitchapi.dev/images/teams/21024b2897c1b5eea80737903b7f7b8501523453d653f7841c5a71aa9fed99c3.webp",
-   "awayBadge": "https://cdn.pitchapi.dev/images/teams/e1dd37eed0b0fdd74d49c6a029e91e183fc85fde09539688b25a196c804be37e.webp",
-   "probs": [
-    48.7,
-    24.6,
-    26.7
-   ],
-   "over25": 52.4,
-   "btts": 54.7,
-   "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 88.2,
-   "score": "1-1",
-   "confidence": 48.7,
-   "expectedGoals": [
-    1.63,
-    1.142
-   ],
-   "elo": [
-    1500.0,
-    1531.4
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.7%)",
-   "evidenceEn": "Elo 1500.0 vs 1531.4; xG 1.63 vs 1.142; Over 2.5 52.4%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 90.7,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "ركنيات أقل من 11.5",
-    "prob": 88.2,
-    "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },

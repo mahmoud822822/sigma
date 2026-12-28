@@ -1,39 +1,38 @@
 {
-  "generated_at": "2026-12-28T00:49:34",
-  "count": 3761,
+  "generated_at": "2026-12-28T11:02:38",
+  "count": 3755,
   "duplicate_count": 853,
   "by_league": {
     "Egyptian Premier League": 55,
     "Portuguese Primeira Liga": 171,
-    "غير معروف - NEED_SOURCE": 1810,
+    "غير معروف - NEED_SOURCE": 1823,
     "English Championship": 276,
     "English Premier League": 147,
     "Saudi Pro League": 54,
     "FL1": 13,
     "French Ligue 1": 180,
     "Italian Serie A": 220,
-    "PL": 10,
+    "PL": 1,
     "Spanish La Liga": 210,
     "Dutch Eredivisie": 157,
     "German Bundesliga": 200,
     "German 2. Bundesliga": 162,
     "Turkish Super Lig": 41,
     "UEFA Champions League": 9,
-    "UEFA Europa League": 36,
-    "ELC": 10
+    "UEFA Europa League": 36
   },
   "by_source_tier": {
-    "SOURCE_NAMED_PITCHAPI": 349,
+    "SOURCE_NAMED_PITCHAPI": 362,
     "SOURCE_NAMED_FOOTBALL_DATA": 381,
-    "SOURCE_NAMED_OTHER": 518,
+    "SOURCE_NAMED_OTHER": 500,
     "SOURCE_NAMED_OPENLIGADB": 230,
     "SOURCE_NAMED_ESPN": 7,
-    "SOURCE_NAMED_OPENFOOTBALL": 2276
+    "SOURCE_NAMED_OPENFOOTBALL": 2275
   },
   "by_source_file": {
     "data/fixtures_live.json": 562,
-    "data/prediction_archive_v2.json": 1810,
-    "data/sigma_universal_fixtures.1092.json": 36,
+    "data/prediction_archive_v2.json": 1823,
+    "data/sigma_universal_fixtures.1092.json": 17,
     "data/sigma_bulk_predictions.json": 230,
     "data/cards_simple.json": 5,
     "data/all_matches_v3.json": 1118
@@ -2306,7 +2305,7 @@
     },
     {
       "date": "2026-12-29",
-      "time": "20:00",
+      "time": "17:00",
       "league": "الدوري المصري",
       "league_raw": "Egyptian Premier League",
       "home": "Tala'ea El Gaish",
@@ -101225,876 +101224,6 @@
     },
     {
       "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Birmingham City",
-      "away": "Stoke City",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 51.6,
-      "probabilities": {
-        "home": 51.6,
-        "draw": 27.3,
-        "away": 21.1,
-        "over_1_5": 64.8,
-        "over_2_5": 38.0,
-        "under_3_5": 81.7,
-        "btts": 41.5
-      },
-      "lambda": {
-        "home": 1.414,
-        "away": 0.796
-      },
-      "elo": {
-        "home": 1501.2,
-        "away": 1497.6
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 81.7
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Birmingham City بنسبة 51.6%",
-          "reason": "Elo Birmingham City 1501 مقابل Stoke City 1498"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.41 - 0.8، Over 2.5 بنسبة 38.0%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.835/0.705، دفاع 1.014/1.066",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 81.7% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Cardiff City",
-      "away": "Norwich City",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 39.3,
-      "probabilities": {
-        "home": 34.7,
-        "draw": 26.0,
-        "away": 39.3,
-        "over_1_5": 74.4,
-        "over_2_5": 49.7,
-        "under_3_5": 72.2,
-        "btts": 54.1
-      },
-      "lambda": {
-        "home": 1.282,
-        "away": 1.38
-      },
-      "elo": {
-        "home": 1520.2,
-        "away": 1512.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 74.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Norwich City بنسبة 39.3%",
-          "reason": "Elo Cardiff City 1520 مقابل Norwich City 1512"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.28 - 1.38، Over 2.5 بنسبة 49.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.719/0.963، دفاع 1.292/1.118",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 74.4% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Charlton Athletic",
-      "away": "Wolverhampton Wanderers",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 54.1,
-      "probabilities": {
-        "home": 54.1,
-        "draw": 25.5,
-        "away": 20.4,
-        "over_1_5": 69.1,
-        "over_2_5": 43.0,
-        "under_3_5": 77.9,
-        "btts": 45.0
-      },
-      "lambda": {
-        "home": 1.555,
-        "away": 0.845
-      },
-      "elo": {
-        "home": 1508.1,
-        "away": 1508.7
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 77.9
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Charlton Athletic بنسبة 54.1%",
-          "reason": "Elo Charlton Athletic 1508 مقابل Wolverhampton Wanderers 1509"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.55 - 0.84، Over 2.5 بنسبة 43.0%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.667/0.722، دفاع 1.047/1.472",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 77.9% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Derby County",
-      "away": "Southampton",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 58.8,
-      "probabilities": {
-        "home": 58.8,
-        "draw": 22.3,
-        "away": 18.9,
-        "over_1_5": 77.3,
-        "over_2_5": 53.7,
-        "under_3_5": 68.6,
-        "btts": 52.1
-      },
-      "lambda": {
-        "home": 1.869,
-        "away": 0.957
-      },
-      "elo": {
-        "home": 1520.9,
-        "away": 1478.9
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 77.3
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Derby County بنسبة 58.8%",
-          "reason": "Elo Derby County 1521 مقابل Southampton 1479"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.87 - 0.96، Over 2.5 بنسبة 53.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.834/0.853، دفاع 1.04/1.366",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 77.3% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Portsmouth",
-      "away": "Bolton Wanderers",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 42.0,
-      "probabilities": {
-        "home": 31.7,
-        "draw": 26.2,
-        "away": 42.0,
-        "over_1_5": 73.1,
-        "over_2_5": 48.0,
-        "under_3_5": 73.7,
-        "btts": 52.5
-      },
-      "lambda": {
-        "home": 1.187,
-        "away": 1.407
-      },
-      "elo": {
-        "home": 1479.6,
-        "away": 1526.0
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 73.7
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Bolton Wanderers بنسبة 42.0%",
-          "reason": "Elo Portsmouth 1480 مقابل Bolton Wanderers 1526"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.19 - 1.41، Over 2.5 بنسبة 48.0%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.779/1.0، دفاع 1.212/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 73.7% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Preston North End",
-      "away": "West Ham United",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 50.9,
-      "probabilities": {
-        "home": 50.9,
-        "draw": 25.1,
-        "away": 24.0,
-        "over_1_5": 73.2,
-        "over_2_5": 48.1,
-        "under_3_5": 73.7,
-        "btts": 50.5
-      },
-      "lambda": {
-        "home": 1.589,
-        "away": 1.008
-      },
-      "elo": {
-        "home": 1480.3,
-        "away": 1506.5
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 73.7
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Preston North End بنسبة 50.9%",
-          "reason": "Elo Preston North End 1480 مقابل West Ham United 1506"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.59 - 1.01، Over 2.5 بنسبة 48.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.752/0.809، دفاع 1.092/1.363",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 73.7% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Queens Park Rangers",
-      "away": "Millwall",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 35.9,
-      "probabilities": {
-        "home": 35.9,
-        "draw": 28.8,
-        "away": 35.3,
-        "over_1_5": 65.6,
-        "over_2_5": 38.9,
-        "under_3_5": 81.0,
-        "btts": 45.5
-      },
-      "lambda": {
-        "home": 1.129,
-        "away": 1.117
-      },
-      "elo": {
-        "home": 1478.8,
-        "away": 1522.0
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 81.0
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Queens Park Rangers بنسبة 35.9%",
-          "reason": "Elo Queens Park Rangers 1479 مقابل Millwall 1522"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.13 - 1.12، Over 2.5 بنسبة 38.9%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.827/0.79، دفاع 1.221/0.893",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 81.0% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Watford",
-      "away": "Sheffield United",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 38.7,
-      "probabilities": {
-        "home": 33.2,
-        "draw": 28.2,
-        "away": 38.7,
-        "over_1_5": 67.4,
-        "over_2_5": 41.0,
-        "under_3_5": 79.5,
-        "btts": 47.1
-      },
-      "lambda": {
-        "home": 1.104,
-        "away": 1.217
-      },
-      "elo": {
-        "home": 1492.6,
-        "away": 1512.7
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 79.5
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Sheffield United بنسبة 38.7%",
-          "reason": "Elo Watford 1493 مقابل Sheffield United 1513"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.1 - 1.22، Over 2.5 بنسبة 41.0%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.773/0.944، دفاع 1.135/0.917",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 79.5% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "West Bromwich Albion",
-      "away": "Swansea City AFC",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 46.8,
-      "probabilities": {
-        "home": 46.8,
-        "draw": 28.9,
-        "away": 24.3,
-        "over_1_5": 62.1,
-        "over_2_5": 35.1,
-        "under_3_5": 83.8,
-        "btts": 40.6
-      },
-      "lambda": {
-        "home": 1.273,
-        "away": 0.83
-      },
-      "elo": {
-        "home": 1511.4,
-        "away": 1501.3
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 83.8
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز West Bromwich Albion بنسبة 46.8%",
-          "reason": "Elo West Bromwich Albion 1511 مقابل Swansea City AFC 1501"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.27 - 0.83، Over 2.5 بنسبة 35.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.766/0.786، دفاع 0.954/1.04",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 83.8% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "ELC",
-      "league_raw": "ELC",
-      "home": "Wrexham AFC",
-      "away": "Lincoln City",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 45.0,
-      "probabilities": {
-        "home": 45.0,
-        "draw": 24.5,
-        "away": 30.4,
-        "over_1_5": 78.1,
-        "over_2_5": 54.8,
-        "under_3_5": 67.6,
-        "btts": 57.4
-      },
-      "lambda": {
-        "home": 1.599,
-        "away": 1.273
-      },
-      "elo": {
-        "home": 1521.8,
-        "away": 1499.6
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 78.1
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Wrexham AFC بنسبة 45.0%",
-          "reason": "Elo Wrexham AFC 1522 مقابل Lincoln City 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.6 - 1.27، Over 2.5 بنسبة 54.8%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.991/1.0، دفاع 1.161/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 78.1% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "ELC",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
       "time": "17:00",
       "league": "English Championship",
       "league_raw": "English Championship",
@@ -104874,789 +104003,6 @@
         }
       ],
       "league_clean": "German Bundesliga",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Arsenal",
-      "away": "Liverpool",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "2-1",
-      "confidence": 57.2,
-      "probabilities": {
-        "home": 57.2,
-        "draw": 21.2,
-        "away": 21.6,
-        "over_1_5": 83.2,
-        "over_2_5": 62.4,
-        "under_3_5": 59.8,
-        "btts": 60.3
-      },
-      "lambda": {
-        "home": 2.041,
-        "away": 1.181
-      },
-      "elo": {
-        "home": 1510.0,
-        "away": 1488.5
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 83.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal بنسبة 57.2%",
-          "reason": "Elo Arsenal 1510 مقابل Liverpool 1488"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.04 - 1.18، Over 2.5 بنسبة 62.4%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.264/1.609، دفاع 0.669/1.001",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.2% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Brighton & Hove Albion",
-      "away": "Hull City AFC",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 52.0,
-      "probabilities": {
-        "home": 52.0,
-        "draw": 24.3,
-        "away": 23.6,
-        "over_1_5": 75.3,
-        "over_2_5": 50.8,
-        "under_3_5": 71.2,
-        "btts": 52.5
-      },
-      "lambda": {
-        "home": 1.667,
-        "away": 1.041
-      },
-      "elo": {
-        "home": 1500.2,
-        "away": 1508.2
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.3
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Brighton & Hove Albion بنسبة 52.0%",
-          "reason": "Elo Brighton & Hove Albion 1500 مقابل Hull City AFC 1508"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.67 - 1.04، Over 2.5 بنسبة 50.8%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.01/0.82، دفاع 1.129/1.049",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.3% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Crystal Palace",
-      "away": "Coventry City",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 40.3,
-      "probabilities": {
-        "home": 33.5,
-        "draw": 26.2,
-        "away": 40.3,
-        "over_1_5": 73.5,
-        "over_2_5": 48.5,
-        "under_3_5": 73.3,
-        "btts": 53.1
-      },
-      "lambda": {
-        "home": 1.234,
-        "away": 1.38
-      },
-      "elo": {
-        "home": 1501.7,
-        "away": 1464.8
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 73.5
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Coventry City بنسبة 40.3%",
-          "reason": "Elo Crystal Palace 1502 مقابل Coventry City 1465"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.23 - 1.38، Over 2.5 بنسبة 48.5%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.809/1.139، دفاع 1.119/0.934",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 73.5% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Everton",
-      "away": "Newcastle United",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 37.7,
-      "probabilities": {
-        "home": 37.7,
-        "draw": 25.8,
-        "away": 36.5,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.5,
-        "btts": 54.8
-      },
-      "lambda": {
-        "home": 1.362,
-        "away": 1.335
-      },
-      "elo": {
-        "home": 1471.1,
-        "away": 1505.8
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.1
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Everton بنسبة 37.7%",
-          "reason": "Elo Everton 1471 مقابل Newcastle United 1506"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.36 - 1.34، Over 2.5 بنسبة 50.6%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.785/1.12، دفاع 1.037/1.127",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.1% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Fulham",
-      "away": "Man City",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 46.2,
-      "probabilities": {
-        "home": 29.9,
-        "draw": 23.9,
-        "away": 46.2,
-        "over_1_5": 79.8,
-        "over_2_5": 57.3,
-        "under_3_5": 65.1,
-        "btts": 59.2
-      },
-      "lambda": {
-        "home": 1.305,
-        "away": 1.676
-      },
-      "elo": {
-        "home": 1464.4,
-        "away": 1513.6
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 79.8
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Man City بنسبة 46.2%",
-          "reason": "Elo Fulham 1464 مقابل Man City 1514"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.3 - 1.68، Over 2.5 بنسبة 57.3%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.882/1.265، دفاع 1.139/0.973",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 79.8% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Ipswich Town",
-      "away": "Tottenham Hotspur",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 45.8,
-      "probabilities": {
-        "home": 45.8,
-        "draw": 22.7,
-        "away": 31.5,
-        "over_1_5": 84.2,
-        "over_2_5": 64.1,
-        "under_3_5": 58.0,
-        "btts": 64.8
-      },
-      "lambda": {
-        "home": 1.822,
-        "away": 1.481
-      },
-      "elo": {
-        "home": 1465.0,
-        "away": 1489.6
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 84.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Ipswich Town بنسبة 45.8%",
-          "reason": "Elo Ipswich Town 1465 مقابل Tottenham Hotspur 1490"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.82 - 1.48، Over 2.5 بنسبة 64.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.906/1.023، دفاع 1.27/1.296",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 84.2% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Man Utd",
-      "away": "Chelsea",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-2",
-      "confidence": 47.1,
-      "probabilities": {
-        "home": 31.6,
-        "draw": 21.3,
-        "away": 47.1,
-        "over_1_5": 88.3,
-        "over_2_5": 71.3,
-        "under_3_5": 49.6,
-        "btts": 70.3
-      },
-      "lambda": {
-        "home": 1.652,
-        "away": 2.041
-      },
-      "elo": {
-        "home": 1498.2,
-        "away": 1511.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 88.3
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Chelsea بنسبة 47.1%",
-          "reason": "Elo Man Utd 1498 مقابل Chelsea 1511"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.65 - 2.04، Over 2.5 بنسبة 71.3%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.405/1.735، دفاع 1.042/0.75",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 88.3% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Nottingham Forest",
-      "away": "Brentford",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 49.1,
-      "probabilities": {
-        "home": 49.1,
-        "draw": 23.7,
-        "away": 27.2,
-        "over_1_5": 79.4,
-        "over_2_5": 56.7,
-        "under_3_5": 65.7,
-        "btts": 58.2
-      },
-      "lambda": {
-        "home": 1.729,
-        "away": 1.229
-      },
-      "elo": {
-        "home": 1499.6,
-        "away": 1496.1
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 79.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Nottingham Forest بنسبة 49.1%",
-          "reason": "Elo Nottingham Forest 1500 مقابل Brentford 1496"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.73 - 1.23، Over 2.5 بنسبة 56.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.922/1.043، دفاع 1.058/1.18",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 79.4% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
-      "source_tier": "SOURCE_NAMED_OTHER",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-06",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Sunderland AFC",
-      "away": "Aston Villa",
-      "source": "AUTO",
-      "source_file": "data/sigma_universal_fixtures.1092.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 40.7,
-      "probabilities": {
-        "home": 32.7,
-        "draw": 26.6,
-        "away": 40.7,
-        "over_1_5": 72.2,
-        "over_2_5": 46.9,
-        "under_3_5": 74.7,
-        "btts": 51.7
-      },
-      "lambda": {
-        "home": 1.189,
-        "away": 1.359
-      },
-      "elo": {
-        "home": 1490.1,
-        "away": 1533.7
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 74.7
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Aston Villa بنسبة 40.7%",
-          "reason": "Elo Sunderland AFC 1490 مقابل Aston Villa 1534"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.19 - 1.36، Over 2.5 بنسبة 46.9%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.806/1.27، دفاع 0.924/0.966",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 74.7% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "PL",
       "source_tier": "SOURCE_NAMED_OTHER",
       "source_priority": 20
     },
@@ -119147,93 +117493,6 @@
     },
     {
       "date": "2027-02-10",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Ipswich Town FC",
-      "away": "Arsenal FC",
-      "source": "SOURCE_NAMED_OPENFOOTBALL",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "0-1",
-      "confidence": 59.4,
-      "probabilities": {
-        "home": 18.3,
-        "draw": 22.3,
-        "away": 59.4,
-        "over_1_5": 76.7,
-        "over_2_5": 52.7,
-        "under_3_5": 69.5,
-        "btts": 51.0
-      },
-      "lambda": {
-        "home": 0.925,
-        "away": 1.861
-      },
-      "elo": {
-        "home": 1465.0,
-        "away": 1510.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 76.7
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 59.4%",
-          "reason": "Elo Ipswich Town FC 1465 مقابل Arsenal FC 1510"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.92 - 1.86، Over 2.5 بنسبة 52.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.906/1.264، دفاع 1.27/0.669",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.7% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "غير معروف - NEED_SOURCE",
-      "source_tier": "SOURCE_NAMED_OPENFOOTBALL",
-      "source_priority": 20
-    },
-    {
-      "date": "2027-02-10",
       "time": "21:30",
       "league": "غير معروف - NEED_SOURCE",
       "league_raw": "",
@@ -120882,6 +119141,1224 @@
         }
       ],
       "league_clean": "الدوري السعودي",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Abha",
+      "away": "Al Ahli",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-2",
+      "confidence": 61.7,
+      "probabilities": {
+        "home": 18.4,
+        "draw": 19.8,
+        "away": 61.7,
+        "over_1_5": 84.3,
+        "over_2_5": 64.3,
+        "under_3_5": 57.8,
+        "btts": 59.8
+      },
+      "lambda": {
+        "home": 1.119,
+        "away": 2.194
+      },
+      "elo": {
+        "home": 1404.1,
+        "away": 1508.9
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 84.3
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Al Ahli بنسبة 61.7%",
+          "reason": "Elo Abha 1404 مقابل Al Ahli 1509"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.12 - 2.19، Over 2.5 بنسبة 64.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.771/1.0، دفاع 1.8/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 84.3% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Abo Qir Semad",
+      "away": "Suez Petrojet",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 48.2,
+      "probabilities": {
+        "home": 48.2,
+        "draw": 25.0,
+        "away": 26.8,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.584,
+        "away": 1.117
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Abo Qir Semad بنسبة 48.2%",
+          "reason": "Elo Abo Qir Semad 1500 مقابل Suez Petrojet 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Al Diriyah",
+      "away": "Al Hazem",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 49.7,
+      "probabilities": {
+        "home": 49.7,
+        "draw": 24.7,
+        "away": 25.6,
+        "over_1_5": 75.4,
+        "over_2_5": 50.9,
+        "under_3_5": 71.1,
+        "btts": 53.3
+      },
+      "lambda": {
+        "home": 1.621,
+        "away": 1.092
+      },
+      "elo": {
+        "home": 1515.8,
+        "away": 1488.6
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.4
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Diriyah بنسبة 49.7%",
+          "reason": "Elo Al Diriyah 1516 مقابل Al Hazem 1489"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.62 - 1.09، Over 2.5 بنسبة 50.9%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.4% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Al Hilal",
+      "away": "Al-Fayha",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-0",
+      "confidence": 66.0,
+      "probabilities": {
+        "home": 66.0,
+        "draw": 20.4,
+        "away": 13.6,
+        "over_1_5": 76.2,
+        "over_2_5": 52.2,
+        "under_3_5": 70.0,
+        "btts": 46.4
+      },
+      "lambda": {
+        "home": 1.992,
+        "away": 0.77
+      },
+      "elo": {
+        "home": 1498.2,
+        "away": 1463.8
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.2
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Al Hilal بنسبة 66.0%",
+          "reason": "Elo Al Hilal 1498 مقابل Al-Fayha 1464"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.99 - 0.77، Over 2.5 بنسبة 52.2%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.71، دفاع 1.0/1.222",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.2% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Al Ittihad",
+      "away": "Al Qadsiah",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "2-1",
+      "confidence": 55.0,
+      "probabilities": {
+        "home": 55.0,
+        "draw": 21.4,
+        "away": 23.7,
+        "over_1_5": 84.3,
+        "over_2_5": 64.3,
+        "under_3_5": 57.8,
+        "btts": 62.6
+      },
+      "lambda": {
+        "home": 2.036,
+        "away": 1.275
+      },
+      "elo": {
+        "home": 1464.4,
+        "away": 1525.5
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 84.3
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Al Ittihad بنسبة 55.0%",
+          "reason": "Elo Al Ittihad 1464 مقابل Al Qadsiah 1526"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.04 - 1.27، Over 2.5 بنسبة 64.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.352/1.0، دفاع 1.085/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 84.3% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Al Nassr FC",
+      "away": "Al Riyadh",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "3-0",
+      "confidence": 89.8,
+      "probabilities": {
+        "home": 89.8,
+        "draw": 6.9,
+        "away": 3.3,
+        "over_1_5": 93.9,
+        "over_2_5": 82.5,
+        "under_3_5": 34.5,
+        "btts": 50.0
+      },
+      "lambda": {
+        "home": 3.8,
+        "away": 0.717
+      },
+      "elo": {
+        "home": 1522.1,
+        "away": 1410.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 93.9
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Al Nassr FC بنسبة 89.8%",
+          "reason": "Elo Al Nassr FC 1522 مقابل Al Riyadh 1410"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 3.8 - 0.72، Over 2.5 بنسبة 82.5%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.677/0.701، دفاع 1.005/1.314",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 93.9% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Al Shabab",
+      "away": "Al Khaleej",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 55.5,
+      "probabilities": {
+        "home": 55.5,
+        "draw": 22.9,
+        "away": 21.6,
+        "over_1_5": 78.1,
+        "over_2_5": 54.8,
+        "under_3_5": 67.6,
+        "btts": 54.5
+      },
+      "lambda": {
+        "home": 1.824,
+        "away": 1.048
+      },
+      "elo": {
+        "home": 1570.3,
+        "away": 1474.4
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 78.1
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Shabab بنسبة 55.5%",
+          "reason": "Elo Al Shabab 1570 مقابل Al Khaleej 1474"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.82 - 1.05، Over 2.5 بنسبة 54.8%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.063/1.0، دفاع 1.017/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 78.1% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Al-Ettifaq",
+      "away": "Al Fateh FC",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 57.5,
+      "probabilities": {
+        "home": 57.5,
+        "draw": 21.9,
+        "away": 20.5,
+        "over_1_5": 80.1,
+        "over_2_5": 57.7,
+        "under_3_5": 64.7,
+        "btts": 56.1
+      },
+      "lambda": {
+        "home": 1.934,
+        "away": 1.067
+      },
+      "elo": {
+        "home": 1500.2,
+        "away": 1471.5
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 80.1
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al-Ettifaq بنسبة 57.5%",
+          "reason": "Elo Al-Ettifaq 1500 مقابل Al Fateh FC 1472"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.93 - 1.07، Over 2.5 بنسبة 57.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.855/1.008، دفاع 0.971/1.394",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 80.1% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Al-Taawoun",
+      "away": "Al Kholood",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "2-0",
+      "confidence": 70.9,
+      "probabilities": {
+        "home": 70.9,
+        "draw": 16.9,
+        "away": 12.2,
+        "over_1_5": 84.7,
+        "over_2_5": 65.0,
+        "under_3_5": 57.0,
+        "btts": 54.6
+      },
+      "lambda": {
+        "home": 2.435,
+        "away": 0.913
+      },
+      "elo": {
+        "home": 1510.2,
+        "away": 1478.5
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 84.7
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al-Taawoun بنسبة 70.9%",
+          "reason": "Elo Al-Taawoun 1510 مقابل Al Kholood 1478"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.44 - 0.91، Over 2.5 بنسبة 65.0%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.839، دفاع 1.0/1.497",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 84.7% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Ghazl Al Mahalla",
+      "away": "Ceramica Cleopatra",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 48.7,
+      "probabilities": {
+        "home": 48.7,
+        "draw": 24.6,
+        "away": 26.7,
+        "over_1_5": 76.4,
+        "over_2_5": 52.4,
+        "under_3_5": 69.8,
+        "btts": 54.7
+      },
+      "lambda": {
+        "home": 1.63,
+        "away": 1.142
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1531.4
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.4
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Ghazl Al Mahalla بنسبة 48.7%",
+          "reason": "Elo Ghazl Al Mahalla 1500 مقابل Ceramica Cleopatra 1531"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.63 - 1.14، Over 2.5 بنسبة 52.4%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.996، دفاع 1.0/1.056",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Ipswich Town FC",
+      "away": "Arsenal FC",
+      "source": "SOURCE_NAMED_FOOTBALL_DATA",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "SOURCE_MISSING",
+      "verified": false,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "0-1",
+      "confidence": 59.4,
+      "probabilities": {
+        "home": 18.3,
+        "draw": 22.3,
+        "away": 59.4,
+        "over_1_5": 76.7,
+        "over_2_5": 52.7,
+        "under_3_5": 69.5,
+        "btts": 51.0
+      },
+      "lambda": {
+        "home": 0.925,
+        "away": 1.861
+      },
+      "elo": {
+        "home": 1465.0,
+        "away": 1510.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.7
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 59.4%",
+          "reason": "Elo Ipswich Town FC 1465 مقابل Arsenal FC 1510"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 0.92 - 1.86، Over 2.5 بنسبة 52.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.906/1.264، دفاع 1.27/0.669",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، بدون مصدر موثق",
+          "reason": "حالة المصدر: SOURCE_MISSING"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.7% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_OTHER",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Neom SC",
+      "away": "Al-Faisaly",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 47.7,
+      "probabilities": {
+        "home": 47.7,
+        "draw": 25.1,
+        "away": 27.2,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.574,
+        "away": 1.124
+      },
+      "elo": {
+        "home": 1491.8,
+        "away": 1499.8
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Neom SC بنسبة 47.7%",
+          "reason": "Elo Neom SC 1492 مقابل Al-Faisaly 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.57 - 1.12، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.1% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Smouha SC",
+      "away": "Olympic El Qanah FC",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "0-1",
+      "confidence": 35.9,
+      "probabilities": {
+        "home": 33.3,
+        "draw": 30.7,
+        "away": 35.9,
+        "over_1_5": 59.7,
+        "over_2_5": 32.6,
+        "under_3_5": 85.5,
+        "btts": 40.2
+      },
+      "lambda": {
+        "home": 0.981,
+        "away": 1.03
+      },
+      "elo": {
+        "home": 1469.5,
+        "away": 1500.0
+      },
+      "highest_model_prob": {
+        "label": "Under 3.5",
+        "probability": 85.5
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Olympic El Qanah FC بنسبة 35.9%",
+          "reason": "Elo Smouha SC 1470 مقابل Olympic El Qanah FC 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 0.98 - 1.03، Over 2.5 بنسبة 32.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.635/1.0، دفاع 0.899/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 85.5% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
+      "source_tier": "SOURCE_NAMED_PITCHAPI",
+      "source_priority": 20
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Zamalek SC",
+      "away": "Al Sharkeyah-ENPPI",
+      "source": "SOURCE_NAMED_PITCHAPI",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-0",
+      "confidence": 62.5,
+      "probabilities": {
+        "home": 62.5,
+        "draw": 21.6,
+        "away": 15.9,
+        "over_1_5": 76.2,
+        "over_2_5": 52.0,
+        "under_3_5": 70.1,
+        "btts": 48.6
+      },
+      "lambda": {
+        "home": 1.914,
+        "away": 0.844
+      },
+      "elo": {
+        "home": 1617.8,
+        "away": 1500.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.2
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Zamalek SC بنسبة 62.5%",
+          "reason": "Elo Zamalek SC 1618 مقابل Al Sharkeyah-ENPPI 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.91 - 0.84، Over 2.5 بنسبة 52.0%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.095/1.0، دفاع 0.834/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.2% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "غير معروف - NEED_SOURCE",
       "source_tier": "SOURCE_NAMED_PITCHAPI",
       "source_priority": 20
     },
