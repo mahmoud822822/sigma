@@ -1,6 +1,6 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-28T01:12:32.287311+00:00",
+  "generated_at": "2026-12-28T11:39:14.210100+00:00",
   "matches": [
     {
       "match": "Birmingham City FC × Cardiff City FC",
@@ -1688,8 +1688,8 @@
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
     "today_cairo": "2026-12-28",
-    "matches_total": 3761,
-    "upcoming": 3761,
+    "matches_total": 3755,
+    "upcoming": 3755,
     "candidates_7d": 67,
     "strong_matches_7d": 26
   },
@@ -6256,9 +6256,9 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-28T01:12:32.287311+00:00",
+    "generated_at": "2026-12-28T11:39:14.210100+00:00",
     "raw_matches": 14806,
-    "contaminated_excluded": 2304,
+    "contaminated_excluded": 2305,
     "upcoming_raw": 560,
     "upcoming_deduped": 549,
     "context_matches": 160,
