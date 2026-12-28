@@ -5401,11 +5401,31 @@
  },
  {
   "date": "2026-12-27",
+  "league": "Egyptian Premier League",
+  "team1": "Pyramids FC",
+  "team2": "Zamalek SC",
+  "home_goals": 1,
+  "away_goals": 0,
+  "source": "pitchapi league l_46aZMC",
+  "verified": true
+ },
+ {
+  "date": "2026-12-27",
   "league": "English Premier League",
   "team1": "Coventry City FC",
   "team2": "Chelsea FC",
   "home_goals": 1,
   "away_goals": 3,
+  "source": "football-data.org",
+  "verified": true
+ },
+ {
+  "date": "2026-12-27",
+  "league": "English Premier League",
+  "team1": "Crystal Palace FC",
+  "team2": "Arsenal FC",
+  "home_goals": 1,
+  "away_goals": 1,
   "source": "football-data.org",
   "verified": true
  },

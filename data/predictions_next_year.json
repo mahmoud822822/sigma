@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-27T19:32:26",
-  "today": "2026-12-27",
+  "generated_at": "2026-12-28T00:49:24",
+  "today": "2026-12-28",
   "target_end": "2027-12-31",
-  "count": 5655,
+  "count": 5660,
   "by_year": {
-    "2026": 140,
-    "2027": 5515
+    "2026": 132,
+    "2027": 5528
   },
   "leagues": {
-    "England": 64,
-    "PL": 64,
-    "الدوري الإنجليزي": 211,
-    "الدوري المصري": 53,
-    "غير معروف - NEED_SOURCE": 1975,
     "الدوري البرتغالي": 171,
+    "الدوري المصري": 55,
+    "غير معروف - NEED_SOURCE": 1972,
     "Championship": 276,
     "ELC": 83,
+    "England": 63,
     "England 2": 83,
     "English Championship": 276,
+    "PL": 63,
     "التشامبيونشيب": 276,
-    "الدوري السعودي": 45,
+    "الدوري الإنجليزي": 210,
+    "الدوري السعودي": 54,
     "FL1": 27,
     "France": 44,
     "Italy": 67,
@@ -42,681 +42,9 @@
   "missing_leagues_need_source": [
     "دوري المؤتمر الأوروبي"
   ],
-  "verified_count": 3470,
-  "need_source_count": 2185,
+  "verified_count": 3478,
+  "need_source_count": 2182,
   "matches": [
-    {
-      "date": "2026-12-27",
-      "time": "",
-      "league": "England",
-      "league_raw": "England",
-      "home": "Crystal Palace",
-      "away": "Arsenal FC",
-      "source": "",
-      "source_file": "data/sigma_bulk_predictions_v43.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "0-1",
-      "confidence": 54.7,
-      "probabilities": {
-        "home": 20.1,
-        "draw": 25.2,
-        "away": 54.7,
-        "over_1_5": 70.0,
-        "over_2_5": 44.1,
-        "under_3_5": 77.0,
-        "btts": 45.7
-      },
-      "lambda": {
-        "home": 0.853,
-        "away": 1.588
-      },
-      "elo": {
-        "home": 1501.7,
-        "away": 1508.2
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 77.0
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 54.7%",
-          "reason": "Elo Crystal Palace 1502 مقابل Arsenal FC 1508"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.85 - 1.59، Over 2.5 بنسبة 44.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.809/1.264، دفاع 1.119/0.669",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/sigma_bulk_predictions_v43.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 77.0% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "time": "",
-      "league": "PL",
-      "league_raw": "PL",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "0-1",
-      "confidence": 54.7,
-      "probabilities": {
-        "home": 20.1,
-        "draw": 25.2,
-        "away": 54.7,
-        "over_1_5": 70.0,
-        "over_2_5": 44.1,
-        "under_3_5": 77.0,
-        "btts": 45.7
-      },
-      "lambda": {
-        "home": 0.853,
-        "away": 1.588
-      },
-      "elo": {
-        "home": 1501.7,
-        "away": 1508.2
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 77.0
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal بنسبة 54.7%",
-          "reason": "Elo Crystal Palace 1502 مقابل Arsenal 1508"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.85 - 1.59، Over 2.5 بنسبة 44.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.809/1.264، دفاع 1.119/0.669",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 77.0% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "league": "الدوري الإنجليزي",
-      "league_raw": "English Premier League",
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "source": "football-data.org",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "0-1",
-      "confidence": 54.7,
-      "probabilities": {
-        "home": 20.1,
-        "draw": 25.2,
-        "away": 54.7,
-        "over_1_5": 70.0,
-        "over_2_5": 44.1,
-        "under_3_5": 77.0,
-        "btts": 45.7
-      },
-      "lambda": {
-        "home": 0.853,
-        "away": 1.588
-      },
-      "elo": {
-        "home": 1501.7,
-        "away": 1508.2
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 77.0
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 54.7%",
-          "reason": "Elo Crystal Palace FC 1502 مقابل Arsenal FC 1508"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.85 - 1.59، Over 2.5 بنسبة 44.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.809/1.264، دفاع 1.119/0.669",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 77.0% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "time": "17:00",
-      "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
-      "home": "Al Sharkeyah-ENPPI",
-      "away": "National Bank",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.2,
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.584,
-        "away": 1.117
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Sharkeyah-ENPPI بنسبة 48.2%",
-          "reason": "Elo Al Sharkeyah-ENPPI 1500 مقابل National Bank 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "time": "20:00",
-      "league": "الدوري المصري",
-      "league_raw": "Egyptian Premier League",
-      "home": "Pyramids FC",
-      "away": "Zamalek SC",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 49.3,
-      "probabilities": {
-        "home": 49.3,
-        "draw": 26.6,
-        "away": 24.1,
-        "over_1_5": 68.6,
-        "over_2_5": 42.4,
-        "under_3_5": 78.4,
-        "btts": 46.2
-      },
-      "lambda": {
-        "home": 1.45,
-        "away": 0.926
-      },
-      "elo": {
-        "home": 1508.5,
-        "away": 1617.8
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 78.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Pyramids FC بنسبة 49.3%",
-          "reason": "Elo Pyramids FC 1508 مقابل Zamalek SC 1618"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.45 - 0.93، Over 2.5 بنسبة 42.4%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.202/1.095، دفاع 0.691/0.834",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 78.4% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Al Sharkeyah-ENPPI",
-      "away": "National Bank",
-      "source": "SOURCE_NAMED_PITCHAPI",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.2,
-      "probabilities": {
-        "home": 48.2,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.584,
-        "away": 1.117
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Sharkeyah-ENPPI بنسبة 48.2%",
-          "reason": "Elo Al Sharkeyah-ENPPI 1500 مقابل National Bank 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "time": "21:00",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "source": "SOURCE_NAMED_FOOTBALL_DATA",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "0-1",
-      "confidence": 54.7,
-      "probabilities": {
-        "home": 20.1,
-        "draw": 25.2,
-        "away": 54.7,
-        "over_1_5": 70.0,
-        "over_2_5": 44.1,
-        "under_3_5": 77.0,
-        "btts": 45.7
-      },
-      "lambda": {
-        "home": 0.853,
-        "away": 1.588
-      },
-      "elo": {
-        "home": 1501.7,
-        "away": 1508.2
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 77.0
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 54.7%",
-          "reason": "Elo Crystal Palace FC 1502 مقابل Arsenal FC 1508"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.85 - 1.59، Over 2.5 بنسبة 44.1%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.809/1.264، دفاع 1.119/0.669",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 77.0% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Pyramids FC",
-      "away": "Zamalek SC",
-      "source": "SOURCE_NAMED_PITCHAPI",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 49.3,
-      "probabilities": {
-        "home": 49.3,
-        "draw": 26.6,
-        "away": 24.1,
-        "over_1_5": 68.6,
-        "over_2_5": 42.4,
-        "under_3_5": 78.4,
-        "btts": 46.2
-      },
-      "lambda": {
-        "home": 1.45,
-        "away": 0.926
-      },
-      "elo": {
-        "home": 1508.5,
-        "away": 1617.8
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 78.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Pyramids FC بنسبة 49.3%",
-          "reason": "Elo Pyramids FC 1508 مقابل Zamalek SC 1618"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.45 - 0.93، Over 2.5 بنسبة 42.4%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.202/1.095، دفاع 0.691/0.834",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 78.4% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
     {
       "date": "2026-12-28",
       "time": "20:00",
@@ -10225,23 +9553,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 55.4,
+      "confidence": 55.5,
       "probabilities": {
-        "home": 20.3,
+        "home": 20.2,
         "draw": 24.3,
-        "away": 55.4,
+        "away": 55.5,
         "over_1_5": 72.7,
         "over_2_5": 47.4,
         "under_3_5": 74.3,
         "btts": 48.2
       },
       "lambda": {
-        "home": 0.901,
-        "away": 1.668
+        "home": 0.9,
+        "away": 1.67
       },
       "elo": {
         "home": 1464.4,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -10253,8 +9581,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 55.4%",
-          "reason": "Elo Fulham FC 1464 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 55.5%",
+          "reason": "Elo Fulham FC 1464 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -10897,23 +10225,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 55.4,
+      "confidence": 55.5,
       "probabilities": {
-        "home": 20.3,
+        "home": 20.2,
         "draw": 24.3,
-        "away": 55.4,
+        "away": 55.5,
         "over_1_5": 72.7,
         "over_2_5": 47.4,
         "under_3_5": 74.3,
         "btts": 48.2
       },
       "lambda": {
-        "home": 0.901,
-        "away": 1.668
+        "home": 0.9,
+        "away": 1.67
       },
       "elo": {
         "home": 1464.4,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -10925,8 +10253,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 55.4%",
-          "reason": "Elo Fulham FC 1464 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 55.5%",
+          "reason": "Elo Fulham FC 1464 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -18793,22 +18121,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 79.6,
+      "confidence": 79.7,
       "probabilities": {
-        "home": 79.6,
+        "home": 79.7,
         "draw": 13.5,
         "away": 6.9,
         "over_1_5": 84.0,
         "over_2_5": 63.8,
-        "under_3_5": 58.4,
+        "under_3_5": 58.3,
         "btts": 44.5
       },
       "lambda": {
-        "home": 2.636,
-        "away": 0.653
+        "home": 2.64,
+        "away": 0.652
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1465.0
       },
       "highest_model_prob": {
@@ -18821,8 +18149,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 79.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Ipswich Town FC 1465"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 79.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Ipswich Town FC 1465"
         },
         {
           "agent": "بواسون",
@@ -20809,22 +20137,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 79.6,
+      "confidence": 79.7,
       "probabilities": {
-        "home": 79.6,
+        "home": 79.7,
         "draw": 13.5,
         "away": 6.9,
         "over_1_5": 84.0,
         "over_2_5": 63.8,
-        "under_3_5": 58.4,
+        "under_3_5": 58.3,
         "btts": 44.5
       },
       "lambda": {
-        "home": 2.636,
-        "away": 0.653
+        "home": 2.64,
+        "away": 0.652
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1465.0
       },
       "highest_model_prob": {
@@ -20837,8 +20165,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal بنسبة 79.6%",
-          "reason": "Elo Arsenal 1508 مقابل Ipswich Town 1465"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal بنسبة 79.7%",
+          "reason": "Elo Arsenal 1510 مقابل Ipswich Town 1465"
         },
         {
           "agent": "بواسون",
@@ -21733,22 +21061,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 79.6,
+      "confidence": 79.7,
       "probabilities": {
-        "home": 79.6,
+        "home": 79.7,
         "draw": 13.5,
         "away": 6.9,
         "over_1_5": 84.0,
         "over_2_5": 63.8,
-        "under_3_5": 58.4,
+        "under_3_5": 58.3,
         "btts": 44.5
       },
       "lambda": {
-        "home": 2.636,
-        "away": 0.653
+        "home": 2.64,
+        "away": 0.652
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1465.0
       },
       "highest_model_prob": {
@@ -21761,8 +21089,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 79.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Ipswich Town FC 1465"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 79.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Ipswich Town FC 1465"
         },
         {
           "agent": "بواسون",
@@ -24085,22 +23413,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 79.6,
+      "confidence": 79.7,
       "probabilities": {
-        "home": 79.6,
+        "home": 79.7,
         "draw": 13.5,
         "away": 6.9,
         "over_1_5": 84.0,
         "over_2_5": 63.8,
-        "under_3_5": 58.4,
+        "under_3_5": 58.3,
         "btts": 44.5
       },
       "lambda": {
-        "home": 2.636,
-        "away": 0.653
+        "home": 2.64,
+        "away": 0.652
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1465.0
       },
       "highest_model_prob": {
@@ -24113,8 +23441,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 79.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Ipswich Town FC 1465"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 79.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Ipswich Town FC 1465"
         },
         {
           "agent": "بواسون",
@@ -32317,22 +31645,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 73.2,
+      "confidence": 73.3,
       "probabilities": {
-        "home": 73.2,
+        "home": 73.3,
         "draw": 16.5,
         "away": 10.2,
         "over_1_5": 82.3,
-        "over_2_5": 61.1,
+        "over_2_5": 61.2,
         "under_3_5": 61.2,
         "btts": 48.8
       },
       "lambda": {
-        "home": 2.387,
-        "away": 0.771
+        "home": 2.39,
+        "away": 0.77
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1496.1
       },
       "highest_model_prob": {
@@ -32345,12 +31673,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 73.2%",
-          "reason": "Elo Arsenal FC 1508 مقابل Brentford FC 1496"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 73.3%",
+          "reason": "Elo Arsenal FC 1510 مقابل Brentford FC 1496"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.1%",
+          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -32989,22 +32317,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 73.2,
+      "confidence": 73.3,
       "probabilities": {
-        "home": 73.2,
+        "home": 73.3,
         "draw": 16.5,
         "away": 10.2,
         "over_1_5": 82.3,
-        "over_2_5": 61.1,
+        "over_2_5": 61.2,
         "under_3_5": 61.2,
         "btts": 48.8
       },
       "lambda": {
-        "home": 2.387,
-        "away": 0.771
+        "home": 2.39,
+        "away": 0.77
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1496.1
       },
       "highest_model_prob": {
@@ -33017,12 +32345,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal بنسبة 73.2%",
-          "reason": "Elo Arsenal 1508 مقابل Brentford 1496"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal بنسبة 73.3%",
+          "reason": "Elo Arsenal 1510 مقابل Brentford 1496"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.1%",
+          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -33409,22 +32737,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 73.2,
+      "confidence": 73.3,
       "probabilities": {
-        "home": 73.2,
+        "home": 73.3,
         "draw": 16.5,
         "away": 10.2,
         "over_1_5": 82.3,
-        "over_2_5": 61.1,
+        "over_2_5": 61.2,
         "under_3_5": 61.2,
         "btts": 48.8
       },
       "lambda": {
-        "home": 2.387,
-        "away": 0.771
+        "home": 2.39,
+        "away": 0.77
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1496.1
       },
       "highest_model_prob": {
@@ -33437,12 +32765,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 73.2%",
-          "reason": "Elo Arsenal FC 1508 مقابل Brentford FC 1496"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 73.3%",
+          "reason": "Elo Arsenal FC 1510 مقابل Brentford FC 1496"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.1%",
+          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -34417,22 +33745,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 73.2,
+      "confidence": 73.3,
       "probabilities": {
-        "home": 73.2,
+        "home": 73.3,
         "draw": 16.5,
         "away": 10.2,
         "over_1_5": 82.3,
-        "over_2_5": 61.1,
+        "over_2_5": 61.2,
         "under_3_5": 61.2,
         "btts": 48.8
       },
       "lambda": {
-        "home": 2.387,
-        "away": 0.771
+        "home": 2.39,
+        "away": 0.77
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1496.1
       },
       "highest_model_prob": {
@@ -34445,12 +33773,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 73.2%",
-          "reason": "Elo Arsenal FC 1508 مقابل Brentford FC 1496"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 73.3%",
+          "reason": "Elo Arsenal FC 1510 مقابل Brentford FC 1496"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.1%",
+          "text": "Lambda 2.39 - 0.77، Over 2.5 بنسبة 61.2%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -61465,23 +60793,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 51.5,
+      "confidence": 51.6,
       "probabilities": {
-        "home": 22.1,
+        "home": 22.0,
         "draw": 26.4,
-        "away": 51.5,
-        "over_1_5": 68.0,
+        "away": 51.6,
+        "over_1_5": 68.1,
         "over_2_5": 41.7,
         "under_3_5": 78.9,
-        "btts": 44.9
+        "btts": 44.8
       },
       "lambda": {
-        "home": 0.869,
-        "away": 1.481
+        "home": 0.868,
+        "away": 1.483
       },
       "elo": {
         "home": 1508.2,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -61493,8 +60821,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 51.5%",
-          "reason": "Elo Hull City AFC 1508 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 51.6%",
+          "reason": "Elo Hull City AFC 1508 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -65665,23 +64993,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 51.5,
+      "confidence": 51.6,
       "probabilities": {
-        "home": 22.1,
+        "home": 22.0,
         "draw": 26.4,
-        "away": 51.5,
-        "over_1_5": 68.0,
+        "away": 51.6,
+        "over_1_5": 68.1,
         "over_2_5": 41.7,
         "under_3_5": 78.9,
-        "btts": 44.9
+        "btts": 44.8
       },
       "lambda": {
-        "home": 0.869,
-        "away": 1.481
+        "home": 0.868,
+        "away": 1.483
       },
       "elo": {
         "home": 1508.2,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -65693,8 +65021,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal بنسبة 51.5%",
-          "reason": "Elo Hull City AFC 1508 مقابل Arsenal 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal بنسبة 51.6%",
+          "reason": "Elo Hull City AFC 1508 مقابل Arsenal 1510"
         },
         {
           "agent": "بواسون",
@@ -68101,23 +67429,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 51.5,
+      "confidence": 51.6,
       "probabilities": {
-        "home": 22.1,
+        "home": 22.0,
         "draw": 26.4,
-        "away": 51.5,
-        "over_1_5": 68.0,
+        "away": 51.6,
+        "over_1_5": 68.1,
         "over_2_5": 41.7,
         "under_3_5": 78.9,
-        "btts": 44.9
+        "btts": 44.8
       },
       "lambda": {
-        "home": 0.869,
-        "away": 1.481
+        "home": 0.868,
+        "away": 1.483
       },
       "elo": {
         "home": 1508.2,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -68129,8 +67457,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 51.5%",
-          "reason": "Elo Hull City AFC 1508 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 51.6%",
+          "reason": "Elo Hull City AFC 1508 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -72133,23 +71461,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 51.5,
+      "confidence": 51.6,
       "probabilities": {
-        "home": 22.1,
+        "home": 22.0,
         "draw": 26.4,
-        "away": 51.5,
-        "over_1_5": 68.0,
+        "away": 51.6,
+        "over_1_5": 68.1,
         "over_2_5": 41.7,
         "under_3_5": 78.9,
-        "btts": 44.9
+        "btts": 44.8
       },
       "lambda": {
-        "home": 0.869,
-        "away": 1.481
+        "home": 0.868,
+        "away": 1.483
       },
       "elo": {
         "home": 1508.2,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -72161,8 +71489,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 51.5%",
-          "reason": "Elo Hull City AFC 1508 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 51.6%",
+          "reason": "Elo Hull City AFC 1508 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -88261,23 +87589,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 47.9,
+      "confidence": 48.0,
       "probabilities": {
-        "home": 26.4,
-        "draw": 25.7,
-        "away": 47.9,
+        "home": 26.3,
+        "draw": 25.6,
+        "away": 48.0,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 51.1
       },
       "lambda": {
-        "home": 1.06,
-        "away": 1.522
+        "home": 1.059,
+        "away": 1.524
       },
       "elo": {
         "home": 1500.1,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -88289,8 +87617,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 47.9%",
-          "reason": "Elo Real Betis Balompié 1500 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 48.0%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -89017,23 +88345,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 47.9,
+      "confidence": 48.0,
       "probabilities": {
-        "home": 26.4,
-        "draw": 25.7,
-        "away": 47.9,
+        "home": 26.3,
+        "draw": 25.6,
+        "away": 48.0,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 51.1
       },
       "lambda": {
-        "home": 1.06,
-        "away": 1.522
+        "home": 1.059,
+        "away": 1.524
       },
       "elo": {
         "home": 1500.1,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -89045,8 +88373,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 47.9%",
-          "reason": "Elo Real Betis Balompié 1500 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 48.0%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -89773,23 +89101,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 47.9,
+      "confidence": 48.0,
       "probabilities": {
-        "home": 26.4,
-        "draw": 25.7,
-        "away": 47.9,
+        "home": 26.3,
+        "draw": 25.6,
+        "away": 48.0,
         "over_1_5": 72.9,
         "over_2_5": 47.7,
         "under_3_5": 74.0,
         "btts": 51.1
       },
       "lambda": {
-        "home": 1.06,
-        "away": 1.522
+        "home": 1.059,
+        "away": 1.524
       },
       "elo": {
         "home": 1500.1,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -89801,8 +89129,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 47.9%",
-          "reason": "Elo Real Betis Balompié 1500 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 48.0%",
+          "reason": "Elo Real Betis Balompié 1500 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -98509,10 +97837,10 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 69.6,
+      "confidence": 69.7,
       "probabilities": {
-        "home": 69.6,
-        "draw": 18.1,
+        "home": 69.7,
+        "draw": 18.0,
         "away": 12.3,
         "over_1_5": 81.5,
         "over_2_5": 59.8,
@@ -98520,11 +97848,11 @@
         "btts": 50.7
       },
       "lambda": {
-        "home": 2.261,
-        "away": 0.835
+        "home": 2.265,
+        "away": 0.834
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1505.8
       },
       "highest_model_prob": {
@@ -98537,12 +97865,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 69.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Newcastle United FC 1506"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 69.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Newcastle United FC 1506"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.26 - 0.84، Over 2.5 بنسبة 59.8%",
+          "text": "Lambda 2.26 - 0.83، Over 2.5 بنسبة 59.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -102625,10 +101953,10 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 69.6,
+      "confidence": 69.7,
       "probabilities": {
-        "home": 69.6,
-        "draw": 18.1,
+        "home": 69.7,
+        "draw": 18.0,
         "away": 12.3,
         "over_1_5": 81.5,
         "over_2_5": 59.8,
@@ -102636,11 +101964,11 @@
         "btts": 50.7
       },
       "lambda": {
-        "home": 2.261,
-        "away": 0.835
+        "home": 2.265,
+        "away": 0.834
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1505.8
       },
       "highest_model_prob": {
@@ -102653,12 +101981,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal بنسبة 69.6%",
-          "reason": "Elo Arsenal 1508 مقابل Newcastle United 1506"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal بنسبة 69.7%",
+          "reason": "Elo Arsenal 1510 مقابل Newcastle United 1506"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.26 - 0.84، Over 2.5 بنسبة 59.8%",
+          "text": "Lambda 2.26 - 0.83، Over 2.5 بنسبة 59.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -105145,10 +104473,10 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 69.6,
+      "confidence": 69.7,
       "probabilities": {
-        "home": 69.6,
-        "draw": 18.1,
+        "home": 69.7,
+        "draw": 18.0,
         "away": 12.3,
         "over_1_5": 81.5,
         "over_2_5": 59.8,
@@ -105156,11 +104484,11 @@
         "btts": 50.7
       },
       "lambda": {
-        "home": 2.261,
-        "away": 0.835
+        "home": 2.265,
+        "away": 0.834
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1505.8
       },
       "highest_model_prob": {
@@ -105173,12 +104501,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 69.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Newcastle United FC 1506"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 69.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Newcastle United FC 1506"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.26 - 0.84، Over 2.5 بنسبة 59.8%",
+          "text": "Lambda 2.26 - 0.83، Over 2.5 بنسبة 59.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -107245,10 +106573,10 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 69.6,
+      "confidence": 69.7,
       "probabilities": {
-        "home": 69.6,
-        "draw": 18.1,
+        "home": 69.7,
+        "draw": 18.0,
         "away": 12.3,
         "over_1_5": 81.5,
         "over_2_5": 59.8,
@@ -107256,11 +106584,11 @@
         "btts": 50.7
       },
       "lambda": {
-        "home": 2.261,
-        "away": 0.835
+        "home": 2.265,
+        "away": 0.834
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1505.8
       },
       "highest_model_prob": {
@@ -107273,12 +106601,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 69.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Newcastle United FC 1506"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 69.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Newcastle United FC 1506"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.26 - 0.84، Over 2.5 بنسبة 59.8%",
+          "text": "Lambda 2.26 - 0.83، Over 2.5 بنسبة 59.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -129673,27 +129001,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 67.6,
+      "confidence": 67.7,
       "probabilities": {
-        "home": 67.6,
-        "draw": 19.9,
+        "home": 67.7,
+        "draw": 19.8,
         "away": 12.5,
-        "over_1_5": 76.3,
-        "over_2_5": 52.2,
+        "over_1_5": 76.4,
+        "over_2_5": 52.3,
         "under_3_5": 69.9,
         "btts": 45.3
       },
       "lambda": {
-        "home": 2.03,
-        "away": 0.737
+        "home": 2.033,
+        "away": 0.736
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1491.9
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 76.3
+        "probability": 76.4
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -129701,12 +129029,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 67.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Sabah FK 1492"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 67.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Sabah FK 1492"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.03 - 0.74، Over 2.5 بنسبة 52.2%",
+          "text": "Lambda 2.03 - 0.74، Over 2.5 بنسبة 52.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -129737,7 +129065,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.3% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -131857,27 +131185,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 67.6,
+      "confidence": 67.7,
       "probabilities": {
-        "home": 67.6,
-        "draw": 19.9,
+        "home": 67.7,
+        "draw": 19.8,
         "away": 12.5,
-        "over_1_5": 76.3,
-        "over_2_5": 52.2,
+        "over_1_5": 76.4,
+        "over_2_5": 52.3,
         "under_3_5": 69.9,
         "btts": 45.3
       },
       "lambda": {
-        "home": 2.03,
-        "away": 0.737
+        "home": 2.033,
+        "away": 0.736
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1491.9
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 76.3
+        "probability": 76.4
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -131885,12 +131213,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 67.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Sabah FK 1492"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 67.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Sabah FK 1492"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.03 - 0.74، Over 2.5 بنسبة 52.2%",
+          "text": "Lambda 2.03 - 0.74، Over 2.5 بنسبة 52.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -131921,7 +131249,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.3% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -133453,27 +132781,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 67.6,
+      "confidence": 67.7,
       "probabilities": {
-        "home": 67.6,
-        "draw": 19.9,
+        "home": 67.7,
+        "draw": 19.8,
         "away": 12.5,
-        "over_1_5": 76.3,
-        "over_2_5": 52.2,
+        "over_1_5": 76.4,
+        "over_2_5": 52.3,
         "under_3_5": 69.9,
         "btts": 45.3
       },
       "lambda": {
-        "home": 2.03,
-        "away": 0.737
+        "home": 2.033,
+        "away": 0.736
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1491.9
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 76.3
+        "probability": 76.4
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -133481,12 +132809,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 67.6%",
-          "reason": "Elo Arsenal FC 1508 مقابل Sabah FK 1492"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 67.7%",
+          "reason": "Elo Arsenal FC 1510 مقابل Sabah FK 1492"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.03 - 0.74، Over 2.5 بنسبة 52.2%",
+          "text": "Lambda 2.03 - 0.74، Over 2.5 بنسبة 52.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -133517,7 +132845,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.3% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -144037,23 +143365,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.6,
+      "confidence": 37.7,
       "probabilities": {
-        "home": 36.7,
+        "home": 36.6,
         "draw": 25.7,
-        "away": 37.6,
+        "away": 37.7,
         "over_1_5": 75.4,
         "over_2_5": 51.0,
         "under_3_5": 71.1,
         "btts": 55.1
       },
       "lambda": {
-        "home": 1.347,
-        "away": 1.367
+        "home": 1.345,
+        "away": 1.369
       },
       "elo": {
         "home": 1513.6,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -144065,12 +143393,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.6%",
-          "reason": "Elo Man City 1514 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.7%",
+          "reason": "Elo Man City 1514 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.35 - 1.37، Over 2.5 بنسبة 51.0%",
+          "text": "Lambda 1.34 - 1.37، Over 2.5 بنسبة 51.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -148069,23 +147397,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.6,
+      "confidence": 37.7,
       "probabilities": {
-        "home": 36.7,
+        "home": 36.6,
         "draw": 25.7,
-        "away": 37.6,
+        "away": 37.7,
         "over_1_5": 75.4,
         "over_2_5": 51.0,
         "under_3_5": 71.1,
         "btts": 55.1
       },
       "lambda": {
-        "home": 1.347,
-        "away": 1.367
+        "home": 1.345,
+        "away": 1.369
       },
       "elo": {
         "home": 1513.6,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -148097,12 +147425,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal بنسبة 37.6%",
-          "reason": "Elo Man City 1514 مقابل Arsenal 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal بنسبة 37.7%",
+          "reason": "Elo Man City 1514 مقابل Arsenal 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.35 - 1.37، Over 2.5 بنسبة 51.0%",
+          "text": "Lambda 1.34 - 1.37، Over 2.5 بنسبة 51.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -160501,23 +159829,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.6,
+      "confidence": 37.7,
       "probabilities": {
-        "home": 36.7,
+        "home": 36.6,
         "draw": 25.7,
-        "away": 37.6,
+        "away": 37.7,
         "over_1_5": 75.4,
         "over_2_5": 51.0,
         "under_3_5": 71.1,
         "btts": 55.1
       },
       "lambda": {
-        "home": 1.347,
-        "away": 1.367
+        "home": 1.345,
+        "away": 1.369
       },
       "elo": {
         "home": 1513.6,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -160529,12 +159857,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.6%",
-          "reason": "Elo Manchester City FC 1514 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.7%",
+          "reason": "Elo Manchester City FC 1514 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.35 - 1.37، Over 2.5 بنسبة 51.0%",
+          "text": "Lambda 1.34 - 1.37، Over 2.5 بنسبة 51.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -166801,23 +166129,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.6,
+      "confidence": 37.7,
       "probabilities": {
-        "home": 36.7,
+        "home": 36.6,
         "draw": 25.7,
-        "away": 37.6,
+        "away": 37.7,
         "over_1_5": 75.4,
         "over_2_5": 51.0,
         "under_3_5": 71.1,
         "btts": 55.1
       },
       "lambda": {
-        "home": 1.347,
-        "away": 1.367
+        "home": 1.345,
+        "away": 1.369
       },
       "elo": {
         "home": 1513.6,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -166829,12 +166157,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.6%",
-          "reason": "Elo Manchester City FC 1514 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.7%",
+          "reason": "Elo Manchester City FC 1514 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.35 - 1.37، Over 2.5 بنسبة 51.0%",
+          "text": "Lambda 1.34 - 1.37، Over 2.5 بنسبة 51.0%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -173764,8 +173092,8 @@
       "league_raw": "ELC",
       "home": "Birmingham City",
       "away": "Stoke City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -173816,7 +173144,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -173848,8 +173176,8 @@
       "league_raw": "ELC",
       "home": "Cardiff City",
       "away": "Norwich City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -173900,7 +173228,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -173932,8 +173260,8 @@
       "league_raw": "ELC",
       "home": "Charlton Athletic",
       "away": "Wolverhampton Wanderers",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -173984,7 +173312,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174016,8 +173344,8 @@
       "league_raw": "ELC",
       "home": "Derby County",
       "away": "Southampton",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -174068,7 +173396,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174100,8 +173428,8 @@
       "league_raw": "ELC",
       "home": "Portsmouth",
       "away": "Bolton Wanderers",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -174152,7 +173480,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174184,8 +173512,8 @@
       "league_raw": "ELC",
       "home": "Preston North End",
       "away": "West Ham United",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -174236,7 +173564,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174268,8 +173596,8 @@
       "league_raw": "ELC",
       "home": "Queens Park Rangers",
       "away": "Millwall",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -174320,7 +173648,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174352,8 +173680,8 @@
       "league_raw": "ELC",
       "home": "Watford",
       "away": "Sheffield United",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -174404,7 +173732,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174436,8 +173764,8 @@
       "league_raw": "ELC",
       "home": "West Bromwich Albion",
       "away": "Swansea City AFC",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -174488,7 +173816,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174520,8 +173848,8 @@
       "league_raw": "ELC",
       "home": "Wrexham AFC",
       "away": "Lincoln City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -174572,7 +173900,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -174613,27 +173941,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-1",
-      "confidence": 57.1,
+      "confidence": 57.2,
       "probabilities": {
-        "home": 57.1,
+        "home": 57.2,
         "draw": 21.2,
-        "away": 21.7,
-        "over_1_5": 83.1,
+        "away": 21.6,
+        "over_1_5": 83.2,
         "over_2_5": 62.4,
         "under_3_5": 59.8,
         "btts": 60.3
       },
       "lambda": {
-        "home": 2.038,
-        "away": 1.183
+        "home": 2.041,
+        "away": 1.181
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1488.5
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 83.1
+        "probability": 83.2
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -174641,8 +173969,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal FC بنسبة 57.1%",
-          "reason": "Elo Arsenal FC 1508 مقابل Liverpool FC 1488"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal FC بنسبة 57.2%",
+          "reason": "Elo Arsenal FC 1510 مقابل Liverpool FC 1488"
         },
         {
           "agent": "بواسون",
@@ -174677,7 +174005,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.1% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.2% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -178636,8 +177964,8 @@
       "league_raw": "PL",
       "home": "Arsenal",
       "away": "Liverpool",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -178645,27 +177973,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-1",
-      "confidence": 57.1,
+      "confidence": 57.2,
       "probabilities": {
-        "home": 57.1,
+        "home": 57.2,
         "draw": 21.2,
-        "away": 21.7,
-        "over_1_5": 83.1,
+        "away": 21.6,
+        "over_1_5": 83.2,
         "over_2_5": 62.4,
         "under_3_5": 59.8,
         "btts": 60.3
       },
       "lambda": {
-        "home": 2.038,
-        "away": 1.183
+        "home": 2.041,
+        "away": 1.181
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1488.5
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 83.1
+        "probability": 83.2
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -178673,8 +178001,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal بنسبة 57.1%",
-          "reason": "Elo Arsenal 1508 مقابل Liverpool 1488"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal بنسبة 57.2%",
+          "reason": "Elo Arsenal 1510 مقابل Liverpool 1488"
         },
         {
           "agent": "بواسون",
@@ -178688,7 +178016,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -178709,7 +178037,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.1% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.2% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -178720,8 +178048,8 @@
       "league_raw": "PL",
       "home": "Brighton & Hove Albion",
       "away": "Hull City AFC",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -178772,7 +178100,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -178804,8 +178132,8 @@
       "league_raw": "PL",
       "home": "Crystal Palace",
       "away": "Coventry City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -178856,7 +178184,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -178888,8 +178216,8 @@
       "league_raw": "PL",
       "home": "Everton",
       "away": "Newcastle United",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -178940,7 +178268,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -178972,8 +178300,8 @@
       "league_raw": "PL",
       "home": "Fulham",
       "away": "Man City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -179024,7 +178352,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -179056,8 +178384,8 @@
       "league_raw": "PL",
       "home": "Ipswich Town",
       "away": "Tottenham Hotspur",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -179108,7 +178436,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -179224,8 +178552,8 @@
       "league_raw": "PL",
       "home": "Man Utd",
       "away": "Chelsea",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -179276,7 +178604,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -179308,8 +178636,8 @@
       "league_raw": "PL",
       "home": "Nottingham Forest",
       "away": "Brentford",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -179360,7 +178688,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -179392,8 +178720,8 @@
       "league_raw": "PL",
       "home": "Sunderland AFC",
       "away": "Aston Villa",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -179444,7 +178772,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -183265,27 +182593,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-1",
-      "confidence": 57.1,
+      "confidence": 57.2,
       "probabilities": {
-        "home": 57.1,
+        "home": 57.2,
         "draw": 21.2,
-        "away": 21.7,
-        "over_1_5": 83.1,
+        "away": 21.6,
+        "over_1_5": 83.2,
         "over_2_5": 62.4,
         "under_3_5": 59.8,
         "btts": 60.3
       },
       "lambda": {
-        "home": 2.038,
-        "away": 1.183
+        "home": 2.041,
+        "away": 1.181
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1488.5
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 83.1
+        "probability": 83.2
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -183293,8 +182621,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal بنسبة 57.1%",
-          "reason": "Elo Arsenal 1508 مقابل Liverpool 1488"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal بنسبة 57.2%",
+          "reason": "Elo Arsenal 1510 مقابل Liverpool 1488"
         },
         {
           "agent": "بواسون",
@@ -183329,7 +182657,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.1% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.2% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -191161,27 +190489,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-1",
-      "confidence": 57.1,
+      "confidence": 57.2,
       "probabilities": {
-        "home": 57.1,
+        "home": 57.2,
         "draw": 21.2,
-        "away": 21.7,
-        "over_1_5": 83.1,
+        "away": 21.6,
+        "over_1_5": 83.2,
         "over_2_5": 62.4,
         "under_3_5": 59.8,
         "btts": 60.3
       },
       "lambda": {
-        "home": 2.038,
-        "away": 1.183
+        "home": 2.041,
+        "away": 1.181
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1488.5
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 83.1
+        "probability": 83.2
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -191189,8 +190517,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal FC بنسبة 57.1%",
-          "reason": "Elo Arsenal FC 1508 مقابل Liverpool FC 1488"
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Arsenal FC بنسبة 57.2%",
+          "reason": "Elo Arsenal FC 1510 مقابل Liverpool FC 1488"
         },
         {
           "agent": "بواسون",
@@ -191225,7 +190553,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.1% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 83.2% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -198959,90 +198287,6 @@
     },
     {
       "date": "2027-02-10",
-      "time": "20:00",
-      "league": "الدوري الإنجليزي",
-      "league_raw": "English Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Arsenal FC",
-      "source": "OpenFootball",
-      "source_file": "data/all_matches_v3.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "0-1",
-      "confidence": 59.3,
-      "probabilities": {
-        "home": 18.4,
-        "draw": 22.4,
-        "away": 59.3,
-        "over_1_5": 76.6,
-        "over_2_5": 52.7,
-        "under_3_5": 69.5,
-        "btts": 51.0
-      },
-      "lambda": {
-        "home": 0.926,
-        "away": 1.858
-      },
-      "elo": {
-        "home": 1465.0,
-        "away": 1508.2
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 76.6
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 59.3%",
-          "reason": "Elo Ipswich Town FC 1465 مقابل Arsenal FC 1508"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 0.93 - 1.86، Over 2.5 بنسبة 52.7%",
-          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.906/1.264، دفاع 1.27/0.669",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/all_matches_v3.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.6% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2027-02-10",
       "time": "21:30",
       "league": "الدوري الإنجليزي",
       "league_raw": "English Premier League",
@@ -199897,27 +199141,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 59.3,
+      "confidence": 59.4,
       "probabilities": {
-        "home": 18.4,
-        "draw": 22.4,
-        "away": 59.3,
-        "over_1_5": 76.6,
+        "home": 18.3,
+        "draw": 22.3,
+        "away": 59.4,
+        "over_1_5": 76.7,
         "over_2_5": 52.7,
         "under_3_5": 69.5,
         "btts": 51.0
       },
       "lambda": {
-        "home": 0.926,
-        "away": 1.858
+        "home": 0.925,
+        "away": 1.861
       },
       "elo": {
         "home": 1465.0,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 76.6
+        "probability": 76.7
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -199925,12 +199169,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 59.3%",
-          "reason": "Elo Ipswich Town FC 1465 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 59.4%",
+          "reason": "Elo Ipswich Town FC 1465 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.93 - 1.86، Over 2.5 بنسبة 52.7%",
+          "text": "Lambda 0.92 - 1.86، Over 2.5 بنسبة 52.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -199961,7 +199205,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.6% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.7% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -200382,6 +199626,1182 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 85.5% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري الإنجليزي",
+      "league_raw": "English Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Arsenal FC",
+      "source": "football-data.org",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "0-1",
+      "confidence": 59.4,
+      "probabilities": {
+        "home": 18.3,
+        "draw": 22.3,
+        "away": 59.4,
+        "over_1_5": 76.7,
+        "over_2_5": 52.7,
+        "under_3_5": 69.5,
+        "btts": 51.0
+      },
+      "lambda": {
+        "home": 0.925,
+        "away": 1.861
+      },
+      "elo": {
+        "home": 1465.0,
+        "away": 1510.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.7
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 59.4%",
+          "reason": "Elo Ipswich Town FC 1465 مقابل Arsenal FC 1510"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 0.92 - 1.86، Over 2.5 بنسبة 52.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.906/1.264، دفاع 1.27/0.669",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.7% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Abha",
+      "away": "Al Ahli",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-2",
+      "confidence": 61.7,
+      "probabilities": {
+        "home": 18.4,
+        "draw": 19.8,
+        "away": 61.7,
+        "over_1_5": 84.3,
+        "over_2_5": 64.3,
+        "under_3_5": 57.8,
+        "btts": 59.8
+      },
+      "lambda": {
+        "home": 1.119,
+        "away": 2.194
+      },
+      "elo": {
+        "home": 1404.1,
+        "away": 1508.9
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 84.3
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-2، أعلى احتمال فوز Al Ahli بنسبة 61.7%",
+          "reason": "Elo Abha 1404 مقابل Al Ahli 1509"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.12 - 2.19، Over 2.5 بنسبة 64.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.771/1.0، دفاع 1.8/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 84.3% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Diriyah",
+      "away": "Al Hazem",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 49.7,
+      "probabilities": {
+        "home": 49.7,
+        "draw": 24.7,
+        "away": 25.6,
+        "over_1_5": 75.4,
+        "over_2_5": 50.9,
+        "under_3_5": 71.1,
+        "btts": 53.3
+      },
+      "lambda": {
+        "home": 1.621,
+        "away": 1.092
+      },
+      "elo": {
+        "home": 1515.8,
+        "away": 1488.6
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.4
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Diriyah بنسبة 49.7%",
+          "reason": "Elo Al Diriyah 1516 مقابل Al Hazem 1489"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.62 - 1.09، Over 2.5 بنسبة 50.9%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.4% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Hilal",
+      "away": "Al-Fayha",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-0",
+      "confidence": 66.0,
+      "probabilities": {
+        "home": 66.0,
+        "draw": 20.4,
+        "away": 13.6,
+        "over_1_5": 76.2,
+        "over_2_5": 52.2,
+        "under_3_5": 70.0,
+        "btts": 46.4
+      },
+      "lambda": {
+        "home": 1.992,
+        "away": 0.77
+      },
+      "elo": {
+        "home": 1498.2,
+        "away": 1463.8
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.2
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Al Hilal بنسبة 66.0%",
+          "reason": "Elo Al Hilal 1498 مقابل Al-Fayha 1464"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.99 - 0.77، Over 2.5 بنسبة 52.2%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.71، دفاع 1.0/1.222",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.2% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Ittihad",
+      "away": "Al Qadsiah",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "2-1",
+      "confidence": 55.0,
+      "probabilities": {
+        "home": 55.0,
+        "draw": 21.4,
+        "away": 23.7,
+        "over_1_5": 84.3,
+        "over_2_5": 64.3,
+        "under_3_5": 57.8,
+        "btts": 62.6
+      },
+      "lambda": {
+        "home": 2.036,
+        "away": 1.275
+      },
+      "elo": {
+        "home": 1464.4,
+        "away": 1525.5
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 84.3
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Al Ittihad بنسبة 55.0%",
+          "reason": "Elo Al Ittihad 1464 مقابل Al Qadsiah 1526"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.04 - 1.27، Over 2.5 بنسبة 64.3%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.352/1.0، دفاع 1.085/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 84.3% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Nassr FC",
+      "away": "Al Riyadh",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "3-0",
+      "confidence": 89.8,
+      "probabilities": {
+        "home": 89.8,
+        "draw": 6.9,
+        "away": 3.3,
+        "over_1_5": 93.9,
+        "over_2_5": 82.5,
+        "under_3_5": 34.5,
+        "btts": 50.0
+      },
+      "lambda": {
+        "home": 3.8,
+        "away": 0.717
+      },
+      "elo": {
+        "home": 1522.1,
+        "away": 1410.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 93.9
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 3-0، أعلى احتمال فوز Al Nassr FC بنسبة 89.8%",
+          "reason": "Elo Al Nassr FC 1522 مقابل Al Riyadh 1410"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 3.8 - 0.72، Over 2.5 بنسبة 82.5%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.677/0.701، دفاع 1.005/1.314",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 93.9% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al Shabab",
+      "away": "Al Khaleej",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 55.5,
+      "probabilities": {
+        "home": 55.5,
+        "draw": 22.9,
+        "away": 21.6,
+        "over_1_5": 78.1,
+        "over_2_5": 54.8,
+        "under_3_5": 67.6,
+        "btts": 54.5
+      },
+      "lambda": {
+        "home": 1.824,
+        "away": 1.048
+      },
+      "elo": {
+        "home": 1570.3,
+        "away": 1474.4
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 78.1
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al Shabab بنسبة 55.5%",
+          "reason": "Elo Al Shabab 1570 مقابل Al Khaleej 1474"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.82 - 1.05، Over 2.5 بنسبة 54.8%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.063/1.0، دفاع 1.017/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 78.1% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Ettifaq",
+      "away": "Al Fateh FC",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 57.5,
+      "probabilities": {
+        "home": 57.5,
+        "draw": 21.9,
+        "away": 20.5,
+        "over_1_5": 80.1,
+        "over_2_5": 57.7,
+        "under_3_5": 64.7,
+        "btts": 56.1
+      },
+      "lambda": {
+        "home": 1.934,
+        "away": 1.067
+      },
+      "elo": {
+        "home": 1500.2,
+        "away": 1471.5
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 80.1
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Al-Ettifaq بنسبة 57.5%",
+          "reason": "Elo Al-Ettifaq 1500 مقابل Al Fateh FC 1472"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.93 - 1.07، Over 2.5 بنسبة 57.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.855/1.008، دفاع 0.971/1.394",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 80.1% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Al-Taawoun",
+      "away": "Al Kholood",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "2-0",
+      "confidence": 70.9,
+      "probabilities": {
+        "home": 70.9,
+        "draw": 16.9,
+        "away": 12.2,
+        "over_1_5": 84.7,
+        "over_2_5": 65.0,
+        "under_3_5": 57.0,
+        "btts": 54.6
+      },
+      "lambda": {
+        "home": 2.435,
+        "away": 0.913
+      },
+      "elo": {
+        "home": 1510.2,
+        "away": 1478.5
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 84.7
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Al-Taawoun بنسبة 70.9%",
+          "reason": "Elo Al-Taawoun 1510 مقابل Al Kholood 1478"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.44 - 0.91، Over 2.5 بنسبة 65.0%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.839، دفاع 1.0/1.497",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 84.7% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "22:00",
+      "league": "الدوري السعودي",
+      "league_raw": "Saudi Pro League",
+      "home": "Neom SC",
+      "away": "Al-Faisaly",
+      "source": "pitchapi league l_0Lpz1f",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 47.7,
+      "probabilities": {
+        "home": 47.7,
+        "draw": 25.1,
+        "away": 27.2,
+        "over_1_5": 75.1,
+        "over_2_5": 50.6,
+        "under_3_5": 71.5,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.574,
+        "away": 1.124
+      },
+      "elo": {
+        "home": 1491.8,
+        "away": 1499.8
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.1
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Neom SC بنسبة 47.7%",
+          "reason": "Elo Neom SC 1492 مقابل Al-Faisaly 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.57 - 1.12، Over 2.5 بنسبة 50.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.1% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Abo Qir Semad",
+      "away": "Suez Petrojet",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 48.2,
+      "probabilities": {
+        "home": 48.2,
+        "draw": 25.0,
+        "away": 26.8,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.584,
+        "away": 1.117
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1500.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.2
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Abo Qir Semad بنسبة 48.2%",
+          "reason": "Elo Abo Qir Semad 1500 مقابل Suez Petrojet 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Ghazl Al Mahalla",
+      "away": "Ceramica Cleopatra",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 48.7,
+      "probabilities": {
+        "home": 48.7,
+        "draw": 24.6,
+        "away": 26.7,
+        "over_1_5": 76.4,
+        "over_2_5": 52.4,
+        "under_3_5": 69.8,
+        "btts": 54.7
+      },
+      "lambda": {
+        "home": 1.63,
+        "away": 1.142
+      },
+      "elo": {
+        "home": 1500.0,
+        "away": 1531.4
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.4
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Ghazl Al Mahalla بنسبة 48.7%",
+          "reason": "Elo Ghazl Al Mahalla 1500 مقابل Ceramica Cleopatra 1531"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.63 - 1.14، Over 2.5 بنسبة 52.4%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/0.996، دفاع 1.0/1.056",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Smouha SC",
+      "away": "Olympic El Qanah FC",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "0-1",
+      "confidence": 35.9,
+      "probabilities": {
+        "home": 33.3,
+        "draw": 30.7,
+        "away": 35.9,
+        "over_1_5": 59.7,
+        "over_2_5": 32.6,
+        "under_3_5": 85.5,
+        "btts": 40.2
+      },
+      "lambda": {
+        "home": 0.981,
+        "away": 1.03
+      },
+      "elo": {
+        "home": 1469.5,
+        "away": 1500.0
+      },
+      "highest_model_prob": {
+        "label": "Under 3.5",
+        "probability": 85.5
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Olympic El Qanah FC بنسبة 35.9%",
+          "reason": "Elo Smouha SC 1470 مقابل Olympic El Qanah FC 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 0.98 - 1.03، Over 2.5 بنسبة 32.6%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.635/1.0، دفاع 0.899/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 85.5% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "time": "21:30",
+      "league": "الدوري المصري",
+      "league_raw": "Egyptian Premier League",
+      "home": "Zamalek SC",
+      "away": "Al Sharkeyah-ENPPI",
+      "source": "pitchapi league l_46aZMC",
+      "source_file": "data/fixtures_live.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-0",
+      "confidence": 62.5,
+      "probabilities": {
+        "home": 62.5,
+        "draw": 21.6,
+        "away": 15.9,
+        "over_1_5": 76.2,
+        "over_2_5": 52.0,
+        "under_3_5": 70.1,
+        "btts": 48.6
+      },
+      "lambda": {
+        "home": 1.914,
+        "away": 0.844
+      },
+      "elo": {
+        "home": 1617.8,
+        "away": 1500.0
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 76.2
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Zamalek SC بنسبة 62.5%",
+          "reason": "Elo Zamalek SC 1618 مقابل Al Sharkeyah-ENPPI 1500"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.91 - 0.84، Over 2.5 بنسبة 52.0%",
+          "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.095/1.0، دفاع 0.834/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/fixtures_live.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.2% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -226273,22 +226693,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 76.0,
+      "confidence": 76.1,
       "probabilities": {
-        "home": 76.0,
-        "draw": 15.8,
-        "away": 8.2,
+        "home": 76.1,
+        "draw": 15.7,
+        "away": 8.1,
         "over_1_5": 80.1,
         "over_2_5": 57.7,
-        "under_3_5": 64.8,
+        "under_3_5": 64.7,
         "btts": 42.6
       },
       "lambda": {
-        "home": 2.366,
-        "away": 0.635
+        "home": 2.369,
+        "away": 0.634
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1464.4
       },
       "highest_model_prob": {
@@ -226301,12 +226721,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 76.0%",
-          "reason": "Elo Arsenal FC 1508 مقابل Fulham FC 1464"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 76.1%",
+          "reason": "Elo Arsenal FC 1510 مقابل Fulham FC 1464"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.37 - 0.64، Over 2.5 بنسبة 57.7%",
+          "text": "Lambda 2.37 - 0.63، Over 2.5 بنسبة 57.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -228877,22 +229297,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 76.0,
+      "confidence": 76.1,
       "probabilities": {
-        "home": 76.0,
-        "draw": 15.8,
-        "away": 8.2,
+        "home": 76.1,
+        "draw": 15.7,
+        "away": 8.1,
         "over_1_5": 80.1,
         "over_2_5": 57.7,
-        "under_3_5": 64.8,
+        "under_3_5": 64.7,
         "btts": 42.6
       },
       "lambda": {
-        "home": 2.366,
-        "away": 0.635
+        "home": 2.369,
+        "away": 0.634
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1464.4
       },
       "highest_model_prob": {
@@ -228905,12 +229325,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 76.0%",
-          "reason": "Elo Arsenal FC 1508 مقابل Fulham FC 1464"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 76.1%",
+          "reason": "Elo Arsenal FC 1510 مقابل Fulham FC 1464"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.37 - 0.64، Over 2.5 بنسبة 57.7%",
+          "text": "Lambda 2.37 - 0.63، Over 2.5 بنسبة 57.7%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -245593,23 +246013,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.9,
+      "confidence": 38.0,
       "probabilities": {
-        "home": 37.6,
+        "home": 37.5,
         "draw": 24.5,
-        "away": 37.9,
+        "away": 38.0,
         "over_1_5": 79.5,
         "over_2_5": 56.8,
         "under_3_5": 65.6,
         "btts": 59.7
       },
       "lambda": {
-        "home": 1.477,
-        "away": 1.483
+        "home": 1.475,
+        "away": 1.485
       },
       "elo": {
         "home": 1498.2,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -245621,12 +246041,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.9%",
-          "reason": "Elo Manchester United FC 1498 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 38.0%",
+          "reason": "Elo Manchester United FC 1498 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.48 - 1.48، Over 2.5 بنسبة 56.8%",
+          "text": "Lambda 1.47 - 1.49، Over 2.5 بنسبة 56.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -249205,23 +249625,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.9,
+      "confidence": 38.0,
       "probabilities": {
-        "home": 37.6,
+        "home": 37.5,
         "draw": 24.5,
-        "away": 37.9,
+        "away": 38.0,
         "over_1_5": 79.5,
         "over_2_5": 56.8,
         "under_3_5": 65.6,
         "btts": 59.7
       },
       "lambda": {
-        "home": 1.477,
-        "away": 1.483
+        "home": 1.475,
+        "away": 1.485
       },
       "elo": {
         "home": 1498.2,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -249233,12 +249653,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.9%",
-          "reason": "Elo Manchester United FC 1498 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 38.0%",
+          "reason": "Elo Manchester United FC 1498 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.48 - 1.48، Over 2.5 بنسبة 56.8%",
+          "text": "Lambda 1.47 - 1.49، Over 2.5 بنسبة 56.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -266341,22 +266761,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 75.0,
+      "confidence": 75.1,
       "probabilities": {
-        "home": 75.0,
+        "home": 75.1,
         "draw": 16.6,
         "away": 8.3,
         "over_1_5": 77.8,
-        "over_2_5": 54.3,
+        "over_2_5": 54.4,
         "under_3_5": 68.0,
         "btts": 40.4
       },
       "lambda": {
-        "home": 2.253,
-        "away": 0.601
+        "home": 2.256,
+        "away": 0.6
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1501.7
       },
       "highest_model_prob": {
@@ -266369,12 +266789,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 75.0%",
-          "reason": "Elo Arsenal FC 1508 مقابل Crystal Palace FC 1502"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 75.1%",
+          "reason": "Elo Arsenal FC 1510 مقابل Crystal Palace FC 1502"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.25 - 0.6، Over 2.5 بنسبة 54.3%",
+          "text": "Lambda 2.26 - 0.6، Over 2.5 بنسبة 54.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -267349,22 +267769,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 75.0,
+      "confidence": 75.1,
       "probabilities": {
-        "home": 75.0,
+        "home": 75.1,
         "draw": 16.6,
         "away": 8.3,
         "over_1_5": 77.8,
-        "over_2_5": 54.3,
+        "over_2_5": 54.4,
         "under_3_5": 68.0,
         "btts": 40.4
       },
       "lambda": {
-        "home": 2.253,
-        "away": 0.601
+        "home": 2.256,
+        "away": 0.6
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1501.7
       },
       "highest_model_prob": {
@@ -267377,12 +267797,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 75.0%",
-          "reason": "Elo Arsenal FC 1508 مقابل Crystal Palace FC 1502"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 75.1%",
+          "reason": "Elo Arsenal FC 1510 مقابل Crystal Palace FC 1502"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.25 - 0.6، Over 2.5 بنسبة 54.3%",
+          "text": "Lambda 2.26 - 0.6، Over 2.5 بنسبة 54.4%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -291793,23 +292213,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 55.8,
+      "confidence": 55.7,
       "probabilities": {
-        "home": 55.8,
+        "home": 55.7,
         "draw": 22.7,
-        "away": 21.5,
+        "away": 21.6,
         "over_1_5": 78.5,
         "over_2_5": 55.4,
         "under_3_5": 67.0,
         "btts": 54.9
       },
       "lambda": {
-        "home": 1.843,
-        "away": 1.056
+        "home": 1.84,
+        "away": 1.058
       },
       "elo": {
         "home": 1511.0,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -291821,8 +292241,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 55.8%",
-          "reason": "Elo Chelsea FC 1511 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 55.7%",
+          "reason": "Elo Chelsea FC 1511 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -295069,23 +295489,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 55.8,
+      "confidence": 55.7,
       "probabilities": {
-        "home": 55.8,
+        "home": 55.7,
         "draw": 22.7,
-        "away": 21.5,
+        "away": 21.6,
         "over_1_5": 78.5,
         "over_2_5": 55.4,
         "under_3_5": 67.0,
         "btts": 54.9
       },
       "lambda": {
-        "home": 1.843,
-        "away": 1.056
+        "home": 1.84,
+        "away": 1.058
       },
       "elo": {
         "home": 1511.0,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Over 1.5",
@@ -295097,8 +295517,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 55.8%",
-          "reason": "Elo Chelsea FC 1511 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Chelsea FC بنسبة 55.7%",
+          "reason": "Elo Chelsea FC 1511 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -314641,27 +315061,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-0",
-      "confidence": 68.2,
+      "confidence": 68.3,
       "probabilities": {
-        "home": 68.2,
+        "home": 68.3,
         "draw": 20.8,
         "away": 10.9,
         "over_1_5": 70.7,
         "over_2_5": 44.9,
-        "under_3_5": 76.4,
+        "under_3_5": 76.3,
         "btts": 37.9
       },
       "lambda": {
-        "home": 1.878,
-        "away": 0.593
+        "home": 1.881,
+        "away": 0.592
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1490.1
       },
       "highest_model_prob": {
         "label": "Under 3.5",
-        "probability": 76.4
+        "probability": 76.3
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -314669,8 +315089,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 68.2%",
-          "reason": "Elo Arsenal FC 1508 مقابل Sunderland AFC 1490"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 68.3%",
+          "reason": "Elo Arsenal FC 1510 مقابل Sunderland AFC 1490"
         },
         {
           "agent": "بواسون",
@@ -314705,7 +315125,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 76.3% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -317413,27 +317833,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-0",
-      "confidence": 68.2,
+      "confidence": 68.3,
       "probabilities": {
-        "home": 68.2,
+        "home": 68.3,
         "draw": 20.8,
         "away": 10.9,
         "over_1_5": 70.7,
         "over_2_5": 44.9,
-        "under_3_5": 76.4,
+        "under_3_5": 76.3,
         "btts": 37.9
       },
       "lambda": {
-        "home": 1.878,
-        "away": 0.593
+        "home": 1.881,
+        "away": 0.592
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1490.1
       },
       "highest_model_prob": {
         "label": "Under 3.5",
-        "probability": 76.4
+        "probability": 76.3
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -317441,8 +317861,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 68.2%",
-          "reason": "Elo Arsenal FC 1508 مقابل Sunderland AFC 1490"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 68.3%",
+          "reason": "Elo Arsenal FC 1510 مقابل Sunderland AFC 1490"
         },
         {
           "agent": "بواسون",
@@ -317477,7 +317897,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 76.3% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -355213,23 +355633,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 41.5,
+      "confidence": 41.6,
       "probabilities": {
-        "home": 31.9,
+        "home": 31.8,
         "draw": 26.6,
-        "away": 41.5,
+        "away": 41.6,
         "over_1_5": 71.9,
         "over_2_5": 46.4,
         "under_3_5": 75.1,
-        "btts": 51.3
+        "btts": 51.2
       },
       "lambda": {
-        "home": 1.164,
-        "away": 1.367
+        "home": 1.163,
+        "away": 1.369
       },
       "elo": {
         "home": 1464.8,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -355241,8 +355661,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 41.5%",
-          "reason": "Elo Coventry City FC 1465 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 41.6%",
+          "reason": "Elo Coventry City FC 1465 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -358489,23 +358909,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 41.5,
+      "confidence": 41.6,
       "probabilities": {
-        "home": 31.9,
+        "home": 31.8,
         "draw": 26.6,
-        "away": 41.5,
+        "away": 41.6,
         "over_1_5": 71.9,
         "over_2_5": 46.4,
         "under_3_5": 75.1,
-        "btts": 51.3
+        "btts": 51.2
       },
       "lambda": {
-        "home": 1.164,
-        "away": 1.367
+        "home": 1.163,
+        "away": 1.369
       },
       "elo": {
         "home": 1464.8,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -358517,8 +358937,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 41.5%",
-          "reason": "Elo Coventry City FC 1465 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 41.6%",
+          "reason": "Elo Coventry City FC 1465 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -373945,27 +374365,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-0",
-      "confidence": 59.0,
+      "confidence": 59.1,
       "probabilities": {
-        "home": 59.0,
+        "home": 59.1,
         "draw": 22.1,
-        "away": 18.9,
-        "over_1_5": 77.9,
-        "over_2_5": 54.5,
+        "away": 18.8,
+        "over_1_5": 78.0,
+        "over_2_5": 54.6,
         "under_3_5": 67.8,
         "btts": 52.7
       },
       "lambda": {
-        "home": 1.894,
-        "away": 0.969
+        "home": 1.897,
+        "away": 0.968
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1533.7
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 77.9
+        "probability": 78.0
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -373973,12 +374393,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 59.0%",
-          "reason": "Elo Arsenal FC 1508 مقابل Aston Villa FC 1534"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 59.1%",
+          "reason": "Elo Arsenal FC 1510 مقابل Aston Villa FC 1534"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.89 - 0.97، Over 2.5 بنسبة 54.5%",
+          "text": "Lambda 1.9 - 0.97، Over 2.5 بنسبة 54.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -374009,7 +374429,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 77.9% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 78.0% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -375877,27 +376297,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-0",
-      "confidence": 59.0,
+      "confidence": 59.1,
       "probabilities": {
-        "home": 59.0,
+        "home": 59.1,
         "draw": 22.1,
-        "away": 18.9,
-        "over_1_5": 77.9,
-        "over_2_5": 54.5,
+        "away": 18.8,
+        "over_1_5": 78.0,
+        "over_2_5": 54.6,
         "under_3_5": 67.8,
         "btts": 52.7
       },
       "lambda": {
-        "home": 1.894,
-        "away": 0.969
+        "home": 1.897,
+        "away": 0.968
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1533.7
       },
       "highest_model_prob": {
         "label": "Over 1.5",
-        "probability": 77.9
+        "probability": 78.0
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -375905,12 +376325,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 59.0%",
-          "reason": "Elo Arsenal FC 1508 مقابل Aston Villa FC 1534"
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Arsenal FC بنسبة 59.1%",
+          "reason": "Elo Arsenal FC 1510 مقابل Aston Villa FC 1534"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 1.89 - 0.97، Over 2.5 بنسبة 54.5%",
+          "text": "Lambda 1.9 - 0.97، Over 2.5 بنسبة 54.6%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -375941,7 +376361,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 77.9% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 78.0% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -397969,27 +398389,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 50.8,
+      "confidence": 50.9,
       "probabilities": {
-        "home": 24.1,
+        "home": 24.0,
         "draw": 25.1,
-        "away": 50.8,
+        "away": 50.9,
         "over_1_5": 73.2,
         "over_2_5": 48.1,
-        "under_3_5": 73.7,
+        "under_3_5": 73.6,
         "btts": 50.6
       },
       "lambda": {
-        "home": 1.01,
-        "away": 1.587
+        "home": 1.009,
+        "away": 1.589
       },
       "elo": {
         "home": 1457.7,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
-        "probability": 73.7
+        "probability": 73.6
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -397997,8 +398417,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 50.8%",
-          "reason": "Elo AFC Bournemouth 1458 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 50.9%",
+          "reason": "Elo AFC Bournemouth 1458 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -398033,7 +398453,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 73.7% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 73.6% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -400405,27 +400825,27 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 50.8,
+      "confidence": 50.9,
       "probabilities": {
-        "home": 24.1,
+        "home": 24.0,
         "draw": 25.1,
-        "away": 50.8,
+        "away": 50.9,
         "over_1_5": 73.2,
         "over_2_5": 48.1,
-        "under_3_5": 73.7,
+        "under_3_5": 73.6,
         "btts": 50.6
       },
       "lambda": {
-        "home": 1.01,
-        "away": 1.587
+        "home": 1.009,
+        "away": 1.589
       },
       "elo": {
         "home": 1457.7,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
-        "probability": 73.7
+        "probability": 73.6
       },
       "decision": "ABSTAIN",
       "reason": "locked_settled=0; no_real_odds",
@@ -400433,8 +400853,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 50.8%",
-          "reason": "Elo AFC Bournemouth 1458 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 50.9%",
+          "reason": "Elo AFC Bournemouth 1458 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -400469,7 +400889,7 @@
         {
           "agent": "البرنامج",
           "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 73.7% | locked_settled=0; no_real_odds"
+          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 73.6% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -412925,18 +413345,18 @@
       "probabilities": {
         "home": 77.5,
         "draw": 14.2,
-        "away": 8.3,
+        "away": 8.2,
         "over_1_5": 85.2,
-        "over_2_5": 65.7,
-        "under_3_5": 56.2,
+        "over_2_5": 65.8,
+        "under_3_5": 56.1,
         "btts": 49.1
       },
       "lambda": {
-        "home": 2.636,
-        "away": 0.753
+        "home": 2.64,
+        "away": 0.751
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1489.6
       },
       "highest_model_prob": {
@@ -412950,11 +413370,11 @@
         {
           "agent": "سيجما",
           "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 77.5%",
-          "reason": "Elo Arsenal FC 1508 مقابل Tottenham Hotspur FC 1490"
+          "reason": "Elo Arsenal FC 1510 مقابل Tottenham Hotspur FC 1490"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.64 - 0.75، Over 2.5 بنسبة 65.7%",
+          "text": "Lambda 2.64 - 0.75، Over 2.5 بنسبة 65.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -415529,18 +415949,18 @@
       "probabilities": {
         "home": 77.5,
         "draw": 14.2,
-        "away": 8.3,
+        "away": 8.2,
         "over_1_5": 85.2,
-        "over_2_5": 65.7,
-        "under_3_5": 56.2,
+        "over_2_5": 65.8,
+        "under_3_5": 56.1,
         "btts": 49.1
       },
       "lambda": {
-        "home": 2.636,
-        "away": 0.753
+        "home": 2.64,
+        "away": 0.751
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1489.6
       },
       "highest_model_prob": {
@@ -415554,11 +415974,11 @@
         {
           "agent": "سيجما",
           "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 77.5%",
-          "reason": "Elo Arsenal FC 1508 مقابل Tottenham Hotspur FC 1490"
+          "reason": "Elo Arsenal FC 1510 مقابل Tottenham Hotspur FC 1490"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.64 - 0.75، Over 2.5 بنسبة 65.7%",
+          "text": "Lambda 2.64 - 0.75، Over 2.5 بنسبة 65.8%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -426277,23 +426697,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.3,
+      "confidence": 37.4,
       "probabilities": {
-        "home": 35.1,
+        "home": 35.0,
         "draw": 27.6,
-        "away": 37.3,
+        "away": 37.4,
         "over_1_5": 69.3,
         "over_2_5": 43.2,
         "under_3_5": 77.7,
         "btts": 49.0
       },
       "lambda": {
-        "home": 1.18,
-        "away": 1.227
+        "home": 1.178,
+        "away": 1.229
       },
       "elo": {
         "home": 1510.7,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -426305,8 +426725,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.3%",
-          "reason": "Elo Leeds United FC 1511 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.4%",
+          "reason": "Elo Leeds United FC 1511 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -429721,23 +430141,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "1-1",
-      "confidence": 37.3,
+      "confidence": 37.4,
       "probabilities": {
-        "home": 35.1,
+        "home": 35.0,
         "draw": 27.6,
-        "away": 37.3,
+        "away": 37.4,
         "over_1_5": 69.3,
         "over_2_5": 43.2,
         "under_3_5": 77.7,
         "btts": 49.0
       },
       "lambda": {
-        "home": 1.18,
-        "away": 1.227
+        "home": 1.178,
+        "away": 1.229
       },
       "elo": {
         "home": 1510.7,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -429749,8 +430169,8 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.3%",
-          "reason": "Elo Leeds United FC 1511 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Arsenal FC بنسبة 37.4%",
+          "reason": "Elo Leeds United FC 1511 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
@@ -440809,22 +441229,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 70.9,
+      "confidence": 71.0,
       "probabilities": {
-        "home": 70.9,
+        "home": 71.0,
         "draw": 18.4,
         "away": 10.6,
         "over_1_5": 77.2,
         "over_2_5": 53.5,
         "under_3_5": 68.8,
-        "btts": 43.7
+        "btts": 43.6
       },
       "lambda": {
-        "home": 2.134,
-        "away": 0.684
+        "home": 2.137,
+        "away": 0.683
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1499.6
       },
       "highest_model_prob": {
@@ -440837,12 +441257,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 70.9%",
-          "reason": "Elo Arsenal FC 1508 مقابل Nottingham Forest FC 1500"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 71.0%",
+          "reason": "Elo Arsenal FC 1510 مقابل Nottingham Forest FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.13 - 0.68، Over 2.5 بنسبة 53.5%",
+          "text": "Lambda 2.14 - 0.68، Over 2.5 بنسبة 53.5%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -441649,22 +442069,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 70.9,
+      "confidence": 71.0,
       "probabilities": {
-        "home": 70.9,
+        "home": 71.0,
         "draw": 18.4,
         "away": 10.6,
         "over_1_5": 77.2,
         "over_2_5": 53.5,
         "under_3_5": 68.8,
-        "btts": 43.7
+        "btts": 43.6
       },
       "lambda": {
-        "home": 2.134,
-        "away": 0.684
+        "home": 2.137,
+        "away": 0.683
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1499.6
       },
       "highest_model_prob": {
@@ -441677,12 +442097,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 70.9%",
-          "reason": "Elo Arsenal FC 1508 مقابل Nottingham Forest FC 1500"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 71.0%",
+          "reason": "Elo Arsenal FC 1510 مقابل Nottingham Forest FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.13 - 0.68، Over 2.5 بنسبة 53.5%",
+          "text": "Lambda 2.14 - 0.68، Over 2.5 بنسبة 53.5%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -461473,23 +461893,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 53.9,
+      "confidence": 54.0,
       "probabilities": {
         "home": 20.0,
-        "draw": 26.1,
-        "away": 53.9,
+        "draw": 26.0,
+        "away": 54.0,
         "over_1_5": 67.3,
-        "over_2_5": 40.8,
+        "over_2_5": 40.9,
         "under_3_5": 79.6,
         "btts": 43.1
       },
       "lambda": {
-        "home": 0.807,
-        "away": 1.51
+        "home": 0.805,
+        "away": 1.512
       },
       "elo": {
         "home": 1471.1,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -461501,12 +461921,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 53.9%",
-          "reason": "Elo Everton FC 1471 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 54.0%",
+          "reason": "Elo Everton FC 1471 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.81 - 1.51، Over 2.5 بنسبة 40.8%",
+          "text": "Lambda 0.81 - 1.51، Over 2.5 بنسبة 40.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -464665,23 +465085,23 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "0-1",
-      "confidence": 53.9,
+      "confidence": 54.0,
       "probabilities": {
         "home": 20.0,
-        "draw": 26.1,
-        "away": 53.9,
+        "draw": 26.0,
+        "away": 54.0,
         "over_1_5": 67.3,
-        "over_2_5": 40.8,
+        "over_2_5": 40.9,
         "under_3_5": 79.6,
         "btts": 43.1
       },
       "lambda": {
-        "home": 0.807,
-        "away": 1.51
+        "home": 0.805,
+        "away": 1.512
       },
       "elo": {
         "home": 1471.1,
-        "away": 1508.2
+        "away": 1510.0
       },
       "highest_model_prob": {
         "label": "Under 3.5",
@@ -464693,12 +465113,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 53.9%",
-          "reason": "Elo Everton FC 1471 مقابل Arsenal FC 1508"
+          "text": "النتيجة الأقرب 0-1، أعلى احتمال فوز Arsenal FC بنسبة 54.0%",
+          "reason": "Elo Everton FC 1471 مقابل Arsenal FC 1510"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 0.81 - 1.51، Over 2.5 بنسبة 40.8%",
+          "text": "Lambda 0.81 - 1.51، Over 2.5 بنسبة 40.9%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -470881,22 +471301,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 71.9,
+      "confidence": 72.0,
       "probabilities": {
-        "home": 71.9,
+        "home": 72.0,
         "draw": 17.4,
         "away": 10.7,
         "over_1_5": 80.5,
-        "over_2_5": 58.2,
-        "under_3_5": 64.2,
+        "over_2_5": 58.3,
+        "under_3_5": 64.1,
         "btts": 47.3
       },
       "lambda": {
-        "home": 2.276,
-        "away": 0.75
+        "home": 2.279,
+        "away": 0.748
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1500.2
       },
       "highest_model_prob": {
@@ -470909,12 +471329,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 71.9%",
-          "reason": "Elo Arsenal FC 1508 مقابل Brighton & Hove Albion FC 1500"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 72.0%",
+          "reason": "Elo Arsenal FC 1510 مقابل Brighton & Hove Albion FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.28 - 0.75، Over 2.5 بنسبة 58.2%",
+          "text": "Lambda 2.28 - 0.75، Over 2.5 بنسبة 58.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {
@@ -472729,22 +473149,22 @@
       "lineups": "غير مؤكدة",
       "corners": "غير متاح",
       "prediction": "2-0",
-      "confidence": 71.9,
+      "confidence": 72.0,
       "probabilities": {
-        "home": 71.9,
+        "home": 72.0,
         "draw": 17.4,
         "away": 10.7,
         "over_1_5": 80.5,
-        "over_2_5": 58.2,
-        "under_3_5": 64.2,
+        "over_2_5": 58.3,
+        "under_3_5": 64.1,
         "btts": 47.3
       },
       "lambda": {
-        "home": 2.276,
-        "away": 0.75
+        "home": 2.279,
+        "away": 0.748
       },
       "elo": {
-        "home": 1508.2,
+        "home": 1510.0,
         "away": 1500.2
       },
       "highest_model_prob": {
@@ -472757,12 +473177,12 @@
       "opinions": [
         {
           "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 71.9%",
-          "reason": "Elo Arsenal FC 1508 مقابل Brighton & Hove Albion FC 1500"
+          "text": "النتيجة الأقرب 2-0، أعلى احتمال فوز Arsenal FC بنسبة 72.0%",
+          "reason": "Elo Arsenal FC 1510 مقابل Brighton & Hove Albion FC 1500"
         },
         {
           "agent": "بواسون",
-          "text": "Lambda 2.28 - 0.75، Over 2.5 بنسبة 58.2%",
+          "text": "Lambda 2.28 - 0.75، Over 2.5 بنسبة 58.3%",
           "reason": "متوسط أهداف التاريخ 1.507 للبيت و 1.174 للضيف"
         },
         {

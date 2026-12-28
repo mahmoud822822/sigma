@@ -343,6 +343,153 @@
     "_source_file": "predictions.json",
     "_archived_at": "2026-12-27T07:02:07+02:00",
     "_archive_hash": "8704350c2c646060820122388a95c1f4dbae04ec"
+   },
+   {
+    "id": "2026-12-27-alsharkeyahenppi-nationalbank",
+    "date": "2026-12-27",
+    "time": "17:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Al Sharkeyah-ENPPI",
+    "away": "National Bank",
+    "homeAr": "Al Sharkeyah-ENPPI",
+    "awayAr": "National Bank",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/c96ae0fcb8b3579444bc80fa282c7fdf88b40ca3f2bc9ee5e341355f00351a7c.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/4202b1b6b2dcfd7d5ee9bf2867cb80f1ca1e063c15504ca9e0eb1737f4c4d59d.webp",
+    "probs": [
+     48.2,
+     25.0,
+     26.8
+    ],
+    "over25": 50.7,
+    "btts": 53.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 81.4,
+    "score": "1-1",
+    "confidence": 48.2,
+    "expectedGoals": [
+     1.584,
+     1.117
+    ],
+    "elo": [
+     1500.0,
+     1500.0
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.3%)",
+    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.584 vs 1.117; Over 2.5 50.7%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.3,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Al Sharkeyah-ENPPI +1.5",
+     "prob": 89.5,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "e449dbab49974d386777c7ceeacdc7c0fe73c60b"
+   },
+   {
+    "id": "2026-12-27-pyramidsfc-zamaleksc",
+    "date": "2026-12-27",
+    "time": "20:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Pyramids FC",
+    "away": "Zamalek SC",
+    "homeAr": "Pyramids FC",
+    "awayAr": "Zamalek SC",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/a7d679bf6107e5e4e7497168ffe6919f0d0280776701b8c7235e4642d513ecd4.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/090834c7460f4608a24d739bfbfd647199571752d42b8a8948add33534817552.webp",
+    "probs": [
+     49.3,
+     26.6,
+     24.1
+    ],
+    "over25": 42.4,
+    "btts": 46.2,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 77.4,
+    "score": "1-0",
+    "confidence": 49.3,
+    "expectedGoals": [
+     1.45,
+     0.926
+    ],
+    "elo": [
+     1508.5,
+     1617.8
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.3%)",
+    "evidenceEn": "Elo 1508.5 vs 1617.8; xG 1.45 vs 0.926; Over 2.5 42.4%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.3,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Pyramids FC +1.5",
+     "prob": 90.3,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "377a346068fef53c05a70a7ba453815f5c8056d9"
+   },
+   {
+    "id": "2026-12-27-crystalpalacefc-arsenalfc",
+    "date": "2026-12-27",
+    "time": "21:00",
+    "league": "English Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "homeAr": "Crystal Palace FC",
+    "awayAr": "Arsenal FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "probs": [
+     20.1,
+     25.2,
+     54.7
+    ],
+    "over25": 44.1,
+    "btts": 45.7,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 74.1,
+    "score": "0-1",
+    "confidence": 54.7,
+    "expectedGoals": [
+     0.853,
+     1.588
+    ],
+    "elo": [
+     1501.7,
+     1508.2
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.3%)",
+    "evidenceEn": "Elo 1501.7 vs 1508.2; xG 0.853 vs 1.588; Over 2.5 44.1%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.3,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 86.3,
+     "kind": "goals"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "5a3b0d271595632270313d64835513d31bc62163"
    }
   ],
   "matches.json": [
@@ -2929,6 +3076,57 @@
     "_source_file": "matches.json",
     "_archived_at": "2026-12-27T07:02:07+02:00",
     "_archive_hash": "bdbee932b2b16446c8e261577799737f334b70b4"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "14:00",
+    "team1": "Coventry City FC",
+    "team2": "Chelsea FC",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC",
+    "home_team": "Coventry City FC",
+    "away_team": "Chelsea FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "matches.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "86630fd9c8e03981a3beddbb13717ba91706ef41"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "16:30",
+    "team1": "Manchester United FC",
+    "team2": "Nottingham Forest FC",
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC",
+    "home_team": "Manchester United FC",
+    "away_team": "Nottingham Forest FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "matches.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "d861521b19510ac97bb68f8736922945bb278e7d"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "19:00",
+    "team1": "Crystal Palace FC",
+    "team2": "Arsenal FC",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "home_team": "Crystal Palace FC",
+    "away_team": "Arsenal FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "matches.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "aa458f891832b89e2465aa426c9252a21d2e1a64"
    }
   ],
   "data/matches.json": [
@@ -6229,6 +6427,57 @@
     "_source_file": "data/all_matches.json",
     "_archived_at": "2026-12-27T07:02:07+02:00",
     "_archive_hash": "d3a36abb85d6175866733ddc341a75f8c4d56c07"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "14:00",
+    "team1": "Coventry City FC",
+    "team2": "Chelsea FC",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC",
+    "home_team": "Coventry City FC",
+    "away_team": "Chelsea FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "data/all_matches.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "778d1654a3941eeecc2fba010b6883f2dc460081"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "16:30",
+    "team1": "Manchester United FC",
+    "team2": "Nottingham Forest FC",
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC",
+    "home_team": "Manchester United FC",
+    "away_team": "Nottingham Forest FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "data/all_matches.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "7c002adc6c0bffdad9ca9d5ae19c056d03d4d253"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "19:00",
+    "team1": "Crystal Palace FC",
+    "team2": "Arsenal FC",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "home_team": "Crystal Palace FC",
+    "away_team": "Arsenal FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "data/all_matches.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "fc8f858a9953c1e3506d2462c0c87fcc593730ad"
    }
   ],
   "data/sigma_site.json": [
@@ -10943,6 +11192,99 @@
     "_source_file": "data/sigma_site.json",
     "_archived_at": "2026-12-27T07:02:07+02:00",
     "_archive_hash": "9cef6fa7b681f349a65cafc72715e28c766ec044"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "14:00",
+    "kickoff": "14:00",
+    "team1": "Coventry City FC",
+    "team2": "Chelsea FC",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC",
+    "home_team": "Coventry City FC",
+    "away_team": "Chelsea FC",
+    "league": "English Premier League 2026/27",
+    "league_name": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "elo_home": 1500,
+    "elo_away": 1500,
+    "elo_h": 1500,
+    "elo_a": 1500,
+    "key": "2026-12-27_Coventry City FC_vs_Chelsea FC",
+    "dc_prob": 0,
+    "dc_prob_capped": 0,
+    "conf": 0,
+    "golden": false,
+    "over25": 0,
+    "btts": 0,
+    "consensus": "3/3",
+    "status": "upcoming",
+    "source": "OpenFootball",
+    "_source_file": "data/sigma_site.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "65f0a8f89eb8ff56fca53472f4ab7785a512fe5e"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "16:30",
+    "kickoff": "16:30",
+    "team1": "Manchester United FC",
+    "team2": "Nottingham Forest FC",
+    "home": "Manchester United FC",
+    "away": "Nottingham Forest FC",
+    "home_team": "Manchester United FC",
+    "away_team": "Nottingham Forest FC",
+    "league": "English Premier League 2026/27",
+    "league_name": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "elo_home": 1500,
+    "elo_away": 1500,
+    "elo_h": 1500,
+    "elo_a": 1500,
+    "key": "2026-12-27_Manchester United FC_vs_Nottingham Forest FC",
+    "dc_prob": 0,
+    "dc_prob_capped": 0,
+    "conf": 0,
+    "golden": false,
+    "over25": 0,
+    "btts": 0,
+    "consensus": "3/3",
+    "status": "upcoming",
+    "source": "OpenFootball",
+    "_source_file": "data/sigma_site.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "ab5017d00d5da384420c9ccabb4535c6f16eb8cf"
+   },
+   {
+    "date": "2026-12-27",
+    "time": "19:00",
+    "kickoff": "19:00",
+    "team1": "Crystal Palace FC",
+    "team2": "Arsenal FC",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "home_team": "Crystal Palace FC",
+    "away_team": "Arsenal FC",
+    "league": "English Premier League 2026/27",
+    "league_name": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "elo_home": 1500,
+    "elo_away": 1500,
+    "elo_h": 1500,
+    "elo_a": 1500,
+    "key": "2026-12-27_Crystal Palace FC_vs_Arsenal FC",
+    "dc_prob": 0,
+    "dc_prob_capped": 0,
+    "conf": 0,
+    "golden": false,
+    "over25": 0,
+    "btts": 0,
+    "consensus": "3/3",
+    "status": "upcoming",
+    "source": "OpenFootball",
+    "_source_file": "data/sigma_site.json",
+    "_archived_at": "2026-12-28T02:49:40+02:00",
+    "_archive_hash": "e0065c2106f16ff325f16c8b2df51996d093fc35"
    }
   ],
   "data/cards_simple.json": [
@@ -14424,7 +14766,7 @@
    }
   ]
  },
- "updated_at": "2026-12-27T21:32:43+02:00",
- "today": "2026-12-27",
- "total_rows": 497
+ "updated_at": "2026-12-28T02:49:40+02:00",
+ "today": "2026-12-28",
+ "total_rows": 509
 }
