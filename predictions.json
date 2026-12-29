@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T08:38:46+02:00",
+ "generated_at": "2026-12-29T19:04:48+02:00",
  "today": "2026-12-29",
  "window_end": "2027-01-28",
- "count": 495,
+ "count": 496,
  "signature": "🧠 Mahmoud Emad",
  "matches": [
   {
@@ -71,7 +71,7 @@
    "over25": 52.3,
    "btts": 54.7,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 88.2,
+   "cornersProb": 89.4,
    "score": "1-1",
    "confidence": 48.7,
    "expectedGoals": [
@@ -82,17 +82,17 @@
     1500.0,
     1531.4
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.7%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.0%)",
    "evidenceEn": "Elo 1500.0 vs 1531.4; xG 1.629 vs 1.142; Over 2.5 52.3%.",
    "status": "مراجعة",
    "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 90.7,
+    "label": "أقل من 4.5 هدف",
+    "prob": 91.0,
     "kind": "goals"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 88.2,
+    "prob": 89.4,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -117,7 +117,7 @@
    "over25": 50.6,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 75.2,
+   "cornersProb": 77.2,
    "score": "1-1",
    "confidence": 48.1,
    "expectedGoals": [
@@ -128,17 +128,17 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.3%)",
+   "evidenceAr": "الأأمن: هانديكاب Wadi Degla FC +1.5 (91.6%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.583 vs 1.117; Over 2.5 50.6%.",
    "status": "مراجعة",
    "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 92.3,
-    "kind": "goals"
+    "label": "هانديكاب Wadi Degla FC +1.5",
+    "prob": 91.6,
+    "kind": "handicap"
    },
    "opportunity": {
     "label": "أقل من 4.5 هدف",
-    "prob": 88.2,
+    "prob": 89.4,
     "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -4349,7 +4349,7 @@
    "over25": 52.0,
    "btts": 48.6,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 78.0,
+   "cornersProb": 78.8,
    "score": "1-0",
    "confidence": 62.5,
    "expectedGoals": [
@@ -4369,9 +4369,9 @@
     "kind": "handicap"
    },
    "opportunity": {
-    "label": "هانديكاب Zamalek SC +1.5",
-    "prob": 91.7,
-    "kind": "handicap"
+    "label": "أكثر من 0.5 هدف",
+    "prob": 90.1,
+    "kind": "goals"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
   },
@@ -5177,7 +5177,7 @@
    "over25": 50.6,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 74.8,
+   "cornersProb": 77.2,
    "score": "1-1",
    "confidence": 48.1,
    "expectedGoals": [
@@ -5188,17 +5188,17 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.7%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.583 vs 1.117; Over 2.5 50.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 91.3,
+    "prob": 90.7,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Tala'ea El Gaish +1.5",
-    "prob": 85.6,
+    "prob": 85.7,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -5269,7 +5269,7 @@
    "over25": 40.2,
    "btts": 44.8,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 92.6,
+   "cornersProb": 92.8,
    "score": "1-0",
    "confidence": 47.5,
    "expectedGoals": [
@@ -5280,17 +5280,17 @@
     1565.6,
     1531.4
    ],
-   "evidenceAr": "الأأمن: ركنيات أقل من 11.5 (92.6%)",
+   "evidenceAr": "الأأمن: ركنيات أقل من 11.5 (92.8%)",
    "evidenceEn": "Elo 1565.6 vs 1531.4; xG 1.376 vs 0.916; Over 2.5 40.2%.",
    "status": "مراجعة",
    "safest": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 92.6,
+    "prob": 92.8,
     "kind": "corners"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 92.6,
+    "prob": 92.8,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -11460,98 +11460,6 @@
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
   {
-   "id": "2027-01-17-fcbarcelona-elchecf",
-   "date": "2027-01-17",
-   "time": "02:00",
-   "league": "Spanish La Liga",
-   "leagueAr": "الدوري الإسباني",
-   "home": "FC Barcelona",
-   "away": "Elche CF",
-   "homeAr": "FC Barcelona",
-   "awayAr": "Elche CF",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-   "probs": [
-    84.8,
-    9.5,
-    5.7
-   ],
-   "over25": 81.4,
-   "btts": 57.4,
-   "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 73.9,
-   "score": "3-0",
-   "confidence": 84.8,
-   "expectedGoals": [
-    3.51,
-    0.897
-   ],
-   "elo": [
-    1543.8,
-    1482.6
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.6%)",
-   "evidenceEn": "Elo 1543.8 vs 1482.6; xG 3.51 vs 0.897; Over 2.5 81.4%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 97.6,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "أكثر من 1.5 هدف",
-    "prob": 88.8,
-    "kind": "goals"
-   },
-   "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
-   "id": "2027-01-17-getafecf-athleticclub",
-   "date": "2027-01-17",
-   "time": "02:00",
-   "league": "Spanish La Liga",
-   "leagueAr": "الدوري الإسباني",
-   "home": "Getafe CF",
-   "away": "Athletic Club",
-   "homeAr": "Getafe CF",
-   "awayAr": "Athletic Club",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-   "probs": [
-    33.7,
-    33.1,
-    33.1
-   ],
-   "over25": 26.3,
-   "btts": 34.7,
-   "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 75.8,
-   "score": "0-0",
-   "confidence": 33.7,
-   "expectedGoals": [
-    0.894,
-    0.884
-   ],
-   "elo": [
-    1485.9,
-    1561.3
-   ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.6%)",
-   "evidenceEn": "Elo 1485.9 vs 1561.3; xG 0.894 vs 0.884; Over 2.5 26.3%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أقل من 4.5 هدف",
-    "prob": 93.6,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هانديكاب Athletic Club +1.5",
-    "prob": 86.6,
-    "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
    "id": "2027-01-17-levanteud-rcdespanyoldebarcelona",
    "date": "2027-01-17",
    "time": "02:00",
@@ -11644,98 +11552,6 @@
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
   {
-   "id": "2027-01-17-rcceltadevigo-valenciacf",
-   "date": "2027-01-17",
-   "time": "02:00",
-   "league": "Spanish La Liga",
-   "leagueAr": "الدوري الإسباني",
-   "home": "RC Celta de Vigo",
-   "away": "Valencia CF",
-   "homeAr": "RC Celta de Vigo",
-   "awayAr": "Valencia CF",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-   "probs": [
-    55.1,
-    23.2,
-    21.7
-   ],
-   "over25": 53.6,
-   "btts": 53.7,
-   "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 82.2,
-   "score": "1-1",
-   "confidence": 55.1,
-   "expectedGoals": [
-    1.79,
-    1.035
-   ],
-   "elo": [
-    1479.9,
-    1503.5
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.0%)",
-   "evidenceEn": "Elo 1479.9 vs 1503.5; xG 1.79 vs 1.035; Over 2.5 53.6%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 94.0,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هانديكاب RC Celta de Vigo +1.5",
-    "prob": 88.0,
-    "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
-   "id": "2027-01-17-rayovallecanodemadrid-sevillafc",
-   "date": "2027-01-17",
-   "time": "02:00",
-   "league": "Spanish La Liga",
-   "leagueAr": "الدوري الإسباني",
-   "home": "Rayo Vallecano de Madrid",
-   "away": "Sevilla FC",
-   "homeAr": "Rayo Vallecano de Madrid",
-   "awayAr": "Sevilla FC",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-   "probs": [
-    49.3,
-    27.3,
-    23.4
-   ],
-   "over25": 39.7,
-   "btts": 43.9,
-   "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 74.5,
-   "score": "1-0",
-   "confidence": 49.3,
-   "expectedGoals": [
-    1.401,
-    0.874
-   ],
-   "elo": [
-    1492.3,
-    1525.0
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.5%)",
-   "evidenceEn": "Elo 1492.3 vs 1525.0; xG 1.401 vs 0.874; Over 2.5 39.7%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 91.5,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هانديكاب Rayo Vallecano de Madrid +1.5",
-    "prob": 87.2,
-    "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
    "id": "2027-01-17-realbetisbalompie-rcdeportivolacoruna",
    "date": "2027-01-17",
    "time": "02:00",
@@ -11777,52 +11593,6 @@
    "opportunity": {
     "label": "هانديكاب Real Betis Balompié +1.5",
     "prob": 89.7,
-    "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
-   "id": "2027-01-17-realracingclubdesantander-caosasuna",
-   "date": "2027-01-17",
-   "time": "02:00",
-   "league": "Spanish La Liga",
-   "leagueAr": "الدوري الإسباني",
-   "home": "Real Racing Club de Santander",
-   "away": "CA Osasuna",
-   "homeAr": "Real Racing Club de Santander",
-   "awayAr": "CA Osasuna",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-   "probs": [
-    57.2,
-    23.4,
-    19.4
-   ],
-   "over25": 49.7,
-   "btts": 49.4,
-   "corners": "ركنيات أكثر من 8.5",
-   "cornersProb": 76.4,
-   "score": "1-0",
-   "confidence": 57.2,
-   "expectedGoals": [
-    1.752,
-    0.91
-   ],
-   "elo": [
-    1479.1,
-    1485.2
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
-   "evidenceEn": "Elo 1479.1 vs 1485.2; xG 1.752 vs 0.91; Over 2.5 49.7%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 93.2,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هانديكاب CA Osasuna +1.5",
-    "prob": 84.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -11872,6 +11642,52 @@
     "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-17-realracingclubdesantander-caosasuna",
+   "date": "2027-01-17",
+   "time": "02:00",
+   "league": "غير معروف - NEED_SOURCE",
+   "leagueAr": "غير معروف - NEED_SOURCE",
+   "home": "Real Racing Club de Santander",
+   "away": "CA Osasuna",
+   "homeAr": "Real Racing Club de Santander",
+   "awayAr": "CA Osasuna",
+   "homeBadge": null,
+   "awayBadge": null,
+   "probs": [
+    57.2,
+    23.4,
+    19.4
+   ],
+   "over25": 49.7,
+   "btts": 49.4,
+   "corners": "—",
+   "cornersProb": 0,
+   "score": "1-0",
+   "confidence": 57.2,
+   "expectedGoals": [
+    1.752,
+    0.91
+   ],
+   "elo": [
+    1479.1,
+    1485.2
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
+   "evidenceEn": "Elo 1479.1 vs 1485.2; xG 1.752 vs 0.91; Over 2.5 49.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.2,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب CA Osasuna +1.5",
+    "prob": 84.9,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_OTHER"
   },
   {
    "id": "2027-01-17-rizespor-genclerbirligi",
@@ -12191,6 +12007,52 @@
    "opportunity": {
     "label": "هانديكاب Charlton Athletic FC +1.5",
     "prob": 86.4,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-17-getafecf-athleticclub",
+   "date": "2027-01-17",
+   "time": "15:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Getafe CF",
+   "away": "Athletic Club",
+   "homeAr": "Getafe CF",
+   "awayAr": "Athletic Club",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "probs": [
+    33.7,
+    33.1,
+    33.1
+   ],
+   "over25": 26.3,
+   "btts": 34.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 75.8,
+   "score": "0-0",
+   "confidence": 33.7,
+   "expectedGoals": [
+    0.894,
+    0.884
+   ],
+   "elo": [
+    1485.9,
+    1561.3
+   ],
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.6%)",
+   "evidenceEn": "Elo 1485.9 vs 1561.3; xG 0.894 vs 0.884; Over 2.5 26.3%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 93.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Athletic Club +1.5",
+    "prob": 86.6,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -12518,6 +12380,52 @@
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
   {
+   "id": "2027-01-17-fcbarcelona-elchecf",
+   "date": "2027-01-17",
+   "time": "17:15",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "FC Barcelona",
+   "away": "Elche CF",
+   "homeAr": "FC Barcelona",
+   "awayAr": "Elche CF",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "probs": [
+    84.8,
+    9.5,
+    5.7
+   ],
+   "over25": 81.4,
+   "btts": 57.4,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 73.9,
+   "score": "3-0",
+   "confidence": 84.8,
+   "expectedGoals": [
+    3.51,
+    0.897
+   ],
+   "elo": [
+    1543.8,
+    1482.6
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.6%)",
+   "evidenceEn": "Elo 1543.8 vs 1482.6; xG 3.51 vs 0.897; Over 2.5 81.4%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 97.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أكثر من 1.5 هدف",
+    "prob": 88.8,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
    "id": "2027-01-17-casapiaac-csmaritimo",
    "date": "2027-01-17",
    "time": "17:30",
@@ -12840,6 +12748,52 @@
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
   {
+   "id": "2027-01-17-rayovallecanodemadrid-sevillafc",
+   "date": "2027-01-17",
+   "time": "19:30",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Rayo Vallecano de Madrid",
+   "away": "Sevilla FC",
+   "homeAr": "Rayo Vallecano de Madrid",
+   "awayAr": "Sevilla FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+   "probs": [
+    49.3,
+    27.3,
+    23.4
+   ],
+   "over25": 39.7,
+   "btts": 43.9,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 74.5,
+   "score": "1-0",
+   "confidence": 49.3,
+   "expectedGoals": [
+    1.401,
+    0.874
+   ],
+   "elo": [
+    1492.3,
+    1525.0
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.5%)",
+   "evidenceEn": "Elo 1492.3 vs 1525.0; xG 1.401 vs 0.874; Over 2.5 39.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 91.5,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Rayo Vallecano de Madrid +1.5",
+    "prob": 87.2,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
    "id": "2027-01-17-academicodeviseufc-sportlisboaebenfica",
    "date": "2027-01-17",
    "time": "20:00",
@@ -13112,6 +13066,52 @@
     "label": "أقل من 4.5 هدف",
     "prob": 87.8,
     "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-17-rcceltadevigo-valenciacf",
+   "date": "2027-01-17",
+   "time": "22:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "RC Celta de Vigo",
+   "away": "Valencia CF",
+   "homeAr": "RC Celta de Vigo",
+   "awayAr": "Valencia CF",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+   "probs": [
+    55.1,
+    23.2,
+    21.7
+   ],
+   "over25": 53.6,
+   "btts": 53.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 82.2,
+   "score": "1-1",
+   "confidence": 55.1,
+   "expectedGoals": [
+    1.79,
+    1.035
+   ],
+   "elo": [
+    1479.9,
+    1503.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.0%)",
+   "evidenceEn": "Elo 1479.9 vs 1503.5; xG 1.79 vs 1.035; Over 2.5 53.6%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.0,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب RC Celta de Vigo +1.5",
+    "prob": 88.0,
+    "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
@@ -13433,6 +13433,52 @@
    "opportunity": {
     "label": "هانديكاب Brentford FC +1.5",
     "prob": 83.5,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-18-realracingclubdesantander-caosasuna",
+   "date": "2027-01-18",
+   "time": "22:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Real Racing Club de Santander",
+   "away": "CA Osasuna",
+   "homeAr": "Real Racing Club de Santander",
+   "awayAr": "CA Osasuna",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+   "probs": [
+    57.2,
+    23.4,
+    19.4
+   ],
+   "over25": 49.7,
+   "btts": 49.4,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 76.4,
+   "score": "1-0",
+   "confidence": 57.2,
+   "expectedGoals": [
+    1.752,
+    0.91
+   ],
+   "elo": [
+    1479.1,
+    1485.2
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
+   "evidenceEn": "Elo 1479.1 vs 1485.2; xG 1.752 vs 0.91; Over 2.5 49.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.2,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب CA Osasuna +1.5",
+    "prob": 84.9,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
@@ -19989,7 +20035,7 @@
    "over25": 52.3,
    "btts": 54.8,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 85.2,
+   "cornersProb": 86.5,
    "score": "1-1",
    "confidence": 48.3,
    "expectedGoals": [
@@ -20000,17 +20046,17 @@
     1531.4,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.3%)",
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.8%)",
    "evidenceEn": "Elo 1531.4 vs 1500.0; xG 1.619 vs 1.149; Over 2.5 52.3%.",
    "status": "مراجعة",
    "safest": {
     "label": "أكثر من 0.5 هدف",
-    "prob": 95.3,
+    "prob": 94.8,
     "kind": "goals"
    },
    "opportunity": {
     "label": "ركنيات أقل من 11.5",
-    "prob": 85.2,
+    "prob": 86.5,
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_PITCHAPI"
@@ -20127,7 +20173,7 @@
    "over25": 50.6,
    "btts": 53.5,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 82.1,
+   "cornersProb": 82.8,
    "score": "1-1",
    "confidence": 48.1,
    "expectedGoals": [
@@ -20138,12 +20184,12 @@
     1500.0,
     1500.0
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.3%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.5%)",
    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.583 vs 1.117; Over 2.5 50.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 91.3,
+    "prob": 91.5,
     "kind": "goals"
    },
    "opportunity": {
@@ -20587,7 +20633,7 @@
    "over25": 37.6,
    "btts": 38.1,
    "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 79.9,
+   "cornersProb": 81.0,
    "score": "1-0",
    "confidence": 58.2,
    "expectedGoals": [
@@ -20598,17 +20644,17 @@
     1500.0,
     1463.1
    ],
-   "evidenceAr": "الأأمن: أقل من 4.5 هدف (94.6%)",
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (94.7%)",
    "evidenceEn": "Elo 1500.0 vs 1463.1; xG 1.531 vs 0.665; Over 2.5 37.6%.",
    "status": "مراجعة",
    "safest": {
     "label": "أقل من 4.5 هدف",
-    "prob": 94.6,
+    "prob": 94.7,
     "kind": "goals"
    },
    "opportunity": {
     "label": "هانديكاب Tala'ea El Gaish +1.5",
-    "prob": 89.3,
+    "prob": 89.5,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_PITCHAPI"

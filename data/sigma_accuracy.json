@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-29T06:38:45.299741+00:00",
- "model": "adf939f",
+ "generated_at": "2026-12-29T17:04:46.425691+00:00",
+ "model": "5c60ab0",
  "archive": {
-  "snapshots": 2286,
+  "snapshots": 2288,
   "new": 0,
-  "settled_matches": 66,
+  "settled_matches": 68,
   "unknown_specs": 0,
   "by_kind": {
    "btts": {
-    "n": 81,
-    "hits": 40,
+    "n": 83,
+    "hits": 42,
     "void": 0,
-    "rate": 0.4938,
+    "rate": 0.506,
     "wilson95": [
-     0.3877,
-     0.6005
+     0.4006,
+     0.6109
     ],
-    "avg_prob": 0.5398,
-    "brier": 0.2589
+    "avg_prob": 0.5401,
+    "brier": 0.2575
    },
    "cards": {
-    "n": 88,
-    "hits": 50,
+    "n": 92,
+    "hits": 52,
     "void": 0,
-    "rate": 0.5682,
+    "rate": 0.5652,
     "wilson95": [
-     0.464,
-     0.6667
+     0.4633,
+     0.6619
     ],
-    "avg_prob": 0.4491,
-    "brier": 0.2302
+    "avg_prob": 0.4468,
+    "brier": 0.2328
    },
    "clean_sheet": {
     "n": 1,
@@ -44,88 +44,88 @@
     "brier": 0.1656
    },
    "corners": {
-    "n": 132,
-    "hits": 80,
+    "n": 138,
+    "hits": 82,
     "void": 0,
-    "rate": 0.6061,
+    "rate": 0.5942,
     "wilson95": [
-     0.5208,
-     0.6853
+     0.5108,
+     0.6725
     ],
-    "avg_prob": 0.6215,
-    "brier": 0.22
+    "avg_prob": 0.6194,
+    "brier": 0.2174
    },
    "dc": {
-    "n": 92,
-    "hits": 72,
+    "n": 95,
+    "hits": 75,
     "void": 0,
-    "rate": 0.7826,
+    "rate": 0.7895,
     "wilson95": [
-     0.6879,
-     0.8546
+     0.6971,
+     0.8594
     ],
-    "avg_prob": 0.6674,
-    "brier": 0.1754
+    "avg_prob": 0.6669,
+    "brier": 0.1737
    },
    "goals": {
-    "n": 292,
-    "hits": 234,
+    "n": 300,
+    "hits": 242,
     "void": 0,
-    "rate": 0.8014,
+    "rate": 0.8067,
     "wilson95": [
-     0.7518,
-     0.8431
+     0.7582,
+     0.8474
     ],
-    "avg_prob": 0.7913,
-    "brier": 0.1524
+    "avg_prob": 0.7919,
+    "brier": 0.1494
    },
    "handicap": {
-    "n": 132,
-    "hits": 114,
+    "n": 136,
+    "hits": 118,
     "void": 0,
-    "rate": 0.8636,
+    "rate": 0.8676,
     "wilson95": [
-     0.7947,
-     0.912
+     0.8005,
+     0.9146
     ],
-    "avg_prob": 0.827,
-    "brier": 0.116
+    "avg_prob": 0.8269,
+    "brier": 0.1135
    },
    "parity": {
-    "n": 29,
-    "hits": 18,
+    "n": 31,
+    "hits": 20,
     "void": 0,
-    "rate": 0.6207,
+    "rate": 0.6452,
     "wilson95": [
-     0.44,
-     0.7731
+     0.4695,
+     0.7888
     ],
     "avg_prob": 0.5021,
-    "brier": 0.2493
+    "brier": 0.2492
    },
    "team_goals": {
-    "n": 140,
-    "hits": 99,
+    "n": 144,
+    "hits": 103,
     "void": 0,
-    "rate": 0.7071,
+    "rate": 0.7153,
     "wilson95": [
-     0.627,
-     0.7762
+     0.6367,
+     0.7826
     ],
-    "avg_prob": 0.7231,
-    "brier": 0.2129
+    "avg_prob": 0.7237,
+    "brier": 0.2088
    },
    "win": {
-    "n": 25,
+    "n": 26,
     "hits": 12,
     "void": 0,
-    "rate": 0.48,
+    "rate": 0.4615,
     "wilson95": [
-     0.3003,
-     0.665
+     0.2876,
+     0.6454
     ],
-    "avg_prob": 0.4976,
-    "brier": 0.2314
+    "avg_prob": 0.4958,
+    "brier": 0.2304
    }
   },
   "by_league": {
@@ -142,16 +142,16 @@
     "brier": 0.1469
    },
    "Egyptian Premier League": {
-    "n": 272,
-    "hits": 173,
+    "n": 306,
+    "hits": 200,
     "void": 0,
-    "rate": 0.636,
+    "rate": 0.6536,
     "wilson95": [
-     0.5773,
-     0.6909
+     0.5987,
+     0.7047
     ],
-    "avg_prob": 0.6622,
-    "brier": 0.1946
+    "avg_prob": 0.6617,
+    "brier": 0.1871
    },
    "English Championship": {
     "n": 204,
@@ -228,100 +228,100 @@
     "brier": 0.0281
    },
    "20": {
-    "n": 8,
-    "hits": 0,
+    "n": 10,
+    "hits": 1,
     "void": 0,
-    "rate": 0.0,
+    "rate": 0.1,
     "wilson95": [
-     0,
-     0.3244
+     0.0179,
+     0.4042
     ],
-    "avg_prob": 0.2581,
-    "brier": 0.0673
+    "avg_prob": 0.2637,
+    "brier": 0.1136
    },
    "30": {
-    "n": 31,
+    "n": 32,
     "hits": 17,
     "void": 0,
-    "rate": 0.5484,
+    "rate": 0.5312,
     "wilson95": [
-     0.3777,
-     0.7084
+     0.3645,
+     0.6913
     ],
-    "avg_prob": 0.3478,
-    "brier": 0.2882
+    "avg_prob": 0.3469,
+    "brier": 0.2823
    },
    "40": {
-    "n": 72,
-    "hits": 37,
+    "n": 76,
+    "hits": 38,
     "void": 0,
-    "rate": 0.5139,
+    "rate": 0.5,
     "wilson95": [
-     0.4007,
-     0.6257
+     0.3903,
+     0.6097
     ],
-    "avg_prob": 0.4635,
-    "brier": 0.2495
+    "avg_prob": 0.4632,
+    "brier": 0.2481
    },
    "50": {
-    "n": 178,
-    "hits": 98,
+    "n": 183,
+    "hits": 102,
     "void": 0,
-    "rate": 0.5506,
+    "rate": 0.5574,
     "wilson95": [
-     0.4772,
-     0.6218
+     0.485,
+     0.6274
     ],
-    "avg_prob": 0.542,
-    "brier": 0.2476
+    "avg_prob": 0.5416,
+    "brier": 0.2471
    },
    "60": {
-    "n": 204,
-    "hits": 142,
+    "n": 207,
+    "hits": 144,
     "void": 0,
-    "rate": 0.6961,
+    "rate": 0.6957,
     "wilson95": [
-     0.6298,
-     0.7551
+     0.6299,
+     0.7543
     ],
-    "avg_prob": 0.6524,
-    "brier": 0.2146
+    "avg_prob": 0.652,
+    "brier": 0.2147
    },
    "70": {
-    "n": 250,
-    "hits": 192,
+    "n": 261,
+    "hits": 203,
     "void": 0,
-    "rate": 0.768,
+    "rate": 0.7778,
     "wilson95": [
-     0.7119,
-     0.816
+     0.7235,
+     0.824
     ],
-    "avg_prob": 0.7477,
-    "brier": 0.1792
+    "avg_prob": 0.7473,
+    "brier": 0.1745
    },
    "80": {
-    "n": 184,
-    "hits": 159,
+    "n": 190,
+    "hits": 165,
     "void": 0,
-    "rate": 0.8641,
+    "rate": 0.8684,
     "wilson95": [
-     0.8071,
-     0.9062
+     0.813,
+     0.9093
     ],
-    "avg_prob": 0.8446,
-    "brier": 0.1176
+    "avg_prob": 0.8449,
+    "brier": 0.1146
    },
    "90": {
-    "n": 83,
-    "hits": 75,
+    "n": 85,
+    "hits": 77,
     "void": 0,
-    "rate": 0.9036,
+    "rate": 0.9059,
     "wilson95": [
-     0.8212,
-     0.9503
+     0.8251,
+     0.9515
     ],
-    "avg_prob": 0.9313,
-    "brier": 0.0895
+    "avg_prob": 0.9314,
+    "brier": 0.0875
    }
   },
   "by_kind_prob_bucket": {
@@ -338,16 +338,16 @@
     "brier": 0.2571
    },
    "btts|50": {
-    "n": 57,
-    "hits": 28,
+    "n": 59,
+    "hits": 30,
     "void": 0,
-    "rate": 0.4912,
+    "rate": 0.5085,
     "wilson95": [
-     0.3662,
-     0.6174
+     0.3843,
+     0.6316
     ],
-    "avg_prob": 0.5417,
-    "brier": 0.2559
+    "avg_prob": 0.5421,
+    "brier": 0.254
    },
    "btts|60": {
     "n": 9,
@@ -374,52 +374,52 @@
     "brier": 0.0281
    },
    "cards|20": {
-    "n": 8,
-    "hits": 0,
+    "n": 9,
+    "hits": 1,
     "void": 0,
-    "rate": 0.0,
+    "rate": 0.1111,
     "wilson95": [
-     0,
-     0.3244
+     0.0199,
+     0.435
     ],
-    "avg_prob": 0.2581,
-    "brier": 0.0673
+    "avg_prob": 0.2609,
+    "brier": 0.1169
    },
    "cards|30": {
-    "n": 26,
+    "n": 27,
     "hits": 15,
     "void": 0,
-    "rate": 0.5769,
+    "rate": 0.5556,
     "wilson95": [
-     0.3895,
-     0.7446
+     0.3731,
+     0.7241
     ],
-    "avg_prob": 0.3436,
-    "brier": 0.2969
+    "avg_prob": 0.3427,
+    "brier": 0.2896
    },
    "cards|40": {
-    "n": 17,
-    "hits": 11,
+    "n": 18,
+    "hits": 12,
     "void": 0,
-    "rate": 0.6471,
+    "rate": 0.6667,
     "wilson95": [
-     0.413,
-     0.8269
+     0.4375,
+     0.8372
     ],
-    "avg_prob": 0.4537,
-    "brier": 0.25
+    "avg_prob": 0.4548,
+    "brier": 0.2515
    },
    "cards|50": {
-    "n": 23,
+    "n": 24,
     "hits": 15,
     "void": 0,
-    "rate": 0.6522,
+    "rate": 0.625,
     "wilson95": [
-     0.4489,
-     0.8119
+     0.4271,
+     0.7884
     ],
-    "avg_prob": 0.543,
-    "brier": 0.2272
+    "avg_prob": 0.5417,
+    "brier": 0.2286
    },
    "cards|60": {
     "n": 9,
@@ -457,6 +457,18 @@
     "avg_prob": 0.593,
     "brier": 0.1656
    },
+   "corners|20": {
+    "n": 1,
+    "hits": 0,
+    "void": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.7935
+    ],
+    "avg_prob": 0.289,
+    "brier": 0.0835
+   },
    "corners|30": {
     "n": 5,
     "hits": 2,
@@ -470,16 +482,16 @@
     "brier": 0.2429
    },
    "corners|40": {
-    "n": 18,
+    "n": 20,
     "hits": 7,
     "void": 0,
-    "rate": 0.3889,
+    "rate": 0.35,
     "wilson95": [
-     0.203,
-     0.6138
+     0.1812,
+     0.5671
     ],
-    "avg_prob": 0.4579,
-    "brier": 0.2392
+    "avg_prob": 0.4574,
+    "brier": 0.2359
    },
    "corners|50": {
     "n": 33,
@@ -494,40 +506,40 @@
     "brier": 0.2499
    },
    "corners|60": {
-    "n": 38,
+    "n": 39,
     "hits": 26,
     "void": 0,
-    "rate": 0.6842,
+    "rate": 0.6667,
     "wilson95": [
-     0.5254,
-     0.8092
+     0.5098,
+     0.7937
     ],
-    "avg_prob": 0.652,
-    "brier": 0.2176
+    "avg_prob": 0.6512,
+    "brier": 0.2218
    },
    "corners|70": {
-    "n": 30,
-    "hits": 23,
+    "n": 31,
+    "hits": 24,
     "void": 0,
-    "rate": 0.7667,
+    "rate": 0.7742,
     "wilson95": [
-     0.5907,
-     0.8821
+     0.6019,
+     0.8861
     ],
-    "avg_prob": 0.7413,
-    "brier": 0.1803
+    "avg_prob": 0.7414,
+    "brier": 0.1766
    },
    "corners|80": {
-    "n": 8,
-    "hits": 6,
+    "n": 9,
+    "hits": 7,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.7778,
     "wilson95": [
-     0.4093,
-     0.9285
+     0.4526,
+     0.9368
     ],
-    "avg_prob": 0.8236,
-    "brier": 0.1989
+    "avg_prob": 0.8304,
+    "brier": 0.1782
    },
    "dc|50": {
     "n": 1,
@@ -542,28 +554,28 @@
     "brier": 0.3469
    },
    "dc|60": {
-    "n": 76,
-    "hits": 57,
+    "n": 78,
+    "hits": 59,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.7564,
     "wilson95": [
-     0.6422,
-     0.8337
+     0.6506,
+     0.8381
     ],
-    "avg_prob": 0.6471,
-    "brier": 0.1971
+    "avg_prob": 0.6466,
+    "brier": 0.1956
    },
    "dc|70": {
-    "n": 11,
-    "hits": 11,
+    "n": 12,
+    "hits": 12,
     "void": 0,
     "rate": 1.0,
     "wilson95": [
-     0.7412,
+     0.7575,
      1
     ],
-    "avg_prob": 0.7421,
-    "brier": 0.0669
+    "avg_prob": 0.7389,
+    "brier": 0.0687
    },
    "dc|80": {
     "n": 3,
@@ -614,40 +626,40 @@
     "brier": 0.2119
    },
    "goals|70": {
-    "n": 96,
-    "hits": 75,
+    "n": 100,
+    "hits": 79,
     "void": 0,
-    "rate": 0.7812,
+    "rate": 0.79,
     "wilson95": [
-     0.6886,
-     0.8522
+     0.7002,
+     0.8583
     ],
-    "avg_prob": 0.7439,
-    "brier": 0.1689
+    "avg_prob": 0.7434,
+    "brier": 0.1651
    },
    "goals|80": {
-    "n": 69,
-    "hits": 59,
+    "n": 71,
+    "hits": 61,
     "void": 0,
-    "rate": 0.8551,
+    "rate": 0.8592,
     "wilson95": [
-     0.7534,
-     0.9193
+     0.7598,
+     0.9217
     ],
     "avg_prob": 0.8553,
-    "brier": 0.1212
+    "brier": 0.1183
    },
    "goals|90": {
-    "n": 70,
-    "hits": 62,
+    "n": 72,
+    "hits": 64,
     "void": 0,
-    "rate": 0.8857,
+    "rate": 0.8889,
     "wilson95": [
-     0.7904,
-     0.9409
+     0.7958,
+     0.9426
     ],
-    "avg_prob": 0.9318,
-    "brier": 0.1051
+    "avg_prob": 0.9319,
+    "brier": 0.1023
    },
    "handicap|50": {
     "n": 2,
@@ -674,28 +686,28 @@
     "brier": 0.2493
    },
    "handicap|70": {
-    "n": 25,
-    "hits": 22,
+    "n": 26,
+    "hits": 23,
     "void": 0,
-    "rate": 0.88,
+    "rate": 0.8846,
     "wilson95": [
-     0.7004,
-     0.9583
+     0.7102,
+     0.96
     ],
-    "avg_prob": 0.7689,
-    "brier": 0.1206
+    "avg_prob": 0.769,
+    "brier": 0.118
    },
    "handicap|80": {
-    "n": 92,
-    "hits": 79,
+    "n": 95,
+    "hits": 82,
     "void": 0,
-    "rate": 0.8587,
+    "rate": 0.8632,
     "wilson95": [
-     0.7731,
-     0.9155
+     0.7798,
+     0.9183
     ],
-    "avg_prob": 0.8413,
-    "brier": 0.122
+    "avg_prob": 0.8414,
+    "brier": 0.119
    },
    "handicap|90": {
     "n": 11,
@@ -722,16 +734,16 @@
     "brier": 0.248
    },
    "parity|50": {
-    "n": 28,
-    "hits": 18,
+    "n": 30,
+    "hits": 20,
     "void": 0,
-    "rate": 0.6429,
+    "rate": 0.6667,
     "wilson95": [
-     0.4583,
-     0.7929
+     0.4878,
+     0.8077
     ],
     "avg_prob": 0.5022,
-    "brier": 0.2494
+    "brier": 0.2493
    },
    "team_goals|40": {
     "n": 3,
@@ -770,16 +782,16 @@
     "brier": 0.2455
    },
    "team_goals|70": {
-    "n": 84,
-    "hits": 58,
+    "n": 88,
+    "hits": 62,
     "void": 0,
-    "rate": 0.6905,
+    "rate": 0.7045,
     "wilson95": [
-     0.5851,
-     0.7792
+     0.6023,
+     0.7897
     ],
-    "avg_prob": 0.7486,
-    "brier": 0.2233
+    "avg_prob": 0.7485,
+    "brier": 0.2161
    },
    "team_goals|80": {
     "n": 12,
@@ -806,16 +818,16 @@
     "brier": 0.0069
    },
    "win|40": {
-    "n": 18,
+    "n": 19,
     "hits": 8,
     "void": 0,
-    "rate": 0.4444,
+    "rate": 0.4211,
     "wilson95": [
-     0.2456,
-     0.6628
+     0.2314,
+     0.6372
     ],
     "avg_prob": 0.4544,
-    "brier": 0.2519
+    "brier": 0.2494
    },
    "win|50": {
     "n": 3,
@@ -856,114 +868,114 @@
   },
   "main": {
    "main": {
-    "n": 66,
-    "hits": 56,
+    "n": 68,
+    "hits": 58,
     "void": 0,
-    "rate": 0.8485,
+    "rate": 0.8529,
     "wilson95": [
-     0.7431,
-     0.9156
+     0.75,
+     0.9181
     ],
-    "avg_prob": 0.9103,
-    "brier": 0.13
+    "avg_prob": 0.9111,
+    "brier": 0.1263
    },
    "main_on_opportunity_diff": {
-    "n": 4,
-    "hits": 2,
-    "void": 0,
-    "rate": 0.5,
-    "wilson95": [
-     0.15,
-     0.85
-    ],
-    "avg_prob": 0.8575,
-    "brier": 0.3813
-   },
-   "main_on_safest_diff": {
-    "n": 66,
-    "hits": 53,
-    "void": 0,
-    "rate": 0.803,
-    "wilson95": [
-     0.6916,
-     0.8811
-    ],
-    "avg_prob": 0.8618,
-    "brier": 0.1601
-   },
-   "main_roles_v1": {
-    "n": 66,
-    "hits": 53,
-    "void": 0,
-    "rate": 0.803,
-    "wilson95": [
-     0.6916,
-     0.8811
-    ],
-    "avg_prob": 0.8618,
-    "brier": 0.1601
-   },
-   "opportunity": {
-    "n": 66,
-    "hits": 54,
-    "void": 0,
-    "rate": 0.8182,
-    "wilson95": [
-     0.7085,
-     0.8928
-    ],
-    "avg_prob": 0.8602,
-    "brier": 0.1494
-   },
-   "opportunity_diff": {
-    "n": 4,
+    "n": 5,
     "hits": 3,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.6,
     "wilson95": [
-     0.3006,
-     0.9544
+     0.2307,
+     0.8824
     ],
-    "avg_prob": 0.8317,
-    "brier": 0.205
+    "avg_prob": 0.857,
+    "brier": 0.3092
+   },
+   "main_on_safest_diff": {
+    "n": 68,
+    "hits": 55,
+    "void": 0,
+    "rate": 0.8088,
+    "wilson95": [
+     0.6999,
+     0.8847
+    ],
+    "avg_prob": 0.8619,
+    "brier": 0.1559
+   },
+   "main_roles_v1": {
+    "n": 68,
+    "hits": 55,
+    "void": 0,
+    "rate": 0.8088,
+    "wilson95": [
+     0.6999,
+     0.8847
+    ],
+    "avg_prob": 0.8619,
+    "brier": 0.1559
+   },
+   "opportunity": {
+    "n": 68,
+    "hits": 56,
+    "void": 0,
+    "rate": 0.8235,
+    "wilson95": [
+     0.7164,
+     0.8961
+    ],
+    "avg_prob": 0.8608,
+    "brier": 0.1454
+   },
+   "opportunity_diff": {
+    "n": 5,
+    "hits": 4,
+    "void": 0,
+    "rate": 0.8,
+    "wilson95": [
+     0.3755,
+     0.9638
+    ],
+    "avg_prob": 0.8424,
+    "brier": 0.1667
    },
    "safest": {
-    "n": 66,
-    "hits": 58,
+    "n": 68,
+    "hits": 60,
     "void": 0,
-    "rate": 0.8788,
+    "rate": 0.8824,
     "wilson95": [
-     0.7786,
-     0.9373
+     0.7846,
+     0.9392
     ],
     "avg_prob": 0.9346,
-    "brier": 0.1108
+    "brier": 0.1076
    },
    "safest_diff": {
-    "n": 66,
-    "hits": 58,
+    "n": 68,
+    "hits": 60,
     "void": 0,
-    "rate": 0.8788,
+    "rate": 0.8824,
     "wilson95": [
-     0.7786,
-     0.9373
+     0.7846,
+     0.9392
     ],
     "avg_prob": 0.9346,
-    "brier": 0.1108
+    "brier": 0.1076
    }
   },
   "roles_by_kind": {
    "main_on_opportunity_diff|goals": {
-    "n": 2,
-    "hits": 1,
+    "n": 3,
+    "hits": 2,
     "void": 0,
-    "rate": 0.5,
+    "rate": 0.6667,
     "wilson95": [
-     0.0945,
-     0.9055
+     0.2077,
+     0.9385
     ],
-    "avg_prob": 0.8785,
-    "brier": 0.3998
+    "avg_prob": 0.8707,
+    "brier": 0.2735
    },
    "main_on_opportunity_diff|handicap": {
     "n": 2,
@@ -978,28 +990,28 @@
     "brier": 0.3627
    },
    "main_on_safest_diff|goals": {
-    "n": 9,
-    "hits": 6,
+    "n": 10,
+    "hits": 7,
     "void": 0,
-    "rate": 0.6667,
+    "rate": 0.7,
     "wilson95": [
-     0.3542,
-     0.8794
+     0.3968,
+     0.8922
     ],
-    "avg_prob": 0.8791,
-    "brier": 0.2705
+    "avg_prob": 0.8767,
+    "brier": 0.2455
    },
    "main_on_safest_diff|handicap": {
-    "n": 52,
-    "hits": 42,
+    "n": 53,
+    "hits": 43,
     "void": 0,
-    "rate": 0.8077,
+    "rate": 0.8113,
     "wilson95": [
-     0.681,
-     0.892
+     0.6864,
+     0.8941
     ],
-    "avg_prob": 0.8587,
-    "brier": 0.1544
+    "avg_prob": 0.859,
+    "brier": 0.1518
    },
    "main_on_safest_diff|team_goals": {
     "n": 5,
@@ -1014,28 +1026,28 @@
     "brier": 0.0204
    },
    "main_roles_v1|goals": {
-    "n": 9,
-    "hits": 6,
+    "n": 10,
+    "hits": 7,
     "void": 0,
-    "rate": 0.6667,
+    "rate": 0.7,
     "wilson95": [
-     0.3542,
-     0.8794
+     0.3968,
+     0.8922
     ],
-    "avg_prob": 0.8791,
-    "brier": 0.2705
+    "avg_prob": 0.8767,
+    "brier": 0.2455
    },
    "main_roles_v1|handicap": {
-    "n": 52,
-    "hits": 42,
+    "n": 53,
+    "hits": 43,
     "void": 0,
-    "rate": 0.8077,
+    "rate": 0.8113,
     "wilson95": [
-     0.681,
-     0.892
+     0.6864,
+     0.8941
     ],
-    "avg_prob": 0.8587,
-    "brier": 0.1544
+    "avg_prob": 0.859,
+    "brier": 0.1518
    },
    "main_roles_v1|team_goals": {
     "n": 5,
@@ -1050,28 +1062,28 @@
     "brier": 0.0204
    },
    "opportunity_diff|corners": {
-    "n": 4,
-    "hits": 3,
+    "n": 5,
+    "hits": 4,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.8,
     "wilson95": [
-     0.3006,
-     0.9544
+     0.3755,
+     0.9638
     ],
-    "avg_prob": 0.8317,
-    "brier": 0.205
+    "avg_prob": 0.8424,
+    "brier": 0.1667
    },
    "opportunity|corners": {
-    "n": 4,
-    "hits": 3,
+    "n": 5,
+    "hits": 4,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.8,
     "wilson95": [
-     0.3006,
-     0.9544
+     0.3755,
+     0.9638
     ],
-    "avg_prob": 0.8317,
-    "brier": 0.205
+    "avg_prob": 0.8424,
+    "brier": 0.1667
    },
    "opportunity|goals": {
     "n": 7,
@@ -1086,16 +1098,16 @@
     "brier": 0.2335
    },
    "opportunity|handicap": {
-    "n": 50,
-    "hits": 41,
+    "n": 51,
+    "hits": 42,
     "void": 0,
-    "rate": 0.82,
+    "rate": 0.8235,
     "wilson95": [
-     0.692,
-     0.9023
+     0.6975,
+     0.9043
     ],
-    "avg_prob": 0.8596,
-    "brier": 0.1461
+    "avg_prob": 0.8599,
+    "brier": 0.1435
    },
    "opportunity|team_goals": {
     "n": 5,
@@ -1110,16 +1122,16 @@
     "brier": 0.0204
    },
    "safest_diff|goals": {
-    "n": 63,
-    "hits": 55,
+    "n": 65,
+    "hits": 57,
     "void": 0,
-    "rate": 0.873,
+    "rate": 0.8769,
     "wilson95": [
-     0.7689,
-     0.9342
+     0.7755,
+     0.9363
     ],
-    "avg_prob": 0.9333,
-    "brier": 0.116
+    "avg_prob": 0.9334,
+    "brier": 0.1125
    },
    "safest_diff|handicap": {
     "n": 3,
@@ -1134,16 +1146,16 @@
     "brier": 0.0018
    },
    "safest|goals": {
-    "n": 63,
-    "hits": 55,
+    "n": 65,
+    "hits": 57,
     "void": 0,
-    "rate": 0.873,
+    "rate": 0.8769,
     "wilson95": [
-     0.7689,
-     0.9342
+     0.7755,
+     0.9363
     ],
-    "avg_prob": 0.9333,
-    "brier": 0.116
+    "avg_prob": 0.9334,
+    "brier": 0.1125
    },
    "safest|handicap": {
     "n": 3,
@@ -1160,16 +1172,16 @@
   },
   "roles_by_league": {
    "main_on_opportunity_diff|Egyptian Premier League": {
-    "n": 4,
-    "hits": 2,
+    "n": 5,
+    "hits": 3,
     "void": 0,
-    "rate": 0.5,
+    "rate": 0.6,
     "wilson95": [
-     0.15,
-     0.85
+     0.2307,
+     0.8824
     ],
-    "avg_prob": 0.8575,
-    "brier": 0.3813
+    "avg_prob": 0.857,
+    "brier": 0.3092
    },
    "main_on_safest_diff|ELC": {
     "n": 12,
@@ -1184,16 +1196,16 @@
     "brier": 0.1431
    },
    "main_on_safest_diff|Egyptian Premier League": {
-    "n": 16,
-    "hits": 14,
+    "n": 18,
+    "hits": 16,
     "void": 0,
-    "rate": 0.875,
+    "rate": 0.8889,
     "wilson95": [
-     0.6398,
-     0.965
+     0.672,
+     0.969
     ],
-    "avg_prob": 0.8687,
-    "brier": 0.1079
+    "avg_prob": 0.8684,
+    "brier": 0.0979
    },
    "main_on_safest_diff|English Championship": {
     "n": 12,
@@ -1268,16 +1280,16 @@
     "brier": 0.1431
    },
    "main_roles_v1|Egyptian Premier League": {
-    "n": 16,
-    "hits": 14,
+    "n": 18,
+    "hits": 16,
     "void": 0,
-    "rate": 0.875,
+    "rate": 0.8889,
     "wilson95": [
-     0.6398,
-     0.965
+     0.672,
+     0.969
     ],
-    "avg_prob": 0.8687,
-    "brier": 0.1079
+    "avg_prob": 0.8684,
+    "brier": 0.0979
    },
    "main_roles_v1|English Championship": {
     "n": 12,
@@ -1340,16 +1352,16 @@
     "brier": 0.0104
    },
    "opportunity_diff|Egyptian Premier League": {
-    "n": 4,
-    "hits": 3,
+    "n": 5,
+    "hits": 4,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.8,
     "wilson95": [
-     0.3006,
-     0.9544
+     0.3755,
+     0.9638
     ],
-    "avg_prob": 0.8317,
-    "brier": 0.205
+    "avg_prob": 0.8424,
+    "brier": 0.1667
    },
    "opportunity|ELC": {
     "n": 12,
@@ -1364,16 +1376,16 @@
     "brier": 0.1431
    },
    "opportunity|Egyptian Premier League": {
-    "n": 16,
-    "hits": 15,
+    "n": 18,
+    "hits": 17,
     "void": 0,
-    "rate": 0.9375,
+    "rate": 0.9444,
     "wilson95": [
-     0.7167,
-     0.9889
+     0.7424,
+     0.9901
     ],
-    "avg_prob": 0.8622,
-    "brier": 0.0638
+    "avg_prob": 0.8644,
+    "brier": 0.0583
    },
    "opportunity|English Championship": {
     "n": 12,
@@ -1448,16 +1460,16 @@
     "brier": 0.0768
    },
    "safest_diff|Egyptian Premier League": {
-    "n": 16,
-    "hits": 13,
+    "n": 18,
+    "hits": 15,
     "void": 0,
-    "rate": 0.8125,
+    "rate": 0.8333,
     "wilson95": [
-     0.5699,
-     0.9341
+     0.6078,
+     0.9416
     ],
-    "avg_prob": 0.9386,
-    "brier": 0.1682
+    "avg_prob": 0.9383,
+    "brier": 0.15
    },
    "safest_diff|English Championship": {
     "n": 12,
@@ -1532,16 +1544,16 @@
     "brier": 0.0768
    },
    "safest|Egyptian Premier League": {
-    "n": 16,
-    "hits": 13,
+    "n": 18,
+    "hits": 15,
     "void": 0,
-    "rate": 0.8125,
+    "rate": 0.8333,
     "wilson95": [
-     0.5699,
-     0.9341
+     0.6078,
+     0.9416
     ],
-    "avg_prob": 0.9386,
-    "brier": 0.1682
+    "avg_prob": 0.9383,
+    "brier": 0.15
    },
    "safest|English Championship": {
     "n": 12,
@@ -1606,28 +1618,28 @@
   },
   "roles_by_prob_bucket": {
    "main_on_opportunity_diff|80": {
-    "n": 4,
-    "hits": 2,
+    "n": 5,
+    "hits": 3,
     "void": 0,
-    "rate": 0.5,
+    "rate": 0.6,
     "wilson95": [
-     0.15,
-     0.85
+     0.2307,
+     0.8824
     ],
-    "avg_prob": 0.8575,
-    "brier": 0.3813
+    "avg_prob": 0.857,
+    "brier": 0.3092
    },
    "main_on_safest_diff|80": {
-    "n": 63,
-    "hits": 50,
+    "n": 65,
+    "hits": 52,
     "void": 0,
-    "rate": 0.7937,
+    "rate": 0.8,
     "wilson95": [
-     0.6783,
-     0.8752
+     0.6873,
+     0.8792
     ],
-    "avg_prob": 0.8596,
-    "brier": 0.1673
+    "avg_prob": 0.8598,
+    "brier": 0.1627
    },
    "main_on_safest_diff|90": {
     "n": 3,
@@ -1642,16 +1654,16 @@
     "brier": 0.0086
    },
    "main_roles_v1|80": {
-    "n": 63,
-    "hits": 50,
+    "n": 65,
+    "hits": 52,
     "void": 0,
-    "rate": 0.7937,
+    "rate": 0.8,
     "wilson95": [
-     0.6783,
-     0.8752
+     0.6873,
+     0.8792
     ],
-    "avg_prob": 0.8596,
-    "brier": 0.1673
+    "avg_prob": 0.8598,
+    "brier": 0.1627
    },
    "main_roles_v1|90": {
     "n": 3,
@@ -1666,28 +1678,28 @@
     "brier": 0.0086
    },
    "opportunity_diff|80": {
-    "n": 4,
-    "hits": 3,
+    "n": 5,
+    "hits": 4,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.8,
     "wilson95": [
-     0.3006,
-     0.9544
+     0.3755,
+     0.9638
     ],
-    "avg_prob": 0.8317,
-    "brier": 0.205
+    "avg_prob": 0.8424,
+    "brier": 0.1667
    },
    "opportunity|80": {
-    "n": 63,
-    "hits": 51,
+    "n": 65,
+    "hits": 53,
     "void": 0,
-    "rate": 0.8095,
+    "rate": 0.8154,
     "wilson95": [
-     0.6959,
-     0.8875
+     0.7045,
+     0.8911
     ],
-    "avg_prob": 0.858,
-    "brier": 0.1561
+    "avg_prob": 0.8587,
+    "brier": 0.1518
    },
    "opportunity|90": {
     "n": 3,
@@ -1702,140 +1714,140 @@
     "brier": 0.0086
    },
    "safest_diff|90": {
-    "n": 66,
-    "hits": 58,
+    "n": 68,
+    "hits": 60,
     "void": 0,
-    "rate": 0.8788,
+    "rate": 0.8824,
     "wilson95": [
-     0.7786,
-     0.9373
+     0.7846,
+     0.9392
     ],
     "avg_prob": 0.9346,
-    "brier": 0.1108
+    "brier": 0.1076
    },
    "safest|90": {
-    "n": 66,
-    "hits": 58,
+    "n": 68,
+    "hits": 60,
     "void": 0,
-    "rate": 0.8788,
+    "rate": 0.8824,
     "wilson95": [
-     0.7786,
-     0.9373
+     0.7846,
+     0.9392
     ],
     "avg_prob": 0.9346,
-    "brier": 0.1108
+    "brier": 0.1076
    }
   },
   "roles_by_selection_version": {
    "main_on_opportunity_diff|pre_roles_v1": {
-    "n": 4,
-    "hits": 2,
-    "void": 0,
-    "rate": 0.5,
-    "wilson95": [
-     0.15,
-     0.85
-    ],
-    "avg_prob": 0.8575,
-    "brier": 0.3813
-   },
-   "main_on_safest_diff|pre_roles_v1": {
-    "n": 66,
-    "hits": 53,
-    "void": 0,
-    "rate": 0.803,
-    "wilson95": [
-     0.6916,
-     0.8811
-    ],
-    "avg_prob": 0.8618,
-    "brier": 0.1601
-   },
-   "main_roles_v1|pre_roles_v1": {
-    "n": 66,
-    "hits": 53,
-    "void": 0,
-    "rate": 0.803,
-    "wilson95": [
-     0.6916,
-     0.8811
-    ],
-    "avg_prob": 0.8618,
-    "brier": 0.1601
-   },
-   "opportunity_diff|pre_roles_v1": {
-    "n": 4,
+    "n": 5,
     "hits": 3,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.6,
     "wilson95": [
-     0.3006,
-     0.9544
+     0.2307,
+     0.8824
     ],
-    "avg_prob": 0.8317,
-    "brier": 0.205
+    "avg_prob": 0.857,
+    "brier": 0.3092
+   },
+   "main_on_safest_diff|pre_roles_v1": {
+    "n": 68,
+    "hits": 55,
+    "void": 0,
+    "rate": 0.8088,
+    "wilson95": [
+     0.6999,
+     0.8847
+    ],
+    "avg_prob": 0.8619,
+    "brier": 0.1559
+   },
+   "main_roles_v1|pre_roles_v1": {
+    "n": 68,
+    "hits": 55,
+    "void": 0,
+    "rate": 0.8088,
+    "wilson95": [
+     0.6999,
+     0.8847
+    ],
+    "avg_prob": 0.8619,
+    "brier": 0.1559
+   },
+   "opportunity_diff|pre_roles_v1": {
+    "n": 5,
+    "hits": 4,
+    "void": 0,
+    "rate": 0.8,
+    "wilson95": [
+     0.3755,
+     0.9638
+    ],
+    "avg_prob": 0.8424,
+    "brier": 0.1667
    },
    "opportunity|pre_roles_v1": {
-    "n": 66,
-    "hits": 54,
+    "n": 68,
+    "hits": 56,
     "void": 0,
-    "rate": 0.8182,
+    "rate": 0.8235,
     "wilson95": [
-     0.7085,
-     0.8928
+     0.7164,
+     0.8961
     ],
-    "avg_prob": 0.8602,
-    "brier": 0.1494
+    "avg_prob": 0.8608,
+    "brier": 0.1454
    },
    "safest_diff|pre_roles_v1": {
-    "n": 66,
-    "hits": 58,
+    "n": 68,
+    "hits": 60,
     "void": 0,
-    "rate": 0.8788,
+    "rate": 0.8824,
     "wilson95": [
-     0.7786,
-     0.9373
+     0.7846,
+     0.9392
     ],
     "avg_prob": 0.9346,
-    "brier": 0.1108
+    "brier": 0.1076
    },
    "safest|pre_roles_v1": {
-    "n": 66,
-    "hits": 58,
+    "n": 68,
+    "hits": 60,
     "void": 0,
-    "rate": 0.8788,
+    "rate": 0.8824,
     "wilson95": [
-     0.7786,
-     0.9373
+     0.7846,
+     0.9392
     ],
     "avg_prob": 0.9346,
-    "brier": 0.1108
+    "brier": 0.1076
    }
   },
   "roles_by_model": {
    "main_on_opportunity_diff|2aec91b": {
-    "n": 4,
-    "hits": 2,
+    "n": 5,
+    "hits": 3,
     "void": 0,
-    "rate": 0.5,
+    "rate": 0.6,
     "wilson95": [
-     0.15,
-     0.85
+     0.2307,
+     0.8824
     ],
-    "avg_prob": 0.8575,
-    "brier": 0.3813
+    "avg_prob": 0.857,
+    "brier": 0.3092
    },
    "main_on_safest_diff|2aec91b": {
-    "n": 44,
-    "hits": 36,
+    "n": 46,
+    "hits": 38,
     "void": 0,
-    "rate": 0.8182,
+    "rate": 0.8261,
     "wilson95": [
-     0.6804,
-     0.9049
+     0.6928,
+     0.9091
     ],
-    "avg_prob": 0.8633,
-    "brier": 0.1492
+    "avg_prob": 0.8634,
+    "brier": 0.1435
    },
    "main_on_safest_diff|6e94d3e": {
     "n": 1,
@@ -1862,16 +1874,16 @@
     "brier": 0.1901
    },
    "main_roles_v1|2aec91b": {
-    "n": 44,
-    "hits": 36,
+    "n": 46,
+    "hits": 38,
     "void": 0,
-    "rate": 0.8182,
+    "rate": 0.8261,
     "wilson95": [
-     0.6804,
-     0.9049
+     0.6928,
+     0.9091
     ],
-    "avg_prob": 0.8633,
-    "brier": 0.1492
+    "avg_prob": 0.8634,
+    "brier": 0.1435
    },
    "main_roles_v1|6e94d3e": {
     "n": 1,
@@ -1898,28 +1910,28 @@
     "brier": 0.1901
    },
    "opportunity_diff|2aec91b": {
-    "n": 4,
-    "hits": 3,
+    "n": 5,
+    "hits": 4,
     "void": 0,
-    "rate": 0.75,
+    "rate": 0.8,
     "wilson95": [
-     0.3006,
-     0.9544
+     0.3755,
+     0.9638
     ],
-    "avg_prob": 0.8317,
-    "brier": 0.205
+    "avg_prob": 0.8424,
+    "brier": 0.1667
    },
    "opportunity|2aec91b": {
-    "n": 44,
-    "hits": 37,
+    "n": 46,
+    "hits": 39,
     "void": 0,
-    "rate": 0.8409,
+    "rate": 0.8478,
     "wilson95": [
-     0.7063,
-     0.9207
+     0.7178,
+     0.9243
     ],
-    "avg_prob": 0.8609,
-    "brier": 0.1332
+    "avg_prob": 0.8618,
+    "brier": 0.128
    },
    "opportunity|6e94d3e": {
     "n": 1,
@@ -1946,16 +1958,16 @@
     "brier": 0.1901
    },
    "safest_diff|2aec91b": {
-    "n": 44,
-    "hits": 39,
+    "n": 46,
+    "hits": 41,
     "void": 0,
-    "rate": 0.8864,
+    "rate": 0.8913,
     "wilson95": [
-     0.7602,
-     0.9505
+     0.7696,
+     0.9527
     ],
     "avg_prob": 0.9361,
-    "brier": 0.104
+    "brier": 0.0997
    },
    "safest_diff|6e94d3e": {
     "n": 1,
@@ -1982,16 +1994,16 @@
     "brier": 0.0887
    },
    "safest|2aec91b": {
-    "n": 44,
-    "hits": 39,
+    "n": 46,
+    "hits": 41,
     "void": 0,
-    "rate": 0.8864,
+    "rate": 0.8913,
     "wilson95": [
-     0.7602,
-     0.9505
+     0.7696,
+     0.9527
     ],
     "avg_prob": 0.9361,
-    "brier": 0.104
+    "brier": 0.0997
    },
    "safest|6e94d3e": {
     "n": 1,

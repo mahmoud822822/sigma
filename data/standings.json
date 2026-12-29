@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T06:38:38.496626+00:00",
+ "generated_at": "2026-12-29T17:04:38.292323+00:00",
  "season": 2026,
  "leagues": {
   "English Premier League": {
    "source": "espn:eng.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -273,7 +273,7 @@
   "English Championship": {
    "source": "espn:eng.2",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -593,7 +593,7 @@
   "Spanish La Liga": {
    "source": "espn:esp.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -861,7 +861,7 @@
   "Italian Serie A": {
    "source": "espn:ita.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -1129,7 +1129,7 @@
   "German Bundesliga": {
    "source": "espn:ger.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -1371,7 +1371,7 @@
   "German 2. Bundesliga": {
    "source": "espn:ger.2",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -1613,7 +1613,7 @@
   "French Ligue 1": {
    "source": "espn:fra.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -1855,7 +1855,7 @@
   "Dutch Eredivisie": {
    "source": "espn:ned.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -2097,7 +2097,7 @@
   "Portuguese Primeira Liga": {
    "source": "espn:por.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -2339,7 +2339,7 @@
   "Turkish Super Lig": {
    "source": "espn:tur.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -2581,7 +2581,7 @@
   "Saudi Pro League": {
    "source": "espn:ksa.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -2823,7 +2823,7 @@
   "Egyptian Premier League": {
    "source": "pitchapi-computed:l_46aZMC",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -2866,6 +2866,19 @@
      "rank": 3
     },
     {
+     "team": "Ceramica Cleopatra",
+     "played": 13,
+     "wins": 6,
+     "draws": 4,
+     "losses": 3,
+     "gf": 19,
+     "ga": 13,
+     "gd": 6,
+     "points": 22,
+     "badge": "https://cdn.pitchapi.dev/images/teams/e1dd37eed0b0fdd74d49c6a029e91e183fc85fde09539688b25a196c804be37e.webp",
+     "rank": 4
+    },
+    {
      "team": "Al Ittihad Alexandria",
      "played": 13,
      "wins": 6,
@@ -2876,19 +2889,6 @@
      "gd": 4,
      "points": 22,
      "badge": "https://cdn.pitchapi.dev/images/teams/f414533f944c879ad45e32ef4d0a9b34c0d5f3ee83dfe66011498d2e45a960e4.webp",
-     "rank": 4
-    },
-    {
-     "team": "Ceramica Cleopatra",
-     "played": 12,
-     "wins": 6,
-     "draws": 3,
-     "losses": 3,
-     "gf": 18,
-     "ga": 12,
-     "gd": 6,
-     "points": 21,
-     "badge": "https://cdn.pitchapi.dev/images/teams/e1dd37eed0b0fdd74d49c6a029e91e183fc85fde09539688b25a196c804be37e.webp",
      "rank": 5
     },
     {
@@ -2997,14 +2997,14 @@
     },
     {
      "team": "Wadi Degla FC",
-     "played": 12,
+     "played": 13,
      "wins": 1,
-     "draws": 8,
+     "draws": 9,
      "losses": 3,
-     "gf": 11,
-     "ga": 13,
+     "gf": 12,
+     "ga": 14,
      "gd": -2,
-     "points": 11,
+     "points": 12,
      "badge": "https://cdn.pitchapi.dev/images/teams/3de88d174d57aec37e4cf95ddd891dfeaa710ee0ad321f664d7997684006f637.webp",
      "rank": 14
     },
@@ -3023,14 +3023,14 @@
     },
     {
      "team": "Tala'ea El Gaish",
-     "played": 12,
+     "played": 13,
      "wins": 2,
-     "draws": 4,
+     "draws": 5,
      "losses": 6,
-     "gf": 7,
-     "ga": 15,
+     "gf": 8,
+     "ga": 16,
      "gd": -8,
-     "points": 10,
+     "points": 11,
      "badge": "https://cdn.pitchapi.dev/images/teams/21024b2897c1b5eea80737903b7f7b8501523453d653f7841c5a71aa9fed99c3.webp",
      "rank": 16
     },
@@ -3062,14 +3062,14 @@
     },
     {
      "team": "Asyut Petroleum",
-     "played": 12,
+     "played": 13,
      "wins": 1,
-     "draws": 3,
+     "draws": 4,
      "losses": 8,
-     "gf": 6,
-     "ga": 18,
+     "gf": 7,
+     "ga": 19,
      "gd": -12,
-     "points": 6,
+     "points": 7,
      "badge": "https://cdn.pitchapi.dev/images/teams/f4f6a2b22c8c80bbc4385182625c22230783f34ad832d31da37b74842864d583.webp",
      "rank": 19
     },
@@ -3091,7 +3091,7 @@
   "UEFA Champions League": {
    "source": "espn:uefa.champions",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
@@ -3567,7 +3567,7 @@
   "UEFA Europa League": {
    "source": "espn:uefa.europa",
    "season": 2026,
-   "fetched_at": "2026-12-29T06:38:38.496626+00:00",
+   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
    "stale": false,
    "teams": [
     {
