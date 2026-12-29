@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-29T17:03:00.717724+00:00",
+  "generated_at": "2026-12-29T23:19:13.474431+00:00",
   "source": "data/sigma_history_merged.csv",
-  "history_rows": 10659,
+  "history_rows": 10676,
   "best_rho": 0.0,
   "variants": {
     "0.0": {
-      "n": 9071,
-      "logloss": 1.04565,
-      "brier": 0.62883,
-      "rps": 0.21928,
-      "accuracy": 46.33
+      "n": 9087,
+      "logloss": 1.04588,
+      "brier": 0.62898,
+      "rps": 0.2193,
+      "accuracy": 46.32
     },
     "-0.04": {
-      "n": 9071,
-      "logloss": 1.04565,
-      "brier": 0.62864,
-      "rps": 0.21925,
-      "accuracy": 46.29
+      "n": 9087,
+      "logloss": 1.04588,
+      "brier": 0.62879,
+      "rps": 0.21926,
+      "accuracy": 46.27
     },
     "-0.08": {
-      "n": 9071,
-      "logloss": 1.04612,
-      "brier": 0.6287,
-      "rps": 0.21926,
-      "accuracy": 46.42
+      "n": 9087,
+      "logloss": 1.04634,
+      "brier": 0.62885,
+      "rps": 0.21927,
+      "accuracy": 46.41
     },
     "-0.12": {
-      "n": 9071,
-      "logloss": 1.04703,
-      "brier": 0.62901,
-      "rps": 0.21931,
-      "accuracy": 46.38
+      "n": 9087,
+      "logloss": 1.04724,
+      "brier": 0.62915,
+      "rps": 0.21932,
+      "accuracy": 46.36
     }
   },
   "calibration_rho_-0.04": [
@@ -42,39 +42,39 @@
     },
     {
       "bin": "10-20",
-      "n": 2943,
+      "n": 2944,
       "predicted": 16.18,
-      "actual": 19.13
+      "actual": 19.12
     },
     {
       "bin": "20-30",
-      "n": 10831,
+      "n": 10855,
       "predicted": 25.46,
-      "actual": 27.51
+      "actual": 27.54
     },
     {
       "bin": "30-40",
-      "n": 5698,
-      "predicted": 34.36,
-      "actual": 34.15
+      "n": 5706,
+      "predicted": 34.35,
+      "actual": 34.12
     },
     {
       "bin": "40-50",
-      "n": 3545,
+      "n": 3555,
       "predicted": 44.61,
-      "actual": 40.34
+      "actual": 40.31
     },
     {
       "bin": "50-60",
-      "n": 2130,
+      "n": 2134,
       "predicted": 54.36,
       "actual": 50.42
     },
     {
       "bin": "60-70",
-      "n": 1028,
-      "predicted": 64.47,
-      "actual": 58.75
+      "n": 1029,
+      "predicted": 64.46,
+      "actual": 58.7
     },
     {
       "bin": "70-80",

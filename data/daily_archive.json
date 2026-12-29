@@ -784,6 +784,1084 @@
     "_source_file": "predictions.json",
     "_archived_at": "2026-12-29T00:13:22+02:00",
     "_archive_hash": "d9aeed152ba0d2e99049e834e5f58cffd923078f"
+   },
+   {
+    "id": "2026-12-29-olympicelqanahfc-suezpetrojet",
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Olympic El Qanah FC",
+    "away": "Suez Petrojet",
+    "homeAr": "Olympic El Qanah FC",
+    "awayAr": "Suez Petrojet",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/4bd310af6f662d19a14eb5857af0d599318831c173a9d7be045de1f6ec8a97b1.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/31d50e5f89d6a222de073925020ee5d589b8827f96c863d9ecf19c88d201bb67.webp",
+    "probs": [
+     48.1,
+     25.0,
+     26.8
+    ],
+    "over25": 50.6,
+    "btts": 53.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 78.0,
+    "score": "1-1",
+    "confidence": 48.1,
+    "expectedGoals": [
+     1.583,
+     1.117
+    ],
+    "elo": [
+     1500.0,
+     1500.0
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.7%)",
+    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.583 vs 1.117; Over 2.5 50.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 91.7,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Olympic El Qanah FC +1.5",
+     "prob": 90.5,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "3dfd25510d1b9f08d75b1f980fcef95e6b30ce80"
+   },
+   {
+    "id": "2026-12-29-talaeaelgaish-ceramicacleopatra",
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Tala'ea El Gaish",
+    "away": "Ceramica Cleopatra",
+    "homeAr": "Tala'ea El Gaish",
+    "awayAr": "Ceramica Cleopatra",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/21024b2897c1b5eea80737903b7f7b8501523453d653f7841c5a71aa9fed99c3.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/e1dd37eed0b0fdd74d49c6a029e91e183fc85fde09539688b25a196c804be37e.webp",
+    "probs": [
+     48.7,
+     24.6,
+     26.7
+    ],
+    "over25": 52.3,
+    "btts": 54.7,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 89.4,
+    "score": "1-1",
+    "confidence": 48.7,
+    "expectedGoals": [
+     1.629,
+     1.142
+    ],
+    "elo": [
+     1500.0,
+     1531.4
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.0%)",
+    "evidenceEn": "Elo 1500.0 vs 1531.4; xG 1.629 vs 1.142; Over 2.5 52.3%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 91.0,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "ركنيات أقل من 11.5",
+     "prob": 89.4,
+     "kind": "corners"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "86e4b308e5ac3cd8831b28348dcbc054319514ba"
+   },
+   {
+    "id": "2026-12-29-wadideglafc-asyutpetroleum",
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Wadi Degla FC",
+    "away": "Asyut Petroleum",
+    "homeAr": "Wadi Degla FC",
+    "awayAr": "Asyut Petroleum",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/3de88d174d57aec37e4cf95ddd891dfeaa710ee0ad321f664d7997684006f637.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/f4f6a2b22c8c80bbc4385182625c22230783f34ad832d31da37b74842864d583.webp",
+    "probs": [
+     48.1,
+     25.0,
+     26.8
+    ],
+    "over25": 50.6,
+    "btts": 53.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 77.2,
+    "score": "1-1",
+    "confidence": 48.1,
+    "expectedGoals": [
+     1.583,
+     1.117
+    ],
+    "elo": [
+     1500.0,
+     1500.0
+    ],
+    "evidenceAr": "الأأمن: هانديكاب Wadi Degla FC +1.5 (91.6%)",
+    "evidenceEn": "Elo 1500.0 vs 1500.0; xG 1.583 vs 1.117; Over 2.5 50.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "هانديكاب Wadi Degla FC +1.5",
+     "prob": 91.6,
+     "kind": "handicap"
+    },
+    "opportunity": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 89.4,
+     "kind": "goals"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "95c5f990a0519f2fe70cfdb6dffb88a441d00c05"
+   },
+   {
+    "id": "2026-12-29-modernsportfc-almasrysc",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "Modern Sport FC",
+    "away": "Al Masry SC",
+    "homeAr": "Modern Sport FC",
+    "awayAr": "Al Masry SC",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/84b26990585037992ca28e7bb66cd73a35fd0fa1992566fb70e1943ff760eafc.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/8b65cc2fda19f1662b7ec2a92ad232daa37c0a155747f7a51133041b3eb4efda.webp",
+    "probs": [
+     43.9,
+     28.5,
+     27.6
+    ],
+    "over25": 38.1,
+    "btts": 43.9,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 83.4,
+    "score": "1-0",
+    "confidence": 43.9,
+    "expectedGoals": [
+     1.27,
+     0.944
+    ],
+    "elo": [
+     1500.0,
+     1565.6
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.6%)",
+    "evidenceEn": "Elo 1500.0 vs 1565.6; xG 1.27 vs 0.944; Over 2.5 38.1%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 92.6,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Modern Sport FC +1.5",
+     "prob": 89.2,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "7df72e9bd51c543debf033887b4305eeb0904e43"
+   },
+   {
+    "id": "2026-12-29-zedfc-smouhasc",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "league": "Egyptian Premier League",
+    "leagueAr": "الدوري المصري",
+    "home": "ZED FC",
+    "away": "Smouha SC",
+    "homeAr": "ZED FC",
+    "awayAr": "Smouha SC",
+    "homeBadge": "https://cdn.pitchapi.dev/images/teams/1a412cd1cc495fb6244a811548cd0578a21459751794b51b5cd05b3cc67c943e.webp",
+    "awayBadge": "https://cdn.pitchapi.dev/images/teams/9c9fbf8e0acd874bbbcbf213e97468966def00ca75c9c90776c4b0b8279cb173.webp",
+    "probs": [
+     55.6,
+     26.7,
+     17.7
+    ],
+    "over25": 36.4,
+    "btts": 38.3,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 87.9,
+    "score": "1-0",
+    "confidence": 55.6,
+    "expectedGoals": [
+     1.46,
+     0.691
+    ],
+    "elo": [
+     1500.0,
+     1469.5
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.4%)",
+    "evidenceEn": "Elo 1500.0 vs 1469.5; xG 1.46 vs 0.691; Over 2.5 36.4%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.4,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "ركنيات أقل من 11.5",
+     "prob": 87.9,
+     "kind": "corners"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "ce27d991ee9c6bcf2cfa4ab6f2f65325649bb43d"
+   },
+   {
+    "id": "2026-12-29-wrexhamafc-blackburnroversfc",
+    "date": "2026-12-29",
+    "time": "20:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Wrexham AFC",
+    "away": "Blackburn Rovers FC",
+    "homeAr": "Wrexham AFC",
+    "awayAr": "Blackburn Rovers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+    "probs": [
+     53.9,
+     25.4,
+     20.6
+    ],
+    "over25": 43.6,
+    "btts": 45.6,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 69.2,
+    "score": "1-0",
+    "confidence": 53.9,
+    "expectedGoals": [
+     1.563,
+     0.859
+    ],
+    "elo": [
+     1521.8,
+     1459.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.7%)",
+    "evidenceEn": "Elo 1521.8 vs 1459.6; xG 1.563 vs 0.859; Over 2.5 43.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.7,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Wrexham AFC +1.5",
+     "prob": 89.2,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "ee2d4e75b4e598baa64ad36f0f1efa8f820da8cf"
+   },
+   {
+    "id": "2026-12-29-casapiaac-fcfamalicao",
+    "date": "2026-12-29",
+    "time": "20:45",
+    "league": "Portuguese Primeira Liga",
+    "leagueAr": "الدوري البرتغالي",
+    "home": "Casa Pia AC",
+    "away": "FC Famalicão",
+    "homeAr": "Casa Pia AC",
+    "awayAr": "FC Famalicão",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+    "probs": [
+     29.3,
+     29.7,
+     41.0
+    ],
+    "over25": 34.9,
+    "btts": 41.7,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 68.6,
+    "score": "0-1",
+    "confidence": 41.0,
+    "expectedGoals": [
+     0.932,
+     1.161
+    ],
+    "elo": [
+     1491.3,
+     1498.2
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.7%)",
+    "evidenceEn": "Elo 1491.3 vs 1498.2; xG 0.932 vs 1.161; Over 2.5 34.9%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 90.7,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب FC Famalicão +1.5",
+     "prob": 88.8,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "8359b21984f040031ba9730f88a1df465c9d7188"
+   },
+   {
+    "id": "2026-12-29-hullcityafc-leedsunitedfc",
+    "date": "2026-12-29",
+    "time": "21:30",
+    "league": "English Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "home": "Hull City AFC",
+    "away": "Leeds United FC",
+    "homeAr": "Hull City AFC",
+    "awayAr": "Leeds United FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "probs": [
+     32.1,
+     27.3,
+     40.6
+    ],
+    "over25": 43.9,
+    "btts": 49.3,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 69.5,
+    "score": "1-1",
+    "confidence": 40.6,
+    "expectedGoals": [
+     1.128,
+     1.304
+    ],
+    "elo": [
+     1508.2,
+     1510.7
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
+    "evidenceEn": "Elo 1508.2 vs 1510.7; xG 1.128 vs 1.304; Over 2.5 43.9%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.1,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Leeds United FC +1.5",
+     "prob": 87.7,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "8a35f6be9826375b003f3197aee22547656361c5"
+   },
+   {
+    "id": "2026-12-29-tottenhamhotspurfc-brightonhovealbionfc",
+    "date": "2026-12-29",
+    "time": "21:30",
+    "league": "English Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "homeAr": "Tottenham Hotspur FC",
+    "awayAr": "Brighton & Hove Albion FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "probs": [
+     45.7,
+     22.7,
+     31.5
+    ],
+    "over25": 63.8,
+    "btts": 64.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 69.7,
+    "score": "1-1",
+    "confidence": 45.7,
+    "expectedGoals": [
+     1.812,
+     1.475
+    ],
+    "elo": [
+     1489.6,
+     1500.2
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.4%)",
+    "evidenceEn": "Elo 1489.6 vs 1500.2; xG 1.812 vs 1.475; Over 2.5 63.8%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 95.4,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Tottenham Hotspur FC +1.5",
+     "prob": 83.0,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "0eebdd7b08062a42a83287d246dba1fb2c9be4f5"
+   },
+   {
+    "id": "2026-12-29-bristolcityfc-stokecityfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Bristol City FC",
+    "away": "Stoke City FC",
+    "homeAr": "Bristol City FC",
+    "awayAr": "Stoke City FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+    "probs": [
+     48.7,
+     27.7,
+     23.6
+    ],
+    "over25": 38.6,
+    "btts": 43.1,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 74.9,
+    "score": "1-0",
+    "confidence": 48.7,
+    "expectedGoals": [
+     1.369,
+     0.862
+    ],
+    "elo": [
+     1459.9,
+     1497.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.0%)",
+    "evidenceEn": "Elo 1459.9 vs 1497.6; xG 1.369 vs 0.862; Over 2.5 38.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.0,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Bristol City FC +1.5",
+     "prob": 88.2,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "bfdf732db2b5380d9af6739ad8914d4c61af93eb"
+   },
+   {
+    "id": "2026-12-29-burnleyfc-lincolncityfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Burnley FC",
+    "away": "Lincoln City FC",
+    "homeAr": "Burnley FC",
+    "awayAr": "Lincoln City FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+    "probs": [
+     43.3,
+     27.6,
+     29.1
+    ],
+    "over25": 41.8,
+    "btts": 47.2,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 68.6,
+    "score": "1-1",
+    "confidence": 43.3,
+    "expectedGoals": [
+     1.323,
+     1.031
+    ],
+    "elo": [
+     1480.8,
+     1499.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.8%)",
+    "evidenceEn": "Elo 1480.8 vs 1499.6; xG 1.323 vs 1.031; Over 2.5 41.8%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.8,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Burnley FC +1.5",
+     "prob": 87.1,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "dfbcdd922d29f5c1de5e99bf6d2698922dbfd98c"
+   },
+   {
+    "id": "2026-12-29-derbycountyfc-sheffieldunitedfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Derby County FC",
+    "away": "Sheffield United FC",
+    "homeAr": "Derby County FC",
+    "awayAr": "Sheffield United FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+    "probs": [
+     39.1,
+     28.2,
+     32.7
+    ],
+    "over25": 40.6,
+    "btts": 46.7,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 69.4,
+    "score": "1-1",
+    "confidence": 39.1,
+    "expectedGoals": [
+     1.219,
+     1.089
+    ],
+    "elo": [
+     1520.9,
+     1512.7
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.3%)",
+    "evidenceEn": "Elo 1520.9 vs 1512.7; xG 1.219 vs 1.089; Over 2.5 40.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.3,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 89.9,
+     "kind": "goals"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "ec085235c4c1354d2f1d794c2242811837395b57"
+   },
+   {
+    "id": "2026-12-29-middlesbroughfc-boltonwanderersfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Middlesbrough FC",
+    "away": "Bolton Wanderers FC",
+    "homeAr": "Middlesbrough FC",
+    "awayAr": "Bolton Wanderers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+    "probs": [
+     47.7,
+     25.9,
+     26.4
+    ],
+    "over25": 46.9,
+    "btts": 50.5,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 74.5,
+    "score": "1-1",
+    "confidence": 47.7,
+    "expectedGoals": [
+     1.502,
+     1.049
+    ],
+    "elo": [
+     1519.6,
+     1526.0
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+    "evidenceEn": "Elo 1519.6 vs 1526.0; xG 1.502 vs 1.049; Over 2.5 46.9%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.6,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Middlesbrough FC +1.5",
+     "prob": 85.7,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "9103217a445b37dd67073e779b31fb1c5629eb50"
+   },
+   {
+    "id": "2026-12-29-millwallfc-portsmouthfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Millwall FC",
+    "away": "Portsmouth FC",
+    "homeAr": "Millwall FC",
+    "awayAr": "Portsmouth FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+    "probs": [
+     56.9,
+     25.3,
+     17.8
+    ],
+    "over25": 40.9,
+    "btts": 41.8,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 78.6,
+    "score": "1-0",
+    "confidence": 56.9,
+    "expectedGoals": [
+     1.57,
+     0.75
+    ],
+    "elo": [
+     1522.0,
+     1479.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.0%)",
+    "evidenceEn": "Elo 1522.0 vs 1479.6; xG 1.57 vs 0.75; Over 2.5 40.9%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.0,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Millwall FC +1.5",
+     "prob": 90.5,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "83aa83beafb10372ce2b976e510af0464563f57d"
+   },
+   {
+    "id": "2026-12-29-norwichcityfc-charltonathleticfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Norwich City FC",
+    "away": "Charlton Athletic FC",
+    "homeAr": "Norwich City FC",
+    "awayAr": "Charlton Athletic FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+    "probs": [
+     55.6,
+     25.0,
+     19.4
+    ],
+    "over25": 43.8,
+    "btts": 45.0,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 69.4,
+    "score": "1-0",
+    "confidence": 55.6,
+    "expectedGoals": [
+     1.601,
+     0.83
+    ],
+    "elo": [
+     1512.0,
+     1508.1
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.0%)",
+    "evidenceEn": "Elo 1512.0 vs 1508.1; xG 1.601 vs 0.83; Over 2.5 43.8%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.0,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Norwich City FC +1.5",
+     "prob": 90.0,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "3a8eb27237245b253790af83efd5b8bf1b202179"
+   },
+   {
+    "id": "2026-12-29-swanseacityafc-queensparkrangersfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Swansea City AFC",
+    "away": "Queens Park Rangers FC",
+    "homeAr": "Swansea City AFC",
+    "awayAr": "Queens Park Rangers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+    "probs": [
+     51.4,
+     25.6,
+     23.0
+    ],
+    "over25": 45.4,
+    "btts": 48.1,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 69.4,
+    "score": "1-0",
+    "confidence": 51.4,
+    "expectedGoals": [
+     1.548,
+     0.943
+    ],
+    "elo": [
+     1501.3,
+     1478.8
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.4%)",
+    "evidenceEn": "Elo 1501.3 vs 1478.8; xG 1.548 vs 0.943; Over 2.5 45.4%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.4,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Swansea City AFC +1.5",
+     "prob": 88.0,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "44424b276e893f1e1e22aa297ea042e068359e36"
+   },
+   {
+    "id": "2026-12-29-watfordfc-wolverhamptonwanderersfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Watford FC",
+    "away": "Wolverhampton Wanderers FC",
+    "homeAr": "Watford FC",
+    "awayAr": "Wolverhampton Wanderers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+    "probs": [
+     57.4,
+     23.2,
+     19.4
+    ],
+    "over25": 50.8,
+    "btts": 50.2,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 69.9,
+    "score": "1-0",
+    "confidence": 57.4,
+    "expectedGoals": [
+     1.777,
+     0.927
+    ],
+    "elo": [
+     1492.6,
+     1508.7
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.1%)",
+    "evidenceEn": "Elo 1492.6 vs 1508.7; xG 1.777 vs 0.927; Over 2.5 50.8%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 94.1,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Watford FC +1.5",
+     "prob": 89.3,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "5801f0ff7be2210558f548a8dd9de62dc59f15d6"
+   },
+   {
+    "id": "2026-12-29-westbromwichalbionfc-prestonnorthendfc",
+    "date": "2026-12-29",
+    "time": "21:45",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "West Bromwich Albion FC",
+    "away": "Preston North End FC",
+    "homeAr": "West Bromwich Albion FC",
+    "awayAr": "Preston North End FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+    "probs": [
+     50.5,
+     28.0,
+     21.5
+    ],
+    "over25": 36.1,
+    "btts": 40.3,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 76.0,
+    "score": "1-0",
+    "confidence": 50.5,
+    "expectedGoals": [
+     1.359,
+     0.781
+    ],
+    "elo": [
+     1511.4,
+     1480.3
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.1%)",
+    "evidenceEn": "Elo 1511.4 vs 1480.3; xG 1.359 vs 0.781; Over 2.5 36.1%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 92.1,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب West Bromwich Albion FC +1.5",
+     "prob": 89.5,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "a5a2bf51cf771ec8c31c1f8b28794b90a8a88889"
+   },
+   {
+    "id": "2026-12-29-birminghamcityfc-cardiffcityfc",
+    "date": "2026-12-29",
+    "time": "22:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Birmingham City FC",
+    "away": "Cardiff City FC",
+    "homeAr": "Birmingham City FC",
+    "awayAr": "Cardiff City FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+    "probs": [
+     57.7,
+     24.1,
+     18.3
+    ],
+    "over25": 45.8,
+    "btts": 45.8,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 71.4,
+    "score": "1-0",
+    "confidence": 57.7,
+    "expectedGoals": [
+     1.681,
+     0.827
+    ],
+    "elo": [
+     1501.2,
+     1520.2
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.8%)",
+    "evidenceEn": "Elo 1501.2 vs 1520.2; xG 1.681 vs 0.827; Over 2.5 45.8%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.8,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Birmingham City FC +1.5",
+     "prob": 89.4,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "955016335d41c87ed3ca20d6750d7e48379a98c9"
+   },
+   {
+    "id": "2026-12-29-southamptonfc-westhamunitedfc",
+    "date": "2026-12-29",
+    "time": "22:15",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Southampton FC",
+    "away": "West Ham United FC",
+    "homeAr": "Southampton FC",
+    "awayAr": "West Ham United FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+    "probs": [
+     50.0,
+     23.1,
+     26.9
+    ],
+    "over25": 59.0,
+    "btts": 59.8,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 78.6,
+    "score": "1-1",
+    "confidence": 50.0,
+    "expectedGoals": [
+     1.799,
+     1.263
+    ],
+    "elo": [
+     1478.9,
+     1506.5
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.8%)",
+    "evidenceEn": "Elo 1478.9 vs 1506.5; xG 1.799 vs 1.263; Over 2.5 59.0%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 94.8,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Southampton FC +1.5",
+     "prob": 83.8,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "80ebbf735ae5e38df7735f158c078cae6c712a50"
+   },
+   {
+    "id": "2026-12-29-evertonfc-manchestercityfc",
+    "date": "2026-12-29",
+    "time": "22:15",
+    "league": "English Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "home": "Everton FC",
+    "away": "Manchester City FC",
+    "homeAr": "Everton FC",
+    "awayAr": "Manchester City FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "probs": [
+     29.2,
+     25.4,
+     45.3
+    ],
+    "over25": 50.3,
+    "btts": 53.8,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 70.7,
+    "score": "1-1",
+    "confidence": 45.3,
+    "expectedGoals": [
+     1.167,
+     1.518
+    ],
+    "elo": [
+     1471.1,
+     1513.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.8%)",
+    "evidenceEn": "Elo 1471.1 vs 1513.6; xG 1.167 vs 1.518; Over 2.5 50.3%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.8,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Manchester City FC +1.5",
+     "prob": 87.7,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "f02deafa43c15830086b010290c121588a3390b3"
+   },
+   {
+    "id": "2026-12-29-sportlisboaebenfica-sportingclubedeportugal",
+    "date": "2026-12-29",
+    "time": "22:45",
+    "league": "Portuguese Primeira Liga",
+    "leagueAr": "الدوري البرتغالي",
+    "home": "Sport Lisboa e Benfica",
+    "away": "Sporting Clube de Portugal",
+    "homeAr": "Sport Lisboa e Benfica",
+    "awayAr": "Sporting Clube de Portugal",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+    "probs": [
+     45.1,
+     27.9,
+     27.0
+    ],
+    "over25": 39.8,
+    "btts": 45.1,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 72.9,
+    "score": "1-0",
+    "confidence": 45.1,
+    "expectedGoals": [
+     1.322,
+     0.955
+    ],
+    "elo": [
+     1532.7,
+     1519.4
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.1%)",
+    "evidenceEn": "Elo 1532.7 vs 1519.4; xG 1.322 vs 0.955; Over 2.5 39.8%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 95.1,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Sport Lisboa e Benfica +1.5",
+     "prob": 82.1,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "eac876e252518b23ca562c4c10f1a6f270034bee"
    }
   ],
   "matches.json": [
@@ -3421,6 +4499,57 @@
     "_source_file": "matches.json",
     "_archived_at": "2026-12-28T02:49:40+02:00",
     "_archive_hash": "aa458f891832b89e2465aa426c9252a21d2e1a64"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "19:30",
+    "team1": "Hull City AFC",
+    "team2": "Leeds United FC",
+    "home": "Hull City AFC",
+    "away": "Leeds United FC",
+    "home_team": "Hull City AFC",
+    "away_team": "Leeds United FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "matches.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "b49af776cf28454cc2e8f67695652918c6afd7e2"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "19:30",
+    "team1": "Tottenham Hotspur FC",
+    "team2": "Brighton & Hove Albion FC",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "matches.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "4b3aaa08e06f927933e8ba0e0ae30865ffc3e2c6"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:15",
+    "team1": "Everton FC",
+    "team2": "Manchester City FC",
+    "home": "Everton FC",
+    "away": "Manchester City FC",
+    "home_team": "Everton FC",
+    "away_team": "Manchester City FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "matches.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "9ea333acf37197deede113524a4811fc9e0fb53e"
    }
   ],
   "data/matches.json": [
@@ -6772,6 +7901,57 @@
     "_source_file": "data/all_matches.json",
     "_archived_at": "2026-12-28T02:49:40+02:00",
     "_archive_hash": "fc8f858a9953c1e3506d2462c0c87fcc593730ad"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "19:30",
+    "team1": "Hull City AFC",
+    "team2": "Leeds United FC",
+    "home": "Hull City AFC",
+    "away": "Leeds United FC",
+    "home_team": "Hull City AFC",
+    "away_team": "Leeds United FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "data/all_matches.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "5dbf0f78a2cfeb10e185ae57c30bea7d5fbb0e7c"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "19:30",
+    "team1": "Tottenham Hotspur FC",
+    "team2": "Brighton & Hove Albion FC",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "data/all_matches.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "adaaa44ce3b2d0862ed307dd6a913260fb96f906"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:15",
+    "team1": "Everton FC",
+    "team2": "Manchester City FC",
+    "home": "Everton FC",
+    "away": "Manchester City FC",
+    "home_team": "Everton FC",
+    "away_team": "Manchester City FC",
+    "league": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "source": "OpenFootball",
+    "status": "upcoming",
+    "_source_file": "data/all_matches.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "63f7b11c8c913d337f16c13e49d37d116ceade02"
    }
   ],
   "data/sigma_site.json": [
@@ -11579,6 +12759,99 @@
     "_source_file": "data/sigma_site.json",
     "_archived_at": "2026-12-28T02:49:40+02:00",
     "_archive_hash": "e0065c2106f16ff325f16c8b2df51996d093fc35"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "19:30",
+    "kickoff": "19:30",
+    "team1": "Hull City AFC",
+    "team2": "Leeds United FC",
+    "home": "Hull City AFC",
+    "away": "Leeds United FC",
+    "home_team": "Hull City AFC",
+    "away_team": "Leeds United FC",
+    "league": "English Premier League 2026/27",
+    "league_name": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "elo_home": 1500,
+    "elo_away": 1500,
+    "elo_h": 1500,
+    "elo_a": 1500,
+    "key": "2026-12-29_Hull City AFC_vs_Leeds United FC",
+    "dc_prob": 0,
+    "dc_prob_capped": 0,
+    "conf": 0,
+    "golden": false,
+    "over25": 0,
+    "btts": 0,
+    "consensus": "3/3",
+    "status": "upcoming",
+    "source": "OpenFootball",
+    "_source_file": "data/sigma_site.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "b98cc217c0771992387c6e322770b6cc0ee22dfc"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "19:30",
+    "kickoff": "19:30",
+    "team1": "Tottenham Hotspur FC",
+    "team2": "Brighton & Hove Albion FC",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "home_team": "Tottenham Hotspur FC",
+    "away_team": "Brighton & Hove Albion FC",
+    "league": "English Premier League 2026/27",
+    "league_name": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "elo_home": 1500,
+    "elo_away": 1500,
+    "elo_h": 1500,
+    "elo_a": 1500,
+    "key": "2026-12-29_Tottenham Hotspur FC_vs_Brighton & Hove Albion FC",
+    "dc_prob": 0,
+    "dc_prob_capped": 0,
+    "conf": 0,
+    "golden": false,
+    "over25": 0,
+    "btts": 0,
+    "consensus": "3/3",
+    "status": "upcoming",
+    "source": "OpenFootball",
+    "_source_file": "data/sigma_site.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "194c4c8d8c6b198735cdd4ff4f88f619e15e04df"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:15",
+    "kickoff": "20:15",
+    "team1": "Everton FC",
+    "team2": "Manchester City FC",
+    "home": "Everton FC",
+    "away": "Manchester City FC",
+    "home_team": "Everton FC",
+    "away_team": "Manchester City FC",
+    "league": "English Premier League 2026/27",
+    "league_name": "English Premier League 2026/27",
+    "competition": "English Premier League 2026/27",
+    "elo_home": 1500,
+    "elo_away": 1500,
+    "elo_h": 1500,
+    "elo_a": 1500,
+    "key": "2026-12-29_Everton FC_vs_Manchester City FC",
+    "dc_prob": 0,
+    "dc_prob_capped": 0,
+    "conf": 0,
+    "golden": false,
+    "over25": 0,
+    "btts": 0,
+    "consensus": "3/3",
+    "status": "upcoming",
+    "source": "OpenFootball",
+    "_source_file": "data/sigma_site.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "1f624658af401c09894251c6994268fa85ae2ba7"
    }
   ],
   "data/cards_simple.json": [
@@ -15135,6 +16408,736 @@
     "_source_file": "data/cards_simple.json",
     "_archived_at": "2026-12-29T00:13:22+02:00",
     "_archive_hash": "43e35b144fd9853c10a6098e771a7af9d1d30f18"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "Modern Sport FC",
+    "away": "Al Masry SC",
+    "choices": [
+     {
+      "label": "هانديكاب Modern Sport FC +1.5",
+      "prob": 89.8,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.12 مقابل 0.91. رأي الذكاء: ممتاز (83.6/100)، مخاطرة منخفضة، أودز عادل 1.11.",
+      "ai_score": 83.6,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.11
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 86.9,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.12 مقابل 0.91. رأي الذكاء: ممتاز (80.9/100)، مخاطرة منخفضة، أودز عادل 1.15.",
+      "ai_score": 80.9,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.15
+     },
+     {
+      "label": "هانديكاب Al Masry SC +1.5",
+      "prob": 83.2,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.12 مقابل 0.91. رأي الذكاء: ممتاز (79.8/100)، مخاطرة منخفضة، أودز عادل 1.2.",
+      "ai_score": 79.8,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.2
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 85.1,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.03، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: ممتاز (79.1/100)، مخاطرة منخفضة، أودز عادل 1.18.",
+      "ai_score": 79.1,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.18
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 94.4,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.12 مقابل 0.91. رأي الذكاء: جيد (71.9/100)، مخاطرة منخفضة، أودز عادل 1.06.",
+      "ai_score": 71.9,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.06
+     },
+     {
+      "label": "هدف على الأقل من Modern Sport FC",
+      "prob": 67.5,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.12 مقابل 0.91. رأي الذكاء: جيد (65.5/100)، مخاطرة متوسطة، أودز عادل 1.48.",
+      "ai_score": 65.5,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.48
+     },
+     {
+      "label": "أقل من 2.5 هدف",
+      "prob": 66.8,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.03، والماتش شكله مقفول. رأي الذكاء: حذر (60.8/100)، مخاطرة متوسطة، أودز عادل 1.5.",
+      "ai_score": 60.8,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.5
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 59.7,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.12 مقابل 0.91. رأي الذكاء: حذر (59.7/100)، مخاطرة عالية، أودز عادل 1.68.",
+      "ai_score": 59.7,
+      "ai_verdict": "حذر",
+      "ai_risk": "عالية",
+      "fair_odds": 1.68
+     },
+     {
+      "label": "فرصة مزدوجة Modern Sport FC أو تعادل",
+      "prob": 70.7,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Al Masry SC بفرق 45. رأي الذكاء: حذر (58.7/100)، مخاطرة متوسطة، أودز عادل 1.41.",
+      "ai_score": 58.7,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.41
+     },
+     {
+      "label": "هدف على الأقل من Al Masry SC",
+      "prob": 59.7,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.12 مقابل 0.91. رأي الذكاء: حذر (58.3/100)، مخاطرة عالية، أودز عادل 1.68.",
+      "ai_score": 58.3,
+      "ai_verdict": "حذر",
+      "ai_risk": "عالية",
+      "fair_odds": 1.68
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 60.3,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.03، وخط 1.5 أأمن من 2.5. رأي الذكاء: ضعيف (54.3/100)، مخاطرة متوسطة، أودز عادل 1.66.",
+      "ai_score": 54.3,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.66
+     },
+     {
+      "label": "فرصة مزدوجة Al Masry SC أو تعادل",
+      "prob": 59.6,
+      "kind": "dc",
+      "reason": "بيغطي فوز الضيف أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Al Masry SC بفرق 45. رأي الذكاء: ضعيف (48.2/100)، مخاطرة عالية، أودز عادل 1.68.",
+      "ai_score": 48.2,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.68
+     }
+    ],
+    "bet": "هانديكاب Modern Sport FC +1.5",
+    "prob": 89.8,
+    "kind": "handicap",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 89.8%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (83.6/100)، مخاطرة منخفضة، أودز عادل 1.11."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "e0e722afc1a50c894b078b65cad1517c927d646b"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "Olympic El Qanah FC",
+    "away": "Suez Petrojet",
+    "choices": [
+     {
+      "label": "هانديكاب Olympic El Qanah FC +1.5",
+      "prob": 90.5,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.34 مقابل 0.96. رأي الذكاء: ممتاز (82.7/100)، مخاطرة منخفضة، أودز عادل 1.1.",
+      "ai_score": 82.7,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.1
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 89.9,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.34 مقابل 0.96. رأي الذكاء: ممتاز (81.6/100)، مخاطرة منخفضة، أودز عادل 1.11.",
+      "ai_score": 81.6,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.11
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 91.7,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.34 مقابل 0.96. رأي الذكاء: ممتاز (77.9/100)، مخاطرة منخفضة، أودز عادل 1.09.",
+      "ai_score": 77.9,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.09
+     },
+     {
+      "label": "هانديكاب Suez Petrojet +1.5",
+      "prob": 78.7,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.34 مقابل 0.96. رأي الذكاء: جيد (74.7/100)، مخاطرة منخفضة، أودز عادل 1.27.",
+      "ai_score": 74.7,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.27
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 80.1,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.29، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: جيد (74.1/100)، مخاطرة منخفضة، أودز عادل 1.25.",
+      "ai_score": 74.1,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.25
+     },
+     {
+      "label": "هدف على الأقل من Olympic El Qanah FC",
+      "prob": 73.8,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.34 مقابل 0.96. رأي الذكاء: جيد (72.0/100)، مخاطرة متوسطة، أودز عادل 1.36.",
+      "ai_score": 72.0,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.36
+     },
+     {
+      "label": "فرصة مزدوجة Olympic El Qanah FC أو تعادل",
+      "prob": 73.3,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Olympic El Qanah FC بفرق 15. رأي الذكاء: حذر (61.5/100)، مخاطرة متوسطة، أودز عادل 1.36.",
+      "ai_score": 61.5,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.36
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 66.8,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.29، وخط 1.5 أأمن من 2.5. رأي الذكاء: حذر (60.8/100)، مخاطرة متوسطة، أودز عادل 1.5.",
+      "ai_score": 60.8,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.5
+     },
+     {
+      "label": "هدف على الأقل من Suez Petrojet",
+      "prob": 61.5,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.34 مقابل 0.96. رأي الذكاء: حذر (59.5/100)، مخاطرة متوسطة، أودز عادل 1.63.",
+      "ai_score": 59.5,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.63
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 54.6,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.34 مقابل 0.96. رأي الذكاء: ضعيف (54.6/100)، مخاطرة عالية، أودز عادل 1.83.",
+      "ai_score": 54.6,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.83
+     },
+     {
+      "label": "أقل من 2.5 هدف",
+      "prob": 59.8,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.29، والماتش شكله مقفول. رأي الذكاء: ضعيف (53.8/100)، مخاطرة عالية، أودز عادل 1.67.",
+      "ai_score": 53.8,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.67
+     },
+     {
+      "label": "فوز Olympic El Qanah FC",
+      "prob": 45.5,
+      "kind": "win",
+      "reason": "الأهداف المتوقعة 1.34 مقابل 0.96. Elo أعلى عند Olympic El Qanah FC بفرق 15. رأي الذكاء: ضعيف (49.7/100)، مخاطرة عالية، أودز عادل 2.2.",
+      "ai_score": 49.7,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 2.2
+     }
+    ],
+    "bet": "هانديكاب Olympic El Qanah FC +1.5",
+    "prob": 90.5,
+    "kind": "handicap",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 90.5%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (82.7/100)، مخاطرة منخفضة، أودز عادل 1.1."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "f1cae7c75037ce0e8cd5294c796d96727e652ac5"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "Tala'ea El Gaish",
+    "away": "Ceramica Cleopatra",
+    "choices": [
+     {
+      "label": "هانديكاب Ceramica Cleopatra +1.5",
+      "prob": 86.8,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.11 مقابل 1.24. رأي الذكاء: ممتاز (83.4/100)، مخاطرة منخفضة، أودز عادل 1.15.",
+      "ai_score": 83.4,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.15
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 90.5,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.11 مقابل 1.24. رأي الذكاء: ممتاز (80.5/100)، مخاطرة منخفضة، أودز عادل 1.1.",
+      "ai_score": 80.5,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.1
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 91.0,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.11 مقابل 1.24. رأي الذكاء: ممتاز (79.4/100)، مخاطرة منخفضة، أودز عادل 1.1.",
+      "ai_score": 79.4,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.1
+     },
+     {
+      "label": "هانديكاب Tala'ea El Gaish +1.5",
+      "prob": 82.9,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.11 مقابل 1.24. رأي الذكاء: ممتاز (78.9/100)، مخاطرة منخفضة، أودز عادل 1.21.",
+      "ai_score": 78.9,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.21
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 78.8,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.35، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: جيد (72.8/100)، مخاطرة منخفضة، أودز عادل 1.27.",
+      "ai_score": 72.8,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.27
+     },
+     {
+      "label": "هدف على الأقل من Ceramica Cleopatra",
+      "prob": 71.0,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.11 مقابل 1.24. رأي الذكاء: جيد (69.6/100)، مخاطرة متوسطة، أودز عادل 1.41.",
+      "ai_score": 69.6,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.41
+     },
+     {
+      "label": "هدف على الأقل من Tala'ea El Gaish",
+      "prob": 67.2,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.11 مقابل 1.24. رأي الذكاء: جيد (65.2/100)، مخاطرة متوسطة، أودز عادل 1.49.",
+      "ai_score": 65.2,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.49
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 68.1,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.35، وخط 1.5 أأمن من 2.5. رأي الذكاء: حذر (62.1/100)، مخاطرة متوسطة، أودز عادل 1.47.",
+      "ai_score": 62.1,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.47
+     },
+     {
+      "label": "فرصة مزدوجة Ceramica Cleopatra أو تعادل",
+      "prob": 67.0,
+      "kind": "dc",
+      "reason": "بيغطي فوز الضيف أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Ceramica Cleopatra بفرق 47. رأي الذكاء: حذر (55.6/100)، مخاطرة متوسطة، أودز عادل 1.49.",
+      "ai_score": 55.6,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.49
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 52.3,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.11 مقابل 1.24. رأي الذكاء: ضعيف (52.3/100)، مخاطرة عالية، أودز عادل 1.91.",
+      "ai_score": 52.3,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.91
+     },
+     {
+      "label": "أقل من 2.5 هدف",
+      "prob": 58.2,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.35، والماتش شكله مقفول. رأي الذكاء: ضعيف (52.2/100)، مخاطرة عالية، أودز عادل 1.72.",
+      "ai_score": 52.2,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.72
+     },
+     {
+      "label": "فرصة مزدوجة Tala'ea El Gaish أو تعادل",
+      "prob": 60.9,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Ceramica Cleopatra بفرق 47. رأي الذكاء: ضعيف (48.9/100)، مخاطرة متوسطة، أودز عادل 1.64.",
+      "ai_score": 48.9,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.64
+     }
+    ],
+    "bet": "هانديكاب Ceramica Cleopatra +1.5",
+    "prob": 86.8,
+    "kind": "handicap",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 86.8%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (83.4/100)، مخاطرة منخفضة، أودز عادل 1.15."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "59ae4d8274bab72fb25f5e85170bc2e38e74e5b2"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "Wadi Degla FC",
+    "away": "Asyut Petroleum",
+    "choices": [
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 89.4,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.52 مقابل 0.96. رأي الذكاء: ممتاز (81.7/100)، مخاطرة منخفضة، أودز عادل 1.12.",
+      "ai_score": 81.7,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.12
+     },
+     {
+      "label": "هانديكاب Wadi Degla FC +1.5",
+      "prob": 91.6,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.52 مقابل 0.96. رأي الذكاء: ممتاز (80.4/100)، مخاطرة منخفضة، أودز عادل 1.09.",
+      "ai_score": 80.4,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.09
+     },
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 91.6,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.52 مقابل 0.96. رأي الذكاء: ممتاز (78.1/100)، مخاطرة منخفضة، أودز عادل 1.09.",
+      "ai_score": 78.1,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.09
+     },
+     {
+      "label": "هدف على الأقل من Wadi Degla FC",
+      "prob": 78.1,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.52 مقابل 0.96. رأي الذكاء: ممتاز (76.4/100)، مخاطرة منخفضة، أودز عادل 1.28.",
+      "ai_score": 76.4,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.28
+     },
+     {
+      "label": "هانديكاب Asyut Petroleum +1.5",
+      "prob": 74.4,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.52 مقابل 0.96. رأي الذكاء: جيد (70.4/100)، مخاطرة متوسطة، أودز عادل 1.34.",
+      "ai_score": 70.4,
+      "ai_verdict": "جيد",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.34
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 76.2,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.48، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: جيد (70.2/100)، مخاطرة منخفضة، أودز عادل 1.31.",
+      "ai_score": 70.2,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.31
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 70.8,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.48، وخط 1.5 أأمن من 2.5. رأي الذكاء: حذر (64.8/100)، مخاطرة متوسطة، أودز عادل 1.41.",
+      "ai_score": 64.8,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.41
+     },
+     {
+      "label": "فرصة مزدوجة Wadi Degla FC أو تعادل",
+      "prob": 76.0,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند Wadi Degla FC بفرق 24. رأي الذكاء: حذر (64.3/100)، مخاطرة منخفضة، أودز عادل 1.32.",
+      "ai_score": 64.3,
+      "ai_verdict": "حذر",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.32
+     },
+     {
+      "label": "هدف على الأقل من Asyut Petroleum",
+      "prob": 61.8,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.52 مقابل 0.96. رأي الذكاء: حذر (59.8/100)، مخاطرة متوسطة، أودز عادل 1.62.",
+      "ai_score": 59.8,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.62
+     },
+     {
+      "label": "فوز Wadi Degla FC",
+      "prob": 50.2,
+      "kind": "win",
+      "reason": "الأهداف المتوقعة 1.52 مقابل 0.96. Elo أعلى عند Wadi Degla FC بفرق 24. رأي الذكاء: ضعيف (54.5/100)، مخاطرة عالية، أودز عادل 1.99.",
+      "ai_score": 54.5,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.99
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 51.8,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.52 مقابل 0.96. رأي الذكاء: ضعيف (51.8/100)، مخاطرة عالية، أودز عادل 1.93.",
+      "ai_score": 51.8,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.93
+     },
+     {
+      "label": "أقل من 2.5 هدف",
+      "prob": 54.9,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.48، والماتش شكله مقفول. رأي الذكاء: ضعيف (48.9/100)، مخاطرة عالية، أودز عادل 1.82.",
+      "ai_score": 48.9,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.82
+     }
+    ],
+    "bet": "أقل من 4.5 هدف",
+    "prob": 89.4,
+    "kind": "goals",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 89.4%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (81.7/100)، مخاطرة منخفضة، أودز عادل 1.12."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "26bb6109f940d43d2c8e43005ff169bd03992f81"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:00",
+    "league": "الدوري المصري",
+    "league_key": "Egyptian Premier League",
+    "home": "ZED FC",
+    "away": "Smouha SC",
+    "choices": [
+     {
+      "label": "أكثر من 0.5 هدف",
+      "prob": 90.2,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.41 مقابل 0.91. رأي الذكاء: ممتاز (81.2/100)، مخاطرة منخفضة، أودز عادل 1.11.",
+      "ai_score": 81.2,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.11
+     },
+     {
+      "label": "هانديكاب ZED FC +1.5",
+      "prob": 91.7,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.41 مقابل 0.91. رأي الذكاء: ممتاز (80.4/100)، مخاطرة منخفضة، أودز عادل 1.09.",
+      "ai_score": 80.4,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.09
+     },
+     {
+      "label": "أقل من 4.5 هدف",
+      "prob": 91.4,
+      "kind": "goals",
+      "reason": "من توزيع الأهداف المتوقع 1.41 مقابل 0.91. رأي الذكاء: ممتاز (78.5/100)، مخاطرة منخفضة، أودز عادل 1.09.",
+      "ai_score": 78.5,
+      "ai_verdict": "ممتاز",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.09
+     },
+     {
+      "label": "هدف على الأقل من ZED FC",
+      "prob": 75.6,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.41 مقابل 0.91. رأي الذكاء: جيد (74.2/100)، مخاطرة منخفضة، أودز عادل 1.32.",
+      "ai_score": 74.2,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.32
+     },
+     {
+      "label": "أقل من 3.5 هدف",
+      "prob": 79.5,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.32، وخط 3.5 بيدي مساحة أمان. رأي الذكاء: جيد (73.5/100)، مخاطرة منخفضة، أودز عادل 1.26.",
+      "ai_score": 73.5,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.26
+     },
+     {
+      "label": "هانديكاب Smouha SC +1.5",
+      "prob": 76.3,
+      "kind": "handicap",
+      "reason": "من توزيع الأهداف المتوقع 1.41 مقابل 0.91. رأي الذكاء: جيد (72.3/100)، مخاطرة منخفضة، أودز عادل 1.31.",
+      "ai_score": 72.3,
+      "ai_verdict": "جيد",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.31
+     },
+     {
+      "label": "فرصة مزدوجة ZED FC أو تعادل",
+      "prob": 75.6,
+      "kind": "dc",
+      "reason": "بيغطي فوز صاحب الأرض أو التعادل، فهو أأمن من الفوز الصريح. Elo أعلى عند ZED FC بفرق 46. رأي الذكاء: حذر (64.2/100)، مخاطرة منخفضة، أودز عادل 1.32.",
+      "ai_score": 64.2,
+      "ai_verdict": "حذر",
+      "ai_risk": "منخفضة",
+      "fair_odds": 1.32
+     },
+     {
+      "label": "أكثر من 1.5 هدف",
+      "prob": 67.4,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.32، وخط 1.5 أأمن من 2.5. رأي الذكاء: حذر (61.4/100)، مخاطرة متوسطة، أودز عادل 1.48.",
+      "ai_score": 61.4,
+      "ai_verdict": "حذر",
+      "ai_risk": "متوسطة",
+      "fair_odds": 1.48
+     },
+     {
+      "label": "هدف على الأقل من Smouha SC",
+      "prob": 59.9,
+      "kind": "team_goals",
+      "reason": "من توزيع الأهداف المتوقع 1.41 مقابل 0.91. رأي الذكاء: حذر (57.9/100)، مخاطرة عالية، أودز عادل 1.67.",
+      "ai_score": 57.9,
+      "ai_verdict": "حذر",
+      "ai_risk": "عالية",
+      "fair_odds": 1.67
+     },
+     {
+      "label": "الفريقان يسجلان: لا",
+      "prob": 54.7,
+      "kind": "btts",
+      "reason": "من توزيع الأهداف المتوقع 1.41 مقابل 0.91. رأي الذكاء: ضعيف (54.7/100)، مخاطرة عالية، أودز عادل 1.83.",
+      "ai_score": 54.7,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.83
+     },
+     {
+      "label": "فوز ZED FC",
+      "prob": 48.5,
+      "kind": "win",
+      "reason": "الأهداف المتوقعة 1.41 مقابل 0.91. Elo أعلى عند ZED FC بفرق 46. رأي الذكاء: ضعيف (53.1/100)، مخاطرة عالية، أودز عادل 2.06.",
+      "ai_score": 53.1,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 2.06
+     },
+     {
+      "label": "أقل من 2.5 هدف",
+      "prob": 59.0,
+      "kind": "goals",
+      "reason": "مجموع الأهداف المتوقعة 2.32، والماتش شكله مقفول. رأي الذكاء: ضعيف (53.0/100)، مخاطرة عالية، أودز عادل 1.69.",
+      "ai_score": 53.0,
+      "ai_verdict": "ضعيف",
+      "ai_risk": "عالية",
+      "fair_odds": 1.69
+     }
+    ],
+    "bet": "أكثر من 0.5 هدف",
+    "prob": 90.2,
+    "kind": "goals",
+    "status": "مراجعة",
+    "cls": "review",
+    "reasons": [
+     "المصدر مسمى: PITCHAPI",
+     "الحساب من أهداف الفريقين في النتائج التاريخية",
+     "أعلى اختيار 90.2%، وحد الأمان عندنا 85%",
+     "رأي الذكاء في الاختيار الأول: ممتاز (81.2/100)، مخاطرة منخفضة، أودز عادل 1.11."
+    ],
+    "risk": "التشكيل غير مؤكد",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "data/cards_simple.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "cecf7cdc756cdb7f2d3e53ec089d560ac2768836"
    }
   ],
   "data/predictions_next_year.json": [
@@ -16337,10 +18340,880 @@
     "_source_file": "data/predictions_next_year.json",
     "_archived_at": "2026-12-29T00:13:22+02:00",
     "_archive_hash": "b9efdd45dc939cbf15df1e9a068e9cc4fa3ab862"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "Modern Sport FC",
+    "away": "Al Masry SC",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-0",
+    "confidence": 43.8,
+    "probabilities": {
+     "home": 43.8,
+     "draw": 28.5,
+     "away": 27.7,
+     "over_1_5": 64.9,
+     "over_2_5": 38.1,
+     "under_3_5": 81.6,
+     "btts": 44.0
+    },
+    "lambda": {
+     "home": 1.269,
+     "away": 0.947
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1565.6
+    },
+    "highest_model_prob": {
+     "label": "Under 3.5",
+     "probability": 81.6
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Modern Sport FC بنسبة 43.8%",
+      "reason": "Elo Modern Sport FC 1500 مقابل Al Masry SC 1566"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.27 - 0.95، Over 2.5 بنسبة 38.1%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/0.8، دفاع 1.0/0.847",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 81.6% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "98224b09b09ca19cfe96a9e54afc5b033e378bdb"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "Olympic El Qanah FC",
+    "away": "Suez Petrojet",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.0,
+    "probabilities": {
+     "home": 48.0,
+     "draw": 25.0,
+     "away": 27.0,
+     "over_1_5": 75.2,
+     "over_2_5": 50.7,
+     "under_3_5": 71.4,
+     "btts": 53.5
+    },
+    "lambda": {
+     "home": 1.582,
+     "away": 1.121
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 75.2
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Olympic El Qanah FC بنسبة 48.0%",
+      "reason": "Elo Olympic El Qanah FC 1500 مقابل Suez Petrojet 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "52406d2e917352ee7f772619773583986fb1fff6"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "Tala'ea El Gaish",
+    "away": "Ceramica Cleopatra",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.6,
+    "probabilities": {
+     "home": 48.6,
+     "draw": 24.6,
+     "away": 26.8,
+     "over_1_5": 76.4,
+     "over_2_5": 52.4,
+     "under_3_5": 69.8,
+     "btts": 54.8
+    },
+    "lambda": {
+     "home": 1.628,
+     "away": 1.146
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1531.4
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 76.4
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Tala'ea El Gaish بنسبة 48.6%",
+      "reason": "Elo Tala'ea El Gaish 1500 مقابل Ceramica Cleopatra 1531"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.63 - 1.15، Over 2.5 بنسبة 52.4%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/0.996، دفاع 1.0/1.056",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "e81f9ca7e961f8d913a8150e1b468f82b3e1f31a"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "Wadi Degla FC",
+    "away": "Asyut Petroleum",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.0,
+    "probabilities": {
+     "home": 48.0,
+     "draw": 25.0,
+     "away": 27.0,
+     "over_1_5": 75.2,
+     "over_2_5": 50.7,
+     "under_3_5": 71.4,
+     "btts": 53.5
+    },
+    "lambda": {
+     "home": 1.582,
+     "away": 1.121
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 75.2
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Wadi Degla FC بنسبة 48.0%",
+      "reason": "Elo Wadi Degla FC 1500 مقابل Asyut Petroleum 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "e74c064781618177396b2685d175e1c59bc3747a"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:00",
+    "league": "الدوري المصري",
+    "league_raw": "الدوري المصري",
+    "home": "ZED FC",
+    "away": "Smouha SC",
+    "source": "pitchapi league l_46aZMC",
+    "source_file": "data/fixtures_live.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-0",
+    "confidence": 55.6,
+    "probabilities": {
+     "home": 55.6,
+     "draw": 26.7,
+     "away": 17.7,
+     "over_1_5": 63.4,
+     "over_2_5": 36.5,
+     "under_3_5": 82.9,
+     "btts": 38.4
+    },
+    "lambda": {
+     "home": 1.459,
+     "away": 0.694
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1469.5
+    },
+    "highest_model_prob": {
+     "label": "Under 3.5",
+     "probability": 82.9
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز ZED FC بنسبة 55.6%",
+      "reason": "Elo ZED FC 1500 مقابل Smouha SC 1470"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.46 - 0.69، Over 2.5 بنسبة 36.5%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/0.635، دفاع 1.0/0.899",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/fixtures_live.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 82.9% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "922f23f668756be7fef2dd91241f12dc535c88bc"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "Modern Sport FC",
+    "away": "Al Masry SC",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-0",
+    "confidence": 43.8,
+    "probabilities": {
+     "home": 43.8,
+     "draw": 28.5,
+     "away": 27.7,
+     "over_1_5": 64.9,
+     "over_2_5": 38.1,
+     "under_3_5": 81.6,
+     "btts": 44.0
+    },
+    "lambda": {
+     "home": 1.269,
+     "away": 0.947
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1565.6
+    },
+    "highest_model_prob": {
+     "label": "Under 3.5",
+     "probability": 81.6
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Modern Sport FC بنسبة 43.8%",
+      "reason": "Elo Modern Sport FC 1500 مقابل Al Masry SC 1566"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.27 - 0.95، Over 2.5 بنسبة 38.1%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/0.8، دفاع 1.0/0.847",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 81.6% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "4ac10865ee27efaf72fb76f400d5d2a911a799fe"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "17:00",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "Olympic El Qanah FC",
+    "away": "Suez Petrojet",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.0,
+    "probabilities": {
+     "home": 48.0,
+     "draw": 25.0,
+     "away": 27.0,
+     "over_1_5": 75.2,
+     "over_2_5": 50.7,
+     "under_3_5": 71.4,
+     "btts": 53.5
+    },
+    "lambda": {
+     "home": 1.582,
+     "away": 1.121
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 75.2
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Olympic El Qanah FC بنسبة 48.0%",
+      "reason": "Elo Olympic El Qanah FC 1500 مقابل Suez Petrojet 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "1821508163ef3de8d57e948abc8ddfa8917c54a8"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "Tala'ea El Gaish",
+    "away": "Ceramica Cleopatra",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.6,
+    "probabilities": {
+     "home": 48.6,
+     "draw": 24.6,
+     "away": 26.8,
+     "over_1_5": 76.4,
+     "over_2_5": 52.4,
+     "under_3_5": 69.8,
+     "btts": 54.8
+    },
+    "lambda": {
+     "home": 1.628,
+     "away": 1.146
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1531.4
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 76.4
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Tala'ea El Gaish بنسبة 48.6%",
+      "reason": "Elo Tala'ea El Gaish 1500 مقابل Ceramica Cleopatra 1531"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.63 - 1.15، Over 2.5 بنسبة 52.4%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/0.996، دفاع 1.0/1.056",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "ed41139d5ee9906a22098d731b9fd7af09f74998"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "Wadi Degla FC",
+    "away": "Asyut Petroleum",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-1",
+    "confidence": 48.0,
+    "probabilities": {
+     "home": 48.0,
+     "draw": 25.0,
+     "away": 27.0,
+     "over_1_5": 75.2,
+     "over_2_5": 50.7,
+     "under_3_5": 71.4,
+     "btts": 53.5
+    },
+    "lambda": {
+     "home": 1.582,
+     "away": 1.121
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1500.0
+    },
+    "highest_model_prob": {
+     "label": "Over 1.5",
+     "probability": 75.2
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Wadi Degla FC بنسبة 48.0%",
+      "reason": "Elo Wadi Degla FC 1500 مقابل Asyut Petroleum 1500"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "6f99fa461c0b0098cb12fe99b9087789c6dd1025"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "",
+    "league": "غير معروف - NEED_SOURCE",
+    "league_raw": "",
+    "home": "ZED FC",
+    "away": "Smouha SC",
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "source_file": "data/prediction_archive_v2.json",
+    "source_status": "VERIFIED_SOURCE",
+    "verified": true,
+    "evidence": "",
+    "lineup_confirmed": false,
+    "lineups": "غير مؤكدة",
+    "corners": "غير متاح",
+    "prediction": "1-0",
+    "confidence": 55.6,
+    "probabilities": {
+     "home": 55.6,
+     "draw": 26.7,
+     "away": 17.7,
+     "over_1_5": 63.4,
+     "over_2_5": 36.5,
+     "under_3_5": 82.9,
+     "btts": 38.4
+    },
+    "lambda": {
+     "home": 1.459,
+     "away": 0.694
+    },
+    "elo": {
+     "home": 1500.0,
+     "away": 1469.5
+    },
+    "highest_model_prob": {
+     "label": "Under 3.5",
+     "probability": 82.9
+    },
+    "decision": "ABSTAIN",
+    "reason": "locked_settled=0; no_real_odds",
+    "news": [],
+    "opinions": [
+     {
+      "agent": "سيجما",
+      "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز ZED FC بنسبة 55.6%",
+      "reason": "Elo ZED FC 1500 مقابل Smouha SC 1470"
+     },
+     {
+      "agent": "بواسون",
+      "text": "Lambda 1.46 - 0.69، Over 2.5 بنسبة 36.5%",
+      "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+     },
+     {
+      "agent": "هجوم ودفاع",
+      "text": "هجوم 1.0/0.635، دفاع 1.0/0.899",
+      "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+     },
+     {
+      "agent": "الداتا",
+      "text": "المصدر data/prediction_archive_v2.json، موثق",
+      "reason": "حالة المصدر: VERIFIED_SOURCE"
+     },
+     {
+      "agent": "الأخبار",
+      "text": "SOURCE_MISSING",
+      "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+     },
+     {
+      "agent": "جمهور وصحافة وسوشيال",
+      "text": "SOURCE_MISSING",
+      "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+     },
+     {
+      "agent": "النموذج",
+      "text": "ABSTAIN",
+      "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+     },
+     {
+      "agent": "البرنامج",
+      "text": "ABSTAIN",
+      "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 82.9% | locked_settled=0; no_real_odds"
+     }
+    ],
+    "_source_file": "data/predictions_next_year.json",
+    "_archived_at": "2026-12-30T01:19:19+02:00",
+    "_archive_hash": "1018d8330dfd47668418d6e4f5d1eef792e73edc"
    }
   ]
  },
- "updated_at": "2026-12-29T19:03:05+02:00",
- "today": "2026-12-29",
- "total_rows": 527
+ "updated_at": "2026-12-30T01:19:19+02:00",
+ "today": "2026-12-30",
+ "total_rows": 573
 }

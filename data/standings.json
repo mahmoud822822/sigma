@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T17:04:38.292323+00:00",
+ "generated_at": "2026-12-29T23:20:35.012827+00:00",
  "season": 2026,
  "leagues": {
   "English Premier League": {
    "source": "espn:eng.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -25,30 +25,43 @@
      "rank": 2,
      "team": "Manchester City",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-     "played": 17,
+     "played": 18,
      "wins": 10,
-     "draws": 4,
+     "draws": 5,
      "losses": 3,
      "gf": 34,
      "ga": 22,
      "gd": 12,
-     "points": 34
+     "points": 35
     },
     {
      "rank": 3,
      "team": "Brighton & Hove Albion",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-     "played": 17,
+     "played": 18,
      "wins": 10,
-     "draws": 3,
+     "draws": 4,
      "losses": 4,
-     "gf": 36,
-     "ga": 11,
+     "gf": 37,
+     "ga": 12,
      "gd": 25,
-     "points": 33
+     "points": 34
     },
     {
      "rank": 4,
+     "team": "Leeds United",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+     "played": 18,
+     "wins": 8,
+     "draws": 6,
+     "losses": 4,
+     "gf": 27,
+     "ga": 14,
+     "gd": 13,
+     "points": 30
+    },
+    {
+     "rank": 5,
      "team": "Liverpool",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
      "played": 17,
@@ -61,7 +74,7 @@
      "points": 30
     },
     {
-     "rank": 5,
+     "rank": 6,
      "team": "Aston Villa",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
      "played": 17,
@@ -72,19 +85,6 @@
      "ga": 23,
      "gd": 8,
      "points": 28
-    },
-    {
-     "rank": 6,
-     "team": "Leeds United",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-     "played": 17,
-     "wins": 7,
-     "draws": 6,
-     "losses": 4,
-     "gf": 22,
-     "ga": 14,
-     "gd": 8,
-     "points": 27
     },
     {
      "rank": 7,
@@ -114,19 +114,6 @@
     },
     {
      "rank": 9,
-     "team": "Hull City",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-     "played": 17,
-     "wins": 6,
-     "draws": 7,
-     "losses": 4,
-     "gf": 23,
-     "ga": 17,
-     "gd": 6,
-     "points": 25
-    },
-    {
-     "rank": 10,
      "team": "Newcastle United",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
      "played": 17,
@@ -139,17 +126,30 @@
      "points": 25
     },
     {
+     "rank": 10,
+     "team": "Hull City",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+     "played": 18,
+     "wins": 6,
+     "draws": 7,
+     "losses": 5,
+     "gf": 23,
+     "ga": 22,
+     "gd": 1,
+     "points": 25
+    },
+    {
      "rank": 11,
      "team": "Tottenham Hotspur",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-     "played": 17,
+     "played": 18,
      "wins": 6,
-     "draws": 5,
+     "draws": 6,
      "losses": 6,
-     "gf": 18,
-     "ga": 17,
+     "gf": 19,
+     "ga": 18,
      "gd": 1,
-     "points": 23
+     "points": 24
     },
     {
      "rank": 12,
@@ -166,6 +166,19 @@
     },
     {
      "rank": 13,
+     "team": "Everton",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+     "played": 18,
+     "wins": 4,
+     "draws": 7,
+     "losses": 7,
+     "gf": 18,
+     "ga": 25,
+     "gd": -7,
+     "points": 19
+    },
+    {
+     "rank": 14,
      "team": "Nottingham Forest",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
      "played": 17,
@@ -175,19 +188,6 @@
      "gf": 17,
      "ga": 23,
      "gd": -6,
-     "points": 18
-    },
-    {
-     "rank": 14,
-     "team": "Everton",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-     "played": 17,
-     "wins": 4,
-     "draws": 6,
-     "losses": 7,
-     "gf": 18,
-     "ga": 25,
-     "gd": -7,
      "points": 18
     },
     {
@@ -273,327 +273,327 @@
   "English Championship": {
    "source": "espn:eng.2",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
      "rank": 1,
      "team": "Middlesbrough",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-     "played": 23,
-     "wins": 13,
+     "played": 24,
+     "wins": 14,
      "draws": 6,
      "losses": 4,
-     "gf": 41,
-     "ga": 25,
-     "gd": 16,
-     "points": 45
+     "gf": 44,
+     "ga": 27,
+     "gd": 17,
+     "points": 48
     },
     {
      "rank": 2,
+     "team": "Stoke City",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+     "played": 24,
+     "wins": 14,
+     "draws": 3,
+     "losses": 7,
+     "gf": 36,
+     "ga": 27,
+     "gd": 9,
+     "points": 45
+    },
+    {
+     "rank": 3,
      "team": "Wolverhampton Wanderers",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-     "played": 23,
+     "played": 24,
      "wins": 12,
-     "draws": 7,
+     "draws": 8,
      "losses": 4,
      "gf": 40,
      "ga": 26,
      "gd": 14,
-     "points": 43
-    },
-    {
-     "rank": 3,
-     "team": "West Bromwich Albion",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
-     "played": 23,
-     "wins": 12,
-     "draws": 7,
-     "losses": 4,
-     "gf": 34,
-     "ga": 20,
-     "gd": 14,
-     "points": 43
+     "points": 44
     },
     {
      "rank": 4,
-     "team": "Stoke City",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-     "played": 23,
-     "wins": 13,
-     "draws": 3,
-     "losses": 7,
-     "gf": 33,
-     "ga": 27,
-     "gd": 6,
-     "points": 42
+     "team": "West Bromwich Albion",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+     "played": 24,
+     "wins": 12,
+     "draws": 7,
+     "losses": 5,
+     "gf": 34,
+     "ga": 26,
+     "gd": 8,
+     "points": 43
     },
     {
      "rank": 5,
      "team": "Birmingham City",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
-     "played": 23,
+     "played": 24,
      "wins": 11,
      "draws": 6,
-     "losses": 6,
-     "gf": 39,
-     "ga": 26,
-     "gd": 13,
+     "losses": 7,
+     "gf": 42,
+     "ga": 30,
+     "gd": 12,
      "points": 39
     },
     {
      "rank": 6,
-     "team": "Swansea City",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-     "played": 23,
+     "team": "West Ham United",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+     "played": 24,
      "wins": 10,
-     "draws": 6,
-     "losses": 7,
-     "gf": 37,
-     "ga": 30,
-     "gd": 7,
-     "points": 36
+     "draws": 8,
+     "losses": 6,
+     "gf": 48,
+     "ga": 29,
+     "gd": 19,
+     "points": 38
     },
     {
      "rank": 7,
-     "team": "West Ham United",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-     "played": 23,
-     "wins": 9,
-     "draws": 8,
-     "losses": 6,
-     "gf": 45,
-     "ga": 29,
-     "gd": 16,
-     "points": 35
+     "team": "Swansea City",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+     "played": 24,
+     "wins": 10,
+     "draws": 7,
+     "losses": 7,
+     "gf": 39,
+     "ga": 32,
+     "gd": 7,
+     "points": 37
     },
     {
      "rank": 8,
-     "team": "Southampton",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-     "played": 23,
-     "wins": 11,
+     "team": "Norwich City",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+     "played": 24,
+     "wins": 10,
      "draws": 6,
-     "losses": 6,
-     "gf": 41,
-     "ga": 29,
+     "losses": 8,
+     "gf": 46,
+     "ga": 34,
      "gd": 12,
-     "points": 35
+     "points": 36
     },
     {
      "rank": 9,
      "team": "Sheffield United",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-     "played": 23,
+     "played": 24,
      "wins": 9,
-     "draws": 8,
+     "draws": 9,
      "losses": 6,
-     "gf": 34,
-     "ga": 26,
+     "gf": 36,
+     "ga": 28,
      "gd": 8,
-     "points": 35
+     "points": 36
     },
     {
      "rank": 10,
-     "team": "Wrexham",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-     "played": 23,
-     "wins": 9,
-     "draws": 8,
-     "losses": 6,
-     "gf": 28,
-     "ga": 25,
-     "gd": 3,
+     "team": "Southampton",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+     "played": 24,
+     "wins": 11,
+     "draws": 6,
+     "losses": 7,
+     "gf": 41,
+     "ga": 32,
+     "gd": 9,
      "points": 35
     },
     {
      "rank": 11,
-     "team": "Norwich City",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-     "played": 23,
+     "team": "Wrexham",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+     "played": 24,
      "wins": 9,
-     "draws": 6,
-     "losses": 8,
-     "gf": 45,
-     "ga": 34,
-     "gd": 11,
-     "points": 33
+     "draws": 8,
+     "losses": 7,
+     "gf": 28,
+     "ga": 26,
+     "gd": 2,
+     "points": 35
     },
     {
      "rank": 12,
      "team": "Queens Park Rangers",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-     "played": 23,
+     "played": 24,
      "wins": 8,
-     "draws": 9,
+     "draws": 10,
      "losses": 6,
-     "gf": 32,
-     "ga": 27,
+     "gf": 34,
+     "ga": 29,
      "gd": 5,
-     "points": 33
+     "points": 34
     },
     {
      "rank": 13,
      "team": "Bolton Wanderers",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-     "played": 23,
+     "played": 24,
      "wins": 10,
      "draws": 3,
-     "losses": 10,
-     "gf": 36,
-     "ga": 41,
-     "gd": -5,
+     "losses": 11,
+     "gf": 38,
+     "ga": 44,
+     "gd": -6,
      "points": 33
     },
     {
      "rank": 14,
-     "team": "Portsmouth",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-     "played": 23,
-     "wins": 8,
-     "draws": 6,
-     "losses": 9,
-     "gf": 27,
-     "ga": 28,
-     "gd": -1,
-     "points": 30
+     "team": "Blackburn Rovers",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+     "played": 24,
+     "wins": 9,
+     "draws": 5,
+     "losses": 10,
+     "gf": 32,
+     "ga": 36,
+     "gd": -4,
+     "points": 32
     },
     {
      "rank": 15,
-     "team": "Blackburn Rovers",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-     "played": 23,
+     "team": "Cardiff City",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+     "played": 24,
      "wins": 8,
-     "draws": 5,
-     "losses": 10,
-     "gf": 31,
-     "ga": 36,
-     "gd": -5,
-     "points": 29
+     "draws": 7,
+     "losses": 9,
+     "gf": 44,
+     "ga": 45,
+     "gd": -1,
+     "points": 31
     },
     {
      "rank": 16,
-     "team": "Cardiff City",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-     "played": 23,
-     "wins": 7,
-     "draws": 7,
-     "losses": 9,
-     "gf": 40,
-     "ga": 42,
-     "gd": -2,
-     "points": 28
+     "team": "Millwall",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+     "played": 24,
+     "wins": 8,
+     "draws": 6,
+     "losses": 10,
+     "gf": 35,
+     "ga": 38,
+     "gd": -3,
+     "points": 30
     },
     {
      "rank": 17,
-     "team": "Charlton Athletic",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-     "played": 23,
-     "wins": 7,
-     "draws": 7,
-     "losses": 9,
-     "gf": 24,
+     "team": "Portsmouth",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+     "played": 24,
+     "wins": 8,
+     "draws": 6,
+     "losses": 10,
+     "gf": 29,
      "ga": 32,
-     "gd": -8,
-     "points": 28
+     "gd": -3,
+     "points": 30
     },
     {
      "rank": 18,
-     "team": "Millwall",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-     "played": 23,
+     "team": "Charlton Athletic",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+     "played": 24,
      "wins": 7,
-     "draws": 6,
+     "draws": 7,
      "losses": 10,
-     "gf": 31,
-     "ga": 36,
-     "gd": -5,
-     "points": 27
+     "gf": 24,
+     "ga": 33,
+     "gd": -9,
+     "points": 28
     },
     {
      "rank": 19,
-     "team": "Lincoln City",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-     "played": 23,
-     "wins": 5,
-     "draws": 7,
-     "losses": 11,
-     "gf": 22,
-     "ga": 37,
-     "gd": -15,
-     "points": 22
-    },
-    {
-     "rank": 20,
      "team": "Watford",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-     "played": 23,
+     "played": 24,
      "wins": 5,
-     "draws": 6,
+     "draws": 7,
      "losses": 12,
      "gf": 26,
      "ga": 42,
      "gd": -16,
-     "points": 21
+     "points": 22
+    },
+    {
+     "rank": 20,
+     "team": "Lincoln City",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+     "played": 24,
+     "wins": 5,
+     "draws": 7,
+     "losses": 12,
+     "gf": 22,
+     "ga": 38,
+     "gd": -16,
+     "points": 22
     },
     {
      "rank": 21,
      "team": "Derby County",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-     "played": 23,
+     "played": 24,
      "wins": 4,
-     "draws": 8,
+     "draws": 9,
      "losses": 11,
-     "gf": 21,
-     "ga": 38,
+     "gf": 23,
+     "ga": 40,
      "gd": -17,
-     "points": 20
+     "points": 21
     },
     {
      "rank": 22,
-     "team": "Bristol City",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-     "played": 23,
-     "wins": 5,
-     "draws": 5,
-     "losses": 13,
-     "gf": 21,
-     "ga": 42,
-     "gd": -21,
+     "team": "Burnley",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+     "played": 24,
+     "wins": 3,
+     "draws": 11,
+     "losses": 10,
+     "gf": 32,
+     "ga": 45,
+     "gd": -13,
      "points": 20
     },
     {
      "rank": 23,
-     "team": "Burnley",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-     "played": 23,
-     "wins": 2,
-     "draws": 11,
-     "losses": 10,
-     "gf": 31,
+     "team": "Bristol City",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+     "played": 24,
+     "wins": 5,
+     "draws": 5,
+     "losses": 14,
+     "gf": 21,
      "ga": 45,
-     "gd": -14,
-     "points": 17
+     "gd": -24,
+     "points": 20
     },
     {
      "rank": 24,
      "team": "Preston North End",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-     "played": 23,
-     "wins": 3,
+     "played": 24,
+     "wins": 4,
      "draws": 7,
      "losses": 13,
-     "gf": 23,
+     "gf": 29,
      "ga": 39,
-     "gd": -16,
-     "points": 16
+     "gd": -10,
+     "points": 19
     }
    ]
   },
   "Spanish La Liga": {
    "source": "espn:esp.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -861,7 +861,7 @@
   "Italian Serie A": {
    "source": "espn:ita.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -1129,7 +1129,7 @@
   "German Bundesliga": {
    "source": "espn:ger.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -1371,7 +1371,7 @@
   "German 2. Bundesliga": {
    "source": "espn:ger.2",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -1613,7 +1613,7 @@
   "French Ligue 1": {
    "source": "espn:fra.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -1855,7 +1855,7 @@
   "Dutch Eredivisie": {
    "source": "espn:ned.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -2097,7 +2097,7 @@
   "Portuguese Primeira Liga": {
    "source": "espn:por.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -2117,26 +2117,26 @@
      "rank": 2,
      "team": "Benfica",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-     "played": 15,
-     "wins": 13,
+     "played": 16,
+     "wins": 14,
      "draws": 1,
      "losses": 1,
-     "gf": 46,
-     "ga": 14,
-     "gd": 32,
-     "points": 40
+     "gf": 49,
+     "ga": 15,
+     "gd": 34,
+     "points": 43
     },
     {
      "rank": 3,
      "team": "Sporting CP",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-     "played": 15,
+     "played": 16,
      "wins": 10,
      "draws": 3,
-     "losses": 2,
-     "gf": 34,
-     "ga": 16,
-     "gd": 18,
+     "losses": 3,
+     "gf": 35,
+     "ga": 19,
+     "gd": 16,
      "points": 33
     },
     {
@@ -2221,14 +2221,14 @@
      "rank": 10,
      "team": "FC Famalicao",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
-     "played": 15,
+     "played": 16,
      "wins": 4,
-     "draws": 5,
+     "draws": 6,
      "losses": 6,
-     "gf": 23,
-     "ga": 25,
+     "gf": 25,
+     "ga": 27,
      "gd": -2,
-     "points": 17
+     "points": 18
     },
     {
      "rank": 11,
@@ -2284,6 +2284,19 @@
     },
     {
      "rank": 15,
+     "team": "Casa Pia",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+     "played": 16,
+     "wins": 2,
+     "draws": 6,
+     "losses": 8,
+     "gf": 12,
+     "ga": 27,
+     "gd": -15,
+     "points": 12
+    },
+    {
+     "rank": 16,
      "team": "Rio Ave",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
      "played": 15,
@@ -2294,19 +2307,6 @@
      "ga": 32,
      "gd": -17,
      "points": 12
-    },
-    {
-     "rank": 16,
-     "team": "Casa Pia",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
-     "played": 15,
-     "wins": 2,
-     "draws": 5,
-     "losses": 8,
-     "gf": 10,
-     "ga": 25,
-     "gd": -15,
-     "points": 11
     },
     {
      "rank": 17,
@@ -2339,7 +2339,7 @@
   "Turkish Super Lig": {
    "source": "espn:tur.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -2581,7 +2581,7 @@
   "Saudi Pro League": {
    "source": "espn:ksa.1",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -2823,7 +2823,7 @@
   "Egyptian Premier League": {
    "source": "pitchapi-computed:l_46aZMC",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -2879,6 +2879,19 @@
      "rank": 4
     },
     {
+     "team": "Modern Sport FC",
+     "played": 13,
+     "wins": 6,
+     "draws": 4,
+     "losses": 3,
+     "gf": 16,
+     "ga": 11,
+     "gd": 5,
+     "points": 22,
+     "badge": "https://cdn.pitchapi.dev/images/teams/84b26990585037992ca28e7bb66cd73a35fd0fa1992566fb70e1943ff760eafc.webp",
+     "rank": 5
+    },
+    {
      "team": "Al Ittihad Alexandria",
      "played": 13,
      "wins": 6,
@@ -2889,20 +2902,20 @@
      "gd": 4,
      "points": 22,
      "badge": "https://cdn.pitchapi.dev/images/teams/f414533f944c879ad45e32ef4d0a9b34c0d5f3ee83dfe66011498d2e45a960e4.webp",
-     "rank": 5
+     "rank": 6
     },
     {
-     "team": "Modern Sport FC",
-     "played": 12,
+     "team": "ZED FC",
+     "played": 13,
      "wins": 6,
      "draws": 3,
-     "losses": 3,
-     "gf": 16,
-     "ga": 11,
-     "gd": 5,
+     "losses": 4,
+     "gf": 17,
+     "ga": 14,
+     "gd": 3,
      "points": 21,
-     "badge": "https://cdn.pitchapi.dev/images/teams/84b26990585037992ca28e7bb66cd73a35fd0fa1992566fb70e1943ff760eafc.webp",
-     "rank": 6
+     "badge": "https://cdn.pitchapi.dev/images/teams/1a412cd1cc495fb6244a811548cd0578a21459751794b51b5cd05b3cc67c943e.webp",
+     "rank": 7
     },
     {
      "team": "Al Sharkeyah-ENPPI",
@@ -2915,7 +2928,7 @@
      "gd": -1,
      "points": 20,
      "badge": "https://cdn.pitchapi.dev/images/teams/c96ae0fcb8b3579444bc80fa282c7fdf88b40ca3f2bc9ee5e341355f00351a7c.webp",
-     "rank": 7
+     "rank": 8
     },
     {
      "team": "Al Mokawloon Al Arab",
@@ -2928,31 +2941,18 @@
      "gd": 3,
      "points": 19,
      "badge": "https://cdn.pitchapi.dev/images/teams/410e6a5d5c9ce4d52cc63e80903366a5738151f2d31fe5c7d3a1dffcb546fb02.webp",
-     "rank": 8
-    },
-    {
-     "team": "ZED FC",
-     "played": 12,
-     "wins": 5,
-     "draws": 3,
-     "losses": 4,
-     "gf": 16,
-     "ga": 14,
-     "gd": 2,
-     "points": 18,
-     "badge": "https://cdn.pitchapi.dev/images/teams/1a412cd1cc495fb6244a811548cd0578a21459751794b51b5cd05b3cc67c943e.webp",
      "rank": 9
     },
     {
      "team": "Al Masry SC",
-     "played": 12,
+     "played": 13,
      "wins": 4,
-     "draws": 5,
+     "draws": 6,
      "losses": 3,
      "gf": 18,
      "ga": 15,
      "gd": 3,
-     "points": 17,
+     "points": 18,
      "badge": "https://cdn.pitchapi.dev/images/teams/8b65cc2fda19f1662b7ec2a92ad232daa37c0a155747f7a51133041b3eb4efda.webp",
      "rank": 10
     },
@@ -2971,13 +2971,13 @@
     },
     {
      "team": "Smouha SC",
-     "played": 12,
+     "played": 13,
      "wins": 4,
      "draws": 4,
-     "losses": 4,
+     "losses": 5,
      "gf": 7,
-     "ga": 7,
-     "gd": 0,
+     "ga": 8,
+     "gd": -1,
      "points": 16,
      "badge": "https://cdn.pitchapi.dev/images/teams/9c9fbf8e0acd874bbbcbf213e97468966def00ca75c9c90776c4b0b8279cb173.webp",
      "rank": 12
@@ -3091,7 +3091,7 @@
   "UEFA Champions League": {
    "source": "espn:uefa.champions",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {
@@ -3567,7 +3567,7 @@
   "UEFA Europa League": {
    "source": "espn:uefa.europa",
    "season": 2026,
-   "fetched_at": "2026-12-29T17:04:38.292323+00:00",
+   "fetched_at": "2026-12-29T23:20:35.012827+00:00",
    "stale": false,
    "teams": [
     {

@@ -1,42 +1,41 @@
 {
-  "generated_at": "2026-12-29T17:02:59",
-  "count": 3768,
-  "duplicate_count": 853,
+  "generated_at": "2026-12-29T23:19:12",
+  "count": 3718,
+  "duplicate_count": 838,
   "by_league": {
-    "English Championship": 276,
     "Egyptian Premier League": 55,
-    "Portuguese Primeira Liga": 168,
-    "غير معروف - NEED_SOURCE": 1820,
+    "غير معروف - NEED_SOURCE": 1803,
     "English Premier League": 147,
+    "Portuguese Primeira Liga": 166,
     "Saudi Pro League": 54,
+    "English Championship": 264,
     "FL1": 13,
     "French Ligue 1": 180,
     "Italian Serie A": 220,
-    "PL": 10,
+    "PL": 1,
     "Spanish La Liga": 210,
     "Dutch Eredivisie": 157,
     "German Bundesliga": 200,
     "German 2. Bundesliga": 162,
     "Turkish Super Lig": 41,
     "UEFA Champions League": 9,
-    "UEFA Europa League": 36,
-    "ELC": 10
+    "UEFA Europa League": 36
   },
   "by_source_tier": {
-    "SOURCE_NAMED_FOOTBALL_DATA": 389,
     "SOURCE_NAMED_PITCHAPI": 362,
-    "SOURCE_NAMED_OTHER": 519,
-    "SOURCE_NAMED_OPENLIGADB": 231,
+    "SOURCE_NAMED_FOOTBALL_DATA": 419,
+    "SOURCE_NAMED_OTHER": 483,
+    "SOURCE_NAMED_OPENLIGADB": 236,
     "SOURCE_NAMED_ESPN": 7,
-    "SOURCE_NAMED_OPENFOOTBALL": 2260
+    "SOURCE_NAMED_OPENFOOTBALL": 2211
   },
   "by_source_file": {
-    "data/fixtures_live.json": 570,
-    "data/prediction_archive_v2.json": 1820,
-    "data/sigma_universal_fixtures.1092.json": 36,
-    "data/sigma_bulk_predictions.json": 231,
+    "data/fixtures_live.json": 600,
+    "data/prediction_archive_v2.json": 1803,
+    "data/sigma_universal_fixtures.1092.json": 17,
+    "data/sigma_bulk_predictions.json": 236,
     "data/cards_simple.json": 5,
-    "data/all_matches_v3.json": 1106
+    "data/all_matches_v3.json": 1057
   },
   "missing_leagues_need_source": [
     "UEFA Conference League"
