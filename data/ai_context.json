@@ -1,6 +1,6 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-29T07:14:14.290413+00:00",
+  "generated_at": "2026-12-29T17:19:13.721775+00:00",
   "matches": [
     {
       "match": "Aston Villa FC × Liverpool FC",
@@ -1688,8 +1688,8 @@
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
     "today_cairo": "2026-12-29",
-    "matches_total": 3749,
-    "upcoming": 3749,
+    "matches_total": 3768,
+    "upcoming": 3768,
     "candidates_7d": 68,
     "strong_matches_7d": 26
   },
@@ -6371,11 +6371,11 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-29T07:14:14.290413+00:00",
-    "raw_matches": 14808,
+    "generated_at": "2026-12-29T17:19:13.721775+00:00",
+    "raw_matches": 14814,
     "contaminated_excluded": 2328,
-    "upcoming_raw": 562,
-    "upcoming_deduped": 552,
+    "upcoming_raw": 568,
+    "upcoming_deduped": 558,
     "context_matches": 160,
     "strong_eligible": 20,
     "golden_eligible": 3,
