@@ -1,6 +1,6 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-29T17:19:13.721775+00:00",
+  "generated_at": "2026-12-29T23:43:15.731354+00:00",
   "matches": [
     {
       "match": "Aston Villa FC × Liverpool FC",
@@ -340,7 +340,7 @@
       "kickoff": "2027-01-02 00:00 القاهرة",
       "kickoff_iso": "2027-01-01T22:00:00+00:00",
       "market": "1-1",
-      "max_probability": 85.7,
+      "max_probability": 85.8,
       "source_file": "predictions_2027.json",
       "probability_saturated": false
     },
@@ -727,7 +727,7 @@
       "kickoff": "2027-01-05 00:00 القاهرة",
       "kickoff_iso": "2027-01-04T22:00:00+00:00",
       "market": "1-1",
-      "max_probability": 74.9,
+      "max_probability": 75.0,
       "source_file": "predictions_2027.json",
       "probability_saturated": false
     },
@@ -826,7 +826,7 @@
       "kickoff": "2027-01-06 00:00 القاهرة",
       "kickoff_iso": "2027-01-05T22:00:00+00:00",
       "market": "0-2",
-      "max_probability": 82.0,
+      "max_probability": 82.1,
       "source_file": "predictions_2027.json",
       "probability_saturated": false
     },
@@ -871,7 +871,7 @@
       "kickoff": "2027-01-06 00:00 القاهرة",
       "kickoff_iso": "2027-01-05T22:00:00+00:00",
       "market": "1-1",
-      "max_probability": 79.2,
+      "max_probability": 79.3,
       "source_file": "predictions_2027.json",
       "probability_saturated": false
     },
@@ -1448,7 +1448,7 @@
       "match": "Chelsea FC × Newcastle United FC",
       "market": "فوز الأرض",
       "family": "winner",
-      "probability": 80.0,
+      "probability": 79.9,
       "kickoff": "2027-01-03",
       "kickoff_iso": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
@@ -1475,12 +1475,22 @@
       "source_file": "predictions_2027_clean.json"
     },
     {
-      "match": "Arsenal FC × Brentford FC",
-      "market": "فوز الأرض",
-      "family": "winner",
-      "probability": 73.3,
-      "kickoff": "2027-01-05",
-      "kickoff_iso": "2027-01-05",
+      "match": "US Lecce × Parma Calcio 1913",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 74.0,
+      "kickoff": "2027-01-06",
+      "kickoff_iso": "2027-01-06",
+      "league": "Italian Serie A",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "US Lecce × Parma Calcio 1913",
+      "market": "تحت 2.5 أهداف",
+      "family": "under25",
+      "probability": 74.0,
+      "kickoff": "2027-01-06",
+      "kickoff_iso": "2027-01-06",
       "league": "غير معروف - NEED_SOURCE",
       "source_file": "predictions_2027_clean.json"
     },
@@ -1501,6 +1511,16 @@
       "probability": 73.2,
       "kickoff": "2027-01-01",
       "kickoff_iso": "2027-01-01",
+      "league": "غير معروف - NEED_SOURCE",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Arsenal FC × Brentford FC",
+      "market": "فوز الأرض",
+      "family": "winner",
+      "probability": 73.2,
+      "kickoff": "2027-01-05",
+      "kickoff_iso": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "source_file": "predictions_2027_clean.json"
     },
@@ -1548,7 +1568,7 @@
       "match": "Abha × Al Fateh FC",
       "market": "فوق 2.5 أهداف",
       "family": "over25",
-      "probability": 72.3,
+      "probability": 72.4,
       "kickoff": "2027-01-01",
       "kickoff_iso": "2027-01-01",
       "league": "الدوري السعودي",
@@ -1558,7 +1578,7 @@
       "match": "Abha × Al Fateh FC",
       "market": "فوق 2.5 أهداف",
       "family": "over25",
-      "probability": 72.3,
+      "probability": 72.4,
       "kickoff": "2027-01-01",
       "kickoff_iso": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
@@ -1568,7 +1588,7 @@
       "match": "Manchester City FC × Tottenham Hotspur FC",
       "market": "فوق 2.5 أهداف",
       "family": "over25",
-      "probability": 72.0,
+      "probability": 72.1,
       "kickoff": "2027-01-03",
       "kickoff_iso": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
@@ -1578,7 +1598,7 @@
       "match": "Al-Faisaly × Al Riyadh",
       "market": "فوز الأرض",
       "family": "winner",
-      "probability": 71.8,
+      "probability": 71.7,
       "kickoff": "2027-01-02",
       "kickoff_iso": "2027-01-02",
       "league": "الدوري السعودي",
@@ -1588,7 +1608,7 @@
       "match": "Al-Faisaly × Al Riyadh",
       "market": "فوز الأرض",
       "family": "winner",
-      "probability": 71.8,
+      "probability": 71.7,
       "kickoff": "2027-01-02",
       "kickoff_iso": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
@@ -1618,30 +1638,10 @@
       "match": "Al Nassr FC × Al Hilal",
       "market": "فوز الأرض",
       "family": "winner",
-      "probability": 71.2,
+      "probability": 71.1,
       "kickoff": "2027-01-01",
       "kickoff_iso": "2027-01-01",
       "league": "الدوري السعودي",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al Nassr FC × Al Hilal",
-      "market": "فوز الأرض",
-      "family": "winner",
-      "probability": 71.2,
-      "kickoff": "2027-01-01",
-      "kickoff_iso": "2027-01-01",
-      "league": "غير معروف - NEED_SOURCE",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Liverpool FC × Coventry City FC",
-      "market": "فوق 2.5 أهداف",
-      "family": "over25",
-      "probability": 71.0,
-      "kickoff": "2027-01-02",
-      "kickoff_iso": "2027-01-02",
-      "league": "غير معروف - NEED_SOURCE",
       "source_file": "predictions_2027_clean.json"
     }
   ],
@@ -1650,6 +1650,16 @@
     "window_label": "next_round",
     "selection_days": 2,
     "picks": [
+      {
+        "match": "Al Nassr FC × Al Hilal",
+        "market": "فوق 2.5 أهداف",
+        "family": "over25",
+        "probability": 73.2,
+        "kickoff": "2027-01-01",
+        "kickoff_iso": "2027-01-01",
+        "league": "الدوري السعودي",
+        "source_file": "predictions_2027_clean.json"
+      },
       {
         "match": "Aston Villa FC × Liverpool FC",
         "market": "فوق 2.5 أهداف",
@@ -1661,1002 +1671,49 @@
         "source_file": "predictions_2027_clean.json"
       },
       {
-        "match": "Ipswich Town FC × Chelsea FC",
-        "market": "فوز الضيف",
-        "family": "winner",
-        "probability": 70.2,
-        "kickoff": "2026-12-30",
-        "kickoff_iso": "2026-12-30",
-        "league": "English Premier League",
-        "source_file": "predictions_2027_clean.json"
-      },
-      {
-        "match": "Casa Pia AC × FC Famalicão",
-        "market": "تحت 2.5 أهداف",
-        "family": "under25",
-        "probability": 65.1,
-        "kickoff": "2026-12-29",
-        "kickoff_iso": "2026-12-29",
-        "league": "Portuguese Primeira Liga",
+        "match": "Abha × Al Fateh FC",
+        "market": "BTTS نعم",
+        "family": "btts_yes",
+        "probability": 70.6,
+        "kickoff": "2027-01-01",
+        "kickoff_iso": "2027-01-01",
+        "league": "الدوري السعودي",
         "source_file": "predictions_2027_clean.json"
       }
     ],
-    "combined_probability": 33.1,
+    "combined_probability": 37.5,
     "status": "eligible"
   },
   "owner": "🧠 Mahmoud Emad",
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
-    "today_cairo": "2026-12-29",
-    "matches_total": 3768,
-    "upcoming": 3768,
-    "candidates_7d": 68,
-    "strong_matches_7d": 26
+    "today_cairo": "2026-12-30",
+    "matches_total": 3718,
+    "upcoming": 3708,
+    "candidates_7d": 76,
+    "strong_matches_7d": 30
   },
   "canonical_matches": [
     {
-      "match": "Birmingham City FC × Cardiff City FC",
-      "home": "Birmingham City FC",
-      "away": "Cardiff City FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 57.7,
-        "draw": 24.1,
-        "away": 18.3,
-        "over_1_5": 71.4,
-        "over_2_5": 45.8,
-        "under_3_5": 75.6,
-        "btts": 45.8
-      },
-      "lambda": {
-        "home": 1.681,
-        "away": 0.827
-      },
-      "confidence": 57.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Bristol City FC × Stoke City FC",
-      "home": "Bristol City FC",
-      "away": "Stoke City FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 48.7,
-        "draw": 27.7,
-        "away": 23.6,
-        "over_1_5": 65.3,
-        "over_2_5": 38.6,
-        "under_3_5": 81.3,
-        "btts": 43.1
-      },
-      "lambda": {
-        "home": 1.369,
-        "away": 0.862
-      },
-      "confidence": 48.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Burnley FC × Lincoln City FC",
-      "home": "Burnley FC",
-      "away": "Lincoln City FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 43.3,
-        "draw": 27.6,
-        "away": 29.1,
-        "over_1_5": 68.1,
-        "over_2_5": 41.8,
-        "under_3_5": 78.8,
-        "btts": 47.2
-      },
-      "lambda": {
-        "home": 1.323,
-        "away": 1.031
-      },
-      "confidence": 43.3,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Derby County FC × Sheffield United FC",
-      "home": "Derby County FC",
-      "away": "Sheffield United FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 39.1,
-        "draw": 28.2,
-        "away": 32.7,
-        "over_1_5": 67.1,
-        "over_2_5": 40.6,
-        "under_3_5": 79.8,
-        "btts": 46.7
-      },
-      "lambda": {
-        "home": 1.219,
-        "away": 1.089
-      },
-      "confidence": 39.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Middlesbrough FC × Bolton Wanderers FC",
-      "home": "Middlesbrough FC",
-      "away": "Bolton Wanderers FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 47.7,
-        "draw": 25.9,
-        "away": 26.4,
-        "over_1_5": 72.3,
-        "over_2_5": 46.9,
-        "under_3_5": 74.7,
-        "btts": 50.5
-      },
-      "lambda": {
-        "home": 1.502,
-        "away": 1.049
-      },
-      "confidence": 47.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Millwall FC × Portsmouth FC",
-      "home": "Millwall FC",
-      "away": "Portsmouth FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 56.9,
-        "draw": 25.3,
-        "away": 17.8,
-        "over_1_5": 67.4,
-        "over_2_5": 40.9,
-        "under_3_5": 79.5,
-        "btts": 41.8
-      },
-      "lambda": {
-        "home": 1.57,
-        "away": 0.75
-      },
-      "confidence": 56.9,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Norwich City FC × Charlton Athletic FC",
-      "home": "Norwich City FC",
-      "away": "Charlton Athletic FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 55.6,
-        "draw": 25.0,
-        "away": 19.4,
-        "over_1_5": 69.8,
-        "over_2_5": 43.8,
-        "under_3_5": 77.2,
-        "btts": 45.0
-      },
-      "lambda": {
-        "home": 1.601,
-        "away": 0.83
-      },
-      "confidence": 55.6,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Southampton FC × West Ham United FC",
-      "home": "Southampton FC",
-      "away": "West Ham United FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 50.0,
-        "draw": 23.1,
-        "away": 26.9,
-        "over_1_5": 81.0,
-        "over_2_5": 59.0,
-        "under_3_5": 63.3,
-        "btts": 59.8
-      },
-      "lambda": {
-        "home": 1.799,
-        "away": 1.263
-      },
-      "confidence": 50.0,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Swansea City AFC × Queens Park Rangers FC",
-      "home": "Swansea City AFC",
-      "away": "Queens Park Rangers FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 51.4,
-        "draw": 25.6,
-        "away": 23.0,
-        "over_1_5": 71.1,
-        "over_2_5": 45.4,
-        "under_3_5": 76.0,
-        "btts": 48.1
-      },
-      "lambda": {
-        "home": 1.548,
-        "away": 0.943
-      },
-      "confidence": 51.4,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Watford FC × Wolverhampton Wanderers FC",
-      "home": "Watford FC",
-      "away": "Wolverhampton Wanderers FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 57.4,
-        "draw": 23.2,
-        "away": 19.4,
-        "over_1_5": 75.2,
-        "over_2_5": 50.8,
-        "under_3_5": 71.3,
-        "btts": 50.2
-      },
-      "lambda": {
-        "home": 1.777,
-        "away": 0.927
-      },
-      "confidence": 57.4,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "West Bromwich Albion FC × Preston North End FC",
-      "home": "West Bromwich Albion FC",
-      "away": "Preston North End FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 50.5,
-        "draw": 28.0,
-        "away": 21.5,
-        "over_1_5": 63.0,
-        "over_2_5": 36.1,
-        "under_3_5": 83.1,
-        "btts": 40.3
-      },
-      "lambda": {
-        "home": 1.359,
-        "away": 0.781
-      },
-      "confidence": 50.5,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Wrexham AFC × Blackburn Rovers FC",
-      "home": "Wrexham AFC",
-      "away": "Blackburn Rovers FC",
-      "date": "2026-12-29",
-      "league": "English Championship",
-      "probabilities": {
-        "home": 53.9,
-        "draw": 25.4,
-        "away": 20.6,
-        "over_1_5": 69.6,
-        "over_2_5": 43.6,
-        "under_3_5": 77.4,
-        "btts": 45.6
-      },
-      "lambda": {
-        "home": 1.563,
-        "away": 0.859
-      },
-      "confidence": 53.9,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Modern Sport FC × Al Masry SC",
-      "home": "Modern Sport FC",
-      "away": "Al Masry SC",
-      "date": "2026-12-29",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 43.9,
-        "draw": 28.5,
-        "away": 27.6,
-        "over_1_5": 64.9,
-        "over_2_5": 38.1,
-        "under_3_5": 81.7,
-        "btts": 43.9
-      },
-      "lambda": {
-        "home": 1.27,
-        "away": 0.944
-      },
-      "confidence": 43.9,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Olympic El Qanah FC × Suez Petrojet",
-      "home": "Olympic El Qanah FC",
-      "away": "Suez Petrojet",
-      "date": "2026-12-29",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 48.1,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.583,
-        "away": 1.117
-      },
-      "confidence": 48.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Tala'ea El Gaish × Ceramica Cleopatra",
-      "home": "Tala'ea El Gaish",
-      "away": "Ceramica Cleopatra",
-      "date": "2026-12-29",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 48.7,
-        "draw": 24.6,
-        "away": 26.7,
-        "over_1_5": 76.4,
-        "over_2_5": 52.3,
-        "under_3_5": 69.9,
-        "btts": 54.7
-      },
-      "lambda": {
-        "home": 1.629,
-        "away": 1.142
-      },
-      "confidence": 48.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Wadi Degla FC × Asyut Petroleum",
-      "home": "Wadi Degla FC",
-      "away": "Asyut Petroleum",
-      "date": "2026-12-29",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 48.1,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.583,
-        "away": 1.117
-      },
-      "confidence": 48.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "ZED FC × Smouha SC",
-      "home": "ZED FC",
-      "away": "Smouha SC",
-      "date": "2026-12-29",
-      "league": "Egyptian Premier League",
-      "probabilities": {
-        "home": 55.6,
-        "draw": 26.7,
-        "away": 17.7,
-        "over_1_5": 63.3,
-        "over_2_5": 36.4,
-        "under_3_5": 82.9,
-        "btts": 38.3
-      },
-      "lambda": {
-        "home": 1.46,
-        "away": 0.691
-      },
-      "confidence": 55.6,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Casa Pia AC × FC Famalicão",
-      "home": "Casa Pia AC",
-      "away": "FC Famalicão",
-      "date": "2026-12-29",
-      "league": "Portuguese Primeira Liga",
-      "probabilities": {
-        "home": 29.3,
-        "draw": 29.7,
-        "away": 41.0,
-        "over_1_5": 61.9,
-        "over_2_5": 34.9,
-        "under_3_5": 84.0,
-        "btts": 41.7
-      },
-      "lambda": {
-        "home": 0.932,
-        "away": 1.161
-      },
-      "confidence": 41.0,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Sport Lisboa e Benfica × Sporting Clube de Portugal",
-      "home": "Sport Lisboa e Benfica",
-      "away": "Sporting Clube de Portugal",
-      "date": "2026-12-29",
-      "league": "Portuguese Primeira Liga",
-      "probabilities": {
-        "home": 45.1,
-        "draw": 27.9,
-        "away": 27.0,
-        "over_1_5": 66.4,
-        "over_2_5": 39.8,
-        "under_3_5": 80.4,
-        "btts": 45.1
-      },
-      "lambda": {
-        "home": 1.322,
-        "away": 0.955
-      },
-      "confidence": 45.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Birmingham City FC × Cardiff City FC",
-      "home": "Birmingham City FC",
-      "away": "Cardiff City FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 57.7,
-        "draw": 24.1,
-        "away": 18.3,
-        "over_1_5": 71.4,
-        "over_2_5": 45.8,
-        "under_3_5": 75.6,
-        "btts": 45.8
-      },
-      "lambda": {
-        "home": 1.681,
-        "away": 0.827
-      },
-      "confidence": 57.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Bristol City FC × Stoke City FC",
-      "home": "Bristol City FC",
-      "away": "Stoke City FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 48.7,
-        "draw": 27.7,
-        "away": 23.6,
-        "over_1_5": 65.3,
-        "over_2_5": 38.6,
-        "under_3_5": 81.3,
-        "btts": 43.1
-      },
-      "lambda": {
-        "home": 1.369,
-        "away": 0.862
-      },
-      "confidence": 48.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Burnley FC × Lincoln City FC",
-      "home": "Burnley FC",
-      "away": "Lincoln City FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 43.3,
-        "draw": 27.6,
-        "away": 29.1,
-        "over_1_5": 68.1,
-        "over_2_5": 41.8,
-        "under_3_5": 78.8,
-        "btts": 47.2
-      },
-      "lambda": {
-        "home": 1.323,
-        "away": 1.031
-      },
-      "confidence": 43.3,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Casa Pia AC × FC Famalicão",
-      "home": "Casa Pia AC",
-      "away": "FC Famalicão",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 29.3,
-        "draw": 29.7,
-        "away": 41.0,
-        "over_1_5": 61.9,
-        "over_2_5": 34.9,
-        "under_3_5": 84.0,
-        "btts": 41.7
-      },
-      "lambda": {
-        "home": 0.932,
-        "away": 1.161
-      },
-      "confidence": 41.0,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Derby County FC × Sheffield United FC",
-      "home": "Derby County FC",
-      "away": "Sheffield United FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 39.1,
-        "draw": 28.2,
-        "away": 32.7,
-        "over_1_5": 67.1,
-        "over_2_5": 40.6,
-        "under_3_5": 79.8,
-        "btts": 46.7
-      },
-      "lambda": {
-        "home": 1.219,
-        "away": 1.089
-      },
-      "confidence": 39.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Everton FC × Manchester City FC",
-      "home": "Everton FC",
-      "away": "Manchester City FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 29.2,
-        "draw": 25.4,
-        "away": 45.3,
-        "over_1_5": 74.9,
-        "over_2_5": 50.3,
-        "under_3_5": 71.7,
-        "btts": 53.8
-      },
-      "lambda": {
-        "home": 1.167,
-        "away": 1.518
-      },
-      "confidence": 45.3,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Hull City AFC × Leeds United FC",
-      "home": "Hull City AFC",
-      "away": "Leeds United FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 32.1,
-        "draw": 27.3,
-        "away": 40.6,
-        "over_1_5": 69.9,
-        "over_2_5": 43.9,
-        "under_3_5": 77.2,
-        "btts": 49.3
-      },
-      "lambda": {
-        "home": 1.128,
-        "away": 1.304
-      },
-      "confidence": 40.6,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Middlesbrough FC × Bolton Wanderers FC",
-      "home": "Middlesbrough FC",
-      "away": "Bolton Wanderers FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 47.7,
-        "draw": 25.9,
-        "away": 26.4,
-        "over_1_5": 72.3,
-        "over_2_5": 46.9,
-        "under_3_5": 74.7,
-        "btts": 50.5
-      },
-      "lambda": {
-        "home": 1.502,
-        "away": 1.049
-      },
-      "confidence": 47.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Millwall FC × Portsmouth FC",
-      "home": "Millwall FC",
-      "away": "Portsmouth FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 56.9,
-        "draw": 25.3,
-        "away": 17.8,
-        "over_1_5": 67.4,
-        "over_2_5": 40.9,
-        "under_3_5": 79.5,
-        "btts": 41.8
-      },
-      "lambda": {
-        "home": 1.57,
-        "away": 0.75
-      },
-      "confidence": 56.9,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Modern Sport FC × Al Masry SC",
-      "home": "Modern Sport FC",
-      "away": "Al Masry SC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 43.9,
-        "draw": 28.5,
-        "away": 27.6,
-        "over_1_5": 64.9,
-        "over_2_5": 38.1,
-        "under_3_5": 81.7,
-        "btts": 43.9
-      },
-      "lambda": {
-        "home": 1.27,
-        "away": 0.944
-      },
-      "confidence": 43.9,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Norwich City FC × Charlton Athletic FC",
-      "home": "Norwich City FC",
-      "away": "Charlton Athletic FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 55.6,
-        "draw": 25.0,
-        "away": 19.4,
-        "over_1_5": 69.8,
-        "over_2_5": 43.8,
-        "under_3_5": 77.2,
-        "btts": 45.0
-      },
-      "lambda": {
-        "home": 1.601,
-        "away": 0.83
-      },
-      "confidence": 55.6,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Olympic El Qanah FC × Suez Petrojet",
-      "home": "Olympic El Qanah FC",
-      "away": "Suez Petrojet",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 48.1,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.583,
-        "away": 1.117
-      },
-      "confidence": 48.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Southampton FC × West Ham United FC",
-      "home": "Southampton FC",
-      "away": "West Ham United FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 50.0,
-        "draw": 23.1,
-        "away": 26.9,
-        "over_1_5": 81.0,
-        "over_2_5": 59.0,
-        "under_3_5": 63.3,
-        "btts": 59.8
-      },
-      "lambda": {
-        "home": 1.799,
-        "away": 1.263
-      },
-      "confidence": 50.0,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Sport Lisboa e Benfica × Sporting Clube de Portugal",
-      "home": "Sport Lisboa e Benfica",
-      "away": "Sporting Clube de Portugal",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 45.1,
-        "draw": 27.9,
-        "away": 27.0,
-        "over_1_5": 66.4,
-        "over_2_5": 39.8,
-        "under_3_5": 80.4,
-        "btts": 45.1
-      },
-      "lambda": {
-        "home": 1.322,
-        "away": 0.955
-      },
-      "confidence": 45.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Swansea City AFC × Queens Park Rangers FC",
-      "home": "Swansea City AFC",
-      "away": "Queens Park Rangers FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 51.4,
-        "draw": 25.6,
-        "away": 23.0,
-        "over_1_5": 71.1,
-        "over_2_5": 45.4,
-        "under_3_5": 76.0,
-        "btts": 48.1
-      },
-      "lambda": {
-        "home": 1.548,
-        "away": 0.943
-      },
-      "confidence": 51.4,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Tala'ea El Gaish × Ceramica Cleopatra",
-      "home": "Tala'ea El Gaish",
-      "away": "Ceramica Cleopatra",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 48.7,
-        "draw": 24.6,
-        "away": 26.7,
-        "over_1_5": 76.4,
-        "over_2_5": 52.3,
-        "under_3_5": 69.9,
-        "btts": 54.7
-      },
-      "lambda": {
-        "home": 1.629,
-        "away": 1.142
-      },
-      "confidence": 48.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Tottenham Hotspur FC × Brighton & Hove Albion FC",
-      "home": "Tottenham Hotspur FC",
-      "away": "Brighton & Hove Albion FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 45.7,
-        "draw": 22.7,
-        "away": 31.5,
-        "over_1_5": 84.0,
-        "over_2_5": 63.8,
-        "under_3_5": 58.3,
-        "btts": 64.5
-      },
-      "lambda": {
-        "home": 1.812,
-        "away": 1.475
-      },
-      "confidence": 45.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Wadi Degla FC × Asyut Petroleum",
-      "home": "Wadi Degla FC",
-      "away": "Asyut Petroleum",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 48.1,
-        "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.583,
-        "away": 1.117
-      },
-      "confidence": 48.1,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Watford FC × Wolverhampton Wanderers FC",
-      "home": "Watford FC",
-      "away": "Wolverhampton Wanderers FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 57.4,
-        "draw": 23.2,
-        "away": 19.4,
-        "over_1_5": 75.2,
-        "over_2_5": 50.8,
-        "under_3_5": 71.3,
-        "btts": 50.2
-      },
-      "lambda": {
-        "home": 1.777,
-        "away": 0.927
-      },
-      "confidence": 57.4,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "West Bromwich Albion FC × Preston North End FC",
-      "home": "West Bromwich Albion FC",
-      "away": "Preston North End FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 50.5,
-        "draw": 28.0,
-        "away": 21.5,
-        "over_1_5": 63.0,
-        "over_2_5": 36.1,
-        "under_3_5": 83.1,
-        "btts": 40.3
-      },
-      "lambda": {
-        "home": 1.359,
-        "away": 0.781
-      },
-      "confidence": 50.5,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Wrexham AFC × Blackburn Rovers FC",
-      "home": "Wrexham AFC",
-      "away": "Blackburn Rovers FC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 53.9,
-        "draw": 25.4,
-        "away": 20.6,
-        "over_1_5": 69.6,
-        "over_2_5": 43.6,
-        "under_3_5": 77.4,
-        "btts": 45.6
-      },
-      "lambda": {
-        "home": 1.563,
-        "away": 0.859
-      },
-      "confidence": 53.9,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "ZED FC × Smouha SC",
-      "home": "ZED FC",
-      "away": "Smouha SC",
-      "date": "2026-12-29",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 55.6,
-        "draw": 26.7,
-        "away": 17.7,
-        "over_1_5": 63.3,
-        "over_2_5": 36.4,
-        "under_3_5": 82.9,
-        "btts": 38.3
-      },
-      "lambda": {
-        "home": 1.46,
-        "away": 0.691
-      },
-      "confidence": 55.6,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
       "match": "Aston Villa FC × Liverpool FC",
       "home": "Aston Villa FC",
       "away": "Liverpool FC",
       "date": "2026-12-30",
       "league": "English Premier League",
       "probabilities": {
-        "home": 47.7,
+        "home": 47.6,
         "draw": 21.0,
-        "away": 31.3,
-        "over_1_5": 88.9,
+        "away": 31.4,
+        "over_1_5": 89.0,
         "over_2_5": 72.5,
-        "under_3_5": 48.2,
+        "under_3_5": 48.1,
         "btts": 71.2
       },
       "lambda": {
-        "home": 2.09,
-        "away": 1.672
+        "home": 2.089,
+        "away": 1.677
       },
-      "confidence": 47.7,
+      "confidence": 47.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2667,19 +1724,19 @@
       "date": "2026-12-30",
       "league": "English Premier League",
       "probabilities": {
-        "home": 59.4,
+        "home": 59.2,
         "draw": 20.8,
-        "away": 19.8,
-        "over_1_5": 82.7,
+        "away": 19.9,
+        "over_1_5": 82.8,
         "over_2_5": 61.8,
-        "under_3_5": 60.5,
-        "btts": 58.8
+        "under_3_5": 60.4,
+        "btts": 58.9
       },
       "lambda": {
-        "home": 2.073,
-        "away": 1.117
+        "home": 2.072,
+        "away": 1.12
       },
-      "confidence": 59.4,
+      "confidence": 59.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2690,19 +1747,19 @@
       "date": "2026-12-30",
       "league": "English Premier League",
       "probabilities": {
-        "home": 42.5,
+        "home": 42.3,
         "draw": 26.0,
-        "away": 31.5,
-        "over_1_5": 73.8,
-        "over_2_5": 48.9,
-        "under_3_5": 73.0,
-        "btts": 53.1
+        "away": 31.7,
+        "over_1_5": 73.9,
+        "over_2_5": 49.0,
+        "under_3_5": 72.9,
+        "btts": 53.2
       },
       "lambda": {
-        "home": 1.432,
-        "away": 1.197
+        "home": 1.431,
+        "away": 1.201
       },
-      "confidence": 42.5,
+      "confidence": 42.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2713,19 +1770,19 @@
       "date": "2026-12-30",
       "league": "English Premier League",
       "probabilities": {
-        "home": 20.2,
-        "draw": 24.3,
-        "away": 55.6,
-        "over_1_5": 72.7,
-        "over_2_5": 47.4,
-        "under_3_5": 74.3,
+        "home": 20.1,
+        "draw": 24.2,
+        "away": 55.7,
+        "over_1_5": 72.8,
+        "over_2_5": 47.5,
+        "under_3_5": 74.2,
         "btts": 48.2
       },
       "lambda": {
         "home": 0.899,
-        "away": 1.67
+        "away": 1.676
       },
-      "confidence": 55.6,
+      "confidence": 55.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2737,18 +1794,18 @@
       "league": "English Premier League",
       "probabilities": {
         "home": 13.2,
-        "draw": 16.6,
-        "away": 70.2,
-        "over_1_5": 87.3,
-        "over_2_5": 69.5,
-        "under_3_5": 51.8,
+        "draw": 16.5,
+        "away": 70.3,
+        "over_1_5": 87.4,
+        "over_2_5": 69.7,
+        "under_3_5": 51.6,
         "btts": 59.5
       },
       "lambda": {
         "home": 1.035,
-        "away": 2.557
+        "away": 2.566
       },
-      "confidence": 70.2,
+      "confidence": 70.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2759,19 +1816,19 @@
       "date": "2026-12-30",
       "league": "English Premier League",
       "probabilities": {
-        "home": 63.6,
+        "home": 63.5,
         "draw": 20.3,
         "away": 16.1,
         "over_1_5": 80.1,
         "over_2_5": 57.7,
         "under_3_5": 64.7,
-        "btts": 53.0
+        "btts": 53.1
       },
       "lambda": {
-        "home": 2.069,
-        "away": 0.932
+        "home": 2.068,
+        "away": 0.935
       },
-      "confidence": 63.6,
+      "confidence": 63.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2782,19 +1839,19 @@
       "date": "2026-12-30",
       "league": "English Premier League",
       "probabilities": {
-        "home": 54.4,
-        "draw": 22.4,
-        "away": 23.1,
+        "home": 54.3,
+        "draw": 22.5,
+        "away": 23.2,
         "over_1_5": 80.7,
         "over_2_5": 58.6,
         "under_3_5": 63.8,
-        "btts": 58.1
+        "btts": 58.2
       },
       "lambda": {
-        "home": 1.886,
-        "away": 1.154
+        "home": 1.885,
+        "away": 1.158
       },
-      "confidence": 54.4,
+      "confidence": 54.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2805,19 +1862,19 @@
       "date": "2026-12-30",
       "league": "Portuguese Primeira Liga",
       "probabilities": {
-        "home": 58.4,
-        "draw": 21.6,
-        "away": 19.9,
-        "over_1_5": 80.3,
+        "home": 58.3,
+        "draw": 21.7,
+        "away": 20.0,
+        "over_1_5": 80.4,
         "over_2_5": 58.1,
         "under_3_5": 64.3,
-        "btts": 56.0
+        "btts": 56.1
       },
       "lambda": {
-        "home": 1.962,
-        "away": 1.055
+        "home": 1.961,
+        "away": 1.059
       },
-      "confidence": 58.4,
+      "confidence": 58.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2828,19 +1885,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 47.7,
+        "home": 47.6,
         "draw": 21.0,
-        "away": 31.3,
-        "over_1_5": 88.9,
+        "away": 31.4,
+        "over_1_5": 89.0,
         "over_2_5": 72.5,
-        "under_3_5": 48.2,
+        "under_3_5": 48.1,
         "btts": 71.2
       },
       "lambda": {
-        "home": 2.09,
-        "away": 1.672
+        "home": 2.089,
+        "away": 1.677
       },
-      "confidence": 47.7,
+      "confidence": 47.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2851,19 +1908,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 59.4,
+        "home": 59.2,
         "draw": 20.8,
-        "away": 19.8,
-        "over_1_5": 82.7,
+        "away": 19.9,
+        "over_1_5": 82.8,
         "over_2_5": 61.8,
-        "under_3_5": 60.5,
-        "btts": 58.8
+        "under_3_5": 60.4,
+        "btts": 58.9
       },
       "lambda": {
-        "home": 2.073,
-        "away": 1.117
+        "home": 2.072,
+        "away": 1.12
       },
-      "confidence": 59.4,
+      "confidence": 59.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2874,19 +1931,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 42.5,
+        "home": 42.3,
         "draw": 26.0,
-        "away": 31.5,
-        "over_1_5": 73.8,
-        "over_2_5": 48.9,
-        "under_3_5": 73.0,
-        "btts": 53.1
+        "away": 31.7,
+        "over_1_5": 73.9,
+        "over_2_5": 49.0,
+        "under_3_5": 72.9,
+        "btts": 53.2
       },
       "lambda": {
-        "home": 1.432,
-        "away": 1.197
+        "home": 1.431,
+        "away": 1.201
       },
-      "confidence": 42.5,
+      "confidence": 42.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2897,19 +1954,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 20.2,
-        "draw": 24.3,
-        "away": 55.6,
-        "over_1_5": 72.7,
-        "over_2_5": 47.4,
-        "under_3_5": 74.3,
+        "home": 20.1,
+        "draw": 24.2,
+        "away": 55.7,
+        "over_1_5": 72.8,
+        "over_2_5": 47.5,
+        "under_3_5": 74.2,
         "btts": 48.2
       },
       "lambda": {
         "home": 0.899,
-        "away": 1.67
+        "away": 1.676
       },
-      "confidence": 55.6,
+      "confidence": 55.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2920,19 +1977,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 58.4,
-        "draw": 21.6,
-        "away": 19.9,
-        "over_1_5": 80.3,
+        "home": 58.3,
+        "draw": 21.7,
+        "away": 20.0,
+        "over_1_5": 80.4,
         "over_2_5": 58.1,
         "under_3_5": 64.3,
-        "btts": 56.0
+        "btts": 56.1
       },
       "lambda": {
-        "home": 1.962,
-        "away": 1.055
+        "home": 1.961,
+        "away": 1.059
       },
-      "confidence": 58.4,
+      "confidence": 58.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2944,18 +2001,18 @@
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
         "home": 13.2,
-        "draw": 16.6,
-        "away": 70.2,
-        "over_1_5": 87.3,
-        "over_2_5": 69.5,
-        "under_3_5": 51.8,
+        "draw": 16.5,
+        "away": 70.3,
+        "over_1_5": 87.4,
+        "over_2_5": 69.7,
+        "under_3_5": 51.6,
         "btts": 59.5
       },
       "lambda": {
         "home": 1.035,
-        "away": 2.557
+        "away": 2.566
       },
-      "confidence": 70.2,
+      "confidence": 70.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2966,19 +2023,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 63.6,
+        "home": 63.5,
         "draw": 20.3,
         "away": 16.1,
         "over_1_5": 80.1,
         "over_2_5": 57.7,
         "under_3_5": 64.7,
-        "btts": 53.0
+        "btts": 53.1
       },
       "lambda": {
-        "home": 2.069,
-        "away": 0.932
+        "home": 2.068,
+        "away": 0.935
       },
-      "confidence": 63.6,
+      "confidence": 63.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -2989,19 +2046,19 @@
       "date": "2026-12-30",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 54.4,
-        "draw": 22.4,
-        "away": 23.1,
+        "home": 54.3,
+        "draw": 22.5,
+        "away": 23.2,
         "over_1_5": 80.7,
         "over_2_5": 58.6,
         "under_3_5": 63.8,
-        "btts": 58.1
+        "btts": 58.2
       },
       "lambda": {
-        "home": 1.886,
-        "away": 1.154
+        "home": 1.885,
+        "away": 1.158
       },
-      "confidence": 54.4,
+      "confidence": 54.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3012,19 +2069,19 @@
       "date": "2026-12-31",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 55.9,
+        "home": 55.7,
         "draw": 21.2,
-        "away": 23.0,
+        "away": 23.1,
         "over_1_5": 84.4,
-        "over_2_5": 64.4,
+        "over_2_5": 64.5,
         "under_3_5": 57.6,
-        "btts": 62.5
+        "btts": 62.6
       },
       "lambda": {
-        "home": 2.06,
-        "away": 1.259
+        "home": 2.059,
+        "away": 1.263
       },
-      "confidence": 55.9,
+      "confidence": 55.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3035,19 +2092,19 @@
       "date": "2026-12-31",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 30.0,
+        "home": 29.9,
         "draw": 23.8,
-        "away": 46.1,
-        "over_1_5": 80.1,
-        "over_2_5": 57.7,
-        "under_3_5": 64.7,
-        "btts": 59.6
+        "away": 46.3,
+        "over_1_5": 80.2,
+        "over_2_5": 57.9,
+        "under_3_5": 64.6,
+        "btts": 59.7
       },
       "lambda": {
-        "home": 1.317,
-        "away": 1.686
+        "home": 1.316,
+        "away": 1.692
       },
-      "confidence": 46.1,
+      "confidence": 46.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3058,19 +2115,19 @@
       "date": "2026-12-31",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 60.3,
+        "home": 60.2,
         "draw": 23.6,
-        "away": 16.1,
+        "away": 16.2,
         "over_1_5": 70.3,
         "over_2_5": 44.4,
         "under_3_5": 76.8,
         "btts": 43.1
       },
       "lambda": {
-        "home": 1.705,
-        "away": 0.747
+        "home": 1.704,
+        "away": 0.749
       },
-      "confidence": 60.3,
+      "confidence": 60.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3081,19 +2138,19 @@
       "date": "2026-12-31",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 55.9,
+        "home": 55.7,
         "draw": 21.2,
-        "away": 23.0,
+        "away": 23.1,
         "over_1_5": 84.4,
-        "over_2_5": 64.4,
+        "over_2_5": 64.5,
         "under_3_5": 57.6,
-        "btts": 62.5
+        "btts": 62.6
       },
       "lambda": {
-        "home": 2.06,
-        "away": 1.259
+        "home": 2.059,
+        "away": 1.263
       },
-      "confidence": 55.9,
+      "confidence": 55.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3104,19 +2161,19 @@
       "date": "2026-12-31",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 30.0,
+        "home": 29.9,
         "draw": 23.8,
-        "away": 46.1,
-        "over_1_5": 80.1,
-        "over_2_5": 57.7,
-        "under_3_5": 64.7,
-        "btts": 59.6
+        "away": 46.3,
+        "over_1_5": 80.2,
+        "over_2_5": 57.9,
+        "under_3_5": 64.6,
+        "btts": 59.7
       },
       "lambda": {
-        "home": 1.317,
-        "away": 1.686
+        "home": 1.316,
+        "away": 1.692
       },
-      "confidence": 46.1,
+      "confidence": 46.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3127,19 +2184,19 @@
       "date": "2026-12-31",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 60.3,
+        "home": 60.2,
         "draw": 23.6,
-        "away": 16.1,
+        "away": 16.2,
         "over_1_5": 70.3,
         "over_2_5": 44.4,
         "under_3_5": 76.8,
         "btts": 43.1
       },
       "lambda": {
-        "home": 1.705,
-        "away": 0.747
+        "home": 1.704,
+        "away": 0.749
       },
-      "confidence": 60.3,
+      "confidence": 60.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3150,19 +2207,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 55.4,
+        "home": 55.1,
         "draw": 24.7,
-        "away": 19.9,
+        "away": 20.1,
         "over_1_5": 71.2,
-        "over_2_5": 45.6,
+        "over_2_5": 45.5,
         "under_3_5": 75.8,
-        "btts": 46.6
+        "btts": 46.7
       },
       "lambda": {
-        "home": 1.631,
-        "away": 0.866
+        "home": 1.625,
+        "away": 0.872
       },
-      "confidence": 55.4,
+      "confidence": 55.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3173,19 +2230,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 54.8,
-        "draw": 23.7,
-        "away": 21.6,
-        "over_1_5": 75.7,
-        "over_2_5": 51.5,
-        "under_3_5": 70.7,
-        "btts": 52.0
+        "home": 53.2,
+        "draw": 24.1,
+        "away": 22.8,
+        "over_1_5": 75.5,
+        "over_2_5": 51.1,
+        "under_3_5": 71.0,
+        "btts": 52.3
       },
       "lambda": {
-        "home": 1.737,
-        "away": 0.997
+        "home": 1.698,
+        "away": 1.023
       },
-      "confidence": 54.8,
+      "confidence": 53.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3196,19 +2253,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 40.9,
+        "home": 41.2,
         "draw": 29.0,
-        "away": 30.0,
-        "over_1_5": 64.2,
-        "over_2_5": 37.3,
+        "away": 29.9,
+        "over_1_5": 64.3,
+        "over_2_5": 37.4,
         "under_3_5": 82.2,
         "btts": 43.8
       },
       "lambda": {
-        "home": 1.2,
-        "away": 0.984
+        "home": 1.206,
+        "away": 0.982
       },
-      "confidence": 40.9,
+      "confidence": 41.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3219,19 +2276,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 49.5,
-        "draw": 28.6,
-        "away": 21.9,
-        "over_1_5": 61.6,
-        "over_2_5": 34.6,
+        "home": 48.7,
+        "draw": 28.8,
+        "away": 22.5,
+        "over_1_5": 61.5,
+        "over_2_5": 34.5,
         "under_3_5": 84.2,
-        "btts": 39.3
+        "btts": 39.4
       },
       "lambda": {
-        "home": 1.315,
-        "away": 0.77
+        "home": 1.297,
+        "away": 0.783
       },
-      "confidence": 49.5,
+      "confidence": 48.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3242,19 +2299,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 60.0,
-        "draw": 23.7,
-        "away": 16.4,
-        "over_1_5": 70.5,
-        "over_2_5": 44.7,
-        "under_3_5": 76.5,
-        "btts": 43.5
+        "home": 59.4,
+        "draw": 23.9,
+        "away": 16.8,
+        "over_1_5": 70.4,
+        "over_2_5": 44.5,
+        "under_3_5": 76.7,
+        "btts": 43.7
       },
       "lambda": {
-        "home": 1.704,
-        "away": 0.759
+        "home": 1.688,
+        "away": 0.768
       },
-      "confidence": 60.0,
+      "confidence": 59.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3265,19 +2322,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 64.8,
-        "draw": 21.6,
-        "away": 13.6,
-        "over_1_5": 72.7,
-        "over_2_5": 47.5,
-        "under_3_5": 74.2,
+        "home": 65.0,
+        "draw": 21.5,
+        "away": 13.5,
+        "over_1_5": 72.9,
+        "over_2_5": 47.7,
+        "under_3_5": 74.0,
         "btts": 43.0
       },
       "lambda": {
-        "home": 1.862,
-        "away": 0.712
+        "home": 1.87,
+        "away": 0.711
       },
-      "confidence": 64.8,
+      "confidence": 65.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3288,19 +2345,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 44.4,
-        "draw": 25.1,
-        "away": 30.6,
-        "over_1_5": 76.5,
-        "over_2_5": 52.5,
-        "under_3_5": 69.7,
+        "home": 45.2,
+        "draw": 25.0,
+        "away": 29.9,
+        "over_1_5": 76.6,
+        "over_2_5": 52.7,
+        "under_3_5": 69.6,
         "btts": 55.7
       },
       "lambda": {
-        "home": 1.54,
-        "away": 1.236
+        "home": 1.561,
+        "away": 1.222
       },
-      "confidence": 44.4,
+      "confidence": 45.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3311,19 +2368,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 50.2,
-        "draw": 24.1,
-        "away": 25.7,
-        "over_1_5": 77.2,
-        "over_2_5": 53.6,
-        "under_3_5": 68.7,
-        "btts": 55.3
+        "home": 48.7,
+        "draw": 24.4,
+        "away": 26.9,
+        "over_1_5": 77.1,
+        "over_2_5": 53.4,
+        "under_3_5": 68.9,
+        "btts": 55.5
       },
       "lambda": {
-        "home": 1.686,
-        "away": 1.135
+        "home": 1.65,
+        "away": 1.163
       },
-      "confidence": 50.2,
+      "confidence": 48.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3334,19 +2391,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 48.7,
+        "home": 48.9,
         "draw": 28.8,
-        "away": 22.4,
-        "over_1_5": 61.4,
-        "over_2_5": 34.3,
+        "away": 22.3,
+        "over_1_5": 61.5,
+        "over_2_5": 34.5,
         "under_3_5": 84.3,
         "btts": 39.3
       },
       "lambda": {
-        "home": 1.296,
-        "away": 0.779
+        "home": 1.301,
+        "away": 0.778
       },
-      "confidence": 48.7,
+      "confidence": 48.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3357,19 +2414,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 48.2,
+        "home": 47.9,
         "draw": 25.8,
-        "away": 26.0,
-        "over_1_5": 72.2,
-        "over_2_5": 46.8,
+        "away": 26.2,
+        "over_1_5": 72.3,
+        "over_2_5": 46.9,
         "under_3_5": 74.7,
-        "btts": 50.3
+        "btts": 50.4
       },
       "lambda": {
-        "home": 1.512,
-        "away": 1.036
+        "home": 1.506,
+        "away": 1.043
       },
-      "confidence": 48.2,
+      "confidence": 47.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3380,19 +2437,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 50.1,
-        "draw": 28.7,
-        "away": 21.2,
-        "over_1_5": 60.7,
-        "over_2_5": 33.7,
-        "under_3_5": 84.8,
-        "btts": 38.2
+        "home": 48.4,
+        "draw": 29.2,
+        "away": 22.4,
+        "over_1_5": 60.4,
+        "over_2_5": 33.3,
+        "under_3_5": 85.0,
+        "btts": 38.5
       },
       "lambda": {
-        "home": 1.308,
-        "away": 0.743
+        "home": 1.272,
+        "away": 0.765
       },
-      "confidence": 50.1,
+      "confidence": 48.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3403,19 +2460,19 @@
       "date": "2027-01-01",
       "league": "English Championship",
       "probabilities": {
-        "home": 43.5,
+        "home": 43.1,
         "draw": 24.7,
-        "away": 31.8,
+        "away": 32.1,
         "over_1_5": 78.0,
         "over_2_5": 54.6,
-        "under_3_5": 67.8,
-        "btts": 57.5
+        "under_3_5": 67.7,
+        "btts": 57.6
       },
       "lambda": {
-        "home": 1.563,
-        "away": 1.301
+        "home": 1.556,
+        "away": 1.311
       },
-      "confidence": 43.5,
+      "confidence": 43.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3426,19 +2483,19 @@
       "date": "2027-01-01",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 29.1,
-        "draw": 20.8,
-        "away": 50.1,
-        "over_1_5": 88.8,
-        "over_2_5": 72.3,
-        "under_3_5": 48.4,
+        "home": 29.0,
+        "draw": 20.7,
+        "away": 50.3,
+        "over_1_5": 88.9,
+        "over_2_5": 72.4,
+        "under_3_5": 48.2,
         "btts": 70.6
       },
       "lambda": {
-        "home": 1.609,
-        "away": 2.143
+        "home": 1.608,
+        "away": 2.151
       },
-      "confidence": 50.1,
+      "confidence": 50.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3449,19 +2506,19 @@
       "date": "2027-01-01",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 71.2,
+        "home": 71.1,
         "draw": 15.8,
-        "away": 13.0,
+        "away": 13.1,
         "over_1_5": 89.3,
         "over_2_5": 73.2,
-        "under_3_5": 47.3,
-        "btts": 62.3
+        "under_3_5": 47.2,
+        "btts": 62.4
       },
       "lambda": {
-        "home": 2.708,
-        "away": 1.1
+        "home": 2.707,
+        "away": 1.104
       },
-      "confidence": 71.2,
+      "confidence": 71.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3472,19 +2529,19 @@
       "date": "2027-01-01",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 47.2,
+        "home": 47.1,
         "draw": 25.2,
-        "away": 27.6,
-        "over_1_5": 75.0,
+        "away": 27.7,
+        "over_1_5": 75.1,
         "over_2_5": 50.5,
-        "under_3_5": 71.6,
+        "under_3_5": 71.5,
         "btts": 53.6
       },
       "lambda": {
-        "home": 1.561,
-        "away": 1.133
+        "home": 1.56,
+        "away": 1.137
       },
-      "confidence": 47.2,
+      "confidence": 47.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3495,19 +2552,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 29.1,
-        "draw": 20.8,
-        "away": 50.1,
-        "over_1_5": 88.8,
-        "over_2_5": 72.3,
-        "under_3_5": 48.4,
+        "home": 29.0,
+        "draw": 20.7,
+        "away": 50.3,
+        "over_1_5": 88.9,
+        "over_2_5": 72.4,
+        "under_3_5": 48.2,
         "btts": 70.6
       },
       "lambda": {
-        "home": 1.609,
-        "away": 2.143
+        "home": 1.608,
+        "away": 2.151
       },
-      "confidence": 50.1,
+      "confidence": 50.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3518,19 +2575,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 71.2,
+        "home": 71.1,
         "draw": 15.8,
-        "away": 13.0,
+        "away": 13.1,
         "over_1_5": 89.3,
         "over_2_5": 73.2,
-        "under_3_5": 47.3,
-        "btts": 62.3
+        "under_3_5": 47.2,
+        "btts": 62.4
       },
       "lambda": {
-        "home": 2.708,
-        "away": 1.1
+        "home": 2.707,
+        "away": 1.104
       },
-      "confidence": 71.2,
+      "confidence": 71.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3541,19 +2598,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 55.4,
+        "home": 55.1,
         "draw": 24.7,
-        "away": 19.9,
+        "away": 20.1,
         "over_1_5": 71.2,
-        "over_2_5": 45.6,
+        "over_2_5": 45.5,
         "under_3_5": 75.8,
-        "btts": 46.6
+        "btts": 46.7
       },
       "lambda": {
-        "home": 1.631,
-        "away": 0.866
+        "home": 1.625,
+        "away": 0.872
       },
-      "confidence": 55.4,
+      "confidence": 55.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3564,19 +2621,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 54.8,
-        "draw": 23.7,
-        "away": 21.6,
-        "over_1_5": 75.7,
-        "over_2_5": 51.5,
-        "under_3_5": 70.7,
-        "btts": 52.0
+        "home": 53.2,
+        "draw": 24.1,
+        "away": 22.8,
+        "over_1_5": 75.5,
+        "over_2_5": 51.1,
+        "under_3_5": 71.0,
+        "btts": 52.3
       },
       "lambda": {
-        "home": 1.737,
-        "away": 0.997
+        "home": 1.698,
+        "away": 1.023
       },
-      "confidence": 54.8,
+      "confidence": 53.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3587,19 +2644,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 40.9,
+        "home": 41.2,
         "draw": 29.0,
-        "away": 30.0,
-        "over_1_5": 64.2,
-        "over_2_5": 37.3,
+        "away": 29.9,
+        "over_1_5": 64.3,
+        "over_2_5": 37.4,
         "under_3_5": 82.2,
         "btts": 43.8
       },
       "lambda": {
-        "home": 1.2,
-        "away": 0.984
+        "home": 1.206,
+        "away": 0.982
       },
-      "confidence": 40.9,
+      "confidence": 41.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3610,19 +2667,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 49.5,
-        "draw": 28.6,
-        "away": 21.9,
-        "over_1_5": 61.6,
-        "over_2_5": 34.6,
+        "home": 48.7,
+        "draw": 28.8,
+        "away": 22.5,
+        "over_1_5": 61.5,
+        "over_2_5": 34.5,
         "under_3_5": 84.2,
-        "btts": 39.3
+        "btts": 39.4
       },
       "lambda": {
-        "home": 1.315,
-        "away": 0.77
+        "home": 1.297,
+        "away": 0.783
       },
-      "confidence": 49.5,
+      "confidence": 48.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3633,19 +2690,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 64.6,
-        "draw": 21.5,
-        "away": 14.0,
-        "over_1_5": 73.7,
-        "over_2_5": 48.7,
-        "under_3_5": 73.1,
-        "btts": 44.3
+        "home": 65.4,
+        "draw": 21.1,
+        "away": 13.5,
+        "over_1_5": 74.1,
+        "over_2_5": 49.2,
+        "under_3_5": 72.7,
+        "btts": 44.2
       },
       "lambda": {
-        "home": 1.885,
-        "away": 0.739
+        "home": 1.912,
+        "away": 0.73
       },
-      "confidence": 64.6,
+      "confidence": 65.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3656,19 +2713,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 60.0,
-        "draw": 23.7,
-        "away": 16.4,
-        "over_1_5": 70.5,
-        "over_2_5": 44.7,
-        "under_3_5": 76.5,
-        "btts": 43.5
+        "home": 59.4,
+        "draw": 23.9,
+        "away": 16.8,
+        "over_1_5": 70.4,
+        "over_2_5": 44.5,
+        "under_3_5": 76.7,
+        "btts": 43.7
       },
       "lambda": {
-        "home": 1.704,
-        "away": 0.759
+        "home": 1.688,
+        "away": 0.768
       },
-      "confidence": 60.0,
+      "confidence": 59.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3679,19 +2736,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 64.8,
-        "draw": 21.6,
-        "away": 13.6,
-        "over_1_5": 72.7,
-        "over_2_5": 47.5,
-        "under_3_5": 74.2,
+        "home": 65.0,
+        "draw": 21.5,
+        "away": 13.5,
+        "over_1_5": 72.9,
+        "over_2_5": 47.7,
+        "under_3_5": 74.0,
         "btts": 43.0
       },
       "lambda": {
-        "home": 1.862,
-        "away": 0.712
+        "home": 1.87,
+        "away": 0.711
       },
-      "confidence": 64.8,
+      "confidence": 65.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3702,19 +2759,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 47.2,
+        "home": 47.1,
         "draw": 25.2,
-        "away": 27.6,
-        "over_1_5": 75.0,
+        "away": 27.7,
+        "over_1_5": 75.1,
         "over_2_5": 50.5,
-        "under_3_5": 71.6,
+        "under_3_5": 71.5,
         "btts": 53.6
       },
       "lambda": {
-        "home": 1.561,
-        "away": 1.133
+        "home": 1.56,
+        "away": 1.137
       },
-      "confidence": 47.2,
+      "confidence": 47.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3725,19 +2782,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 44.4,
-        "draw": 25.1,
-        "away": 30.6,
-        "over_1_5": 76.5,
-        "over_2_5": 52.5,
-        "under_3_5": 69.7,
+        "home": 45.2,
+        "draw": 25.0,
+        "away": 29.9,
+        "over_1_5": 76.6,
+        "over_2_5": 52.7,
+        "under_3_5": 69.6,
         "btts": 55.7
       },
       "lambda": {
-        "home": 1.54,
-        "away": 1.236
+        "home": 1.561,
+        "away": 1.222
       },
-      "confidence": 44.4,
+      "confidence": 45.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3748,19 +2805,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 50.2,
-        "draw": 24.1,
-        "away": 25.7,
-        "over_1_5": 77.2,
-        "over_2_5": 53.6,
-        "under_3_5": 68.7,
-        "btts": 55.3
+        "home": 48.7,
+        "draw": 24.4,
+        "away": 26.9,
+        "over_1_5": 77.1,
+        "over_2_5": 53.4,
+        "under_3_5": 68.9,
+        "btts": 55.5
       },
       "lambda": {
-        "home": 1.686,
-        "away": 1.135
+        "home": 1.65,
+        "away": 1.163
       },
-      "confidence": 50.2,
+      "confidence": 48.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3771,19 +2828,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 48.7,
+        "home": 48.9,
         "draw": 28.8,
-        "away": 22.4,
-        "over_1_5": 61.4,
-        "over_2_5": 34.3,
+        "away": 22.3,
+        "over_1_5": 61.5,
+        "over_2_5": 34.5,
         "under_3_5": 84.3,
         "btts": 39.3
       },
       "lambda": {
-        "home": 1.296,
-        "away": 0.779
+        "home": 1.301,
+        "away": 0.778
       },
-      "confidence": 48.7,
+      "confidence": 48.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3794,19 +2851,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 48.2,
+        "home": 47.9,
         "draw": 25.8,
-        "away": 26.0,
-        "over_1_5": 72.2,
-        "over_2_5": 46.8,
+        "away": 26.2,
+        "over_1_5": 72.3,
+        "over_2_5": 46.9,
         "under_3_5": 74.7,
-        "btts": 50.3
+        "btts": 50.4
       },
       "lambda": {
-        "home": 1.512,
-        "away": 1.036
+        "home": 1.506,
+        "away": 1.043
       },
-      "confidence": 48.2,
+      "confidence": 47.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3817,19 +2874,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 50.1,
-        "draw": 28.7,
-        "away": 21.2,
-        "over_1_5": 60.7,
-        "over_2_5": 33.7,
-        "under_3_5": 84.8,
-        "btts": 38.2
+        "home": 48.4,
+        "draw": 29.2,
+        "away": 22.4,
+        "over_1_5": 60.4,
+        "over_2_5": 33.3,
+        "under_3_5": 85.0,
+        "btts": 38.5
       },
       "lambda": {
-        "home": 1.308,
-        "away": 0.743
+        "home": 1.272,
+        "away": 0.765
       },
-      "confidence": 50.1,
+      "confidence": 48.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3840,19 +2897,19 @@
       "date": "2027-01-01",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 43.5,
+        "home": 43.1,
         "draw": 24.7,
-        "away": 31.8,
+        "away": 32.1,
         "over_1_5": 78.0,
         "over_2_5": 54.6,
-        "under_3_5": 67.8,
-        "btts": 57.5
+        "under_3_5": 67.7,
+        "btts": 57.6
       },
       "lambda": {
-        "home": 1.563,
-        "away": 1.301
+        "home": 1.556,
+        "away": 1.311
       },
-      "confidence": 43.5,
+      "confidence": 43.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3863,19 +2920,19 @@
       "date": "2027-01-02",
       "league": "FL1",
       "probabilities": {
-        "home": 53.4,
+        "home": 53.3,
         "draw": 22.4,
-        "away": 24.1,
+        "away": 24.3,
         "over_1_5": 81.5,
         "over_2_5": 59.8,
         "under_3_5": 62.6,
-        "btts": 59.4
+        "btts": 59.5
       },
       "lambda": {
-        "home": 1.891,
-        "away": 1.204
+        "home": 1.89,
+        "away": 1.208
       },
-      "confidence": 53.4,
+      "confidence": 53.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3886,19 +2943,19 @@
       "date": "2027-01-02",
       "league": "FL1",
       "probabilities": {
-        "home": 52.9,
+        "home": 52.7,
         "draw": 23.6,
-        "away": 23.5,
+        "away": 23.6,
         "over_1_5": 77.4,
         "over_2_5": 53.8,
         "under_3_5": 68.5,
-        "btts": 54.6
+        "btts": 54.7
       },
       "lambda": {
-        "home": 1.746,
-        "away": 1.085
+        "home": 1.745,
+        "away": 1.088
       },
-      "confidence": 52.9,
+      "confidence": 52.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3909,19 +2966,19 @@
       "date": "2027-01-02",
       "league": "FL1",
       "probabilities": {
-        "home": 29.6,
-        "draw": 21.2,
-        "away": 49.3,
-        "over_1_5": 87.9,
-        "over_2_5": 70.6,
-        "under_3_5": 50.4,
-        "btts": 69.4
+        "home": 29.5,
+        "draw": 21.1,
+        "away": 49.4,
+        "over_1_5": 88.0,
+        "over_2_5": 70.7,
+        "under_3_5": 50.3,
+        "btts": 69.5
       },
       "lambda": {
-        "home": 1.58,
-        "away": 2.073
+        "home": 1.579,
+        "away": 2.08
       },
-      "confidence": 49.3,
+      "confidence": 49.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3932,19 +2989,19 @@
       "date": "2027-01-02",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 57.0,
+        "home": 56.9,
         "draw": 20.2,
-        "away": 22.8,
-        "over_1_5": 87.0,
-        "over_2_5": 69.0,
-        "under_3_5": 52.4,
-        "btts": 65.9
+        "away": 22.9,
+        "over_1_5": 87.1,
+        "over_2_5": 69.1,
+        "under_3_5": 52.3,
+        "btts": 66.0
       },
       "lambda": {
-        "home": 2.213,
-        "away": 1.349
+        "home": 2.211,
+        "away": 1.353
       },
-      "confidence": 57.0,
+      "confidence": 56.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3955,19 +3012,19 @@
       "date": "2027-01-02",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 53.4,
+        "home": 53.3,
         "draw": 22.4,
-        "away": 24.1,
+        "away": 24.3,
         "over_1_5": 81.5,
         "over_2_5": 59.8,
         "under_3_5": 62.6,
-        "btts": 59.4
+        "btts": 59.5
       },
       "lambda": {
-        "home": 1.891,
-        "away": 1.204
+        "home": 1.89,
+        "away": 1.208
       },
-      "confidence": 53.4,
+      "confidence": 53.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -3978,19 +3035,19 @@
       "date": "2027-01-02",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 52.9,
+        "home": 52.7,
         "draw": 23.6,
-        "away": 23.5,
+        "away": 23.6,
         "over_1_5": 77.4,
         "over_2_5": 53.8,
         "under_3_5": 68.5,
-        "btts": 54.6
+        "btts": 54.7
       },
       "lambda": {
-        "home": 1.746,
-        "away": 1.085
+        "home": 1.745,
+        "away": 1.088
       },
-      "confidence": 52.9,
+      "confidence": 52.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4001,19 +3058,19 @@
       "date": "2027-01-02",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 29.6,
-        "draw": 21.2,
-        "away": 49.3,
-        "over_1_5": 87.9,
-        "over_2_5": 70.6,
-        "under_3_5": 50.4,
-        "btts": 69.4
+        "home": 29.5,
+        "draw": 21.1,
+        "away": 49.4,
+        "over_1_5": 88.0,
+        "over_2_5": 70.7,
+        "under_3_5": 50.3,
+        "btts": 69.5
       },
       "lambda": {
-        "home": 1.58,
-        "away": 2.073
+        "home": 1.579,
+        "away": 2.08
       },
-      "confidence": 49.3,
+      "confidence": 49.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4024,19 +3081,19 @@
       "date": "2027-01-02",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 58.3,
-        "draw": 24.5,
-        "away": 17.1,
+        "home": 58.2,
+        "draw": 24.6,
+        "away": 17.2,
         "over_1_5": 68.8,
         "over_2_5": 42.6,
         "under_3_5": 78.2,
         "btts": 42.6
       },
       "lambda": {
-        "home": 1.63,
-        "away": 0.754
+        "home": 1.629,
+        "away": 0.756
       },
-      "confidence": 58.3,
+      "confidence": 58.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4047,19 +3104,19 @@
       "date": "2027-01-02",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 18.0,
-        "draw": 24.5,
-        "away": 57.6,
-        "over_1_5": 69.9,
-        "over_2_5": 43.9,
-        "under_3_5": 77.2,
-        "btts": 44.1
+        "home": 17.9,
+        "draw": 24.4,
+        "away": 57.7,
+        "over_1_5": 70.0,
+        "over_2_5": 44.0,
+        "under_3_5": 77.1,
+        "btts": 44.2
       },
       "lambda": {
         "home": 0.793,
-        "away": 1.641
+        "away": 1.646
       },
-      "confidence": 57.6,
+      "confidence": 57.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4070,19 +3127,19 @@
       "date": "2027-01-02",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 29.2,
-        "draw": 27.1,
-        "away": 43.7,
-        "over_1_5": 69.8,
-        "over_2_5": 43.8,
-        "under_3_5": 77.2,
-        "btts": 48.8
+        "home": 29.1,
+        "draw": 27.0,
+        "away": 43.9,
+        "over_1_5": 69.9,
+        "over_2_5": 43.9,
+        "under_3_5": 77.1,
+        "btts": 48.9
       },
       "lambda": {
         "home": 1.064,
-        "away": 1.367
+        "away": 1.372
       },
-      "confidence": 43.7,
+      "confidence": 43.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4093,19 +3150,19 @@
       "date": "2027-01-02",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 56.8,
-        "draw": 24.5,
-        "away": 18.6,
+        "home": 56.7,
+        "draw": 24.6,
+        "away": 18.7,
         "over_1_5": 70.4,
         "over_2_5": 44.5,
         "under_3_5": 76.7,
-        "btts": 45.0
+        "btts": 45.1
       },
       "lambda": {
-        "home": 1.638,
-        "away": 0.818
+        "home": 1.637,
+        "away": 0.821
       },
-      "confidence": 56.8,
+      "confidence": 56.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4116,19 +3173,19 @@
       "date": "2027-01-02",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 43.6,
+        "home": 43.5,
         "draw": 29.0,
-        "away": 27.4,
-        "over_1_5": 63.4,
-        "over_2_5": 36.5,
+        "away": 27.5,
+        "over_1_5": 63.5,
+        "over_2_5": 36.6,
         "under_3_5": 82.8,
-        "btts": 42.6
+        "btts": 42.7
       },
       "lambda": {
-        "home": 1.238,
-        "away": 0.917
+        "home": 1.237,
+        "away": 0.92
       },
-      "confidence": 43.6,
+      "confidence": 43.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4139,19 +3196,19 @@
       "date": "2027-01-02",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 52.0,
+        "home": 51.9,
         "draw": 27.2,
-        "away": 20.8,
-        "over_1_5": 64.7,
-        "over_2_5": 37.9,
+        "away": 20.9,
+        "over_1_5": 64.8,
+        "over_2_5": 38.0,
         "under_3_5": 81.8,
-        "btts": 41.3
+        "btts": 41.4
       },
       "lambda": {
-        "home": 1.42,
-        "away": 0.787
+        "home": 1.419,
+        "away": 0.79
       },
-      "confidence": 52.0,
+      "confidence": 51.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4162,19 +3219,19 @@
       "date": "2027-01-02",
       "league": "PL",
       "probabilities": {
-        "home": 47.4,
-        "draw": 28.3,
-        "away": 24.4,
-        "over_1_5": 64.0,
-        "over_2_5": 37.1,
-        "under_3_5": 82.4,
+        "home": 48.1,
+        "draw": 28.1,
+        "away": 23.8,
+        "over_1_5": 64.2,
+        "over_2_5": 37.4,
+        "under_3_5": 82.2,
         "btts": 42.2
       },
       "lambda": {
-        "home": 1.319,
-        "away": 0.859
+        "home": 1.337,
+        "away": 0.849
       },
-      "confidence": 47.4,
+      "confidence": 48.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4185,19 +3242,19 @@
       "date": "2027-01-02",
       "league": "Portuguese Primeira Liga",
       "probabilities": {
-        "home": 56.2,
+        "home": 56.1,
         "draw": 26.1,
         "away": 17.7,
         "over_1_5": 64.9,
         "over_2_5": 38.1,
-        "under_3_5": 81.7,
-        "btts": 39.6
+        "under_3_5": 81.6,
+        "btts": 39.7
       },
       "lambda": {
-        "home": 1.502,
-        "away": 0.711
+        "home": 1.501,
+        "away": 0.714
       },
-      "confidence": 56.2,
+      "confidence": 56.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4208,19 +3265,19 @@
       "date": "2027-01-02",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 45.7,
+        "home": 45.6,
         "draw": 25.2,
-        "away": 29.0,
-        "over_1_5": 75.4,
-        "over_2_5": 51.0,
-        "under_3_5": 71.1,
-        "btts": 54.3
+        "away": 29.1,
+        "over_1_5": 75.5,
+        "over_2_5": 51.1,
+        "under_3_5": 71.0,
+        "btts": 54.4
       },
       "lambda": {
-        "home": 1.541,
-        "away": 1.175
+        "home": 1.54,
+        "away": 1.179
       },
-      "confidence": 45.7,
+      "confidence": 45.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4231,19 +3288,19 @@
       "date": "2027-01-02",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 17.2,
-        "draw": 19.1,
-        "away": 63.8,
-        "over_1_5": 85.2,
-        "over_2_5": 65.8,
-        "under_3_5": 56.1,
+        "home": 17.1,
+        "draw": 19.0,
+        "away": 63.9,
+        "over_1_5": 85.3,
+        "over_2_5": 65.9,
+        "under_3_5": 55.9,
         "btts": 60.1
       },
       "lambda": {
-        "home": 1.107,
-        "away": 2.283
+        "home": 1.106,
+        "away": 2.291
       },
-      "confidence": 63.8,
+      "confidence": 63.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4254,19 +3311,19 @@
       "date": "2027-01-02",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 31.5,
-        "draw": 27.1,
-        "away": 41.4,
-        "over_1_5": 70.4,
-        "over_2_5": 44.6,
-        "under_3_5": 76.6,
+        "home": 31.4,
+        "draw": 27.0,
+        "away": 41.6,
+        "over_1_5": 70.5,
+        "over_2_5": 44.7,
+        "under_3_5": 76.5,
         "btts": 49.8
       },
       "lambda": {
         "home": 1.126,
-        "away": 1.334
+        "away": 1.338
       },
-      "confidence": 41.4,
+      "confidence": 41.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4277,19 +3334,19 @@
       "date": "2027-01-02",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 46.7,
+        "home": 46.5,
         "draw": 26.2,
-        "away": 27.1,
-        "over_1_5": 71.5,
-        "over_2_5": 45.9,
+        "away": 27.2,
+        "over_1_5": 71.6,
+        "over_2_5": 46.0,
         "under_3_5": 75.5,
-        "btts": 49.9
+        "btts": 50.0
       },
       "lambda": {
-        "home": 1.463,
-        "away": 1.048
+        "home": 1.462,
+        "away": 1.052
       },
-      "confidence": 46.7,
+      "confidence": 46.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4300,19 +3357,19 @@
       "date": "2027-01-02",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 44.2,
+        "home": 44.1,
         "draw": 25.1,
-        "away": 30.8,
+        "away": 30.9,
         "over_1_5": 76.6,
-        "over_2_5": 52.6,
-        "under_3_5": 69.6,
+        "over_2_5": 52.7,
+        "under_3_5": 69.5,
         "btts": 55.9
       },
       "lambda": {
-        "home": 1.539,
-        "away": 1.242
+        "home": 1.538,
+        "away": 1.246
       },
-      "confidence": 44.2,
+      "confidence": 44.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4323,19 +3380,19 @@
       "date": "2027-01-02",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 50.9,
+        "home": 50.8,
         "draw": 24.5,
-        "away": 24.6,
-        "over_1_5": 75.5,
+        "away": 24.7,
+        "over_1_5": 75.6,
         "over_2_5": 51.2,
         "under_3_5": 70.9,
-        "btts": 53.1
+        "btts": 53.2
       },
       "lambda": {
-        "home": 1.652,
-        "away": 1.07
+        "home": 1.651,
+        "away": 1.074
       },
-      "confidence": 50.9,
+      "confidence": 50.8,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4346,19 +3403,19 @@
       "date": "2027-01-02",
       "league": "الدوري السعودي",
       "probabilities": {
-        "home": 71.8,
+        "home": 71.7,
         "draw": 17.6,
         "away": 10.6,
         "over_1_5": 79.6,
-        "over_2_5": 56.9,
-        "under_3_5": 65.5,
-        "btts": 46.1
+        "over_2_5": 57.0,
+        "under_3_5": 65.4,
+        "btts": 46.2
       },
       "lambda": {
-        "home": 2.242,
-        "away": 0.726
+        "home": 2.241,
+        "away": 0.729
       },
-      "confidence": 71.8,
+      "confidence": 71.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4369,19 +3426,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 18.0,
-        "draw": 24.5,
-        "away": 57.6,
-        "over_1_5": 69.9,
-        "over_2_5": 43.9,
-        "under_3_5": 77.2,
-        "btts": 44.1
+        "home": 17.9,
+        "draw": 24.4,
+        "away": 57.7,
+        "over_1_5": 70.0,
+        "over_2_5": 44.0,
+        "under_3_5": 77.1,
+        "btts": 44.2
       },
       "lambda": {
         "home": 0.793,
-        "away": 1.641
+        "away": 1.646
       },
-      "confidence": 57.6,
+      "confidence": 57.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4392,19 +3449,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 29.2,
-        "draw": 27.1,
-        "away": 43.7,
-        "over_1_5": 69.8,
-        "over_2_5": 43.8,
-        "under_3_5": 77.2,
-        "btts": 48.8
+        "home": 29.1,
+        "draw": 27.0,
+        "away": 43.9,
+        "over_1_5": 69.9,
+        "over_2_5": 43.9,
+        "under_3_5": 77.1,
+        "btts": 48.9
       },
       "lambda": {
         "home": 1.064,
-        "away": 1.367
+        "away": 1.372
       },
-      "confidence": 43.7,
+      "confidence": 43.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4415,19 +3472,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 33.6,
+        "home": 33.5,
         "draw": 23.9,
-        "away": 42.4,
-        "over_1_5": 80.9,
-        "over_2_5": 58.9,
-        "under_3_5": 63.5,
-        "btts": 61.1
+        "away": 42.6,
+        "over_1_5": 81.0,
+        "over_2_5": 59.0,
+        "under_3_5": 63.4,
+        "btts": 61.2
       },
       "lambda": {
-        "home": 1.427,
-        "away": 1.629
+        "home": 1.426,
+        "away": 1.634
       },
-      "confidence": 42.4,
+      "confidence": 42.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4438,19 +3495,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 57.0,
+        "home": 56.9,
         "draw": 20.2,
-        "away": 22.8,
-        "over_1_5": 87.0,
-        "over_2_5": 69.0,
-        "under_3_5": 52.4,
-        "btts": 65.9
+        "away": 22.9,
+        "over_1_5": 87.1,
+        "over_2_5": 69.1,
+        "under_3_5": 52.3,
+        "btts": 66.0
       },
       "lambda": {
-        "home": 2.213,
-        "away": 1.349
+        "home": 2.211,
+        "away": 1.353
       },
-      "confidence": 57.0,
+      "confidence": 56.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4461,19 +3518,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 56.8,
-        "draw": 24.5,
-        "away": 18.6,
+        "home": 56.7,
+        "draw": 24.6,
+        "away": 18.7,
         "over_1_5": 70.4,
         "over_2_5": 44.5,
         "under_3_5": 76.7,
-        "btts": 45.0
+        "btts": 45.1
       },
       "lambda": {
-        "home": 1.638,
-        "away": 0.818
+        "home": 1.637,
+        "away": 0.821
       },
-      "confidence": 56.8,
+      "confidence": 56.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4484,19 +3541,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 44.2,
+        "home": 44.1,
         "draw": 25.1,
-        "away": 30.8,
+        "away": 30.9,
         "over_1_5": 76.6,
-        "over_2_5": 52.6,
-        "under_3_5": 69.6,
+        "over_2_5": 52.7,
+        "under_3_5": 69.5,
         "btts": 55.9
       },
       "lambda": {
-        "home": 1.539,
-        "away": 1.242
+        "home": 1.538,
+        "away": 1.246
       },
-      "confidence": 44.2,
+      "confidence": 44.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4507,19 +3564,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 50.9,
+        "home": 50.8,
         "draw": 24.5,
-        "away": 24.6,
-        "over_1_5": 75.5,
+        "away": 24.7,
+        "over_1_5": 75.6,
         "over_2_5": 51.2,
         "under_3_5": 70.9,
-        "btts": 53.1
+        "btts": 53.2
       },
       "lambda": {
-        "home": 1.652,
-        "away": 1.07
+        "home": 1.651,
+        "away": 1.074
       },
-      "confidence": 50.9,
+      "confidence": 50.8,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4530,19 +3587,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 71.8,
+        "home": 71.7,
         "draw": 17.6,
         "away": 10.6,
         "over_1_5": 79.6,
-        "over_2_5": 56.9,
-        "under_3_5": 65.5,
-        "btts": 46.1
+        "over_2_5": 57.0,
+        "under_3_5": 65.4,
+        "btts": 46.2
       },
       "lambda": {
-        "home": 2.242,
-        "away": 0.726
+        "home": 2.241,
+        "away": 0.729
       },
-      "confidence": 71.8,
+      "confidence": 71.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4559,11 +3616,11 @@
         "over_1_5": 84.0,
         "over_2_5": 63.8,
         "under_3_5": 58.3,
-        "btts": 44.5
+        "btts": 44.6
       },
       "lambda": {
-        "home": 2.639,
-        "away": 0.652
+        "home": 2.637,
+        "away": 0.654
       },
       "confidence": 79.6,
       "decision": "ABSTAIN",
@@ -4576,19 +3633,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 55.3,
+        "home": 55.2,
         "draw": 22.8,
-        "away": 21.9,
+        "away": 22.0,
         "over_1_5": 78.7,
-        "over_2_5": 55.6,
+        "over_2_5": 55.7,
         "under_3_5": 66.7,
-        "btts": 55.3
+        "btts": 55.4
       },
       "lambda": {
-        "home": 1.839,
-        "away": 1.071
+        "home": 1.838,
+        "away": 1.075
       },
-      "confidence": 55.3,
+      "confidence": 55.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4599,19 +3656,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 36.7,
+        "home": 36.6,
         "draw": 22.5,
-        "away": 40.8,
-        "over_1_5": 85.7,
-        "over_2_5": 66.7,
-        "under_3_5": 55.0,
-        "btts": 67.3
+        "away": 41.0,
+        "over_1_5": 85.8,
+        "over_2_5": 66.8,
+        "under_3_5": 54.9,
+        "btts": 67.4
       },
       "lambda": {
-        "home": 1.669,
-        "away": 1.768
+        "home": 1.668,
+        "away": 1.775
       },
-      "confidence": 40.8,
+      "confidence": 41.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4622,19 +3679,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 43.6,
+        "home": 43.5,
         "draw": 29.0,
-        "away": 27.4,
-        "over_1_5": 63.4,
-        "over_2_5": 36.5,
+        "away": 27.5,
+        "over_1_5": 63.5,
+        "over_2_5": 36.6,
         "under_3_5": 82.8,
-        "btts": 42.6
+        "btts": 42.7
       },
       "lambda": {
-        "home": 1.238,
-        "away": 0.917
+        "home": 1.237,
+        "away": 0.92
       },
-      "confidence": 43.6,
+      "confidence": 43.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4645,19 +3702,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 53.4,
+        "home": 53.3,
         "draw": 22.4,
-        "away": 24.1,
+        "away": 24.3,
         "over_1_5": 81.5,
         "over_2_5": 59.8,
         "under_3_5": 62.6,
-        "btts": 59.4
+        "btts": 59.5
       },
       "lambda": {
-        "home": 1.891,
-        "away": 1.204
+        "home": 1.89,
+        "away": 1.208
       },
-      "confidence": 53.4,
+      "confidence": 53.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4668,19 +3725,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 52.9,
+        "home": 52.7,
         "draw": 23.6,
-        "away": 23.5,
+        "away": 23.6,
         "over_1_5": 77.4,
         "over_2_5": 53.8,
         "under_3_5": 68.5,
-        "btts": 54.6
+        "btts": 54.7
       },
       "lambda": {
-        "home": 1.746,
-        "away": 1.085
+        "home": 1.745,
+        "away": 1.088
       },
-      "confidence": 52.9,
+      "confidence": 52.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4691,19 +3748,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 45.7,
+        "home": 45.6,
         "draw": 25.2,
-        "away": 29.0,
-        "over_1_5": 75.4,
-        "over_2_5": 51.0,
-        "under_3_5": 71.1,
-        "btts": 54.3
+        "away": 29.1,
+        "over_1_5": 75.5,
+        "over_2_5": 51.1,
+        "under_3_5": 71.0,
+        "btts": 54.4
       },
       "lambda": {
-        "home": 1.541,
-        "away": 1.175
+        "home": 1.54,
+        "away": 1.179
       },
-      "confidence": 45.7,
+      "confidence": 45.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4714,19 +3771,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 63.3,
+        "home": 63.2,
         "draw": 18.4,
-        "away": 18.3,
-        "over_1_5": 88.1,
-        "over_2_5": 71.0,
-        "under_3_5": 50.0,
-        "btts": 65.0
+        "away": 18.4,
+        "over_1_5": 88.2,
+        "over_2_5": 71.1,
+        "under_3_5": 49.9,
+        "btts": 65.1
       },
       "lambda": {
-        "home": 2.427,
-        "away": 1.248
+        "home": 2.425,
+        "away": 1.253
       },
-      "confidence": 63.3,
+      "confidence": 63.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4737,19 +3794,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 53.8,
+        "home": 53.7,
         "draw": 23.9,
-        "away": 22.3,
+        "away": 22.4,
         "over_1_5": 75.6,
-        "over_2_5": 51.2,
-        "under_3_5": 70.9,
-        "btts": 52.2
+        "over_2_5": 51.3,
+        "under_3_5": 70.8,
+        "btts": 52.3
       },
       "lambda": {
-        "home": 1.712,
-        "away": 1.012
+        "home": 1.711,
+        "away": 1.015
       },
-      "confidence": 53.8,
+      "confidence": 53.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4760,19 +3817,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 17.2,
-        "draw": 19.1,
-        "away": 63.8,
-        "over_1_5": 85.2,
-        "over_2_5": 65.8,
-        "under_3_5": 56.1,
+        "home": 17.1,
+        "draw": 19.0,
+        "away": 63.9,
+        "over_1_5": 85.3,
+        "over_2_5": 65.9,
+        "under_3_5": 55.9,
         "btts": 60.1
       },
       "lambda": {
-        "home": 1.107,
-        "away": 2.283
+        "home": 1.106,
+        "away": 2.291
       },
-      "confidence": 63.8,
+      "confidence": 63.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4783,19 +3840,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 31.5,
-        "draw": 27.1,
-        "away": 41.4,
-        "over_1_5": 70.4,
-        "over_2_5": 44.6,
-        "under_3_5": 76.6,
+        "home": 31.4,
+        "draw": 27.0,
+        "away": 41.6,
+        "over_1_5": 70.5,
+        "over_2_5": 44.7,
+        "under_3_5": 76.5,
         "btts": 49.8
       },
       "lambda": {
         "home": 1.126,
-        "away": 1.334
+        "away": 1.338
       },
-      "confidence": 41.4,
+      "confidence": 41.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4806,19 +3863,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 46.7,
+        "home": 46.5,
         "draw": 26.2,
-        "away": 27.1,
-        "over_1_5": 71.5,
-        "over_2_5": 45.9,
+        "away": 27.2,
+        "over_1_5": 71.6,
+        "over_2_5": 46.0,
         "under_3_5": 75.5,
-        "btts": 49.9
+        "btts": 50.0
       },
       "lambda": {
-        "home": 1.463,
-        "away": 1.048
+        "home": 1.462,
+        "away": 1.052
       },
-      "confidence": 46.7,
+      "confidence": 46.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4829,19 +3886,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 56.2,
+        "home": 56.1,
         "draw": 26.1,
         "away": 17.7,
         "over_1_5": 64.9,
         "over_2_5": 38.1,
-        "under_3_5": 81.7,
-        "btts": 39.6
+        "under_3_5": 81.6,
+        "btts": 39.7
       },
       "lambda": {
-        "home": 1.502,
-        "away": 0.711
+        "home": 1.501,
+        "away": 0.714
       },
-      "confidence": 56.2,
+      "confidence": 56.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4852,19 +3909,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 29.6,
-        "draw": 21.2,
-        "away": 49.3,
-        "over_1_5": 87.9,
-        "over_2_5": 70.6,
-        "under_3_5": 50.4,
-        "btts": 69.4
+        "home": 29.5,
+        "draw": 21.1,
+        "away": 49.4,
+        "over_1_5": 88.0,
+        "over_2_5": 70.7,
+        "under_3_5": 50.3,
+        "btts": 69.5
       },
       "lambda": {
-        "home": 1.58,
-        "away": 2.073
+        "home": 1.579,
+        "away": 2.08
       },
-      "confidence": 49.3,
+      "confidence": 49.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4875,19 +3932,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 47.4,
-        "draw": 28.3,
-        "away": 24.4,
-        "over_1_5": 64.0,
-        "over_2_5": 37.1,
-        "under_3_5": 82.4,
+        "home": 48.1,
+        "draw": 28.1,
+        "away": 23.8,
+        "over_1_5": 64.2,
+        "over_2_5": 37.4,
+        "under_3_5": 82.2,
         "btts": 42.2
       },
       "lambda": {
-        "home": 1.319,
-        "away": 0.859
+        "home": 1.337,
+        "away": 0.849
       },
-      "confidence": 47.4,
+      "confidence": 48.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4898,19 +3955,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 52.0,
+        "home": 51.9,
         "draw": 27.2,
-        "away": 20.8,
-        "over_1_5": 64.7,
-        "over_2_5": 37.9,
+        "away": 20.9,
+        "over_1_5": 64.8,
+        "over_2_5": 38.0,
         "under_3_5": 81.8,
-        "btts": 41.3
+        "btts": 41.4
       },
       "lambda": {
-        "home": 1.42,
-        "away": 0.787
+        "home": 1.419,
+        "away": 0.79
       },
-      "confidence": 52.0,
+      "confidence": 51.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4921,19 +3978,19 @@
       "date": "2027-01-02",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 58.3,
-        "draw": 24.5,
-        "away": 17.1,
+        "home": 58.2,
+        "draw": 24.6,
+        "away": 17.2,
         "over_1_5": 68.8,
         "over_2_5": 42.6,
         "under_3_5": 78.2,
         "btts": 42.6
       },
       "lambda": {
-        "home": 1.63,
-        "away": 0.754
+        "home": 1.629,
+        "away": 0.756
       },
-      "confidence": 58.3,
+      "confidence": 58.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4944,19 +4001,19 @@
       "date": "2027-01-03",
       "league": "FL1",
       "probabilities": {
-        "home": 54.7,
+        "home": 54.5,
         "draw": 22.7,
-        "away": 22.7,
+        "away": 22.8,
         "over_1_5": 79.6,
-        "over_2_5": 56.9,
-        "under_3_5": 65.5,
-        "btts": 56.6
+        "over_2_5": 57.0,
+        "under_3_5": 65.4,
+        "btts": 56.7
       },
       "lambda": {
-        "home": 1.854,
-        "away": 1.114
+        "home": 1.852,
+        "away": 1.118
       },
-      "confidence": 54.7,
+      "confidence": 54.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4967,19 +4024,19 @@
       "date": "2027-01-03",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 46.4,
+        "home": 46.2,
         "draw": 24.1,
-        "away": 29.5,
-        "over_1_5": 79.0,
-        "over_2_5": 56.1,
-        "under_3_5": 66.3,
-        "btts": 58.3
+        "away": 29.6,
+        "over_1_5": 79.1,
+        "over_2_5": 56.2,
+        "under_3_5": 66.2,
+        "btts": 58.4
       },
       "lambda": {
-        "home": 1.655,
-        "away": 1.274
+        "home": 1.654,
+        "away": 1.278
       },
-      "confidence": 46.4,
+      "confidence": 46.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -4990,19 +4047,19 @@
       "date": "2027-01-03",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 54.7,
+        "home": 54.5,
         "draw": 22.7,
-        "away": 22.7,
+        "away": 22.8,
         "over_1_5": 79.6,
-        "over_2_5": 56.9,
-        "under_3_5": 65.5,
-        "btts": 56.6
+        "over_2_5": 57.0,
+        "under_3_5": 65.4,
+        "btts": 56.7
       },
       "lambda": {
-        "home": 1.854,
-        "away": 1.114
+        "home": 1.852,
+        "away": 1.118
       },
-      "confidence": 54.7,
+      "confidence": 54.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5013,19 +4070,19 @@
       "date": "2027-01-03",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 60.3,
+        "home": 60.2,
         "draw": 21.4,
-        "away": 18.3,
+        "away": 18.4,
         "over_1_5": 79.4,
         "over_2_5": 56.7,
         "under_3_5": 65.7,
-        "btts": 53.9
+        "btts": 54.0
       },
       "lambda": {
-        "home": 1.97,
-        "away": 0.985
+        "home": 1.969,
+        "away": 0.988
       },
-      "confidence": 60.3,
+      "confidence": 60.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5036,19 +4093,19 @@
       "date": "2027-01-03",
       "league": "French Ligue 1",
       "probabilities": {
-        "home": 33.5,
-        "draw": 23.7,
-        "away": 42.8,
+        "home": 33.4,
+        "draw": 23.6,
+        "away": 42.9,
         "over_1_5": 81.7,
-        "over_2_5": 60.1,
-        "under_3_5": 62.3,
+        "over_2_5": 60.2,
+        "under_3_5": 62.2,
         "btts": 62.0
       },
       "lambda": {
-        "home": 1.448,
-        "away": 1.662
+        "home": 1.447,
+        "away": 1.668
       },
-      "confidence": 42.8,
+      "confidence": 42.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5059,19 +4116,19 @@
       "date": "2027-01-03",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 35.6,
+        "home": 35.5,
         "draw": 28.1,
-        "away": 36.3,
+        "away": 36.4,
         "over_1_5": 67.8,
-        "over_2_5": 41.4,
-        "under_3_5": 79.2,
-        "btts": 47.5
+        "over_2_5": 41.5,
+        "under_3_5": 79.1,
+        "btts": 47.6
       },
       "lambda": {
-        "home": 1.162,
-        "away": 1.176
+        "home": 1.161,
+        "away": 1.18
       },
-      "confidence": 36.3,
+      "confidence": 36.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5082,19 +4139,19 @@
       "date": "2027-01-03",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 70.7,
+        "home": 70.6,
         "draw": 20.3,
         "away": 9.1,
         "over_1_5": 68.6,
         "over_2_5": 42.4,
         "under_3_5": 78.4,
-        "btts": 33.3
+        "btts": 33.4
       },
       "lambda": {
-        "home": 1.876,
-        "away": 0.501
+        "home": 1.875,
+        "away": 0.502
       },
-      "confidence": 70.7,
+      "confidence": 70.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5107,15 +4164,15 @@
       "probabilities": {
         "home": 72.7,
         "draw": 16.9,
-        "away": 10.3,
+        "away": 10.4,
         "over_1_5": 81.3,
-        "over_2_5": 59.5,
-        "under_3_5": 62.9,
-        "btts": 47.8
+        "over_2_5": 59.6,
+        "under_3_5": 62.8,
+        "btts": 47.9
       },
       "lambda": {
-        "home": 2.332,
-        "away": 0.753
+        "home": 2.331,
+        "away": 0.756
       },
       "confidence": 72.7,
       "decision": "ABSTAIN",
@@ -5128,19 +4185,19 @@
       "date": "2027-01-03",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 23.6,
-        "draw": 29.2,
-        "away": 47.3,
-        "over_1_5": 61.1,
-        "over_2_5": 34.1,
+        "home": 23.5,
+        "draw": 29.1,
+        "away": 47.4,
+        "over_1_5": 61.2,
+        "over_2_5": 34.2,
         "under_3_5": 84.5,
-        "btts": 39.5
+        "btts": 39.6
       },
       "lambda": {
-        "home": 0.801,
-        "away": 1.263
+        "home": 0.8,
+        "away": 1.268
       },
-      "confidence": 47.3,
+      "confidence": 47.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5151,19 +4208,19 @@
       "date": "2027-01-03",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 28.4,
+        "home": 28.3,
         "draw": 26.3,
-        "away": 45.2,
-        "over_1_5": 71.8,
-        "over_2_5": 46.2,
-        "under_3_5": 75.2,
-        "btts": 50.5
+        "away": 45.4,
+        "over_1_5": 71.9,
+        "over_2_5": 46.4,
+        "under_3_5": 75.1,
+        "btts": 50.6
       },
       "lambda": {
-        "home": 1.084,
-        "away": 1.44
+        "home": 1.083,
+        "away": 1.445
       },
-      "confidence": 45.2,
+      "confidence": 45.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5174,19 +4231,19 @@
       "date": "2027-01-03",
       "league": "Portuguese Primeira Liga",
       "probabilities": {
-        "home": 34.9,
+        "home": 34.8,
         "draw": 26.5,
-        "away": 38.6,
+        "away": 38.7,
         "over_1_5": 72.9,
-        "over_2_5": 47.6,
-        "under_3_5": 74.1,
+        "over_2_5": 47.7,
+        "under_3_5": 74.0,
         "btts": 52.5
       },
       "lambda": {
         "home": 1.25,
-        "away": 1.329
+        "away": 1.333
       },
-      "confidence": 38.6,
+      "confidence": 38.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5197,19 +4254,19 @@
       "date": "2027-01-03",
       "league": "Portuguese Primeira Liga",
       "probabilities": {
-        "home": 69.7,
-        "draw": 18.3,
-        "away": 12.0,
+        "home": 69.6,
+        "draw": 18.4,
+        "away": 12.1,
         "over_1_5": 80.0,
-        "over_2_5": 57.5,
+        "over_2_5": 57.6,
         "under_3_5": 64.9,
-        "btts": 48.6
+        "btts": 48.7
       },
       "lambda": {
-        "home": 2.205,
-        "away": 0.789
+        "home": 2.203,
+        "away": 0.792
       },
-      "confidence": 69.7,
+      "confidence": 69.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5220,19 +4277,19 @@
       "date": "2027-01-03",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 58.9,
-        "draw": 22.0,
-        "away": 19.1,
+        "home": 58.7,
+        "draw": 22.1,
+        "away": 19.2,
         "over_1_5": 78.4,
-        "over_2_5": 55.1,
+        "over_2_5": 55.2,
         "under_3_5": 67.2,
-        "btts": 53.3
+        "btts": 53.4
       },
       "lambda": {
-        "home": 1.904,
-        "away": 0.985
+        "home": 1.903,
+        "away": 0.988
       },
-      "confidence": 58.9,
+      "confidence": 58.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5243,19 +4300,19 @@
       "date": "2027-01-03",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 42.6,
+        "home": 42.5,
         "draw": 25.0,
-        "away": 32.4,
-        "over_1_5": 77.1,
-        "over_2_5": 53.4,
-        "under_3_5": 68.9,
-        "btts": 56.7
+        "away": 32.5,
+        "over_1_5": 77.2,
+        "over_2_5": 53.5,
+        "under_3_5": 68.8,
+        "btts": 56.8
       },
       "lambda": {
-        "home": 1.52,
-        "away": 1.295
+        "home": 1.519,
+        "away": 1.299
       },
-      "confidence": 42.6,
+      "confidence": 42.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5266,19 +4323,19 @@
       "date": "2027-01-03",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 69.7,
+        "home": 69.6,
         "draw": 19.9,
-        "away": 10.4,
+        "away": 10.5,
         "over_1_5": 72.5,
         "over_2_5": 47.2,
         "under_3_5": 74.4,
-        "btts": 38.8
+        "btts": 38.9
       },
       "lambda": {
-        "home": 1.961,
-        "away": 0.601
+        "home": 1.96,
+        "away": 0.603
       },
-      "confidence": 69.7,
+      "confidence": 69.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5289,19 +4346,19 @@
       "date": "2027-01-03",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 47.4,
+        "home": 47.3,
         "draw": 26.1,
-        "away": 26.5,
-        "over_1_5": 71.7,
-        "over_2_5": 46.2,
-        "under_3_5": 75.3,
-        "btts": 50.0
+        "away": 26.6,
+        "over_1_5": 71.8,
+        "over_2_5": 46.3,
+        "under_3_5": 75.2,
+        "btts": 50.1
       },
       "lambda": {
-        "home": 1.484,
-        "away": 1.039
+        "home": 1.483,
+        "away": 1.043
       },
-      "confidence": 47.4,
+      "confidence": 47.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5312,19 +4369,19 @@
       "date": "2027-01-03",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 59.6,
-        "draw": 21.5,
-        "away": 18.8,
+        "home": 59.5,
+        "draw": 21.6,
+        "away": 18.9,
         "over_1_5": 79.6,
         "over_2_5": 56.9,
         "under_3_5": 65.5,
-        "btts": 54.5
+        "btts": 54.6
       },
       "lambda": {
-        "home": 1.961,
-        "away": 1.005
+        "home": 1.96,
+        "away": 1.008
       },
-      "confidence": 59.6,
+      "confidence": 59.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5335,19 +4392,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 35.6,
+        "home": 35.5,
         "draw": 28.1,
-        "away": 36.3,
+        "away": 36.4,
         "over_1_5": 67.8,
-        "over_2_5": 41.4,
-        "under_3_5": 79.2,
-        "btts": 47.5
+        "over_2_5": 41.5,
+        "under_3_5": 79.1,
+        "btts": 47.6
       },
       "lambda": {
-        "home": 1.162,
-        "away": 1.176
+        "home": 1.161,
+        "away": 1.18
       },
-      "confidence": 36.3,
+      "confidence": 36.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5358,19 +4415,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 80.0,
-        "draw": 12.0,
+        "home": 79.9,
+        "draw": 12.1,
         "away": 8.0,
         "over_1_5": 91.1,
         "over_2_5": 76.7,
         "under_3_5": 42.7,
-        "btts": 58.0
+        "btts": 58.1
       },
       "lambda": {
-        "home": 3.109,
-        "away": 0.934
+        "home": 3.107,
+        "away": 0.937
       },
-      "confidence": 80.0,
+      "confidence": 79.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5381,19 +4438,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 70.7,
+        "home": 70.6,
         "draw": 20.3,
         "away": 9.1,
         "over_1_5": 68.6,
         "over_2_5": 42.4,
         "under_3_5": 78.4,
-        "btts": 33.3
+        "btts": 33.4
       },
       "lambda": {
-        "home": 1.876,
-        "away": 0.501
+        "home": 1.875,
+        "away": 0.502
       },
-      "confidence": 70.7,
+      "confidence": 70.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5406,15 +4463,15 @@
       "probabilities": {
         "home": 72.7,
         "draw": 16.9,
-        "away": 10.3,
+        "away": 10.4,
         "over_1_5": 81.3,
-        "over_2_5": 59.5,
-        "under_3_5": 62.9,
-        "btts": 47.8
+        "over_2_5": 59.6,
+        "under_3_5": 62.8,
+        "btts": 47.9
       },
       "lambda": {
-        "home": 2.332,
-        "away": 0.753
+        "home": 2.331,
+        "away": 0.756
       },
       "confidence": 72.7,
       "decision": "ABSTAIN",
@@ -5427,19 +4484,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 46.4,
+        "home": 46.2,
         "draw": 24.1,
-        "away": 29.5,
-        "over_1_5": 79.0,
-        "over_2_5": 56.1,
-        "under_3_5": 66.3,
-        "btts": 58.3
+        "away": 29.6,
+        "over_1_5": 79.1,
+        "over_2_5": 56.2,
+        "under_3_5": 66.2,
+        "btts": 58.4
       },
       "lambda": {
-        "home": 1.655,
-        "away": 1.274
+        "home": 1.654,
+        "away": 1.278
       },
-      "confidence": 46.4,
+      "confidence": 46.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5450,19 +4507,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 54.7,
+        "home": 54.5,
         "draw": 22.7,
-        "away": 22.7,
+        "away": 22.8,
         "over_1_5": 79.6,
-        "over_2_5": 56.9,
-        "under_3_5": 65.5,
-        "btts": 56.6
+        "over_2_5": 57.0,
+        "under_3_5": 65.4,
+        "btts": 56.7
       },
       "lambda": {
-        "home": 1.854,
-        "away": 1.114
+        "home": 1.852,
+        "away": 1.118
       },
-      "confidence": 54.7,
+      "confidence": 54.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5474,16 +4531,16 @@
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
         "home": 70.5,
-        "draw": 16.1,
-        "away": 13.3,
+        "draw": 16.2,
+        "away": 13.4,
         "over_1_5": 88.7,
-        "over_2_5": 72.0,
+        "over_2_5": 72.1,
         "under_3_5": 48.7,
         "btts": 61.7
       },
       "lambda": {
         "home": 2.648,
-        "away": 1.09
+        "away": 1.092
       },
       "confidence": 70.5,
       "decision": "ABSTAIN",
@@ -5496,19 +4553,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 34.9,
+        "home": 34.8,
         "draw": 26.5,
-        "away": 38.6,
+        "away": 38.7,
         "over_1_5": 72.9,
-        "over_2_5": 47.6,
-        "under_3_5": 74.1,
+        "over_2_5": 47.7,
+        "under_3_5": 74.0,
         "btts": 52.5
       },
       "lambda": {
         "home": 1.25,
-        "away": 1.329
+        "away": 1.333
       },
-      "confidence": 38.6,
+      "confidence": 38.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5519,19 +4576,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 58.9,
-        "draw": 22.0,
-        "away": 19.1,
+        "home": 58.7,
+        "draw": 22.1,
+        "away": 19.2,
         "over_1_5": 78.4,
-        "over_2_5": 55.1,
+        "over_2_5": 55.2,
         "under_3_5": 67.2,
-        "btts": 53.3
+        "btts": 53.4
       },
       "lambda": {
-        "home": 1.904,
-        "away": 0.985
+        "home": 1.903,
+        "away": 0.988
       },
-      "confidence": 58.9,
+      "confidence": 58.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5542,19 +4599,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 60.3,
+        "home": 60.2,
         "draw": 21.4,
-        "away": 18.3,
+        "away": 18.4,
         "over_1_5": 79.4,
         "over_2_5": 56.7,
         "under_3_5": 65.7,
-        "btts": 53.9
+        "btts": 54.0
       },
       "lambda": {
-        "home": 1.97,
-        "away": 0.985
+        "home": 1.969,
+        "away": 0.988
       },
-      "confidence": 60.3,
+      "confidence": 60.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5565,19 +4622,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 23.6,
-        "draw": 29.2,
-        "away": 47.3,
-        "over_1_5": 61.1,
-        "over_2_5": 34.1,
+        "home": 23.5,
+        "draw": 29.1,
+        "away": 47.4,
+        "over_1_5": 61.2,
+        "over_2_5": 34.2,
         "under_3_5": 84.5,
-        "btts": 39.5
+        "btts": 39.6
       },
       "lambda": {
-        "home": 0.801,
-        "away": 1.263
+        "home": 0.8,
+        "away": 1.268
       },
-      "confidence": 47.3,
+      "confidence": 47.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5588,19 +4645,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 42.6,
+        "home": 42.5,
         "draw": 25.0,
-        "away": 32.4,
-        "over_1_5": 77.1,
-        "over_2_5": 53.4,
-        "under_3_5": 68.9,
-        "btts": 56.7
+        "away": 32.5,
+        "over_1_5": 77.2,
+        "over_2_5": 53.5,
+        "under_3_5": 68.8,
+        "btts": 56.8
       },
       "lambda": {
-        "home": 1.52,
-        "away": 1.295
+        "home": 1.519,
+        "away": 1.299
       },
-      "confidence": 42.6,
+      "confidence": 42.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5611,19 +4668,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 33.5,
-        "draw": 23.7,
-        "away": 42.8,
+        "home": 33.4,
+        "draw": 23.6,
+        "away": 42.9,
         "over_1_5": 81.7,
-        "over_2_5": 60.1,
-        "under_3_5": 62.3,
+        "over_2_5": 60.2,
+        "under_3_5": 62.2,
         "btts": 62.0
       },
       "lambda": {
-        "home": 1.448,
-        "away": 1.662
+        "home": 1.447,
+        "away": 1.668
       },
-      "confidence": 42.8,
+      "confidence": 42.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5634,19 +4691,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 69.7,
+        "home": 69.6,
         "draw": 19.9,
-        "away": 10.4,
+        "away": 10.5,
         "over_1_5": 72.5,
         "over_2_5": 47.2,
         "under_3_5": 74.4,
-        "btts": 38.8
+        "btts": 38.9
       },
       "lambda": {
-        "home": 1.961,
-        "away": 0.601
+        "home": 1.96,
+        "away": 0.603
       },
-      "confidence": 69.7,
+      "confidence": 69.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5657,19 +4714,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 47.4,
+        "home": 47.3,
         "draw": 26.1,
-        "away": 26.5,
-        "over_1_5": 71.7,
-        "over_2_5": 46.2,
-        "under_3_5": 75.3,
-        "btts": 50.0
+        "away": 26.6,
+        "over_1_5": 71.8,
+        "over_2_5": 46.3,
+        "under_3_5": 75.2,
+        "btts": 50.1
       },
       "lambda": {
-        "home": 1.484,
-        "away": 1.039
+        "home": 1.483,
+        "away": 1.043
       },
-      "confidence": 47.4,
+      "confidence": 47.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5680,19 +4737,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 28.4,
+        "home": 28.3,
         "draw": 26.3,
-        "away": 45.2,
-        "over_1_5": 71.8,
-        "over_2_5": 46.2,
-        "under_3_5": 75.2,
-        "btts": 50.5
+        "away": 45.4,
+        "over_1_5": 71.9,
+        "over_2_5": 46.4,
+        "under_3_5": 75.1,
+        "btts": 50.6
       },
       "lambda": {
-        "home": 1.084,
-        "away": 1.44
+        "home": 1.083,
+        "away": 1.445
       },
-      "confidence": 45.2,
+      "confidence": 45.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5703,19 +4760,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 59.6,
-        "draw": 21.5,
-        "away": 18.8,
+        "home": 59.5,
+        "draw": 21.6,
+        "away": 18.9,
         "over_1_5": 79.6,
         "over_2_5": 56.9,
         "under_3_5": 65.5,
-        "btts": 54.5
+        "btts": 54.6
       },
       "lambda": {
-        "home": 1.961,
-        "away": 1.005
+        "home": 1.96,
+        "away": 1.008
       },
-      "confidence": 59.6,
+      "confidence": 59.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5726,19 +4783,19 @@
       "date": "2027-01-03",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 69.7,
-        "draw": 18.3,
-        "away": 12.0,
+        "home": 69.6,
+        "draw": 18.4,
+        "away": 12.1,
         "over_1_5": 80.0,
-        "over_2_5": 57.5,
+        "over_2_5": 57.6,
         "under_3_5": 64.9,
-        "btts": 48.6
+        "btts": 48.7
       },
       "lambda": {
-        "home": 2.205,
-        "away": 0.789
+        "home": 2.203,
+        "away": 0.792
       },
-      "confidence": 69.7,
+      "confidence": 69.6,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5750,16 +4807,16 @@
       "league": "Egyptian Premier League",
       "probabilities": {
         "home": 64.5,
-        "draw": 21.2,
-        "away": 14.2,
+        "draw": 21.3,
+        "away": 14.3,
         "over_1_5": 74.8,
         "over_2_5": 50.2,
         "under_3_5": 71.8,
-        "btts": 45.6
+        "btts": 45.7
       },
       "lambda": {
-        "home": 1.917,
-        "away": 0.766
+        "home": 1.915,
+        "away": 0.769
       },
       "confidence": 64.5,
       "decision": "ABSTAIN",
@@ -5772,19 +4829,19 @@
       "date": "2027-01-04",
       "league": "Egyptian Premier League",
       "probabilities": {
-        "home": 33.3,
+        "home": 33.2,
         "draw": 30.7,
-        "away": 35.9,
+        "away": 36.0,
         "over_1_5": 59.7,
-        "over_2_5": 32.6,
+        "over_2_5": 32.7,
         "under_3_5": 85.5,
         "btts": 40.2
       },
       "lambda": {
-        "home": 0.98,
-        "away": 1.03
+        "home": 0.979,
+        "away": 1.033
       },
-      "confidence": 35.9,
+      "confidence": 36.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5795,19 +4852,19 @@
       "date": "2027-01-04",
       "league": "Egyptian Premier League",
       "probabilities": {
-        "home": 62.5,
+        "home": 62.4,
         "draw": 21.6,
-        "away": 15.9,
-        "over_1_5": 76.1,
+        "away": 16.0,
+        "over_1_5": 76.2,
         "over_2_5": 52.0,
-        "under_3_5": 70.2,
-        "btts": 48.6
+        "under_3_5": 70.1,
+        "btts": 48.7
       },
       "lambda": {
-        "home": 1.912,
-        "away": 0.844
+        "home": 1.911,
+        "away": 0.847
       },
-      "confidence": 62.5,
+      "confidence": 62.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5818,19 +4875,19 @@
       "date": "2027-01-04",
       "league": "Portuguese Primeira Liga",
       "probabilities": {
-        "home": 41.1,
+        "home": 41.0,
         "draw": 24.0,
-        "away": 34.9,
-        "over_1_5": 80.8,
-        "over_2_5": 58.8,
-        "under_3_5": 63.6,
-        "btts": 61.1
+        "away": 35.0,
+        "over_1_5": 80.9,
+        "over_2_5": 58.9,
+        "under_3_5": 63.5,
+        "btts": 61.2
       },
       "lambda": {
-        "home": 1.596,
-        "away": 1.453
+        "home": 1.595,
+        "away": 1.458
       },
-      "confidence": 41.1,
+      "confidence": 41.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5841,19 +4898,19 @@
       "date": "2027-01-04",
       "league": "Spanish La Liga",
       "probabilities": {
-        "home": 58.9,
-        "draw": 22.9,
-        "away": 18.1,
-        "over_1_5": 74.6,
-        "over_2_5": 49.9,
+        "home": 58.8,
+        "draw": 23.0,
+        "away": 18.2,
+        "over_1_5": 74.7,
+        "over_2_5": 50.0,
         "under_3_5": 72.0,
-        "btts": 48.8
+        "btts": 48.9
       },
       "lambda": {
-        "home": 1.792,
-        "away": 0.88
+        "home": 1.791,
+        "away": 0.883
       },
-      "confidence": 58.9,
+      "confidence": 58.8,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5864,19 +4921,19 @@
       "date": "2027-01-04",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 41.1,
+        "home": 41.0,
         "draw": 24.0,
-        "away": 34.9,
-        "over_1_5": 80.8,
-        "over_2_5": 58.8,
-        "under_3_5": 63.6,
-        "btts": 61.1
+        "away": 35.0,
+        "over_1_5": 80.9,
+        "over_2_5": 58.9,
+        "under_3_5": 63.5,
+        "btts": 61.2
       },
       "lambda": {
-        "home": 1.596,
-        "away": 1.453
+        "home": 1.595,
+        "away": 1.458
       },
-      "confidence": 41.1,
+      "confidence": 41.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5888,16 +4945,16 @@
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
         "home": 64.5,
-        "draw": 21.2,
-        "away": 14.2,
+        "draw": 21.3,
+        "away": 14.3,
         "over_1_5": 74.8,
         "over_2_5": 50.2,
         "under_3_5": 71.8,
-        "btts": 45.6
+        "btts": 45.7
       },
       "lambda": {
-        "home": 1.917,
-        "away": 0.766
+        "home": 1.915,
+        "away": 0.769
       },
       "confidence": 64.5,
       "decision": "ABSTAIN",
@@ -5910,19 +4967,19 @@
       "date": "2027-01-04",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 58.9,
-        "draw": 22.9,
-        "away": 18.1,
-        "over_1_5": 74.6,
-        "over_2_5": 49.9,
+        "home": 58.8,
+        "draw": 23.0,
+        "away": 18.2,
+        "over_1_5": 74.7,
+        "over_2_5": 50.0,
         "under_3_5": 72.0,
-        "btts": 48.8
+        "btts": 48.9
       },
       "lambda": {
-        "home": 1.792,
-        "away": 0.88
+        "home": 1.791,
+        "away": 0.883
       },
-      "confidence": 58.9,
+      "confidence": 58.8,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5933,19 +4990,19 @@
       "date": "2027-01-04",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 33.3,
+        "home": 33.2,
         "draw": 30.7,
-        "away": 35.9,
+        "away": 36.0,
         "over_1_5": 59.7,
-        "over_2_5": 32.6,
+        "over_2_5": 32.7,
         "under_3_5": 85.5,
         "btts": 40.2
       },
       "lambda": {
-        "home": 0.98,
-        "away": 1.03
+        "home": 0.979,
+        "away": 1.033
       },
-      "confidence": 35.9,
+      "confidence": 36.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5956,19 +5013,19 @@
       "date": "2027-01-04",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 62.5,
+        "home": 62.4,
         "draw": 21.6,
-        "away": 15.9,
-        "over_1_5": 76.1,
+        "away": 16.0,
+        "over_1_5": 76.2,
         "over_2_5": 52.0,
-        "under_3_5": 70.2,
-        "btts": 48.6
+        "under_3_5": 70.1,
+        "btts": 48.7
       },
       "lambda": {
-        "home": 1.912,
-        "away": 0.844
+        "home": 1.911,
+        "away": 0.847
       },
-      "confidence": 62.5,
+      "confidence": 62.4,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -5979,19 +5036,19 @@
       "date": "2027-01-05",
       "league": "Egyptian Premier League",
       "probabilities": {
-        "home": 10.5,
+        "home": 10.4,
         "draw": 21.5,
-        "away": 68.0,
-        "over_1_5": 67.8,
-        "over_2_5": 41.5,
-        "under_3_5": 79.1,
+        "away": 68.1,
+        "over_1_5": 68.0,
+        "over_2_5": 41.6,
+        "under_3_5": 79.0,
         "btts": 34.9
       },
       "lambda": {
-        "home": 0.541,
-        "away": 1.8
+        "home": 0.54,
+        "away": 1.806
       },
-      "confidence": 68.0,
+      "confidence": 68.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6002,19 +5059,19 @@
       "date": "2027-01-05",
       "league": "Egyptian Premier League",
       "probabilities": {
-        "home": 48.1,
+        "home": 48.0,
         "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
         "under_3_5": 71.4,
         "btts": 53.5
       },
       "lambda": {
-        "home": 1.583,
-        "away": 1.117
+        "home": 1.582,
+        "away": 1.121
       },
-      "confidence": 48.1,
+      "confidence": 48.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6025,19 +5082,19 @@
       "date": "2027-01-05",
       "league": "Egyptian Premier League",
       "probabilities": {
-        "home": 48.1,
+        "home": 48.0,
         "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
         "under_3_5": 71.4,
         "btts": 53.5
       },
       "lambda": {
-        "home": 1.583,
-        "away": 1.117
+        "home": 1.582,
+        "away": 1.121
       },
-      "confidence": 48.1,
+      "confidence": 48.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6048,19 +5105,19 @@
       "date": "2027-01-05",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 55.9,
+        "home": 55.8,
         "draw": 24.4,
-        "away": 19.7,
+        "away": 19.8,
         "over_1_5": 71.9,
         "over_2_5": 46.4,
         "under_3_5": 75.1,
-        "btts": 47.1
+        "btts": 47.2
       },
       "lambda": {
-        "home": 1.657,
-        "away": 0.873
+        "home": 1.656,
+        "away": 0.876
       },
-      "confidence": 55.9,
+      "confidence": 55.8,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6071,19 +5128,19 @@
       "date": "2027-01-05",
       "league": "Italian Serie A",
       "probabilities": {
-        "home": 57.4,
+        "home": 57.3,
         "draw": 25.7,
-        "away": 16.9,
+        "away": 17.0,
         "over_1_5": 65.3,
-        "over_2_5": 38.5,
+        "over_2_5": 38.6,
         "under_3_5": 81.3,
-        "btts": 39.3
+        "btts": 39.4
       },
       "lambda": {
-        "home": 1.533,
-        "away": 0.697
+        "home": 1.532,
+        "away": 0.699
       },
-      "confidence": 57.4,
+      "confidence": 57.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6095,18 +5152,18 @@
       "league": "Italian Serie A",
       "probabilities": {
         "home": 19.1,
-        "draw": 27.8,
-        "away": 53.1,
-        "over_1_5": 61.8,
-        "over_2_5": 34.8,
-        "under_3_5": 84.1,
+        "draw": 27.7,
+        "away": 53.2,
+        "over_1_5": 61.9,
+        "over_2_5": 34.9,
+        "under_3_5": 84.0,
         "btts": 38.0
       },
       "lambda": {
-        "home": 0.708,
-        "away": 1.382
+        "home": 0.707,
+        "away": 1.387
       },
-      "confidence": 53.1,
+      "confidence": 53.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6117,19 +5174,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 55.9,
+        "home": 55.8,
         "draw": 24.4,
-        "away": 19.7,
+        "away": 19.8,
         "over_1_5": 71.9,
         "over_2_5": 46.4,
         "under_3_5": 75.1,
-        "btts": 47.1
+        "btts": 47.2
       },
       "lambda": {
-        "home": 1.657,
-        "away": 0.873
+        "home": 1.656,
+        "away": 0.876
       },
-      "confidence": 55.9,
+      "confidence": 55.8,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6140,19 +5197,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 73.3,
+        "home": 73.2,
         "draw": 16.5,
-        "away": 10.2,
+        "away": 10.3,
         "over_1_5": 82.3,
         "over_2_5": 61.1,
         "under_3_5": 61.2,
-        "btts": 48.8
+        "btts": 48.9
       },
       "lambda": {
-        "home": 2.389,
-        "away": 0.77
+        "home": 2.387,
+        "away": 0.773
       },
-      "confidence": 73.3,
+      "confidence": 73.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6163,19 +5220,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 50.9,
-        "draw": 23.2,
-        "away": 25.9,
-        "over_1_5": 80.0,
+        "home": 50.8,
+        "draw": 23.3,
+        "away": 26.0,
+        "over_1_5": 80.1,
         "over_2_5": 57.6,
         "under_3_5": 64.8,
-        "btts": 58.4
+        "btts": 58.5
       },
       "lambda": {
-        "home": 1.786,
-        "away": 1.21
+        "home": 1.785,
+        "away": 1.214
       },
-      "confidence": 50.9,
+      "confidence": 50.8,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6186,19 +5243,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 10.5,
+        "home": 10.4,
         "draw": 21.5,
-        "away": 68.0,
-        "over_1_5": 67.8,
-        "over_2_5": 41.5,
-        "under_3_5": 79.1,
+        "away": 68.1,
+        "over_1_5": 68.0,
+        "over_2_5": 41.6,
+        "under_3_5": 79.0,
         "btts": 34.9
       },
       "lambda": {
-        "home": 0.541,
-        "away": 1.8
+        "home": 0.54,
+        "away": 1.806
       },
-      "confidence": 68.0,
+      "confidence": 68.1,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6209,19 +5266,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 28.0,
-        "draw": 25.3,
-        "away": 46.8,
-        "over_1_5": 74.9,
-        "over_2_5": 50.4,
-        "under_3_5": 71.7,
+        "home": 27.8,
+        "draw": 25.2,
+        "away": 46.9,
+        "over_1_5": 75.0,
+        "over_2_5": 50.5,
+        "under_3_5": 71.6,
         "btts": 53.6
       },
       "lambda": {
-        "home": 1.14,
-        "away": 1.549
+        "home": 1.138,
+        "away": 1.555
       },
-      "confidence": 46.8,
+      "confidence": 46.9,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6232,19 +5289,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 57.4,
+        "home": 57.3,
         "draw": 25.7,
-        "away": 16.9,
+        "away": 17.0,
         "over_1_5": 65.3,
-        "over_2_5": 38.5,
+        "over_2_5": 38.6,
         "under_3_5": 81.3,
-        "btts": 39.3
+        "btts": 39.4
       },
       "lambda": {
-        "home": 1.533,
-        "away": 0.697
+        "home": 1.532,
+        "away": 0.699
       },
-      "confidence": 57.4,
+      "confidence": 57.3,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6255,19 +5312,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 48.1,
+        "home": 48.0,
         "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
         "under_3_5": 71.4,
         "btts": 53.5
       },
       "lambda": {
-        "home": 1.583,
-        "away": 1.117
+        "home": 1.582,
+        "away": 1.121
       },
-      "confidence": 48.1,
+      "confidence": 48.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6278,19 +5335,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 49.9,
-        "draw": 25.8,
-        "away": 24.3,
-        "over_1_5": 71.2,
-        "over_2_5": 45.5,
-        "under_3_5": 75.8,
+        "home": 50.7,
+        "draw": 25.6,
+        "away": 23.7,
+        "over_1_5": 71.4,
+        "over_2_5": 45.8,
+        "under_3_5": 75.6,
         "btts": 48.7
       },
       "lambda": {
-        "home": 1.52,
-        "away": 0.976
+        "home": 1.542,
+        "away": 0.965
       },
-      "confidence": 49.9,
+      "confidence": 50.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6301,19 +5358,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 48.1,
+        "home": 48.0,
         "draw": 25.0,
-        "away": 26.8,
-        "over_1_5": 75.1,
-        "over_2_5": 50.6,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
         "under_3_5": 71.4,
         "btts": 53.5
       },
       "lambda": {
-        "home": 1.583,
-        "away": 1.117
+        "home": 1.582,
+        "away": 1.121
       },
-      "confidence": 48.1,
+      "confidence": 48.0,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6324,19 +5381,19 @@
       "date": "2027-01-05",
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
-        "home": 29.6,
+        "home": 29.5,
         "draw": 24.1,
-        "away": 46.3,
-        "over_1_5": 79.1,
-        "over_2_5": 56.3,
-        "under_3_5": 66.1,
-        "btts": 58.4
+        "away": 46.5,
+        "over_1_5": 79.2,
+        "over_2_5": 56.4,
+        "under_3_5": 66.0,
+        "btts": 58.5
       },
       "lambda": {
-        "home": 1.279,
-        "away": 1.658
+        "home": 1.278,
+        "away": 1.664
       },
-      "confidence": 46.3,
+      "confidence": 46.5,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     },
@@ -6348,18 +5405,524 @@
       "league": "غير معروف - NEED_SOURCE",
       "probabilities": {
         "home": 19.1,
-        "draw": 27.8,
-        "away": 53.1,
-        "over_1_5": 61.8,
-        "over_2_5": 34.8,
-        "under_3_5": 84.1,
+        "draw": 27.7,
+        "away": 53.2,
+        "over_1_5": 61.9,
+        "over_2_5": 34.9,
+        "under_3_5": 84.0,
         "btts": 38.0
       },
       "lambda": {
-        "home": 0.708,
-        "away": 1.382
+        "home": 0.707,
+        "away": 1.387
       },
-      "confidence": 53.1,
+      "confidence": 53.2,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Abo Qir Semad × Olympic El Qanah FC",
+      "home": "Abo Qir Semad",
+      "away": "Olympic El Qanah FC",
+      "date": "2027-01-06",
+      "league": "Egyptian Premier League",
+      "probabilities": {
+        "home": 48.0,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.121
+      },
+      "confidence": 48.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Masry SC × Ceramica Cleopatra",
+      "home": "Al Masry SC",
+      "away": "Ceramica Cleopatra",
+      "date": "2027-01-06",
+      "league": "Egyptian Premier League",
+      "probabilities": {
+        "home": 47.4,
+        "draw": 27.5,
+        "away": 25.1,
+        "over_1_5": 66.8,
+        "over_2_5": 40.2,
+        "under_3_5": 80.1,
+        "btts": 44.9
+      },
+      "lambda": {
+        "home": 1.375,
+        "away": 0.919
+      },
+      "confidence": 47.4,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Asyut Petroleum × Tala'ea El Gaish",
+      "home": "Asyut Petroleum",
+      "away": "Tala'ea El Gaish",
+      "date": "2027-01-06",
+      "league": "Egyptian Premier League",
+      "probabilities": {
+        "home": 48.0,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.121
+      },
+      "confidence": 48.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "National Bank × Al Ittihad Alexandria",
+      "home": "National Bank",
+      "away": "Al Ittihad Alexandria",
+      "date": "2027-01-06",
+      "league": "Egyptian Premier League",
+      "probabilities": {
+        "home": 48.0,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.121
+      },
+      "confidence": 48.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Atalanta BC × Como 1907",
+      "home": "Atalanta BC",
+      "away": "Como 1907",
+      "date": "2027-01-06",
+      "league": "Italian Serie A",
+      "probabilities": {
+        "home": 50.9,
+        "draw": 25.1,
+        "away": 24.1,
+        "over_1_5": 73.3,
+        "over_2_5": 48.2,
+        "under_3_5": 73.6,
+        "btts": 50.7
+      },
+      "lambda": {
+        "home": 1.592,
+        "away": 1.011
+      },
+      "confidence": 50.9,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Frosinone Calcio × Bologna FC 1909",
+      "home": "Frosinone Calcio",
+      "away": "Bologna FC 1909",
+      "date": "2027-01-06",
+      "league": "Italian Serie A",
+      "probabilities": {
+        "home": 51.3,
+        "draw": 25.1,
+        "away": 23.5,
+        "over_1_5": 72.7,
+        "over_2_5": 47.5,
+        "under_3_5": 74.2,
+        "btts": 49.9
+      },
+      "lambda": {
+        "home": 1.586,
+        "away": 0.986
+      },
+      "confidence": 51.3,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Juventus FC × Torino FC",
+      "home": "Juventus FC",
+      "away": "Torino FC",
+      "date": "2027-01-06",
+      "league": "Italian Serie A",
+      "probabilities": {
+        "home": 66.3,
+        "draw": 20.9,
+        "away": 12.8,
+        "over_1_5": 73.7,
+        "over_2_5": 48.7,
+        "under_3_5": 73.2,
+        "btts": 43.0
+      },
+      "lambda": {
+        "home": 1.92,
+        "away": 0.7
+      },
+      "confidence": 66.3,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "SS Lazio × FC Internazionale Milano",
+      "home": "SS Lazio",
+      "away": "FC Internazionale Milano",
+      "date": "2027-01-06",
+      "league": "Italian Serie A",
+      "probabilities": {
+        "home": 46.0,
+        "draw": 25.1,
+        "away": 28.9,
+        "over_1_5": 75.8,
+        "over_2_5": 51.6,
+        "under_3_5": 70.6,
+        "btts": 54.7
+      },
+      "lambda": {
+        "home": 1.556,
+        "away": 1.182
+      },
+      "confidence": 46.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "US Lecce × Parma Calcio 1913",
+      "home": "US Lecce",
+      "away": "Parma Calcio 1913",
+      "date": "2027-01-06",
+      "league": "Italian Serie A",
+      "probabilities": {
+        "home": 34.7,
+        "draw": 33.3,
+        "away": 32.0,
+        "over_1_5": 52.7,
+        "over_2_5": 26.0,
+        "under_3_5": 89.7,
+        "btts": 34.4
+      },
+      "lambda": {
+        "home": 0.908,
+        "away": 0.859
+      },
+      "confidence": 34.7,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Abo Qir Semad × Olympic El Qanah FC",
+      "home": "Abo Qir Semad",
+      "away": "Olympic El Qanah FC",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 48.0,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.121
+      },
+      "confidence": 48.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Masry SC × Ceramica Cleopatra",
+      "home": "Al Masry SC",
+      "away": "Ceramica Cleopatra",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 47.4,
+        "draw": 27.5,
+        "away": 25.1,
+        "over_1_5": 66.8,
+        "over_2_5": 40.2,
+        "under_3_5": 80.1,
+        "btts": 44.9
+      },
+      "lambda": {
+        "home": 1.375,
+        "away": 0.919
+      },
+      "confidence": 47.4,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Asyut Petroleum × Tala'ea El Gaish",
+      "home": "Asyut Petroleum",
+      "away": "Tala'ea El Gaish",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 48.0,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.121
+      },
+      "confidence": 48.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Atalanta BC × Como 1907",
+      "home": "Atalanta BC",
+      "away": "Como 1907",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 50.9,
+        "draw": 25.1,
+        "away": 24.1,
+        "over_1_5": 73.3,
+        "over_2_5": 48.2,
+        "under_3_5": 73.6,
+        "btts": 50.7
+      },
+      "lambda": {
+        "home": 1.592,
+        "away": 1.011
+      },
+      "confidence": 50.9,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Crystal Palace FC × Chelsea FC",
+      "home": "Crystal Palace FC",
+      "away": "Chelsea FC",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 15.2,
+        "draw": 19.3,
+        "away": 65.6,
+        "over_1_5": 82.1,
+        "over_2_5": 60.8,
+        "under_3_5": 61.5,
+        "btts": 54.6
+      },
+      "lambda": {
+        "home": 0.953,
+        "away": 2.192
+      },
+      "confidence": 65.6,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Frosinone Calcio × Bologna FC 1909",
+      "home": "Frosinone Calcio",
+      "away": "Bologna FC 1909",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 51.3,
+        "draw": 25.1,
+        "away": 23.5,
+        "over_1_5": 72.7,
+        "over_2_5": 47.5,
+        "under_3_5": 74.2,
+        "btts": 49.9
+      },
+      "lambda": {
+        "home": 1.586,
+        "away": 0.986
+      },
+      "confidence": 51.3,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Fulham FC × Tottenham Hotspur FC",
+      "home": "Fulham FC",
+      "away": "Tottenham Hotspur FC",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 47.8,
+        "draw": 23.2,
+        "away": 29.0,
+        "over_1_5": 81.6,
+        "over_2_5": 60.0,
+        "under_3_5": 62.4,
+        "btts": 61.1
+      },
+      "lambda": {
+        "home": 1.772,
+        "away": 1.333
+      },
+      "confidence": 47.8,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Ipswich Town FC × Coventry City FC",
+      "home": "Ipswich Town FC",
+      "away": "Coventry City FC",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 31.7,
+        "draw": 24.2,
+        "away": 44.1,
+        "over_1_5": 79.5,
+        "over_2_5": 56.8,
+        "under_3_5": 65.6,
+        "btts": 59.2
+      },
+      "lambda": {
+        "home": 1.339,
+        "away": 1.621
+      },
+      "confidence": 44.1,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Juventus FC × Torino FC",
+      "home": "Juventus FC",
+      "away": "Torino FC",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 66.3,
+        "draw": 20.9,
+        "away": 12.8,
+        "over_1_5": 73.7,
+        "over_2_5": 48.7,
+        "under_3_5": 73.2,
+        "btts": 43.0
+      },
+      "lambda": {
+        "home": 1.92,
+        "away": 0.7
+      },
+      "confidence": 66.3,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Leeds United FC × Manchester City FC",
+      "home": "Leeds United FC",
+      "away": "Manchester City FC",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 49.4,
+        "draw": 23.7,
+        "away": 27.0,
+        "over_1_5": 79.3,
+        "over_2_5": 56.6,
+        "under_3_5": 65.8,
+        "btts": 58.0
+      },
+      "lambda": {
+        "home": 1.731,
+        "away": 1.22
+      },
+      "confidence": 49.4,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "National Bank × Al Ittihad Alexandria",
+      "home": "National Bank",
+      "away": "Al Ittihad Alexandria",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 48.0,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.4,
+        "btts": 53.5
+      },
+      "lambda": {
+        "home": 1.582,
+        "away": 1.121
+      },
+      "confidence": 48.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "SS Lazio × FC Internazionale Milano",
+      "home": "SS Lazio",
+      "away": "FC Internazionale Milano",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 46.0,
+        "draw": 25.1,
+        "away": 28.9,
+        "over_1_5": 75.8,
+        "over_2_5": 51.6,
+        "under_3_5": 70.6,
+        "btts": 54.7
+      },
+      "lambda": {
+        "home": 1.556,
+        "away": 1.182
+      },
+      "confidence": 46.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "US Lecce × Parma Calcio 1913",
+      "home": "US Lecce",
+      "away": "Parma Calcio 1913",
+      "date": "2027-01-06",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 34.7,
+        "draw": 33.3,
+        "away": 32.0,
+        "over_1_5": 52.7,
+        "over_2_5": 26.0,
+        "under_3_5": 89.7,
+        "btts": 34.4
+      },
+      "lambda": {
+        "home": 0.908,
+        "away": 0.859
+      },
+      "confidence": 34.7,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
     }
@@ -6371,11 +5934,11 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-29T17:19:13.721775+00:00",
-    "raw_matches": 14814,
-    "contaminated_excluded": 2328,
-    "upcoming_raw": 568,
-    "upcoming_deduped": 558,
+    "generated_at": "2026-12-29T23:43:15.731354+00:00",
+    "raw_matches": 14775,
+    "contaminated_excluded": 2367,
+    "upcoming_raw": 578,
+    "upcoming_deduped": 568,
     "context_matches": 160,
     "strong_eligible": 20,
     "golden_eligible": 3,
