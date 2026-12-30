@@ -1,79 +1,7 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-29T23:43:15.731354+00:00",
+  "generated_at": "2026-12-30T06:36:57.076620+00:00",
   "matches": [
-    {
-      "match": "Aston Villa FC × Liverpool FC",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "all_matches.json",
-      "probability_saturated": false
-    },
-    {
-      "match": "Coventry City FC × Brentford FC",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "all_matches.json",
-      "probability_saturated": false
-    },
-    {
-      "match": "Crystal Palace FC × AFC Bournemouth",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "all_matches.json",
-      "probability_saturated": false
-    },
-    {
-      "match": "Fulham FC × Arsenal FC",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "all_matches.json",
-      "probability_saturated": false
-    },
-    {
-      "match": "GD Estoril Praia × FC Alverca",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "cards_simple.json",
-      "probability_saturated": true
-    },
-    {
-      "match": "Ipswich Town FC × Chelsea FC",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "all_matches.json",
-      "probability_saturated": false
-    },
-    {
-      "match": "Manchester United FC × Sunderland AFC",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "all_matches.json",
-      "probability_saturated": false
-    },
-    {
-      "match": "Newcastle United FC × Nottingham Forest FC",
-      "kickoff": "2026-12-30 00:00 القاهرة",
-      "kickoff_iso": "2026-12-29T22:00:00+00:00",
-      "market": null,
-      "max_probability": null,
-      "source_file": "all_matches.json",
-      "probability_saturated": false
-    },
     {
       "match": "Al Ittihad × Al-Taawoun",
       "kickoff": "2026-12-31 00:00 القاهرة",
@@ -1441,6 +1369,78 @@
       "max_probability": null,
       "source_file": "cards_simple.json",
       "probability_saturated": true
+    },
+    {
+      "match": "SV Werder Bremen vs 1. FC Union Berlin",
+      "kickoff": "2027-01-10 00:00 القاهرة",
+      "kickoff_iso": "2027-01-09T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "sigma_learning_report.json",
+      "probability_saturated": false
+    },
+    {
+      "match": "SV Werder Bremen × 1. FC Union Berlin",
+      "kickoff": "2027-01-10 00:00 القاهرة",
+      "kickoff_iso": "2027-01-09T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "Sporting Clube de Braga × FC Porto",
+      "kickoff": "2027-01-10 00:00 القاهرة",
+      "kickoff_iso": "2027-01-09T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "Torino FC × Atalanta BC",
+      "kickoff": "2027-01-10 00:00 القاهرة",
+      "kickoff_iso": "2027-01-09T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "Valencia CF × Málaga CF",
+      "kickoff": "2027-01-10 00:00 القاهرة",
+      "kickoff_iso": "2027-01-09T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "CF Estrela da Amadora × GD Estoril Praia",
+      "kickoff": "2027-01-11 00:00 القاهرة",
+      "kickoff_iso": "2027-01-10T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "Cagliari Calcio × US Sassuolo Calcio",
+      "kickoff": "2027-01-11 00:00 القاهرة",
+      "kickoff_iso": "2027-01-10T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
+    },
+    {
+      "match": "FC Famalicão × Vitória SC",
+      "kickoff": "2027-01-11 00:00 القاهرة",
+      "kickoff_iso": "2027-01-10T22:00:00+00:00",
+      "market": null,
+      "max_probability": null,
+      "source_file": "cards_simple.json",
+      "probability_saturated": true
     }
   ],
   "strong_picks": [
@@ -1688,7 +1688,7 @@
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
     "today_cairo": "2026-12-30",
-    "matches_total": 3718,
+    "matches_total": 3708,
     "upcoming": 3708,
     "candidates_7d": 76,
     "strong_matches_7d": 30
@@ -5934,11 +5934,11 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-29T23:43:15.731354+00:00",
+    "generated_at": "2026-12-30T06:36:57.076620+00:00",
     "raw_matches": 14775,
     "contaminated_excluded": 2367,
-    "upcoming_raw": 578,
-    "upcoming_deduped": 568,
+    "upcoming_raw": 570,
+    "upcoming_deduped": 560,
     "context_matches": 160,
     "strong_eligible": 20,
     "golden_eligible": 3,
