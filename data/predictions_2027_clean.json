@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-29T23:19:12",
-  "count": 3718,
+  "generated_at": "2026-12-30T05:42:20",
+  "count": 3708,
   "duplicate_count": 838,
   "by_league": {
-    "Egyptian Premier League": 55,
-    "غير معروف - NEED_SOURCE": 1803,
     "English Premier League": 147,
     "Portuguese Primeira Liga": 166,
+    "غير معروف - NEED_SOURCE": 1798,
     "Saudi Pro League": 54,
     "English Championship": 264,
     "FL1": 13,
@@ -14,6 +13,7 @@
     "Italian Serie A": 220,
     "PL": 1,
     "Spanish La Liga": 210,
+    "Egyptian Premier League": 50,
     "Dutch Eredivisie": 157,
     "German Bundesliga": 200,
     "German 2. Bundesliga": 162,
@@ -22,16 +22,16 @@
     "UEFA Europa League": 36
   },
   "by_source_tier": {
-    "SOURCE_NAMED_PITCHAPI": 362,
     "SOURCE_NAMED_FOOTBALL_DATA": 419,
     "SOURCE_NAMED_OTHER": 483,
+    "SOURCE_NAMED_PITCHAPI": 352,
     "SOURCE_NAMED_OPENLIGADB": 236,
     "SOURCE_NAMED_ESPN": 7,
     "SOURCE_NAMED_OPENFOOTBALL": 2211
   },
   "by_source_file": {
-    "data/fixtures_live.json": 600,
-    "data/prediction_archive_v2.json": 1803,
+    "data/fixtures_live.json": 595,
+    "data/prediction_archive_v2.json": 1798,
     "data/sigma_universal_fixtures.1092.json": 17,
     "data/sigma_bulk_predictions.json": 236,
     "data/cards_simple.json": 5,
@@ -41,876 +41,6 @@
     "UEFA Conference League"
   ],
   "matches": [
-    {
-      "date": "2026-12-29",
-      "time": "20:00",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "Modern Sport FC",
-      "away": "Al Masry SC",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 43.8,
-      "probabilities": {
-        "home": 43.8,
-        "draw": 28.5,
-        "away": 27.7,
-        "over_1_5": 64.9,
-        "over_2_5": 38.1,
-        "under_3_5": 81.6,
-        "btts": 44.0
-      },
-      "lambda": {
-        "home": 1.269,
-        "away": 0.947
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1565.6
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 81.6
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Modern Sport FC بنسبة 43.8%",
-          "reason": "Elo Modern Sport FC 1500 مقابل Al Masry SC 1566"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.27 - 0.95، Over 2.5 بنسبة 38.1%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.8، دفاع 1.0/0.847",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 81.6% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "17:00",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "Olympic El Qanah FC",
-      "away": "Suez Petrojet",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.0,
-      "probabilities": {
-        "home": 48.0,
-        "draw": 25.0,
-        "away": 27.0,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.582,
-        "away": 1.121
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Olympic El Qanah FC بنسبة 48.0%",
-          "reason": "Elo Olympic El Qanah FC 1500 مقابل Suez Petrojet 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "17:00",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "Tala'ea El Gaish",
-      "away": "Ceramica Cleopatra",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.6,
-      "probabilities": {
-        "home": 48.6,
-        "draw": 24.6,
-        "away": 26.8,
-        "over_1_5": 76.4,
-        "over_2_5": 52.4,
-        "under_3_5": 69.8,
-        "btts": 54.8
-      },
-      "lambda": {
-        "home": 1.628,
-        "away": 1.146
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1531.4
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 76.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Tala'ea El Gaish بنسبة 48.6%",
-          "reason": "Elo Tala'ea El Gaish 1500 مقابل Ceramica Cleopatra 1531"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.63 - 1.15، Over 2.5 بنسبة 52.4%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.996، دفاع 1.0/1.056",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "17:00",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "Wadi Degla FC",
-      "away": "Asyut Petroleum",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.0,
-      "probabilities": {
-        "home": 48.0,
-        "draw": 25.0,
-        "away": 27.0,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.582,
-        "away": 1.121
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Wadi Degla FC بنسبة 48.0%",
-          "reason": "Elo Wadi Degla FC 1500 مقابل Asyut Petroleum 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:00",
-      "league": "الدوري المصري",
-      "league_raw": "الدوري المصري",
-      "home": "ZED FC",
-      "away": "Smouha SC",
-      "source": "pitchapi league l_46aZMC",
-      "source_file": "data/fixtures_live.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 55.6,
-      "probabilities": {
-        "home": 55.6,
-        "draw": 26.7,
-        "away": 17.7,
-        "over_1_5": 63.4,
-        "over_2_5": 36.5,
-        "under_3_5": 82.9,
-        "btts": 38.4
-      },
-      "lambda": {
-        "home": 1.459,
-        "away": 0.694
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1469.5
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 82.9
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز ZED FC بنسبة 55.6%",
-          "reason": "Elo ZED FC 1500 مقابل Smouha SC 1470"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.46 - 0.69، Over 2.5 بنسبة 36.5%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.635، دفاع 1.0/0.899",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/fixtures_live.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 82.9% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "Egyptian Premier League",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Modern Sport FC",
-      "away": "Al Masry SC",
-      "source": "SOURCE_NAMED_PITCHAPI",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 43.8,
-      "probabilities": {
-        "home": 43.8,
-        "draw": 28.5,
-        "away": 27.7,
-        "over_1_5": 64.9,
-        "over_2_5": 38.1,
-        "under_3_5": 81.6,
-        "btts": 44.0
-      },
-      "lambda": {
-        "home": 1.269,
-        "away": 0.947
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1565.6
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 81.6
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Modern Sport FC بنسبة 43.8%",
-          "reason": "Elo Modern Sport FC 1500 مقابل Al Masry SC 1566"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.27 - 0.95، Over 2.5 بنسبة 38.1%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.8، دفاع 1.0/0.847",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 81.6% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "غير معروف - NEED_SOURCE",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "17:00",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Olympic El Qanah FC",
-      "away": "Suez Petrojet",
-      "source": "SOURCE_NAMED_PITCHAPI",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.0,
-      "probabilities": {
-        "home": 48.0,
-        "draw": 25.0,
-        "away": 27.0,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.582,
-        "away": 1.121
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Olympic El Qanah FC بنسبة 48.0%",
-          "reason": "Elo Olympic El Qanah FC 1500 مقابل Suez Petrojet 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "غير معروف - NEED_SOURCE",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Tala'ea El Gaish",
-      "away": "Ceramica Cleopatra",
-      "source": "SOURCE_NAMED_PITCHAPI",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.6,
-      "probabilities": {
-        "home": 48.6,
-        "draw": 24.6,
-        "away": 26.8,
-        "over_1_5": 76.4,
-        "over_2_5": 52.4,
-        "under_3_5": 69.8,
-        "btts": 54.8
-      },
-      "lambda": {
-        "home": 1.628,
-        "away": 1.146
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1531.4
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 76.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Tala'ea El Gaish بنسبة 48.6%",
-          "reason": "Elo Tala'ea El Gaish 1500 مقابل Ceramica Cleopatra 1531"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.63 - 1.15، Over 2.5 بنسبة 52.4%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.996، دفاع 1.0/1.056",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 76.4% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "غير معروف - NEED_SOURCE",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Wadi Degla FC",
-      "away": "Asyut Petroleum",
-      "source": "SOURCE_NAMED_PITCHAPI",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 48.0,
-      "probabilities": {
-        "home": 48.0,
-        "draw": 25.0,
-        "away": 27.0,
-        "over_1_5": 75.2,
-        "over_2_5": 50.7,
-        "under_3_5": 71.4,
-        "btts": 53.5
-      },
-      "lambda": {
-        "home": 1.582,
-        "away": 1.121
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1500.0
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز Wadi Degla FC بنسبة 48.0%",
-          "reason": "Elo Wadi Degla FC 1500 مقابل Asyut Petroleum 1500"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.58 - 1.12، Over 2.5 بنسبة 50.7%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.2% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "غير معروف - NEED_SOURCE",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
-    {
-      "date": "2026-12-29",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "ZED FC",
-      "away": "Smouha SC",
-      "source": "SOURCE_NAMED_PITCHAPI",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 55.6,
-      "probabilities": {
-        "home": 55.6,
-        "draw": 26.7,
-        "away": 17.7,
-        "over_1_5": 63.4,
-        "over_2_5": 36.5,
-        "under_3_5": 82.9,
-        "btts": 38.4
-      },
-      "lambda": {
-        "home": 1.459,
-        "away": 0.694
-      },
-      "elo": {
-        "home": 1500.0,
-        "away": 1469.5
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 82.9
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز ZED FC بنسبة 55.6%",
-          "reason": "Elo ZED FC 1500 مقابل Smouha SC 1470"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.46 - 0.69، Over 2.5 بنسبة 36.5%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/0.635، دفاع 1.0/0.899",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 82.9% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "غير معروف - NEED_SOURCE",
-      "source_tier": "SOURCE_NAMED_PITCHAPI",
-      "source_priority": 20
-    },
     {
       "date": "2026-12-30",
       "time": "22:15",
@@ -355874,473 +355004,8 @@
       }
     },
     {
-      "date": "2027-02-21",
-      "time": "",
-      "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
-      "home": "1. FC Kaiserslautern",
-      "away": "1. FC Magdeburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 45.2,
-      "probabilities": {
-        "home": 45.2,
-        "draw": 25.5,
-        "away": 29.4,
-        "over_1_5": 74.9,
-        "over_2_5": 50.3,
-        "under_3_5": 71.7,
-        "btts": 53.8
-      },
-      "lambda": {
-        "home": 1.514,
-        "away": 1.171
-      },
-      "elo": {
-        "home": 1518.1,
-        "away": 1570.7
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 74.9
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز 1. FC Kaiserslautern بنسبة 45.2%",
-          "reason": "Elo 1. FC Kaiserslautern 1518 مقابل 1. FC Magdeburg 1571"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.51 - 1.17، Over 2.5 بنسبة 50.3%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 74.9% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20,
-      "duplicate_of": {
-        "date": "2027-02-21",
-        "source_file": "data/sigma_bulk_predictions.json",
-        "home": "1. FC Kaiserslautern",
-        "away": "1. FC Magdeburg"
-      }
-    },
-    {
-      "date": "2027-02-21",
-      "time": "",
-      "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
-      "home": "DSC Arminia Bielefeld",
-      "away": "SV Darmstadt 98",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 49.3,
-      "probabilities": {
-        "home": 49.3,
-        "draw": 24.8,
-        "away": 25.9,
-        "over_1_5": 75.4,
-        "over_2_5": 50.9,
-        "under_3_5": 71.1,
-        "btts": 53.4
-      },
-      "lambda": {
-        "home": 1.613,
-        "away": 1.099
-      },
-      "elo": {
-        "home": 1503.3,
-        "away": 1480.3
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز DSC Arminia Bielefeld بنسبة 49.3%",
-          "reason": "Elo DSC Arminia Bielefeld 1503 مقابل SV Darmstadt 98 1480"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.61 - 1.1، Over 2.5 بنسبة 50.9%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.4% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20,
-      "duplicate_of": {
-        "date": "2027-02-21",
-        "source_file": "data/sigma_bulk_predictions.json",
-        "home": "DSC Arminia Bielefeld",
-        "away": "SV Darmstadt 98"
-      }
-    },
-    {
-      "date": "2027-02-21",
-      "time": "",
-      "league": "الدوري الألماني",
-      "league_raw": "الدوري الألماني",
-      "home": "Holstein Kiel",
-      "away": "1. FC Heidenheim 1846",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/cards_simple.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "2-1",
-      "confidence": 56.9,
-      "probabilities": {
-        "home": 56.9,
-        "draw": 19.0,
-        "away": 24.1,
-        "over_1_5": 90.9,
-        "over_2_5": 76.3,
-        "under_3_5": 43.2,
-        "btts": 72.3
-      },
-      "lambda": {
-        "home": 2.442,
-        "away": 1.568
-      },
-      "elo": {
-        "home": 1486.2,
-        "away": 1493.2
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 90.9
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Holstein Kiel بنسبة 56.9%",
-          "reason": "Elo Holstein Kiel 1486 مقابل 1. FC Heidenheim 1846 1493"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 2.44 - 1.57، Over 2.5 بنسبة 76.3%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.957/0.773، دفاع 1.8/1.622",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/cards_simple.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 90.9% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20,
-      "duplicate_of": {
-        "date": "2027-02-21",
-        "source_file": "data/sigma_bulk_predictions.json",
-        "home": "Holstein Kiel",
-        "away": "1. FC Heidenheim 1846"
-      }
-    },
-    {
-      "date": "2027-02-21",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "1. FC Kaiserslautern",
-      "away": "1. FC Magdeburg",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 45.2,
-      "probabilities": {
-        "home": 45.2,
-        "draw": 25.5,
-        "away": 29.4,
-        "over_1_5": 74.9,
-        "over_2_5": 50.3,
-        "under_3_5": 71.7,
-        "btts": 53.8
-      },
-      "lambda": {
-        "home": 1.514,
-        "away": 1.171
-      },
-      "elo": {
-        "home": 1518.1,
-        "away": 1570.7
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 74.9
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز 1. FC Kaiserslautern بنسبة 45.2%",
-          "reason": "Elo 1. FC Kaiserslautern 1518 مقابل 1. FC Magdeburg 1571"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.51 - 1.17، Over 2.5 بنسبة 50.3%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 74.9% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20,
-      "duplicate_of": {
-        "date": "2027-02-21",
-        "source_file": "data/sigma_bulk_predictions.json",
-        "home": "1. FC Kaiserslautern",
-        "away": "1. FC Magdeburg"
-      }
-    },
-    {
-      "date": "2027-02-21",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "DSC Arminia Bielefeld",
-      "away": "SV Darmstadt 98",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 49.3,
-      "probabilities": {
-        "home": 49.3,
-        "draw": 24.8,
-        "away": 25.9,
-        "over_1_5": 75.4,
-        "over_2_5": 50.9,
-        "under_3_5": 71.1,
-        "btts": 53.4
-      },
-      "lambda": {
-        "home": 1.613,
-        "away": 1.099
-      },
-      "elo": {
-        "home": 1503.3,
-        "away": 1480.3
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 75.4
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز DSC Arminia Bielefeld بنسبة 49.3%",
-          "reason": "Elo DSC Arminia Bielefeld 1503 مقابل SV Darmstadt 98 1480"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.61 - 1.1، Over 2.5 بنسبة 50.9%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.4% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20,
-      "duplicate_of": {
-        "date": "2027-02-21",
-        "source_file": "data/sigma_bulk_predictions.json",
-        "home": "DSC Arminia Bielefeld",
-        "away": "SV Darmstadt 98"
-      }
-    },
-    {
-      "date": "2027-02-21",
-      "time": "",
+      "date": "2027-02-20",
+      "time": "13:00",
       "league": "غير معروف - NEED_SOURCE",
       "league_raw": "",
       "home": "Dynamo Dresden",
@@ -356432,8 +355097,8 @@
       }
     },
     {
-      "date": "2027-02-21",
-      "time": "",
+      "date": "2027-02-20",
+      "time": "13:00",
       "league": "غير معروف - NEED_SOURCE",
       "league_raw": "",
       "home": "Energie Cottbus",
@@ -356525,8 +355190,8 @@
       }
     },
     {
-      "date": "2027-02-21",
-      "time": "",
+      "date": "2027-02-20",
+      "time": "20:30",
       "league": "غير معروف - NEED_SOURCE",
       "league_raw": "",
       "home": "Hannover 96",
@@ -356615,6 +355280,564 @@
         "source_file": "data/sigma_bulk_predictions.json",
         "home": "Hannover 96",
         "away": "1. FC Nürnberg"
+      }
+    },
+    {
+      "date": "2027-02-20",
+      "time": "13:00",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "SpVgg Greuther Fürth",
+      "away": "VfL Bochum",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 45.0,
+      "probabilities": {
+        "home": 45.0,
+        "draw": 25.5,
+        "away": 29.5,
+        "over_1_5": 74.8,
+        "over_2_5": 50.3,
+        "under_3_5": 71.8,
+        "btts": 53.8
+      },
+      "lambda": {
+        "home": 1.511,
+        "away": 1.173
+      },
+      "elo": {
+        "home": 1445.7,
+        "away": 1500.9
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 74.8
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز SpVgg Greuther Fürth بنسبة 45.0%",
+          "reason": "Elo SpVgg Greuther Fürth 1446 مقابل VfL Bochum 1501"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.51 - 1.17، Over 2.5 بنسبة 50.3%",
+          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 74.8% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-21",
+        "source_file": "data/sigma_bulk_predictions.json",
+        "home": "SpVgg Greuther Fürth",
+        "away": "VfL Bochum"
+      }
+    },
+    {
+      "date": "2027-02-21",
+      "time": "",
+      "league": "الدوري الألماني",
+      "league_raw": "الدوري الألماني",
+      "home": "1. FC Kaiserslautern",
+      "away": "1. FC Magdeburg",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 45.2,
+      "probabilities": {
+        "home": 45.2,
+        "draw": 25.5,
+        "away": 29.4,
+        "over_1_5": 74.9,
+        "over_2_5": 50.3,
+        "under_3_5": 71.7,
+        "btts": 53.8
+      },
+      "lambda": {
+        "home": 1.514,
+        "away": 1.171
+      },
+      "elo": {
+        "home": 1518.1,
+        "away": 1570.7
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 74.9
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز 1. FC Kaiserslautern بنسبة 45.2%",
+          "reason": "Elo 1. FC Kaiserslautern 1518 مقابل 1. FC Magdeburg 1571"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.51 - 1.17، Over 2.5 بنسبة 50.3%",
+          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 74.9% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-21",
+        "source_file": "data/sigma_bulk_predictions.json",
+        "home": "1. FC Kaiserslautern",
+        "away": "1. FC Magdeburg"
+      }
+    },
+    {
+      "date": "2027-02-21",
+      "time": "",
+      "league": "الدوري الألماني",
+      "league_raw": "الدوري الألماني",
+      "home": "DSC Arminia Bielefeld",
+      "away": "SV Darmstadt 98",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 49.3,
+      "probabilities": {
+        "home": 49.3,
+        "draw": 24.8,
+        "away": 25.9,
+        "over_1_5": 75.4,
+        "over_2_5": 50.9,
+        "under_3_5": 71.1,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.613,
+        "away": 1.099
+      },
+      "elo": {
+        "home": 1503.3,
+        "away": 1480.3
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.4
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز DSC Arminia Bielefeld بنسبة 49.3%",
+          "reason": "Elo DSC Arminia Bielefeld 1503 مقابل SV Darmstadt 98 1480"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.61 - 1.1، Over 2.5 بنسبة 50.9%",
+          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.4% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-21",
+        "source_file": "data/sigma_bulk_predictions.json",
+        "home": "DSC Arminia Bielefeld",
+        "away": "SV Darmstadt 98"
+      }
+    },
+    {
+      "date": "2027-02-21",
+      "time": "",
+      "league": "الدوري الألماني",
+      "league_raw": "الدوري الألماني",
+      "home": "Holstein Kiel",
+      "away": "1. FC Heidenheim 1846",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/cards_simple.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "2-1",
+      "confidence": 56.9,
+      "probabilities": {
+        "home": 56.9,
+        "draw": 19.0,
+        "away": 24.1,
+        "over_1_5": 90.9,
+        "over_2_5": 76.3,
+        "under_3_5": 43.2,
+        "btts": 72.3
+      },
+      "lambda": {
+        "home": 2.442,
+        "away": 1.568
+      },
+      "elo": {
+        "home": 1486.2,
+        "away": 1493.2
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 90.9
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 2-1، أعلى احتمال فوز Holstein Kiel بنسبة 56.9%",
+          "reason": "Elo Holstein Kiel 1486 مقابل 1. FC Heidenheim 1846 1493"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 2.44 - 1.57، Over 2.5 بنسبة 76.3%",
+          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.957/0.773، دفاع 1.8/1.622",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/cards_simple.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 90.9% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-21",
+        "source_file": "data/sigma_bulk_predictions.json",
+        "home": "Holstein Kiel",
+        "away": "1. FC Heidenheim 1846"
+      }
+    },
+    {
+      "date": "2027-02-21",
+      "time": "",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "1. FC Kaiserslautern",
+      "away": "1. FC Magdeburg",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 45.2,
+      "probabilities": {
+        "home": 45.2,
+        "draw": 25.5,
+        "away": 29.4,
+        "over_1_5": 74.9,
+        "over_2_5": 50.3,
+        "under_3_5": 71.7,
+        "btts": 53.8
+      },
+      "lambda": {
+        "home": 1.514,
+        "away": 1.171
+      },
+      "elo": {
+        "home": 1518.1,
+        "away": 1570.7
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 74.9
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز 1. FC Kaiserslautern بنسبة 45.2%",
+          "reason": "Elo 1. FC Kaiserslautern 1518 مقابل 1. FC Magdeburg 1571"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.51 - 1.17، Over 2.5 بنسبة 50.3%",
+          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 74.9% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-21",
+        "source_file": "data/sigma_bulk_predictions.json",
+        "home": "1. FC Kaiserslautern",
+        "away": "1. FC Magdeburg"
+      }
+    },
+    {
+      "date": "2027-02-21",
+      "time": "",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "DSC Arminia Bielefeld",
+      "away": "SV Darmstadt 98",
+      "source": "SOURCE_NAMED_OPENLIGADB",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "VERIFIED_SOURCE",
+      "verified": true,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-1",
+      "confidence": 49.3,
+      "probabilities": {
+        "home": 49.3,
+        "draw": 24.8,
+        "away": 25.9,
+        "over_1_5": 75.4,
+        "over_2_5": 50.9,
+        "under_3_5": 71.1,
+        "btts": 53.4
+      },
+      "lambda": {
+        "home": 1.613,
+        "away": 1.099
+      },
+      "elo": {
+        "home": 1503.3,
+        "away": 1480.3
+      },
+      "highest_model_prob": {
+        "label": "Over 1.5",
+        "probability": 75.4
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز DSC Arminia Bielefeld بنسبة 49.3%",
+          "reason": "Elo DSC Arminia Bielefeld 1503 مقابل SV Darmstadt 98 1480"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.61 - 1.1، Over 2.5 بنسبة 50.9%",
+          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، موثق",
+          "reason": "حالة المصدر: VERIFIED_SOURCE"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 75.4% | locked_settled=0; no_real_odds"
+        }
+      ],
+      "league_clean": "German 2. Bundesliga",
+      "source_tier": "SOURCE_NAMED_OPENLIGADB",
+      "source_priority": 20,
+      "duplicate_of": {
+        "date": "2027-02-21",
+        "source_file": "data/sigma_bulk_predictions.json",
+        "home": "DSC Arminia Bielefeld",
+        "away": "SV Darmstadt 98"
       }
     },
     {
@@ -356708,99 +355931,6 @@
         "source_file": "data/sigma_bulk_predictions.json",
         "home": "Holstein Kiel",
         "away": "1. FC Heidenheim 1846"
-      }
-    },
-    {
-      "date": "2027-02-21",
-      "time": "",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "SpVgg Greuther Fürth",
-      "away": "VfL Bochum",
-      "source": "SOURCE_NAMED_OPENLIGADB",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "VERIFIED_SOURCE",
-      "verified": true,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-1",
-      "confidence": 45.0,
-      "probabilities": {
-        "home": 45.0,
-        "draw": 25.5,
-        "away": 29.5,
-        "over_1_5": 74.8,
-        "over_2_5": 50.3,
-        "under_3_5": 71.8,
-        "btts": 53.8
-      },
-      "lambda": {
-        "home": 1.511,
-        "away": 1.173
-      },
-      "elo": {
-        "home": 1445.7,
-        "away": 1500.9
-      },
-      "highest_model_prob": {
-        "label": "Over 1.5",
-        "probability": 74.8
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-1، أعلى احتمال فوز SpVgg Greuther Fürth بنسبة 45.0%",
-          "reason": "Elo SpVgg Greuther Fürth 1446 مقابل VfL Bochum 1501"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.51 - 1.17، Over 2.5 بنسبة 50.3%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.178 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 1.0/1.0، دفاع 1.0/1.0",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، موثق",
-          "reason": "حالة المصدر: VERIFIED_SOURCE"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 74.8% | locked_settled=0; no_real_odds"
-        }
-      ],
-      "league_clean": "German 2. Bundesliga",
-      "source_tier": "SOURCE_NAMED_OPENLIGADB",
-      "source_priority": 20,
-      "duplicate_of": {
-        "date": "2027-02-21",
-        "source_file": "data/sigma_bulk_predictions.json",
-        "home": "SpVgg Greuther Fürth",
-        "away": "VfL Bochum"
       }
     },
     {
