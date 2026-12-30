@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T13:56:22",
-  "count": 3727,
+  "generated_at": "2026-12-30T21:10:06",
+  "count": 3708,
   "duplicate_count": 838,
   "by_league": {
     "English Premier League": 147,
@@ -11,7 +11,7 @@
     "FL1": 13,
     "French Ligue 1": 180,
     "Italian Serie A": 220,
-    "PL": 10,
+    "PL": 1,
     "Spanish La Liga": 210,
     "Egyptian Premier League": 50,
     "Dutch Eredivisie": 157,
@@ -19,12 +19,11 @@
     "German 2. Bundesliga": 162,
     "Turkish Super Lig": 41,
     "UEFA Champions League": 9,
-    "UEFA Europa League": 36,
-    "ELC": 10
+    "UEFA Europa League": 36
   },
   "by_source_tier": {
     "SOURCE_NAMED_FOOTBALL_DATA": 419,
-    "SOURCE_NAMED_OTHER": 502,
+    "SOURCE_NAMED_OTHER": 483,
     "SOURCE_NAMED_PITCHAPI": 352,
     "SOURCE_NAMED_OPENLIGADB": 236,
     "SOURCE_NAMED_ESPN": 7,
@@ -33,7 +32,7 @@
   "by_source_file": {
     "data/fixtures_live.json": 595,
     "data/prediction_archive_v2.json": 1798,
-    "data/sigma_universal_fixtures.1092.json": 36,
+    "data/sigma_universal_fixtures.1092.json": 17,
     "data/sigma_bulk_predictions.json": 236,
     "data/cards_simple.json": 5,
     "data/all_matches_v3.json": 1057
