@@ -1,6 +1,6 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-31T06:30:35.574870+00:00",
+  "generated_at": "2026-12-31T17:15:31.703188+00:00",
   "matches": [
     {
       "match": "Abha × Al Fateh FC",
@@ -1688,8 +1688,8 @@
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
     "today_cairo": "2026-12-31",
-    "matches_total": 3720,
-    "upcoming": 3720,
+    "matches_total": 3710,
+    "upcoming": 3710,
     "candidates_7d": 77,
     "strong_matches_7d": 31
   },
@@ -5819,9 +5819,9 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-31T06:30:35.574870+00:00",
+    "generated_at": "2026-12-31T17:15:31.703188+00:00",
     "raw_matches": 14772,
-    "contaminated_excluded": 2382,
+    "contaminated_excluded": 2389,
     "upcoming_raw": 620,
     "upcoming_deduped": 609,
     "context_matches": 160,

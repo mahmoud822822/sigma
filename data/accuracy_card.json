@@ -1,6 +1,6 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-31T06:30:43.059714+00:00",
+  "generated_at": "2026-12-31T17:15:40.196439+00:00",
   "owner": "🧠 Mahmoud Emad",
   "archive_main": {
     "main": {
@@ -1079,9 +1079,9 @@
   },
   "locked_settled": 0,
   "value_status": "no_odds",
-  "legacy_market_correct": 1080,
-  "legacy_market_sample": 1547,
-  "legacy_market_accuracy": 69.8,
+  "legacy_market_correct": 1151,
+  "legacy_market_sample": 1672,
+  "legacy_market_accuracy": 68.8,
   "markets": [
     {
       "market": "winner",
@@ -1167,18 +1167,18 @@
     {
       "market": "corners",
       "label": "ركنيات",
-      "correct": 87,
-      "total": 144,
-      "accuracy": 60.4,
+      "correct": 135,
+      "total": 219,
+      "accuracy": 61.6,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
     {
       "market": "cards",
       "label": "كروت",
-      "correct": 53,
-      "total": 96,
-      "accuracy": 55.2,
+      "correct": 76,
+      "total": 146,
+      "accuracy": 52.1,
       "source": "أرشيف قديم (9 ماتشات — عينة متراكبة)",
       "sample_status": "overlapping_old_archive"
     },
