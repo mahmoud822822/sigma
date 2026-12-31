@@ -1,6 +1,6 @@
 {
   "build": "BUILD262",
-  "generated_at": "2026-12-31T17:15:31.703188+00:00",
+  "generated_at": "2026-12-31T23:39:28.748991+00:00",
   "matches": [
     {
       "match": "Abha × Al Fateh FC",
@@ -1595,6 +1595,26 @@
       "source_file": "predictions_2027_clean.json"
     },
     {
+      "match": "Borussia Dortmund × 1. FSV Mainz 05",
+      "market": "فوق 2.5 أهداف",
+      "family": "over25",
+      "probability": 72.6,
+      "kickoff": "2027-01-08",
+      "kickoff_iso": "2027-01-08",
+      "league": "German Bundesliga",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Borussia Dortmund × 1. FSV Mainz 05",
+      "market": "فوق 2.5 أهداف",
+      "family": "over25",
+      "probability": 72.6,
+      "kickoff": "2027-01-08",
+      "kickoff_iso": "2027-01-08",
+      "league": "غير معروف - NEED_SOURCE",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
       "match": "Abha × Al Fateh FC",
       "market": "فوق 2.5 أهداف",
       "family": "over25",
@@ -1615,33 +1635,13 @@
       "source_file": "predictions_2027_clean.json"
     },
     {
-      "match": "Manchester City FC × Tottenham Hotspur FC",
-      "market": "فوق 2.5 أهداف",
-      "family": "over25",
-      "probability": 72.1,
-      "kickoff": "2027-01-03",
-      "kickoff_iso": "2027-01-03",
-      "league": "غير معروف - NEED_SOURCE",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al-Faisaly × Al Riyadh",
+      "match": "FC Twente '65 × Fortuna Sittard",
       "market": "فوز الأرض",
       "family": "winner",
-      "probability": 71.7,
-      "kickoff": "2027-01-02",
-      "kickoff_iso": "2027-01-02",
-      "league": "الدوري السعودي",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al-Faisaly × Al Riyadh",
-      "market": "فوز الأرض",
-      "family": "winner",
-      "probability": 71.7,
-      "kickoff": "2027-01-02",
-      "kickoff_iso": "2027-01-02",
-      "league": "غير معروف - NEED_SOURCE",
+      "probability": 72.2,
+      "kickoff": "2027-01-08",
+      "kickoff_iso": "2027-01-08",
+      "league": "Dutch Eredivisie",
       "source_file": "predictions_2027_clean.json"
     }
   ],
@@ -1650,6 +1650,16 @@
     "window_label": "next_round",
     "selection_days": 2,
     "picks": [
+      {
+        "match": "Chelsea FC × Newcastle United FC",
+        "market": "فوز الأرض",
+        "family": "winner",
+        "probability": 80.7,
+        "kickoff": "2027-01-03",
+        "kickoff_iso": "2027-01-03",
+        "league": "غير معروف - NEED_SOURCE",
+        "source_file": "predictions_2027_clean.json"
+      },
       {
         "match": "Arsenal FC × Ipswich Town FC",
         "market": "فوز الأرض",
@@ -1669,169 +1679,21 @@
         "kickoff_iso": "2027-01-01",
         "league": "الدوري السعودي",
         "source_file": "predictions_2027_clean.json"
-      },
-      {
-        "match": "Abha × Al Fateh FC",
-        "market": "فوق 2.5 أهداف",
-        "family": "over25",
-        "probability": 72.5,
-        "kickoff": "2027-01-01",
-        "kickoff_iso": "2027-01-01",
-        "league": "الدوري السعودي",
-        "source_file": "predictions_2027_clean.json"
       }
     ],
-    "combined_probability": 42.8,
+    "combined_probability": 47.7,
     "status": "eligible"
   },
   "owner": "🧠 Mahmoud Emad",
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
-    "today_cairo": "2026-12-31",
-    "matches_total": 3710,
-    "upcoming": 3710,
-    "candidates_7d": 77,
-    "strong_matches_7d": 31
+    "today_cairo": "2027-01-01",
+    "matches_total": 3729,
+    "upcoming": 3723,
+    "candidates_7d": 87,
+    "strong_matches_7d": 34
   },
   "canonical_matches": [
-    {
-      "match": "Al Ittihad × Al-Taawoun",
-      "home": "Al Ittihad",
-      "away": "Al-Taawoun",
-      "date": "2026-12-31",
-      "league": "الدوري السعودي",
-      "probabilities": {
-        "home": 55.7,
-        "draw": 21.2,
-        "away": 23.2,
-        "over_1_5": 84.4,
-        "over_2_5": 64.6,
-        "under_3_5": 57.5,
-        "btts": 62.6
-      },
-      "lambda": {
-        "home": 2.059,
-        "away": 1.266
-      },
-      "confidence": 55.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al Kholood × Al Hazem",
-      "home": "Al Kholood",
-      "away": "Al Hazem",
-      "date": "2026-12-31",
-      "league": "الدوري السعودي",
-      "probabilities": {
-        "home": 29.8,
-        "draw": 23.8,
-        "away": 46.4,
-        "over_1_5": 80.3,
-        "over_2_5": 58.0,
-        "under_3_5": 64.5,
-        "btts": 59.8
-      },
-      "lambda": {
-        "home": 1.316,
-        "away": 1.696
-      },
-      "confidence": 46.4,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al-Ettifaq × Al-Fayha",
-      "home": "Al-Ettifaq",
-      "away": "Al-Fayha",
-      "date": "2026-12-31",
-      "league": "الدوري السعودي",
-      "probabilities": {
-        "home": 60.2,
-        "draw": 23.6,
-        "away": 16.2,
-        "over_1_5": 70.3,
-        "over_2_5": 44.5,
-        "under_3_5": 76.7,
-        "btts": 43.2
-      },
-      "lambda": {
-        "home": 1.704,
-        "away": 0.751
-      },
-      "confidence": 60.2,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al Ittihad × Al-Taawoun",
-      "home": "Al Ittihad",
-      "away": "Al-Taawoun",
-      "date": "2026-12-31",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 55.7,
-        "draw": 21.2,
-        "away": 23.2,
-        "over_1_5": 84.4,
-        "over_2_5": 64.6,
-        "under_3_5": 57.5,
-        "btts": 62.6
-      },
-      "lambda": {
-        "home": 2.059,
-        "away": 1.266
-      },
-      "confidence": 55.7,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al Kholood × Al Hazem",
-      "home": "Al Kholood",
-      "away": "Al Hazem",
-      "date": "2026-12-31",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 29.8,
-        "draw": 23.8,
-        "away": 46.4,
-        "over_1_5": 80.3,
-        "over_2_5": 58.0,
-        "under_3_5": 64.5,
-        "btts": 59.8
-      },
-      "lambda": {
-        "home": 1.316,
-        "away": 1.696
-      },
-      "confidence": 46.4,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
-    {
-      "match": "Al-Ettifaq × Al-Fayha",
-      "home": "Al-Ettifaq",
-      "away": "Al-Fayha",
-      "date": "2026-12-31",
-      "league": "غير معروف - NEED_SOURCE",
-      "probabilities": {
-        "home": 60.2,
-        "draw": 23.6,
-        "away": 16.2,
-        "over_1_5": 70.3,
-        "over_2_5": 44.5,
-        "under_3_5": 76.7,
-        "btts": 43.2
-      },
-      "lambda": {
-        "home": 1.704,
-        "away": 0.751
-      },
-      "confidence": 60.2,
-      "decision": "ABSTAIN",
-      "source_file": "predictions_2027_clean.json"
-    },
     {
       "match": "Birmingham City FC × Portsmouth FC",
       "home": "Birmingham City FC",
@@ -5810,6 +5672,282 @@
       "confidence": 51.2,
       "decision": "ABSTAIN",
       "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "FC Twente '65 × Fortuna Sittard",
+      "home": "FC Twente '65",
+      "away": "Fortuna Sittard",
+      "date": "2027-01-08",
+      "league": "Dutch Eredivisie",
+      "probabilities": {
+        "home": 72.2,
+        "draw": 15.8,
+        "away": 12.1,
+        "over_1_5": 87.9,
+        "over_2_5": 70.6,
+        "under_3_5": 50.5,
+        "btts": 59.0
+      },
+      "lambda": {
+        "home": 2.644,
+        "away": 1.007
+      },
+      "confidence": 72.2,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Borussia Dortmund × 1. FSV Mainz 05",
+      "home": "Borussia Dortmund",
+      "away": "1. FSV Mainz 05",
+      "date": "2027-01-08",
+      "league": "German Bundesliga",
+      "probabilities": {
+        "home": 67.0,
+        "draw": 17.2,
+        "away": 15.8,
+        "over_1_5": 89.0,
+        "over_2_5": 72.6,
+        "under_3_5": 48.0,
+        "btts": 64.4
+      },
+      "lambda": {
+        "home": 2.573,
+        "away": 1.196
+      },
+      "confidence": 67.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Elche CF × Getafe CF",
+      "home": "Elche CF",
+      "away": "Getafe CF",
+      "date": "2027-01-08",
+      "league": "Spanish La Liga",
+      "probabilities": {
+        "home": 43.9,
+        "draw": 30.2,
+        "away": 25.8,
+        "over_1_5": 59.3,
+        "over_2_5": 32.2,
+        "under_3_5": 85.8,
+        "btts": 38.7
+      },
+      "lambda": {
+        "home": 1.171,
+        "away": 0.825
+      },
+      "confidence": 43.9,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Ahli × Al Diriyah",
+      "home": "Al Ahli",
+      "away": "Al Diriyah",
+      "date": "2027-01-08",
+      "league": "الدوري السعودي",
+      "probabilities": {
+        "home": 47.6,
+        "draw": 25.1,
+        "away": 27.3,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.3,
+        "btts": 53.7
+      },
+      "lambda": {
+        "home": 1.573,
+        "away": 1.13
+      },
+      "confidence": 47.6,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Khaleej × Al-Taawoun",
+      "home": "Al Khaleej",
+      "away": "Al-Taawoun",
+      "date": "2027-01-08",
+      "league": "الدوري السعودي",
+      "probabilities": {
+        "home": 46.0,
+        "draw": 25.3,
+        "away": 28.7,
+        "over_1_5": 75.0,
+        "over_2_5": 50.5,
+        "under_3_5": 71.6,
+        "btts": 53.8
+      },
+      "lambda": {
+        "home": 1.536,
+        "away": 1.157
+      },
+      "confidence": 46.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al-Faisaly × Al Hilal",
+      "home": "Al-Faisaly",
+      "away": "Al Hilal",
+      "date": "2027-01-08",
+      "league": "الدوري السعودي",
+      "probabilities": {
+        "home": 48.1,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.8,
+        "under_3_5": 71.3,
+        "btts": 53.6
+      },
+      "lambda": {
+        "home": 1.584,
+        "away": 1.122
+      },
+      "confidence": 48.1,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Ahli × Al Diriyah",
+      "home": "Al Ahli",
+      "away": "Al Diriyah",
+      "date": "2027-01-08",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 47.6,
+        "draw": 25.1,
+        "away": 27.3,
+        "over_1_5": 75.2,
+        "over_2_5": 50.7,
+        "under_3_5": 71.3,
+        "btts": 53.7
+      },
+      "lambda": {
+        "home": 1.573,
+        "away": 1.13
+      },
+      "confidence": 47.6,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al Khaleej × Al-Taawoun",
+      "home": "Al Khaleej",
+      "away": "Al-Taawoun",
+      "date": "2027-01-08",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 46.0,
+        "draw": 25.3,
+        "away": 28.7,
+        "over_1_5": 75.0,
+        "over_2_5": 50.5,
+        "under_3_5": 71.6,
+        "btts": 53.8
+      },
+      "lambda": {
+        "home": 1.536,
+        "away": 1.157
+      },
+      "confidence": 46.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Al-Faisaly × Al Hilal",
+      "home": "Al-Faisaly",
+      "away": "Al Hilal",
+      "date": "2027-01-08",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 48.1,
+        "draw": 25.0,
+        "away": 27.0,
+        "over_1_5": 75.2,
+        "over_2_5": 50.8,
+        "under_3_5": 71.3,
+        "btts": 53.6
+      },
+      "lambda": {
+        "home": 1.584,
+        "away": 1.122
+      },
+      "confidence": 48.1,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Borussia Dortmund × 1. FSV Mainz 05",
+      "home": "Borussia Dortmund",
+      "away": "1. FSV Mainz 05",
+      "date": "2027-01-08",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 67.0,
+        "draw": 17.2,
+        "away": 15.8,
+        "over_1_5": 89.0,
+        "over_2_5": 72.6,
+        "under_3_5": 48.0,
+        "btts": 64.4
+      },
+      "lambda": {
+        "home": 2.573,
+        "away": 1.196
+      },
+      "confidence": 67.0,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "Elche CF × Getafe CF",
+      "home": "Elche CF",
+      "away": "Getafe CF",
+      "date": "2027-01-08",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 43.9,
+        "draw": 30.2,
+        "away": 25.8,
+        "over_1_5": 59.3,
+        "over_2_5": 32.2,
+        "under_3_5": 85.8,
+        "btts": 38.7
+      },
+      "lambda": {
+        "home": 1.171,
+        "away": 0.825
+      },
+      "confidence": 43.9,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
+    },
+    {
+      "match": "FC Twente '65 × Fortuna Sittard",
+      "home": "FC Twente '65",
+      "away": "Fortuna Sittard",
+      "date": "2027-01-08",
+      "league": "غير معروف - NEED_SOURCE",
+      "probabilities": {
+        "home": 72.2,
+        "draw": 15.8,
+        "away": 12.1,
+        "over_1_5": 87.9,
+        "over_2_5": 70.6,
+        "under_3_5": 50.5,
+        "btts": 59.0
+      },
+      "lambda": {
+        "home": 2.644,
+        "away": 1.007
+      },
+      "confidence": 72.2,
+      "decision": "ABSTAIN",
+      "source_file": "predictions_2027_clean.json"
     }
   ],
   "truth_rules": [
@@ -5819,11 +5957,11 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2026-12-31T17:15:31.703188+00:00",
-    "raw_matches": 14772,
+    "generated_at": "2026-12-31T23:39:28.748991+00:00",
+    "raw_matches": 14775,
     "contaminated_excluded": 2389,
-    "upcoming_raw": 620,
-    "upcoming_deduped": 609,
+    "upcoming_raw": 693,
+    "upcoming_deduped": 682,
     "context_matches": 160,
     "strong_eligible": 20,
     "golden_eligible": 3,
