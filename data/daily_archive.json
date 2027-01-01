@@ -2254,6 +2254,153 @@
     "_source_file": "predictions.json",
     "_archived_at": "2026-12-31T07:44:24+02:00",
     "_archive_hash": "c35cde67c2cfe413ba52cfe3362e6c020f41038d"
+   },
+   {
+    "id": "2026-12-31-alettifaq-alfayha",
+    "date": "2026-12-31",
+    "time": "15:10",
+    "league": "Saudi Pro League",
+    "leagueAr": "الدوري السعودي",
+    "home": "Al-Ettifaq",
+    "away": "Al-Fayha",
+    "homeAr": "Al-Ettifaq",
+    "awayAr": "Al-Fayha",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+    "probs": [
+     60.2,
+     23.6,
+     16.2
+    ],
+    "over25": 44.5,
+    "btts": 43.2,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 72.0,
+    "score": "1-0",
+    "confidence": 60.2,
+    "expectedGoals": [
+     1.704,
+     0.751
+    ],
+    "elo": [
+     1500.2,
+     1463.8
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.2%)",
+    "evidenceEn": "Elo 1500.2 vs 1463.8; xG 1.704 vs 0.751; Over 2.5 44.5%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.2,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Al-Ettifaq +1.5",
+     "prob": 90.8,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-01T08:02:52+02:00",
+    "_archive_hash": "5b06130ffa4eeaad546f4dbaad673d2923e43d12"
+   },
+   {
+    "id": "2026-12-31-alkholood-alhazem",
+    "date": "2026-12-31",
+    "time": "17:10",
+    "league": "Saudi Pro League",
+    "leagueAr": "الدوري السعودي",
+    "home": "Al Kholood",
+    "away": "Al Hazem",
+    "homeAr": "Al Kholood",
+    "awayAr": "Al Hazem",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+    "probs": [
+     29.8,
+     23.8,
+     46.4
+    ],
+    "over25": 58.0,
+    "btts": 59.8,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 71.0,
+    "score": "1-1",
+    "confidence": 46.4,
+    "expectedGoals": [
+     1.316,
+     1.696
+    ],
+    "elo": [
+     1478.5,
+     1488.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (98.2%)",
+    "evidenceEn": "Elo 1478.5 vs 1488.6; xG 1.316 vs 1.696; Over 2.5 58.0%.",
+    "status": "آمن",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 98.2,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هدف على الأقل من Al Hazem",
+     "prob": 88.0,
+     "kind": "team_goals"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-01T08:02:52+02:00",
+    "_archive_hash": "3ee4c92ae2c8cf727e4fa36640deaa830722d0c8"
+   },
+   {
+    "id": "2026-12-31-alittihad-altaawoun",
+    "date": "2026-12-31",
+    "time": "19:00",
+    "league": "Saudi Pro League",
+    "leagueAr": "الدوري السعودي",
+    "home": "Al Ittihad",
+    "away": "Al-Taawoun",
+    "homeAr": "Al Ittihad",
+    "awayAr": "Al-Taawoun",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
+    "probs": [
+     55.7,
+     21.2,
+     23.2
+    ],
+    "over25": 64.6,
+    "btts": 62.6,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 71.2,
+    "score": "2-1",
+    "confidence": 55.7,
+    "expectedGoals": [
+     2.059,
+     1.266
+    ],
+    "elo": [
+     1464.4,
+     1510.2
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
+    "evidenceEn": "Elo 1464.4 vs 1510.2; xG 2.059 vs 1.266; Over 2.5 64.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.1,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Al Ittihad +1.5",
+     "prob": 86.5,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-01T08:02:52+02:00",
+    "_archive_hash": "ba1bf2166bbe89da64e3402dedc9b42ae1c3b266"
    }
   ],
   "matches.json": [
@@ -20060,7 +20207,7 @@
    }
   ]
  },
- "updated_at": "2026-12-31T23:17:45+02:00",
- "today": "2026-12-31",
- "total_rows": 602
+ "updated_at": "2027-01-01T08:02:52+02:00",
+ "today": "2027-01-01",
+ "total_rows": 605
 }

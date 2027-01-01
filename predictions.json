@@ -1,148 +1,10 @@
 {
- "generated_at": "2026-12-31T23:19:25+02:00",
- "today": "2026-12-31",
- "window_end": "2027-01-30",
- "count": 511,
+ "generated_at": "2027-01-01T08:04:45+02:00",
+ "today": "2027-01-01",
+ "window_end": "2027-01-31",
+ "count": 569,
  "signature": "🧠 Mahmoud Emad",
  "matches": [
-  {
-   "id": "2026-12-31-alettifaq-alfayha",
-   "date": "2026-12-31",
-   "time": "15:10",
-   "league": "Saudi Pro League",
-   "leagueAr": "الدوري السعودي",
-   "home": "Al-Ettifaq",
-   "away": "Al-Fayha",
-   "homeAr": "Al-Ettifaq",
-   "awayAr": "Al-Fayha",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-   "probs": [
-    60.2,
-    23.6,
-    16.2
-   ],
-   "over25": 44.5,
-   "btts": 43.2,
-   "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 72.0,
-   "score": "1-0",
-   "confidence": 60.2,
-   "expectedGoals": [
-    1.704,
-    0.751
-   ],
-   "elo": [
-    1500.2,
-    1463.8
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.2%)",
-   "evidenceEn": "Elo 1500.2 vs 1463.8; xG 1.704 vs 0.751; Over 2.5 44.5%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 92.2,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هانديكاب Al-Ettifaq +1.5",
-    "prob": 90.8,
-    "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_PITCHAPI"
-  },
-  {
-   "id": "2026-12-31-alkholood-alhazem",
-   "date": "2026-12-31",
-   "time": "17:10",
-   "league": "Saudi Pro League",
-   "leagueAr": "الدوري السعودي",
-   "home": "Al Kholood",
-   "away": "Al Hazem",
-   "homeAr": "Al Kholood",
-   "awayAr": "Al Hazem",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-   "probs": [
-    29.8,
-    23.8,
-    46.4
-   ],
-   "over25": 58.0,
-   "btts": 59.8,
-   "corners": "ركنيات أقل من 11.5",
-   "cornersProb": 71.0,
-   "score": "1-1",
-   "confidence": 46.4,
-   "expectedGoals": [
-    1.316,
-    1.696
-   ],
-   "elo": [
-    1478.5,
-    1488.6
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (98.2%)",
-   "evidenceEn": "Elo 1478.5 vs 1488.6; xG 1.316 vs 1.696; Over 2.5 58.0%.",
-   "status": "آمن",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 98.2,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هدف على الأقل من Al Hazem",
-    "prob": 88.0,
-    "kind": "team_goals"
-   },
-   "source": "SOURCE_NAMED_PITCHAPI"
-  },
-  {
-   "id": "2026-12-31-alittihad-altaawoun",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "league": "Saudi Pro League",
-   "leagueAr": "الدوري السعودي",
-   "home": "Al Ittihad",
-   "away": "Al-Taawoun",
-   "homeAr": "Al Ittihad",
-   "awayAr": "Al-Taawoun",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-   "probs": [
-    55.7,
-    21.2,
-    23.2
-   ],
-   "over25": 64.6,
-   "btts": 62.6,
-   "corners": "ركنيات أكثر من 8.5",
-   "cornersProb": 71.2,
-   "score": "2-1",
-   "confidence": 55.7,
-   "expectedGoals": [
-    2.059,
-    1.266
-   ],
-   "elo": [
-    1464.4,
-    1510.2
-   ],
-   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.1%)",
-   "evidenceEn": "Elo 1464.4 vs 1510.2; xG 2.059 vs 1.266; Over 2.5 64.6%.",
-   "status": "مراجعة",
-   "safest": {
-    "label": "أكثر من 0.5 هدف",
-    "prob": 92.1,
-    "kind": "goals"
-   },
-   "opportunity": {
-    "label": "هانديكاب Al Ittihad +1.5",
-    "prob": 86.5,
-    "kind": "handicap"
-   },
-   "source": "SOURCE_NAMED_PITCHAPI"
-  },
   {
    "id": "2027-01-01-millwallfc-wolverhamptonwanderersfc",
    "date": "2027-01-01",
@@ -16244,52 +16106,6 @@
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
   {
-   "id": "2027-01-24-sportlisboaebenfica-casapiaac",
-   "date": "2027-01-24",
-   "time": "02:00",
-   "league": "Portuguese Primeira Liga",
-   "leagueAr": "الدوري البرتغالي",
-   "home": "Sport Lisboa e Benfica",
-   "away": "Casa Pia AC",
-   "homeAr": "Sport Lisboa e Benfica",
-   "awayAr": "Casa Pia AC",
-   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
-   "probs": [
-    64.4,
-    22.6,
-    13.0
-   ],
-   "over25": 42.6,
-   "btts": 38.8,
-   "corners": "ركنيات أكثر من 8.5",
-   "cornersProb": 70.0,
-   "score": "1-0",
-   "confidence": 64.4,
-   "expectedGoals": [
-    1.751,
-    0.634
-   ],
-   "elo": [
-    1532.7,
-    1489.8
-   ],
-   "evidenceAr": "الأأمن: هانديكاب Sport Lisboa e Benfica +1.5 (95.7%)",
-   "evidenceEn": "Elo 1532.7 vs 1489.8; xG 1.751 vs 0.634; Over 2.5 42.6%.",
-   "status": "آمن",
-   "safest": {
-    "label": "هانديكاب Sport Lisboa e Benfica +1.5",
-    "prob": 95.7,
-    "kind": "handicap"
-   },
-   "opportunity": {
-    "label": "هدف على الأقل من Sport Lisboa e Benfica",
-    "prob": 89.4,
-    "kind": "team_goals"
-   },
-   "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
    "id": "2027-01-24-athleticclub-levanteud",
    "date": "2027-01-24",
    "time": "02:00",
@@ -16748,6 +16564,52 @@
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-24-sportlisboaebenfica-casapiaac",
+   "date": "2027-01-24",
+   "time": "02:00",
+   "league": "غير معروف - NEED_SOURCE",
+   "leagueAr": "غير معروف - NEED_SOURCE",
+   "home": "Sport Lisboa e Benfica",
+   "away": "Casa Pia AC",
+   "homeAr": "Sport Lisboa e Benfica",
+   "awayAr": "Casa Pia AC",
+   "homeBadge": null,
+   "awayBadge": null,
+   "probs": [
+    64.4,
+    22.6,
+    13.0
+   ],
+   "over25": 42.6,
+   "btts": 38.8,
+   "corners": "—",
+   "cornersProb": 0,
+   "score": "1-0",
+   "confidence": 64.4,
+   "expectedGoals": [
+    1.751,
+    0.634
+   ],
+   "elo": [
+    1532.7,
+    1489.8
+   ],
+   "evidenceAr": "الأأمن: هانديكاب Sport Lisboa e Benfica +1.5 (95.7%)",
+   "evidenceEn": "Elo 1532.7 vs 1489.8; xG 1.751 vs 0.634; Over 2.5 42.6%.",
+   "status": "آمن",
+   "safest": {
+    "label": "هانديكاب Sport Lisboa e Benfica +1.5",
+    "prob": 95.7,
+    "kind": "handicap"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Sport Lisboa e Benfica",
+    "prob": 89.4,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_OTHER"
   },
   {
    "id": "2027-01-24-erzurumsporfk-amedsportif",
@@ -18586,6 +18448,52 @@
     "label": "هانديكاب Leeds United FC +1.5",
     "prob": 86.9,
     "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-25-sportlisboaebenfica-casapiaac",
+   "date": "2027-01-25",
+   "time": "22:15",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "Sport Lisboa e Benfica",
+   "away": "Casa Pia AC",
+   "homeAr": "Sport Lisboa e Benfica",
+   "awayAr": "Casa Pia AC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+   "probs": [
+    64.4,
+    22.6,
+    13.0
+   ],
+   "over25": 42.6,
+   "btts": 38.8,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 70.0,
+   "score": "1-0",
+   "confidence": 64.4,
+   "expectedGoals": [
+    1.751,
+    0.634
+   ],
+   "elo": [
+    1532.7,
+    1489.8
+   ],
+   "evidenceAr": "الأأمن: هانديكاب Sport Lisboa e Benfica +1.5 (95.7%)",
+   "evidenceEn": "Elo 1532.7 vs 1489.8; xG 1.751 vs 0.634; Over 2.5 42.6%.",
+   "status": "آمن",
+   "safest": {
+    "label": "هانديكاب Sport Lisboa e Benfica +1.5",
+    "prob": 95.7,
+    "kind": "handicap"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Sport Lisboa e Benfica",
+    "prob": 89.4,
+    "kind": "team_goals"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
   },
@@ -23507,6 +23415,2766 @@
    "opportunity": {
     "label": "هانديكاب PEC Zwolle +1.5",
     "prob": 84.4,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-acmilan-juventusfc",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "AC Milan",
+   "away": "Juventus FC",
+   "homeAr": "AC Milan",
+   "awayAr": "Juventus FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+   "probs": [
+    44.4,
+    27.0,
+    28.6
+   ],
+   "over25": 43.7,
+   "btts": 48.5,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 77.9,
+   "score": "1-1",
+   "confidence": 44.4,
+   "expectedGoals": [
+    1.376,
+    1.048
+   ],
+   "elo": [
+    1523.0,
+    1516.8
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.2%)",
+   "evidenceEn": "Elo 1523.0 vs 1516.8; xG 1.376 vs 1.048; Over 2.5 43.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 92.2,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 88.5,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-acmonza-asroma",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "AC Monza",
+   "away": "AS Roma",
+   "homeAr": "AC Monza",
+   "awayAr": "AS Roma",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+   "probs": [
+    14.6,
+    24.2,
+    61.2
+   ],
+   "over25": 40.1,
+   "btts": 38.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 82.4,
+   "score": "0-1",
+   "confidence": 61.2,
+   "expectedGoals": [
+    0.654,
+    1.637
+   ],
+   "elo": [
+    1531.5,
+    1529.4
+   ],
+   "evidenceAr": "الأأمن: هانديكاب AS Roma +1.5 (93.4%)",
+   "evidenceEn": "Elo 1531.5 vs 1529.4; xG 0.654 vs 1.637; Over 2.5 40.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "هانديكاب AS Roma +1.5",
+    "prob": 93.4,
+    "kind": "handicap"
+   },
+   "opportunity": {
+    "label": "ركنيات أقل من 11.5",
+    "prob": 82.4,
+    "kind": "corners"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-atalantabc-acffiorentina",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "Atalanta BC",
+   "away": "ACF Fiorentina",
+   "homeAr": "Atalanta BC",
+   "awayAr": "ACF Fiorentina",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+   "probs": [
+    58.8,
+    22.9,
+    18.3
+   ],
+   "over25": 50.4,
+   "btts": 49.3,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 75.1,
+   "score": "1-0",
+   "confidence": 58.8,
+   "expectedGoals": [
+    1.8,
+    0.892
+   ],
+   "elo": [
+    1509.9,
+    1487.6
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.1%)",
+   "evidenceEn": "Elo 1509.9 vs 1487.6; xG 1.8 vs 0.892; Over 2.5 50.4%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.1,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Atalanta BC +1.5",
+    "prob": 88.4,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-cagliaricalcio-parmacalcio1913",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "Cagliari Calcio",
+   "away": "Parma Calcio 1913",
+   "homeAr": "Cagliari Calcio",
+   "awayAr": "Parma Calcio 1913",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+   "probs": [
+    45.7,
+    28.8,
+    25.4
+   ],
+   "over25": 36.0,
+   "btts": 41.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 73.2,
+   "score": "1-0",
+   "confidence": 45.7,
+   "expectedGoals": [
+    1.27,
+    0.868
+   ],
+   "elo": [
+    1482.5,
+    1490.4
+   ],
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.8%)",
+   "evidenceEn": "Elo 1482.5 vs 1490.4; xG 1.27 vs 0.868; Over 2.5 36.0%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 91.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Cagliari Calcio +1.5",
+    "prob": 88.0,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-genoacfc-uslecce",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "Genoa CFC",
+   "away": "US Lecce",
+   "homeAr": "Genoa CFC",
+   "awayAr": "US Lecce",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+   "probs": [
+    52.6,
+    29.3,
+    18.2
+   ],
+   "over25": 30.1,
+   "btts": 33.8,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 80.9,
+   "score": "1-0",
+   "confidence": 52.6,
+   "expectedGoals": [
+    1.289,
+    0.628
+   ],
+   "elo": [
+    1476.0,
+    1481.6
+   ],
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.4%)",
+   "evidenceEn": "Elo 1476.0 vs 1481.6; xG 1.289 vs 0.628; Over 2.5 30.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 93.4,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 88.3,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-sslazio-veneziafc",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "SS Lazio",
+   "away": "Venezia FC",
+   "homeAr": "SS Lazio",
+   "awayAr": "Venezia FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+   "probs": [
+    77.8,
+    15.5,
+    6.8
+   ],
+   "over25": 53.8,
+   "btts": 36.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 77.4,
+   "score": "2-0",
+   "confidence": 77.8,
+   "expectedGoals": [
+    2.31,
+    0.523
+   ],
+   "elo": [
+    1525.8,
+    1498.1
+   ],
+   "evidenceAr": "الأأمن: هانديكاب SS Lazio +1.5 (93.3%)",
+   "evidenceEn": "Elo 1525.8 vs 1498.1; xG 2.31 vs 0.523; Over 2.5 53.8%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "هانديكاب SS Lazio +1.5",
+    "prob": 93.3,
+    "kind": "handicap"
+   },
+   "opportunity": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 88.8,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-sscnapoli-fcinternazionalemilano",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "SSC Napoli",
+   "away": "FC Internazionale Milano",
+   "homeAr": "SSC Napoli",
+   "awayAr": "FC Internazionale Milano",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+   "probs": [
+    37.9,
+    27.1,
+    35.1
+   ],
+   "over25": 45.2,
+   "btts": 50.6,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 78.6,
+   "score": "1-1",
+   "confidence": 37.9,
+   "expectedGoals": [
+    1.271,
+    1.213
+   ],
+   "elo": [
+    1500.7,
+    1510.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+   "evidenceEn": "Elo 1500.7 vs 1510.1; xG 1.271 vs 1.213; Over 2.5 45.2%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.0,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 86.9,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-torinofc-frosinonecalcio",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "Torino FC",
+   "away": "Frosinone Calcio",
+   "homeAr": "Torino FC",
+   "awayAr": "Frosinone Calcio",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+   "probs": [
+    33.8,
+    27.1,
+    39.1
+   ],
+   "over25": 45.2,
+   "btts": 50.5,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 68.5,
+   "score": "1-1",
+   "confidence": 39.1,
+   "expectedGoals": [
+    1.186,
+    1.298
+   ],
+   "elo": [
+    1511.1,
+    1492.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.6%)",
+   "evidenceEn": "Elo 1511.1 vs 1492.1; xG 1.186 vs 1.298; Over 2.5 45.2%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 97.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Torino FC",
+    "prob": 86.0,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-ussassuolocalcio-como1907",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "US Sassuolo Calcio",
+   "away": "Como 1907",
+   "homeAr": "US Sassuolo Calcio",
+   "awayAr": "Como 1907",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+   "probs": [
+    35.5,
+    27.8,
+    36.7
+   ],
+   "over25": 42.3,
+   "btts": 48.3,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 79.3,
+   "score": "1-1",
+   "confidence": 36.7,
+   "expectedGoals": [
+    1.174,
+    1.198
+   ],
+   "elo": [
+    1514.2,
+    1504.8
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.8%)",
+   "evidenceEn": "Elo 1514.2 vs 1504.8; xG 1.174 vs 1.198; Over 2.5 42.3%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 91.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 89.1,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-udinesecalcio-bolognafc1909",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Italian Serie A",
+   "leagueAr": "الدوري الإيطالي",
+   "home": "Udinese Calcio",
+   "away": "Bologna FC 1909",
+   "homeAr": "Udinese Calcio",
+   "awayAr": "Bologna FC 1909",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "probs": [
+    37.9,
+    28.1,
+    34.0
+   ],
+   "over25": 41.2,
+   "btts": 47.3,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 77.4,
+   "score": "1-1",
+   "confidence": 37.9,
+   "expectedGoals": [
+    1.205,
+    1.124
+   ],
+   "elo": [
+    1488.2,
+    1503.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.8%)",
+   "evidenceEn": "Elo 1488.2 vs 1503.5; xG 1.205 vs 1.124; Over 2.5 41.2%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 91.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 89.1,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-academicodeviseufc-csmaritimo",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "Académico de Viseu FC",
+   "away": "CS Marítimo",
+   "homeAr": "Académico de Viseu FC",
+   "awayAr": "CS Marítimo",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+   "probs": [
+    48.1,
+    25.0,
+    26.9
+   ],
+   "over25": 50.8,
+   "btts": 53.6,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 71.8,
+   "score": "1-1",
+   "confidence": 48.1,
+   "expectedGoals": [
+    1.586,
+    1.121
+   ],
+   "elo": [
+    1482.0,
+    1479.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.4%)",
+   "evidenceEn": "Elo 1482.0 vs 1479.1; xG 1.586 vs 1.121; Over 2.5 50.8%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.4,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Académico de Viseu FC +1.5",
+    "prob": 86.1,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-cdnacional-vitoriasc",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "CD Nacional",
+   "away": "Vitória SC",
+   "homeAr": "CD Nacional",
+   "awayAr": "Vitória SC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
+   "probs": [
+    28.9,
+    27.3,
+    43.8
+   ],
+   "over25": 42.8,
+   "btts": 47.9,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 73.9,
+   "score": "1-1",
+   "confidence": 43.8,
+   "expectedGoals": [
+    1.041,
+    1.351
+   ],
+   "elo": [
+    1485.7,
+    1582.8
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.8%)",
+   "evidenceEn": "Elo 1485.7 vs 1582.8; xG 1.041 vs 1.351; Over 2.5 42.8%.",
+   "status": "آمن",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 91.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Vitória SC +1.5",
+    "prob": 87.8,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-casapiaac-gilvicentefc",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "Casa Pia AC",
+   "away": "Gil Vicente FC",
+   "homeAr": "Casa Pia AC",
+   "awayAr": "Gil Vicente FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
+   "probs": [
+    37.2,
+    28.7,
+    34.1
+   ],
+   "over25": 39.2,
+   "btts": 45.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 71.2,
+   "score": "1-1",
+   "confidence": 37.2,
+   "expectedGoals": [
+    1.158,
+    1.096
+   ],
+   "elo": [
+    1489.8,
+    1485.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.9%)",
+   "evidenceEn": "Elo 1489.8 vs 1485.5; xG 1.158 vs 1.096; Over 2.5 39.2%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 90.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Gil Vicente FC +1.5",
+    "prob": 85.3,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-fcalverca-sportingclubedeportugal",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "FC Alverca",
+   "away": "Sporting Clube de Portugal",
+   "homeAr": "FC Alverca",
+   "awayAr": "Sporting Clube de Portugal",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+   "probs": [
+    26.9,
+    26.1,
+    47.0
+   ],
+   "over25": 46.4,
+   "btts": 50.2,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 77.9,
+   "score": "1-1",
+   "confidence": 47.0,
+   "expectedGoals": [
+    1.052,
+    1.479
+   ],
+   "elo": [
+    1491.4,
+    1519.4
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.3%)",
+   "evidenceEn": "Elo 1491.4 vs 1519.4; xG 1.052 vs 1.479; Over 2.5 46.4%.",
+   "status": "آمن",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 95.3,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Sporting Clube de Portugal",
+    "prob": 87.2,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-fcarouca-fcporto",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "FC Arouca",
+   "away": "FC Porto",
+   "homeAr": "FC Arouca",
+   "awayAr": "FC Porto",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+   "probs": [
+    23.2,
+    23.9,
+    52.8
+   ],
+   "over25": 52.1,
+   "btts": 53.3,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 78.1,
+   "score": "1-1",
+   "confidence": 52.8,
+   "expectedGoals": [
+    1.051,
+    1.711
+   ],
+   "elo": [
+    1493.2,
+    1540.6
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
+   "evidenceEn": "Elo 1493.2 vs 1540.6; xG 1.051 vs 1.711; Over 2.5 52.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.7,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من FC Porto",
+    "prob": 85.1,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-fcfamalicao-cdsantaclara",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "FC Famalicão",
+   "away": "CD Santa Clara",
+   "homeAr": "FC Famalicão",
+   "awayAr": "CD Santa Clara",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+   "probs": [
+    49.5,
+    30.5,
+    20.0
+   ],
+   "over25": 28.4,
+   "btts": 33.5,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 69.4,
+   "score": "1-0",
+   "confidence": 49.5,
+   "expectedGoals": [
+    1.205,
+    0.651
+   ],
+   "elo": [
+    1499.7,
+    1503.8
+   ],
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.8%)",
+   "evidenceEn": "Elo 1499.7 vs 1503.8; xG 1.205 vs 0.651; Over 2.5 28.4%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 92.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب FC Famalicão +1.5",
+    "prob": 90.1,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-rioavefc-gdestorilpraia",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "Rio Ave FC",
+   "away": "GD Estoril Praia",
+   "homeAr": "Rio Ave FC",
+   "awayAr": "GD Estoril Praia",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+   "probs": [
+    38.8,
+    24.1,
+    37.1
+   ],
+   "over25": 58.7,
+   "btts": 61.1,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 70.0,
+   "score": "1-1",
+   "confidence": 38.8,
+   "expectedGoals": [
+    1.542,
+    1.503
+   ],
+   "elo": [
+    1496.0,
+    1498.7
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.1%)",
+   "evidenceEn": "Elo 1496.0 vs 1498.7; xG 1.542 vs 1.503; Over 2.5 58.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 95.1,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب GD Estoril Praia +1.5",
+    "prob": 83.7,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-sportlisboaebenfica-moreirensefc",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "Sport Lisboa e Benfica",
+   "away": "Moreirense FC",
+   "homeAr": "Sport Lisboa e Benfica",
+   "awayAr": "Moreirense FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
+   "probs": [
+    61.6,
+    23.4,
+    15.1
+   ],
+   "over25": 43.7,
+   "btts": 41.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 78.2,
+   "score": "1-0",
+   "confidence": 61.6,
+   "expectedGoals": [
+    1.716,
+    0.709
+   ],
+   "elo": [
+    1532.7,
+    1492.3
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.0%)",
+   "evidenceEn": "Elo 1532.7 vs 1492.3; xG 1.716 vs 0.709; Over 2.5 43.7%.",
+   "status": "آمن",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.0,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Sport Lisboa e Benfica",
+    "prob": 89.5,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-sportingclubedebraga-cfestreladaamadora",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Portuguese Primeira Liga",
+   "leagueAr": "الدوري البرتغالي",
+   "home": "Sporting Clube de Braga",
+   "away": "CF Estrela da Amadora",
+   "homeAr": "Sporting Clube de Braga",
+   "awayAr": "CF Estrela da Amadora",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
+   "probs": [
+    77.9,
+    15.1,
+    7.0
+   ],
+   "over25": 56.5,
+   "btts": 39.2,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 80.6,
+   "score": "2-0",
+   "confidence": 77.9,
+   "expectedGoals": [
+    2.384,
+    0.565
+   ],
+   "elo": [
+    1519.5,
+    1485.4
+   ],
+   "evidenceAr": "الأأمن: هانديكاب Sporting Clube de Braga +1.5 (95.3%)",
+   "evidenceEn": "Elo 1519.5 vs 1485.4; xG 2.384 vs 0.565; Over 2.5 56.5%.",
+   "status": "آمن",
+   "safest": {
+    "label": "هانديكاب Sporting Clube de Braga +1.5",
+    "prob": 95.3,
+    "kind": "handicap"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Sporting Clube de Braga",
+    "prob": 86.7,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-caosasuna-rcdeportivolacoruna",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "CA Osasuna",
+   "away": "RC Deportivo La Coruña",
+   "homeAr": "CA Osasuna",
+   "awayAr": "RC Deportivo La Coruña",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+   "probs": [
+    36.8,
+    26.8,
+    36.4
+   ],
+   "over25": 46.4,
+   "btts": 51.6,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 69.2,
+   "score": "1-1",
+   "confidence": 36.8,
+   "expectedGoals": [
+    1.27,
+    1.262
+   ],
+   "elo": [
+    1485.2,
+    1497.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+   "evidenceEn": "Elo 1485.2 vs 1497.1; xG 1.27 vs 1.262; Over 2.5 46.4%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.0,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب CA Osasuna +1.5",
+    "prob": 86.8,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-clubatleticodemadrid-rcdespanyoldebarcelona",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Club Atlético de Madrid",
+   "away": "RCD Espanyol de Barcelona",
+   "homeAr": "Club Atlético de Madrid",
+   "awayAr": "RCD Espanyol de Barcelona",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+   "probs": [
+    68.7,
+    18.6,
+    12.7
+   ],
+   "over25": 58.0,
+   "btts": 49.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 69.4,
+   "score": "2-0",
+   "confidence": 68.7,
+   "expectedGoals": [
+    2.195,
+    0.82
+   ],
+   "elo": [
+    1501.4,
+    1510.2
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.6%)",
+   "evidenceEn": "Elo 1501.4 vs 1510.2; xG 2.195 vs 0.82; Over 2.5 58.0%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Club Atlético de Madrid",
+    "prob": 84.8,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-fcbarcelona-valenciacf",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "FC Barcelona",
+   "away": "Valencia CF",
+   "homeAr": "FC Barcelona",
+   "awayAr": "Valencia CF",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+   "probs": [
+    84.1,
+    10.0,
+    5.8
+   ],
+   "over25": 78.6,
+   "btts": 54.8,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 71.6,
+   "score": "3-0",
+   "confidence": 84.1,
+   "expectedGoals": [
+    3.34,
+    0.841
+   ],
+   "elo": [
+    1543.8,
+    1503.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.4%)",
+   "evidenceEn": "Elo 1543.8 vs 1503.5; xG 3.34 vs 0.841; Over 2.5 78.6%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 97.4,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أكثر من 1.5 هدف",
+    "prob": 88.1,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-levanteud-realsociedaddefutbol",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Levante UD",
+   "away": "Real Sociedad de Fútbol",
+   "homeAr": "Levante UD",
+   "awayAr": "Real Sociedad de Fútbol",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+   "probs": [
+    44.5,
+    25.2,
+    30.3
+   ],
+   "over25": 51.7,
+   "btts": 55.1,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 69.8,
+   "score": "1-1",
+   "confidence": 44.5,
+   "expectedGoals": [
+    1.528,
+    1.216
+   ],
+   "elo": [
+    1481.6,
+    1490.7
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.8%)",
+   "evidenceEn": "Elo 1481.6 vs 1490.7; xG 1.528 vs 1.216; Over 2.5 51.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Levante UD +1.5",
+    "prob": 84.2,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-malagacf-deportivoalaves",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Málaga CF",
+   "away": "Deportivo Alavés",
+   "homeAr": "Málaga CF",
+   "awayAr": "Deportivo Alavés",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+   "probs": [
+    58.1,
+    23.6,
+    18.3
+   ],
+   "over25": 47.6,
+   "btts": 47.1,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 68.3,
+   "score": "1-0",
+   "confidence": 58.1,
+   "expectedGoals": [
+    1.725,
+    0.852
+   ],
+   "elo": [
+    1463.4,
+    1509.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.1%)",
+   "evidenceEn": "Elo 1463.4 vs 1509.5; xG 1.725 vs 0.852; Over 2.5 47.6%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.1,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Deportivo Alavés +1.5",
+    "prob": 87.6,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-rcceltadevigo-getafecf",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "RC Celta de Vigo",
+   "away": "Getafe CF",
+   "homeAr": "RC Celta de Vigo",
+   "awayAr": "Getafe CF",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+   "probs": [
+    49.3,
+    28.6,
+    22.0
+   ],
+   "over25": 34.6,
+   "btts": 39.3,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 84.6,
+   "score": "1-0",
+   "confidence": 49.3,
+   "expectedGoals": [
+    1.311,
+    0.773
+   ],
+   "elo": [
+    1479.9,
+    1485.9
+   ],
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.6%)",
+   "evidenceEn": "Elo 1479.9 vs 1485.9; xG 1.311 vs 0.773; Over 2.5 34.6%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 91.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "ركنيات أقل من 11.5",
+    "prob": 84.6,
+    "kind": "corners"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-rayovallecanodemadrid-realmadridcf",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Rayo Vallecano de Madrid",
+   "away": "Real Madrid CF",
+   "homeAr": "Rayo Vallecano de Madrid",
+   "awayAr": "Real Madrid CF",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+   "probs": [
+    25.0,
+    25.1,
+    49.9
+   ],
+   "over25": 48.8,
+   "btts": 51.5,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 75.5,
+   "score": "1-1",
+   "confidence": 49.9,
+   "expectedGoals": [
+    1.044,
+    1.583
+   ],
+   "elo": [
+    1492.3,
+    1540.8
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.8%)",
+   "evidenceEn": "Elo 1492.3 vs 1540.8; xG 1.044 vs 1.583; Over 2.5 48.8%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Real Madrid CF +1.5",
+    "prob": 90.2,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-realbetisbalompie-elchecf",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Real Betis Balompié",
+   "away": "Elche CF",
+   "homeAr": "Real Betis Balompié",
+   "awayAr": "Elche CF",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "probs": [
+    59.3,
+    21.5,
+    19.2
+   ],
+   "over25": 57.8,
+   "btts": 55.4,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 76.0,
+   "score": "1-1",
+   "confidence": 59.3,
+   "expectedGoals": [
+    1.976,
+    1.029
+   ],
+   "elo": [
+    1500.1,
+    1482.6
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.4%)",
+   "evidenceEn": "Elo 1500.1 vs 1482.6; xG 1.976 vs 1.029; Over 2.5 57.8%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.4,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Real Betis Balompié +1.5",
+    "prob": 89.8,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-sevillafc-athleticclub",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Sevilla FC",
+   "away": "Athletic Club",
+   "homeAr": "Sevilla FC",
+   "awayAr": "Athletic Club",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+   "probs": [
+    35.1,
+    27.3,
+    37.6
+   ],
+   "over25": 44.4,
+   "btts": 49.9,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 80.8,
+   "score": "1-1",
+   "confidence": 37.6,
+   "expectedGoals": [
+    1.201,
+    1.254
+   ],
+   "elo": [
+    1525.0,
+    1561.3
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.6%)",
+   "evidenceEn": "Elo 1525.0 vs 1561.3; xG 1.201 vs 1.254; Over 2.5 44.4%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 92.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 87.8,
+    "kind": "goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-villarrealcf-realracingclubdesantander",
+   "date": "2027-01-31",
+   "time": "02:00",
+   "league": "Spanish La Liga",
+   "leagueAr": "الدوري الإسباني",
+   "home": "Villarreal CF",
+   "away": "Real Racing Club de Santander",
+   "homeAr": "Villarreal CF",
+   "awayAr": "Real Racing Club de Santander",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+   "probs": [
+    46.4,
+    24.4,
+    29.2
+   ],
+   "over25": 55.0,
+   "btts": 57.4,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 81.4,
+   "score": "1-1",
+   "confidence": 46.4,
+   "expectedGoals": [
+    1.634,
+    1.249
+   ],
+   "elo": [
+    1525.1,
+    1479.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.3%)",
+   "evidenceEn": "Elo 1525.1 vs 1479.1; xG 1.634 vs 1.249; Over 2.5 55.0%.",
+   "status": "آمن",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.3,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Villarreal CF",
+    "prob": 88.8,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-gaziantepfk-eyupspor",
+   "date": "2027-01-31",
+   "time": "12:30",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Gaziantep FK",
+   "away": "Eyüpspor",
+   "homeAr": "Gaziantep FK",
+   "awayAr": "Eyüpspor",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+   "probs": [
+    48.2,
+    25.0,
+    26.9
+   ],
+   "over25": 50.8,
+   "btts": 53.6,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 78.3,
+   "score": "1-1",
+   "confidence": 48.2,
+   "expectedGoals": [
+    1.587,
+    1.12
+   ],
+   "elo": [
+    1480.3,
+    1476.4
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.9%)",
+   "evidenceEn": "Elo 1480.3 vs 1476.4; xG 1.587 vs 1.12; Over 2.5 50.8%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 90.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Gaziantep FK +1.5",
+    "prob": 89.0,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-scheerenveen-afcajax",
+   "date": "2027-01-31",
+   "time": "13:15",
+   "league": "Dutch Eredivisie",
+   "leagueAr": "الدوري الهولندي",
+   "home": "SC Heerenveen",
+   "away": "AFC Ajax",
+   "homeAr": "SC Heerenveen",
+   "awayAr": "AFC Ajax",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+   "probs": [
+    39.8,
+    22.8,
+    37.4
+   ],
+   "over25": 65.0,
+   "btts": 66.0,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 68.2,
+   "score": "1-1",
+   "confidence": 39.8,
+   "expectedGoals": [
+    1.704,
+    1.645
+   ],
+   "elo": [
+    1519.7,
+    1521.2
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.8%)",
+   "evidenceEn": "Elo 1519.7 vs 1521.2; xG 1.704 vs 1.645; Over 2.5 65.0%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 95.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب AFC Ajax +1.5",
+    "prob": 84.4,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-1fcheidenheim1846-herthabsc",
+   "date": "2027-01-31",
+   "time": "13:30",
+   "league": "German 2. Bundesliga",
+   "leagueAr": "الألماني درجة تانية",
+   "home": "1. FC Heidenheim 1846",
+   "away": "Hertha BSC",
+   "homeAr": "1. FC Heidenheim 1846",
+   "awayAr": "Hertha BSC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/6418.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/129.png",
+   "probs": [
+    20.2,
+    21.2,
+    58.6
+   ],
+   "over25": 60.4,
+   "btts": 57.9,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 74.1,
+   "score": "1-2",
+   "confidence": 58.6,
+   "expectedGoals": [
+    1.103,
+    2.021
+   ],
+   "elo": [
+    1493.2,
+    1617.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.5%)",
+   "evidenceEn": "Elo 1493.2 vs 1617.5; xG 1.103 vs 2.021; Over 2.5 60.4%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 97.5,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Hertha BSC",
+    "prob": 92.2,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_OPENLIGADB"
+  },
+  {
+   "id": "2027-01-31-karlsruhersc-1fckaiserslautern",
+   "date": "2027-01-31",
+   "time": "13:30",
+   "league": "German 2. Bundesliga",
+   "leagueAr": "الألماني درجة تانية",
+   "home": "Karlsruher SC",
+   "away": "1. FC Kaiserslautern",
+   "homeAr": "Karlsruher SC",
+   "awayAr": "1. FC Kaiserslautern",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/4471.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/130.png",
+   "probs": [
+    43.2,
+    25.7,
+    31.1
+   ],
+   "over25": 50.1,
+   "btts": 54.0,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 72.5,
+   "score": "1-1",
+   "confidence": 43.2,
+   "expectedGoals": [
+    1.47,
+    1.209
+   ],
+   "elo": [
+    1430.1,
+    1518.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.4%)",
+   "evidenceEn": "Elo 1430.1 vs 1518.1; xG 1.47 vs 1.209; Over 2.5 50.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.4,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب 1. FC Kaiserslautern +1.5",
+    "prob": 86.2,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_OPENLIGADB"
+  },
+  {
+   "id": "2027-01-31-vflwolfsburg-hannover96",
+   "date": "2027-01-31",
+   "time": "13:30",
+   "league": "German 2. Bundesliga",
+   "leagueAr": "الألماني درجة تانية",
+   "home": "VfL Wolfsburg",
+   "away": "Hannover 96",
+   "homeAr": "VfL Wolfsburg",
+   "awayAr": "Hannover 96",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/2428.png",
+   "probs": [
+    38.1,
+    23.4,
+    38.5
+   ],
+   "over25": 62.1,
+   "btts": 63.8,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 80.8,
+   "score": "1-1",
+   "confidence": 38.5,
+   "expectedGoals": [
+    1.598,
+    1.609
+   ],
+   "elo": [
+    1535.1,
+    1500.3
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.5%)",
+   "evidenceEn": "Elo 1535.1 vs 1500.3; xG 1.598 vs 1.609; Over 2.5 62.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.5,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من VfL Wolfsburg",
+    "prob": 84.8,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_OPENLIGADB"
+  },
+  {
+   "id": "2027-01-31-norwichcityfc-bristolcityfc",
+   "date": "2027-01-31",
+   "time": "14:00",
+   "league": "English Championship",
+   "leagueAr": "التشامبيونشيب",
+   "home": "Norwich City FC",
+   "away": "Bristol City FC",
+   "homeAr": "Norwich City FC",
+   "awayAr": "Bristol City FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+   "probs": [
+    54.5,
+    23.8,
+    21.6
+   ],
+   "over25": 50.8,
+   "btts": 51.5,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 70.0,
+   "score": "1-0",
+   "confidence": 54.5,
+   "expectedGoals": [
+    1.719,
+    0.989
+   ],
+   "elo": [
+    1520.2,
+    1446.6
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceEn": "Elo 1520.2 vs 1446.6; xG 1.719 vs 0.989; Over 2.5 50.8%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Norwich City FC +1.5",
+    "prob": 88.4,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-konyaspor-fenerbahce",
+   "date": "2027-01-31",
+   "time": "15:00",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Konyaspor",
+   "away": "Fenerbahçe",
+   "homeAr": "Konyaspor",
+   "awayAr": "Fenerbahçe",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+   "probs": [
+    40.0,
+    24.2,
+    35.7
+   ],
+   "over25": 57.9,
+   "btts": 60.5,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 70.0,
+   "score": "1-1",
+   "confidence": 40.0,
+   "expectedGoals": [
+    1.554,
+    1.456
+   ],
+   "elo": [
+    1507.7,
+    1512.2
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.9%)",
+   "evidenceEn": "Elo 1507.7 vs 1512.2; xG 1.554 vs 1.456; Over 2.5 57.9%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Fenerbahçe +1.5",
+    "prob": 85.4,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-samsunspor-rizespor",
+   "date": "2027-01-31",
+   "time": "15:00",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Samsunspor",
+   "away": "Rizespor",
+   "homeAr": "Samsunspor",
+   "awayAr": "Rizespor",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+   "probs": [
+    47.9,
+    25.0,
+    27.0
+   ],
+   "over25": 50.8,
+   "btts": 53.6,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 74.6,
+   "score": "1-1",
+   "confidence": 47.9,
+   "expectedGoals": [
+    1.582,
+    1.124
+   ],
+   "elo": [
+    1499.7,
+    1500.0
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceEn": "Elo 1499.7 vs 1500.0; xG 1.582 vs 1.124; Over 2.5 50.8%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Samsunspor +1.5",
+    "prob": 86.1,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-az-feyenoordrotterdam",
+   "date": "2027-01-31",
+   "time": "15:30",
+   "league": "Dutch Eredivisie",
+   "leagueAr": "الدوري الهولندي",
+   "home": "AZ",
+   "away": "Feyenoord Rotterdam",
+   "homeAr": "AZ",
+   "awayAr": "Feyenoord Rotterdam",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+   "probs": [
+    47.9,
+    21.4,
+    30.7
+   ],
+   "over25": 70.1,
+   "btts": 69.2,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 70.2,
+   "score": "2-1",
+   "confidence": 47.9,
+   "expectedGoals": [
+    2.025,
+    1.597
+   ],
+   "elo": [
+    1490.0,
+    1461.7
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.9%)",
+   "evidenceEn": "Elo 1490.0 vs 1461.7; xG 2.025 vs 1.597; Over 2.5 70.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من AZ",
+    "prob": 83.6,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-fctwente65-sccambuurleeuwarden",
+   "date": "2027-01-31",
+   "time": "15:30",
+   "league": "Dutch Eredivisie",
+   "leagueAr": "الدوري الهولندي",
+   "home": "FC Twente '65",
+   "away": "SC Cambuur-Leeuwarden",
+   "homeAr": "FC Twente '65",
+   "awayAr": "SC Cambuur-Leeuwarden",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+   "probs": [
+    53.8,
+    22.4,
+    23.8
+   ],
+   "over25": 59.3,
+   "btts": 59.0,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 70.6,
+   "score": "1-1",
+   "confidence": 53.8,
+   "expectedGoals": [
+    1.889,
+    1.186
+   ],
+   "elo": [
+    1505.8,
+    1473.0
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.1%)",
+   "evidenceEn": "Elo 1505.8 vs 1473.0; xG 1.889 vs 1.186; Over 2.5 59.3%.",
+   "status": "آمن",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.1,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من FC Twente '65",
+    "prob": 87.4,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-afcbournemouth-fulhamfc",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "league": "English Premier League",
+   "leagueAr": "الدوري الإنجليزي",
+   "home": "AFC Bournemouth",
+   "away": "Fulham FC",
+   "homeAr": "AFC Bournemouth",
+   "awayAr": "Fulham FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+   "probs": [
+    55.2,
+    23.0,
+    21.8
+   ],
+   "over25": 54.7,
+   "btts": 54.5,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 72.5,
+   "score": "1-1",
+   "confidence": 55.2,
+   "expectedGoals": [
+    1.817,
+    1.053
+   ],
+   "elo": [
+    1470.8,
+    1454.0
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.4%)",
+   "evidenceEn": "Elo 1470.8 vs 1454.0; xG 1.817 vs 1.053; Over 2.5 54.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.4,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب AFC Bournemouth +1.5",
+    "prob": 88.2,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-coventrycityfc-leedsunitedfc",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "league": "English Premier League",
+   "leagueAr": "الدوري الإنجليزي",
+   "home": "Coventry City FC",
+   "away": "Leeds United FC",
+   "homeAr": "Coventry City FC",
+   "awayAr": "Leeds United FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "probs": [
+    42.6,
+    25.5,
+    31.8
+   ],
+   "over25": 51.0,
+   "btts": 54.8,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 74.8,
+   "score": "1-1",
+   "confidence": 42.6,
+   "expectedGoals": [
+    1.476,
+    1.24
+   ],
+   "elo": [
+    1454.0,
+    1528.2
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.9%)",
+   "evidenceEn": "Elo 1454.0 vs 1528.2; xG 1.476 vs 1.24; Over 2.5 51.0%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Leeds United FC +1.5",
+    "prob": 83.1,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-hullcityafc-crystalpalacefc",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "league": "English Premier League",
+   "leagueAr": "الدوري الإنجليزي",
+   "home": "Hull City AFC",
+   "away": "Crystal Palace FC",
+   "homeAr": "Hull City AFC",
+   "awayAr": "Crystal Palace FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+   "probs": [
+    48.3,
+    26.6,
+    25.0
+   ],
+   "over25": 43.1,
+   "btts": 47.1,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 70.6,
+   "score": "1-0",
+   "confidence": 48.3,
+   "expectedGoals": [
+    1.444,
+    0.958
+   ],
+   "elo": [
+    1490.7,
+    1496.9
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.3%)",
+   "evidenceEn": "Elo 1490.7 vs 1496.9; xG 1.444 vs 0.958; Over 2.5 43.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 92.3,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Hull City AFC +1.5",
+    "prob": 87.2,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-tottenhamhotspurfc-sunderlandafc",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "league": "English Premier League",
+   "leagueAr": "الدوري الإنجليزي",
+   "home": "Tottenham Hotspur FC",
+   "away": "Sunderland AFC",
+   "homeAr": "Tottenham Hotspur FC",
+   "awayAr": "Sunderland AFC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+   "probs": [
+    44.6,
+    25.6,
+    29.8
+   ],
+   "over25": 49.9,
+   "btts": 53.6,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 73.8,
+   "score": "1-1",
+   "confidence": 44.6,
+   "expectedGoals": [
+    1.494,
+    1.174
+   ],
+   "elo": [
+    1489.2,
+    1490.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.0%)",
+   "evidenceEn": "Elo 1489.2 vs 1490.1; xG 1.494 vs 1.174; Over 2.5 49.9%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.0,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Tottenham Hotspur FC +1.5",
+    "prob": 86.1,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-staderennaisfc1901-fclorient",
+   "date": "2027-01-31",
+   "time": "16:00",
+   "league": "French Ligue 1",
+   "leagueAr": "الدوري الفرنسي",
+   "home": "Stade Rennais FC 1901",
+   "away": "FC Lorient",
+   "homeAr": "Stade Rennais FC 1901",
+   "awayAr": "FC Lorient",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+   "probs": [
+    55.0,
+    21.3,
+    23.7
+   ],
+   "over25": 64.6,
+   "btts": 62.9,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 70.3,
+   "score": "2-1",
+   "confidence": 55.0,
+   "expectedGoals": [
+    2.045,
+    1.282
+   ],
+   "elo": [
+    1516.6,
+    1519.9
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.9%)",
+   "evidenceEn": "Elo 1516.6 vs 1519.9; xG 2.045 vs 1.282; Over 2.5 64.6%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 95.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Stade Rennais FC 1901 +1.5",
+    "prob": 86.0,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-1fcunionberlin-bayer04leverkusen",
+   "date": "2027-01-31",
+   "time": "16:30",
+   "league": "German Bundesliga",
+   "leagueAr": "الدوري الألماني",
+   "home": "1. FC Union Berlin",
+   "away": "Bayer 04 Leverkusen",
+   "homeAr": "1. FC Union Berlin",
+   "awayAr": "Bayer 04 Leverkusen",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+   "probs": [
+    25.6,
+    22.1,
+    52.3
+   ],
+   "over25": 62.7,
+   "btts": 62.2,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 72.3,
+   "score": "1-1",
+   "confidence": 52.3,
+   "expectedGoals": [
+    1.298,
+    1.934
+   ],
+   "elo": [
+    1463.5,
+    1533.9
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.9%)",
+   "evidenceEn": "Elo 1463.5 vs 1533.9; xG 1.298 vs 1.934; Over 2.5 62.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 95.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Bayer 04 Leverkusen +1.5",
+    "prob": 89.1,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-elgounafc-alsharkeyahenppi",
+   "date": "2027-01-31",
+   "time": "17:00",
+   "league": "Egyptian Premier League",
+   "leagueAr": "الدوري المصري",
+   "home": "El Gouna FC",
+   "away": "Al Sharkeyah-ENPPI",
+   "homeAr": "El Gouna FC",
+   "awayAr": "Al Sharkeyah-ENPPI",
+   "homeBadge": "https://cdn.pitchapi.dev/images/teams/42a1f4eaaa2684ef16155c09d1f252ed9f6cd4e2a873004386e9b73464afff93.webp",
+   "awayBadge": "https://cdn.pitchapi.dev/images/teams/c96ae0fcb8b3579444bc80fa282c7fdf88b40ca3f2bc9ee5e341355f00351a7c.webp",
+   "probs": [
+    31.0,
+    30.5,
+    38.5
+   ],
+   "over25": 33.1,
+   "btts": 40.4,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 81.8,
+   "score": "0-1",
+   "confidence": 38.5,
+   "expectedGoals": [
+    0.942,
+    1.087
+   ],
+   "elo": [
+    1463.1,
+    1500.0
+   ],
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.8%)",
+   "evidenceEn": "Elo 1463.1 vs 1500.0; xG 0.942 vs 1.087; Over 2.5 33.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 92.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Al Sharkeyah-ENPPI +1.5",
+    "prob": 89.5,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-zamaleksc-modernsportfc",
+   "date": "2027-01-31",
+   "time": "17:00",
+   "league": "Egyptian Premier League",
+   "leagueAr": "الدوري المصري",
+   "home": "Zamalek SC",
+   "away": "Modern Sport FC",
+   "homeAr": "Zamalek SC",
+   "awayAr": "Modern Sport FC",
+   "homeBadge": "https://cdn.pitchapi.dev/images/teams/090834c7460f4608a24d739bfbfd647199571752d42b8a8948add33534817552.webp",
+   "awayBadge": "https://cdn.pitchapi.dev/images/teams/84b26990585037992ca28e7bb66cd73a35fd0fa1992566fb70e1943ff760eafc.webp",
+   "probs": [
+    62.3,
+    21.6,
+    16.1
+   ],
+   "over25": 52.1,
+   "btts": 48.8,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 75.2,
+   "score": "1-0",
+   "confidence": 62.3,
+   "expectedGoals": [
+    1.911,
+    0.849
+   ],
+   "elo": [
+    1617.8,
+    1500.0
+   ],
+   "evidenceAr": "الأأمن: أقل من 4.5 هدف (93.2%)",
+   "evidenceEn": "Elo 1617.8 vs 1500.0; xG 1.911 vs 0.849; Over 2.5 52.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أقل من 4.5 هدف",
+    "prob": 93.2,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Zamalek SC +1.5",
+    "prob": 89.3,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-fcgroningen-nec",
+   "date": "2027-01-31",
+   "time": "17:45",
+   "league": "Dutch Eredivisie",
+   "leagueAr": "الدوري الهولندي",
+   "home": "FC Groningen",
+   "away": "NEC",
+   "homeAr": "FC Groningen",
+   "awayAr": "NEC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+   "probs": [
+    38.0,
+    23.1,
+    38.9
+   ],
+   "over25": 63.6,
+   "btts": 65.0,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 71.7,
+   "score": "1-1",
+   "confidence": 38.9,
+   "expectedGoals": [
+    1.63,
+    1.65
+   ],
+   "elo": [
+    1518.9,
+    1535.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.1%)",
+   "evidenceEn": "Elo 1518.9 vs 1535.1; xG 1.63 vs 1.65; Over 2.5 63.6%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.1,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من NEC",
+    "prob": 82.1,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-galatasaray-erzurumsporfk",
+   "date": "2027-01-31",
+   "time": "18:00",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Galatasaray",
+   "away": "Erzurumspor FK",
+   "homeAr": "Galatasaray",
+   "awayAr": "Erzurumspor FK",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+   "probs": [
+    44.5,
+    20.7,
+    34.7
+   ],
+   "over25": 75.3,
+   "btts": 73.8,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 82.6,
+   "score": "2-1",
+   "confidence": 44.5,
+   "expectedGoals": [
+    2.096,
+    1.843
+   ],
+   "elo": [
+    1519.9,
+    1500.0
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.9%)",
+   "evidenceEn": "Elo 1519.9 vs 1500.0; xG 2.096 vs 1.843; Over 2.5 75.3%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 96.9,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Galatasaray",
+    "prob": 86.1,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-olympiquedemarseille-estroyesac",
+   "date": "2027-01-31",
+   "time": "18:15",
+   "league": "French Ligue 1",
+   "leagueAr": "الدوري الفرنسي",
+   "home": "Olympique de Marseille",
+   "away": "ES Troyes AC",
+   "homeAr": "Olympique de Marseille",
+   "awayAr": "ES Troyes AC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+   "probs": [
+    55.1,
+    21.3,
+    23.6
+   ],
+   "over25": 64.3,
+   "btts": 62.6,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 77.9,
+   "score": "2-1",
+   "confidence": 55.1,
+   "expectedGoals": [
+    2.038,
+    1.274
+   ],
+   "elo": [
+    1520.1,
+    1500.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.6%)",
+   "evidenceEn": "Elo 1520.1 vs 1500.1; xG 2.038 vs 1.274; Over 2.5 64.3%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 93.6,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Olympique de Marseille +1.5",
+    "prob": 88.2,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-manchestercityfc-arsenalfc",
+   "date": "2027-01-31",
+   "time": "18:30",
+   "league": "English Premier League",
+   "leagueAr": "الدوري الإنجليزي",
+   "home": "Manchester City FC",
+   "away": "Arsenal FC",
+   "homeAr": "Manchester City FC",
+   "awayAr": "Arsenal FC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+   "probs": [
+    35.8,
+    25.7,
+    38.5
+   ],
+   "over25": 51.1,
+   "btts": 55.3,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 71.0,
+   "score": "1-1",
+   "confidence": 38.5,
+   "expectedGoals": [
+    1.332,
+    1.389
+   ],
+   "elo": [
+    1514.1,
+    1520.4
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.1%)",
+   "evidenceEn": "Elo 1514.1 vs 1520.4; xG 1.332 vs 1.389; Over 2.5 51.1%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.1,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Arsenal FC +1.5",
+    "prob": 85.1,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-borussiadortmund-tsg1899hoffenheim",
+   "date": "2027-01-31",
+   "time": "18:30",
+   "league": "German Bundesliga",
+   "leagueAr": "الدوري الألماني",
+   "home": "Borussia Dortmund",
+   "away": "TSG 1899 Hoffenheim",
+   "homeAr": "Borussia Dortmund",
+   "awayAr": "TSG 1899 Hoffenheim",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+   "probs": [
+    71.8,
+    14.4,
+    13.7
+   ],
+   "over25": 82.2,
+   "btts": 71.1,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 69.4,
+   "score": "3-1",
+   "confidence": 71.8,
+   "expectedGoals": [
+    3.101,
+    1.366
+   ],
+   "elo": [
+    1518.1,
+    1526.7
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (98.0%)",
+   "evidenceEn": "Elo 1518.1 vs 1526.7; xG 3.101 vs 1.366; Over 2.5 82.2%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 98.0,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Borussia Dortmund",
+    "prob": 91.4,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-almasrysc-zedfc",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "league": "Egyptian Premier League",
+   "leagueAr": "الدوري المصري",
+   "home": "Al Masry SC",
+   "away": "ZED FC",
+   "homeAr": "Al Masry SC",
+   "awayAr": "ZED FC",
+   "homeBadge": "https://cdn.pitchapi.dev/images/teams/8b65cc2fda19f1662b7ec2a92ad232daa37c0a155747f7a51133041b3eb4efda.webp",
+   "awayBadge": "https://cdn.pitchapi.dev/images/teams/1a412cd1cc495fb6244a811548cd0578a21459751794b51b5cd05b3cc67c943e.webp",
+   "probs": [
+    46.8,
+    27.9,
+    25.2
+   ],
+   "over25": 38.7,
+   "btts": 43.8,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 89.4,
+   "score": "1-0",
+   "confidence": 46.8,
+   "expectedGoals": [
+    1.337,
+    0.901
+   ],
+   "elo": [
+    1565.6,
+    1500.0
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.7%)",
+   "evidenceEn": "Elo 1565.6 vs 1500.0; xG 1.337 vs 0.901; Over 2.5 38.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 91.7,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "ركنيات أقل من 11.5",
+    "prob": 89.4,
+    "kind": "corners"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-pyramidsfc-alittihadalexandria",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "league": "Egyptian Premier League",
+   "leagueAr": "الدوري المصري",
+   "home": "Pyramids FC",
+   "away": "Al Ittihad Alexandria",
+   "homeAr": "Pyramids FC",
+   "awayAr": "Al Ittihad Alexandria",
+   "homeBadge": "https://cdn.pitchapi.dev/images/teams/a7d679bf6107e5e4e7497168ffe6919f0d0280776701b8c7235e4642d513ecd4.webp",
+   "awayBadge": "https://cdn.pitchapi.dev/images/teams/f414533f944c879ad45e32ef4d0a9b34c0d5f3ee83dfe66011498d2e45a960e4.webp",
+   "probs": [
+    64.4,
+    21.3,
+    14.3
+   ],
+   "over25": 50.3,
+   "btts": 45.8,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 76.8,
+   "score": "1-0",
+   "confidence": 64.4,
+   "expectedGoals": [
+    1.915,
+    0.771
+   ],
+   "elo": [
+    1508.5,
+    1500.0
+   ],
+   "evidenceAr": "الأأمن: هانديكاب Pyramids FC +1.5 (93.4%)",
+   "evidenceEn": "Elo 1508.5 vs 1500.0; xG 1.915 vs 0.771; Over 2.5 50.3%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "هانديكاب Pyramids FC +1.5",
+    "prob": 93.4,
+    "kind": "handicap"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Pyramids FC",
+    "prob": 82.8,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-amedsportif-kocaelispor",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Amed Sportif",
+   "away": "Kocaelispor",
+   "homeAr": "Amed Sportif",
+   "awayAr": "Kocaelispor",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+   "probs": [
+    47.4,
+    25.1,
+    27.5
+   ],
+   "over25": 50.7,
+   "btts": 53.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 80.8,
+   "score": "1-1",
+   "confidence": 47.4,
+   "expectedGoals": [
+    1.569,
+    1.133
+   ],
+   "elo": [
+    1500.0,
+    1509.9
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.7%)",
+   "evidenceEn": "Elo 1500.0 vs 1509.9; xG 1.569 vs 1.133; Over 2.5 50.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.7,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Amed Sportif",
+    "prob": 83.8,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-basaksehir-trabzonspor",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Başakşehir",
+   "away": "Trabzonspor",
+   "homeAr": "Başakşehir",
+   "awayAr": "Trabzonspor",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+   "probs": [
+    56.6,
+    26.0,
+    17.4
+   ],
+   "over25": 38.2,
+   "btts": 39.5,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 72.9,
+   "score": "1-0",
+   "confidence": 56.6,
+   "expectedGoals": [
+    1.512,
+    0.707
+   ],
+   "elo": [
+    1536.5,
+    1503.1
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.8%)",
+   "evidenceEn": "Elo 1536.5 vs 1503.1; xG 1.512 vs 0.707; Over 2.5 38.2%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 91.8,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Başakşehir +1.5",
+    "prob": 90.3,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-genclerbirligi-goztepe",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Gençlerbirliği",
+   "away": "Göztepe",
+   "homeAr": "Gençlerbirliği",
+   "awayAr": "Göztepe",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+   "probs": [
+    47.4,
+    25.1,
+    27.5
+   ],
+   "over25": 50.7,
+   "btts": 53.7,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 76.2,
+   "score": "1-1",
+   "confidence": 47.4,
+   "expectedGoals": [
+    1.569,
+    1.133
+   ],
+   "elo": [
+    1490.1,
+    1500.0
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.7%)",
+   "evidenceEn": "Elo 1490.1 vs 1500.0; xG 1.569 vs 1.133; Over 2.5 50.7%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 92.7,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Gençlerbirliği +1.5",
+    "prob": 89.7,
+    "kind": "handicap"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-kasmpasa-corumfk",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "league": "Turkish Super Lig",
+   "leagueAr": "الدوري التركي",
+   "home": "Kasımpaşa",
+   "away": "Çorum FK",
+   "homeAr": "Kasımpaşa",
+   "awayAr": "Çorum FK",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
+   "probs": [
+    49.5,
+    24.7,
+    25.8
+   ],
+   "over25": 51.0,
+   "btts": 53.4,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 81.1,
+   "score": "1-1",
+   "confidence": 49.5,
+   "expectedGoals": [
+    1.619,
+    1.098
+   ],
+   "elo": [
+    1500.0,
+    1472.5
+   ],
+   "evidenceAr": "الأأمن: هانديكاب Kasımpaşa +1.5 (95.3%)",
+   "evidenceEn": "Elo 1500.0 vs 1472.5; xG 1.619 vs 1.098; Over 2.5 51.0%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "هانديكاب Kasımpaşa +1.5",
+    "prob": 95.3,
+    "kind": "handicap"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من Kasımpaşa",
+    "prob": 83.8,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_PITCHAPI"
+  },
+  {
+   "id": "2027-01-31-1fckoln-vfbstuttgart",
+   "date": "2027-01-31",
+   "time": "20:30",
+   "league": "German Bundesliga",
+   "leagueAr": "الدوري الألماني",
+   "home": "1. FC Köln",
+   "away": "VfB Stuttgart",
+   "homeAr": "1. FC Köln",
+   "awayAr": "VfB Stuttgart",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+   "probs": [
+    38.3,
+    20.6,
+    41.1
+   ],
+   "over25": 76.9,
+   "btts": 75.3,
+   "corners": "ركنيات أكثر من 8.5",
+   "cornersProb": 70.7,
+   "score": "1-2",
+   "confidence": 41.1,
+   "expectedGoals": [
+    1.987,
+    2.061
+   ],
+   "elo": [
+    1503.6,
+    1480.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (97.7%)",
+   "evidenceEn": "Elo 1503.6 vs 1480.5; xG 1.987 vs 2.061; Over 2.5 76.9%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 97.7,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هدف على الأقل من VfB Stuttgart",
+    "prob": 86.5,
+    "kind": "team_goals"
+   },
+   "source": "SOURCE_NAMED_FOOTBALL_DATA"
+  },
+  {
+   "id": "2027-01-31-olympiquelyonnais-lilleosc",
+   "date": "2027-01-31",
+   "time": "21:45",
+   "league": "French Ligue 1",
+   "leagueAr": "الدوري الفرنسي",
+   "home": "Olympique Lyonnais",
+   "away": "Lille OSC",
+   "homeAr": "Olympique Lyonnais",
+   "awayAr": "Lille OSC",
+   "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+   "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+   "probs": [
+    47.4,
+    24.2,
+    28.3
+   ],
+   "over25": 55.0,
+   "btts": 57.2,
+   "corners": "ركنيات أقل من 11.5",
+   "cornersProb": 72.6,
+   "score": "1-1",
+   "confidence": 47.4,
+   "expectedGoals": [
+    1.657,
+    1.227
+   ],
+   "elo": [
+    1499.9,
+    1501.5
+   ],
+   "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.1%)",
+   "evidenceEn": "Elo 1499.9 vs 1501.5; xG 1.657 vs 1.227; Over 2.5 55.0%.",
+   "status": "مراجعة",
+   "safest": {
+    "label": "أكثر من 0.5 هدف",
+    "prob": 94.1,
+    "kind": "goals"
+   },
+   "opportunity": {
+    "label": "هانديكاب Olympique Lyonnais +1.5",
+    "prob": 85.1,
     "kind": "handicap"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"

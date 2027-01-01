@@ -1,13 +1,10 @@
 {
-  "generated_at": "2026-12-31T21:17:28",
-  "count": 5571,
+  "generated_at": "2027-01-01T06:02:37",
+  "count": 5565,
   "by_year": {
-    "2026": 6,
     "2027": 5565
   },
   "leagues": {
-    "الدوري السعودي": 54,
-    "غير معروف - NEED_SOURCE": 1961,
     "Championship": 264,
     "ELC": 71,
     "England": 60,
@@ -16,6 +13,8 @@
     "PL": 60,
     "التشامبيونشيب": 264,
     "الدوري الإنجليزي": 200,
+    "الدوري السعودي": 51,
+    "غير معروف - NEED_SOURCE": 1958,
     "FL1": 27,
     "France": 44,
     "Italy": 67,
@@ -40,7 +39,7 @@
   "missing_leagues_need_source": [
     "دوري المؤتمر الأوروبي"
   ],
-  "verified_count": 3460,
+  "verified_count": 3454,
   "need_source_count": 2111,
   "history_count": 3710,
   "elo_teams": 617,
