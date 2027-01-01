@@ -1,6 +1,6 @@
 {
   "build": "BUILD262",
-  "generated_at": "2027-01-01T06:59:57.623654+00:00",
+  "generated_at": "2027-01-01T17:29:29.896975+00:00",
   "matches": [
     {
       "match": "AC Monza × AC Milan",
@@ -1688,8 +1688,8 @@
   "canonical260": {
     "source": "data/predictions_2027_clean.json",
     "today_cairo": "2027-01-01",
-    "matches_total": 3704,
-    "upcoming": 3704,
+    "matches_total": 3723,
+    "upcoming": 3723,
     "candidates_7d": 87,
     "strong_matches_7d": 34
   },
@@ -5957,7 +5957,7 @@
     "Value is ABSTAIN when real odds are absent."
   ],
   "quality260": {
-    "generated_at": "2027-01-01T06:59:57.623654+00:00",
+    "generated_at": "2027-01-01T17:29:29.896975+00:00",
     "raw_matches": 14767,
     "contaminated_excluded": 2392,
     "upcoming_raw": 678,
