@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T06:02:46",
-  "count": 3704,
+  "generated_at": "2027-01-01T14:53:24",
+  "count": 3723,
   "duplicate_count": 838,
   "by_league": {
     "English Championship": 264,
@@ -9,7 +9,7 @@
     "FL1": 13,
     "French Ligue 1": 180,
     "Italian Serie A": 220,
-    "PL": 1,
+    "PL": 10,
     "Portuguese Primeira Liga": 165,
     "Spanish La Liga": 210,
     "Egyptian Premier League": 50,
@@ -19,12 +19,13 @@
     "Turkish Super Lig": 50,
     "UEFA Champions League": 9,
     "UEFA Europa League": 36,
+    "ELC": 10,
     "English Premier League": 140
   },
   "by_source_tier": {
     "SOURCE_NAMED_FOOTBALL_DATA": 416,
     "SOURCE_NAMED_PITCHAPI": 364,
-    "SOURCE_NAMED_OTHER": 482,
+    "SOURCE_NAMED_OTHER": 501,
     "SOURCE_NAMED_OPENLIGADB": 238,
     "SOURCE_NAMED_ESPN": 7,
     "SOURCE_NAMED_OPENFOOTBALL": 2197
@@ -32,7 +33,7 @@
   "by_source_file": {
     "data/fixtures_live.json": 598,
     "data/prediction_archive_v2.json": 1796,
-    "data/sigma_universal_fixtures.1092.json": 17,
+    "data/sigma_universal_fixtures.1092.json": 36,
     "data/sigma_bulk_predictions.json": 238,
     "data/cards_simple.json": 5,
     "data/all_matches_v3.json": 1050

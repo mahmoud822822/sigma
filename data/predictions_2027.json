@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:02:37",
+  "generated_at": "2027-01-01T14:53:15",
   "today": "2027-01-01",
   "target_end": "2028-12-31",
   "count": 5565,
@@ -110590,90 +110590,6 @@
     },
     {
       "date": "2027-01-24",
-      "time": "02:00",
-      "league": "غير معروف - NEED_SOURCE",
-      "league_raw": "",
-      "home": "Sport Lisboa e Benfica",
-      "away": "Casa Pia AC",
-      "source": "SOURCE_NAMED_FOOTBALL_DATA",
-      "source_file": "data/prediction_archive_v2.json",
-      "source_status": "SOURCE_MISSING",
-      "verified": false,
-      "evidence": "",
-      "lineup_confirmed": false,
-      "lineups": "غير مؤكدة",
-      "corners": "غير متاح",
-      "prediction": "1-0",
-      "confidence": 64.4,
-      "probabilities": {
-        "home": 64.4,
-        "draw": 22.6,
-        "away": 13.0,
-        "over_1_5": 68.8,
-        "over_2_5": 42.6,
-        "under_3_5": 78.2,
-        "btts": 38.8
-      },
-      "lambda": {
-        "home": 1.751,
-        "away": 0.634
-      },
-      "elo": {
-        "home": 1532.7,
-        "away": 1489.8
-      },
-      "highest_model_prob": {
-        "label": "Under 3.5",
-        "probability": 78.2
-      },
-      "decision": "ABSTAIN",
-      "reason": "locked_settled=0; no_real_odds",
-      "news": [],
-      "opinions": [
-        {
-          "agent": "سيجما",
-          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 64.4%",
-          "reason": "Elo Sport Lisboa e Benfica 1533 مقابل Casa Pia AC 1490"
-        },
-        {
-          "agent": "بواسون",
-          "text": "Lambda 1.75 - 0.63، Over 2.5 بنسبة 42.6%",
-          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.181 للضيف"
-        },
-        {
-          "agent": "هجوم ودفاع",
-          "text": "هجوم 0.874/0.701، دفاع 0.834/1.222",
-          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
-        },
-        {
-          "agent": "الداتا",
-          "text": "المصدر data/prediction_archive_v2.json، بدون مصدر موثق",
-          "reason": "حالة المصدر: SOURCE_MISSING"
-        },
-        {
-          "agent": "الأخبار",
-          "text": "SOURCE_MISSING",
-          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
-        },
-        {
-          "agent": "جمهور وصحافة وسوشيال",
-          "text": "SOURCE_MISSING",
-          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
-        },
-        {
-          "agent": "النموذج",
-          "text": "ABSTAIN",
-          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
-        },
-        {
-          "agent": "البرنامج",
-          "text": "ABSTAIN",
-          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 78.2% | locked_settled=0; no_real_odds"
-        }
-      ]
-    },
-    {
-      "date": "2027-01-24",
       "time": "16:00",
       "league": "غير معروف - NEED_SOURCE",
       "league_raw": "",
@@ -111761,6 +111677,90 @@
           "agent": "البرنامج",
           "text": "ABSTAIN",
           "reason": "أعلى احتمال نموذجي Over 1.5 بنسبة 80.3% | locked_settled=0; no_real_odds"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "time": "22:15",
+      "league": "غير معروف - NEED_SOURCE",
+      "league_raw": "",
+      "home": "Sport Lisboa e Benfica",
+      "away": "Casa Pia AC",
+      "source": "SOURCE_NAMED_FOOTBALL_DATA",
+      "source_file": "data/prediction_archive_v2.json",
+      "source_status": "SOURCE_MISSING",
+      "verified": false,
+      "evidence": "",
+      "lineup_confirmed": false,
+      "lineups": "غير مؤكدة",
+      "corners": "غير متاح",
+      "prediction": "1-0",
+      "confidence": 64.4,
+      "probabilities": {
+        "home": 64.4,
+        "draw": 22.6,
+        "away": 13.0,
+        "over_1_5": 68.8,
+        "over_2_5": 42.6,
+        "under_3_5": 78.2,
+        "btts": 38.8
+      },
+      "lambda": {
+        "home": 1.751,
+        "away": 0.634
+      },
+      "elo": {
+        "home": 1532.7,
+        "away": 1489.8
+      },
+      "highest_model_prob": {
+        "label": "Under 3.5",
+        "probability": 78.2
+      },
+      "decision": "ABSTAIN",
+      "reason": "locked_settled=0; no_real_odds",
+      "news": [],
+      "opinions": [
+        {
+          "agent": "سيجما",
+          "text": "النتيجة الأقرب 1-0، أعلى احتمال فوز Sport Lisboa e Benfica بنسبة 64.4%",
+          "reason": "Elo Sport Lisboa e Benfica 1533 مقابل Casa Pia AC 1490"
+        },
+        {
+          "agent": "بواسون",
+          "text": "Lambda 1.75 - 0.63، Over 2.5 بنسبة 42.6%",
+          "reason": "متوسط أهداف التاريخ 1.505 للبيت و 1.181 للضيف"
+        },
+        {
+          "agent": "هجوم ودفاع",
+          "text": "هجوم 0.874/0.701، دفاع 0.834/1.222",
+          "reason": "من ratings.json، والدفاع الأعلى يعني استقبال أكثر"
+        },
+        {
+          "agent": "الداتا",
+          "text": "المصدر data/prediction_archive_v2.json، بدون مصدر موثق",
+          "reason": "حالة المصدر: SOURCE_MISSING"
+        },
+        {
+          "agent": "الأخبار",
+          "text": "SOURCE_MISSING",
+          "reason": "الأخبار من غير رابط مصدر بتترفض ومش بتغير النسبة"
+        },
+        {
+          "agent": "جمهور وصحافة وسوشيال",
+          "text": "SOURCE_MISSING",
+          "reason": "مش هنخترع رأي جمهور أو صحافة أو سوشيال"
+        },
+        {
+          "agent": "النموذج",
+          "text": "ABSTAIN",
+          "reason": "احتمالات نموذجية فقط — لا توصية رهان بدون أودز حقيقية وعينة مقفولة كافية"
+        },
+        {
+          "agent": "البرنامج",
+          "text": "ABSTAIN",
+          "reason": "أعلى احتمال نموذجي Under 3.5 بنسبة 78.2% | locked_settled=0; no_real_odds"
         }
       ]
     },
@@ -162003,8 +162003,8 @@
       "league_raw": "ELC",
       "home": "Birmingham City",
       "away": "Stoke City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162055,7 +162055,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162087,8 +162087,8 @@
       "league_raw": "ELC",
       "home": "Cardiff City",
       "away": "Norwich City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162139,7 +162139,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162171,8 +162171,8 @@
       "league_raw": "ELC",
       "home": "Charlton Athletic",
       "away": "Wolverhampton Wanderers",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162223,7 +162223,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162255,8 +162255,8 @@
       "league_raw": "ELC",
       "home": "Derby County",
       "away": "Southampton",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162307,7 +162307,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162339,8 +162339,8 @@
       "league_raw": "ELC",
       "home": "Portsmouth",
       "away": "Bolton Wanderers",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162391,7 +162391,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162423,8 +162423,8 @@
       "league_raw": "ELC",
       "home": "Preston North End",
       "away": "West Ham United",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162475,7 +162475,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162507,8 +162507,8 @@
       "league_raw": "ELC",
       "home": "Queens Park Rangers",
       "away": "Millwall",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162559,7 +162559,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162591,8 +162591,8 @@
       "league_raw": "ELC",
       "home": "Watford",
       "away": "Sheffield United",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162643,7 +162643,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162675,8 +162675,8 @@
       "league_raw": "ELC",
       "home": "West Bromwich Albion",
       "away": "Swansea City AFC",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162727,7 +162727,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -162759,8 +162759,8 @@
       "league_raw": "ELC",
       "home": "Wrexham AFC",
       "away": "Lincoln City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -162811,7 +162811,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -166875,8 +166875,8 @@
       "league_raw": "PL",
       "home": "Arsenal",
       "away": "Liverpool",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -166927,7 +166927,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -166959,8 +166959,8 @@
       "league_raw": "PL",
       "home": "Brighton & Hove Albion",
       "away": "Hull City AFC",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167011,7 +167011,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -167043,8 +167043,8 @@
       "league_raw": "PL",
       "home": "Crystal Palace",
       "away": "Coventry City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167095,7 +167095,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -167127,8 +167127,8 @@
       "league_raw": "PL",
       "home": "Everton",
       "away": "Newcastle United",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167179,7 +167179,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -167211,8 +167211,8 @@
       "league_raw": "PL",
       "home": "Fulham",
       "away": "Man City",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167263,7 +167263,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -167295,8 +167295,8 @@
       "league_raw": "PL",
       "home": "Ipswich Town",
       "away": "Tottenham Hotspur",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167347,7 +167347,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -167463,8 +167463,8 @@
       "league_raw": "PL",
       "home": "Man Utd",
       "away": "Chelsea",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167515,7 +167515,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -167547,8 +167547,8 @@
       "league_raw": "PL",
       "home": "Nottingham Forest",
       "away": "Brentford",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167599,7 +167599,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {
@@ -167631,8 +167631,8 @@
       "league_raw": "PL",
       "home": "Sunderland AFC",
       "away": "Aston Villa",
-      "source": "",
-      "source_file": "data/prediction_archive.json",
+      "source": "AUTO",
+      "source_file": "data/sigma_universal_fixtures.1092.json",
       "source_status": "SOURCE_MISSING",
       "verified": false,
       "evidence": "",
@@ -167683,7 +167683,7 @@
         },
         {
           "agent": "الداتا",
-          "text": "المصدر data/prediction_archive.json، بدون مصدر موثق",
+          "text": "المصدر data/sigma_universal_fixtures.1092.json، بدون مصدر موثق",
           "reason": "حالة المصدر: SOURCE_MISSING"
         },
         {

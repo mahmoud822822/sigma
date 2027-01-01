@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T06:04:37.749946+00:00",
+ "generated_at": "2027-01-01T14:54:46.851253+00:00",
  "season": 2026,
  "leagues": {
   "English Premier League": {
    "source": "espn:eng.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -273,7 +273,7 @@
   "English Championship": {
    "source": "espn:eng.2",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -306,13 +306,13 @@
      "rank": 3,
      "team": "Wolverhampton Wanderers",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-     "played": 24,
+     "played": 25,
      "wins": 12,
      "draws": 8,
-     "losses": 4,
+     "losses": 5,
      "gf": 40,
-     "ga": 26,
-     "gd": 14,
+     "ga": 28,
+     "gd": 12,
      "points": 44
     },
     {
@@ -434,6 +434,19 @@
     },
     {
      "rank": 13,
+     "team": "Millwall",
+     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+     "played": 25,
+     "wins": 9,
+     "draws": 6,
+     "losses": 10,
+     "gf": 37,
+     "ga": 38,
+     "gd": -1,
+     "points": 33
+    },
+    {
+     "rank": 14,
      "team": "Bolton Wanderers",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
      "played": 24,
@@ -446,7 +459,7 @@
      "points": 33
     },
     {
-     "rank": 14,
+     "rank": 15,
      "team": "Blackburn Rovers",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
      "played": 24,
@@ -459,7 +472,7 @@
      "points": 32
     },
     {
-     "rank": 15,
+     "rank": 16,
      "team": "Cardiff City",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
      "played": 24,
@@ -470,19 +483,6 @@
      "ga": 45,
      "gd": -1,
      "points": 31
-    },
-    {
-     "rank": 16,
-     "team": "Millwall",
-     "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-     "played": 24,
-     "wins": 8,
-     "draws": 6,
-     "losses": 10,
-     "gf": 35,
-     "ga": 38,
-     "gd": -3,
-     "points": 30
     },
     {
      "rank": 17,
@@ -593,7 +593,7 @@
   "Spanish La Liga": {
    "source": "espn:esp.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -861,7 +861,7 @@
   "Italian Serie A": {
    "source": "espn:ita.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -1129,7 +1129,7 @@
   "German Bundesliga": {
    "source": "espn:ger.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -1371,7 +1371,7 @@
   "German 2. Bundesliga": {
    "source": "espn:ger.2",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -1613,7 +1613,7 @@
   "French Ligue 1": {
    "source": "espn:fra.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -1855,7 +1855,7 @@
   "Dutch Eredivisie": {
    "source": "espn:ned.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -2097,7 +2097,7 @@
   "Portuguese Primeira Liga": {
    "source": "espn:por.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -2339,7 +2339,7 @@
   "Turkish Super Lig": {
    "source": "espn:tur.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -2581,7 +2581,7 @@
   "Saudi Pro League": {
    "source": "espn:ksa.1",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -2796,34 +2796,34 @@
      "rank": 17,
      "team": "Al Fateh",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-     "played": 16,
+     "played": 17,
      "wins": 2,
      "draws": 3,
-     "losses": 11,
+     "losses": 12,
      "gf": 14,
-     "ga": 32,
-     "gd": -18,
+     "ga": 34,
+     "gd": -20,
      "points": 9
     },
     {
      "rank": 18,
      "team": "Abha",
      "badge": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-     "played": 16,
-     "wins": 0,
+     "played": 17,
+     "wins": 1,
      "draws": 5,
      "losses": 11,
-     "gf": 9,
+     "gf": 11,
      "ga": 24,
-     "gd": -15,
-     "points": 5
+     "gd": -13,
+     "points": 8
     }
    ]
   },
   "Egyptian Premier League": {
    "source": "pitchapi-computed:l_46aZMC",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -3091,7 +3091,7 @@
   "UEFA Champions League": {
    "source": "espn:uefa.champions",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {
@@ -3567,7 +3567,7 @@
   "UEFA Europa League": {
    "source": "espn:uefa.europa",
    "season": 2026,
-   "fetched_at": "2027-01-01T06:04:37.749946+00:00",
+   "fetched_at": "2027-01-01T14:54:46.851253+00:00",
    "stale": false,
    "teams": [
     {

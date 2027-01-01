@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T08:04:45+02:00",
+ "generated_at": "2027-01-01T16:54:53+02:00",
  "today": "2027-01-01",
  "window_end": "2027-01-31",
- "count": 569,
+ "count": 568,
  "signature": "🧠 Mahmoud Emad",
  "matches": [
   {
@@ -16564,52 +16564,6 @@
     "kind": "corners"
    },
    "source": "SOURCE_NAMED_FOOTBALL_DATA"
-  },
-  {
-   "id": "2027-01-24-sportlisboaebenfica-casapiaac",
-   "date": "2027-01-24",
-   "time": "02:00",
-   "league": "غير معروف - NEED_SOURCE",
-   "leagueAr": "غير معروف - NEED_SOURCE",
-   "home": "Sport Lisboa e Benfica",
-   "away": "Casa Pia AC",
-   "homeAr": "Sport Lisboa e Benfica",
-   "awayAr": "Casa Pia AC",
-   "homeBadge": null,
-   "awayBadge": null,
-   "probs": [
-    64.4,
-    22.6,
-    13.0
-   ],
-   "over25": 42.6,
-   "btts": 38.8,
-   "corners": "—",
-   "cornersProb": 0,
-   "score": "1-0",
-   "confidence": 64.4,
-   "expectedGoals": [
-    1.751,
-    0.634
-   ],
-   "elo": [
-    1532.7,
-    1489.8
-   ],
-   "evidenceAr": "الأأمن: هانديكاب Sport Lisboa e Benfica +1.5 (95.7%)",
-   "evidenceEn": "Elo 1532.7 vs 1489.8; xG 1.751 vs 0.634; Over 2.5 42.6%.",
-   "status": "آمن",
-   "safest": {
-    "label": "هانديكاب Sport Lisboa e Benfica +1.5",
-    "prob": 95.7,
-    "kind": "handicap"
-   },
-   "opportunity": {
-    "label": "هدف على الأقل من Sport Lisboa e Benfica",
-    "prob": 89.4,
-    "kind": "team_goals"
-   },
-   "source": "SOURCE_NAMED_OTHER"
   },
   {
    "id": "2027-01-24-erzurumsporfk-amedsportif",
