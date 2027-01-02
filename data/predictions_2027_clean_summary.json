@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T05:33:04",
-  "count": 3692,
+  "generated_at": "2027-01-02T13:20:39",
+  "count": 3673,
   "duplicate_count": 825,
   "by_league": {
     "FL1": 13,
     "French Ligue 1": 180,
     "Italian Serie A": 220,
-    "PL": 10,
+    "PL": 1,
     "Portuguese Primeira Liga": 165,
     "Spanish La Liga": 210,
     "Saudi Pro League": 48,
@@ -19,19 +19,18 @@
     "Turkish Super Lig": 50,
     "UEFA Champions League": 9,
     "UEFA Europa League": 36,
-    "ELC": 10,
     "English Premier League": 140
   },
   "by_source_tier": {
-    "SOURCE_NAMED_OTHER": 488,
+    "SOURCE_NAMED_OTHER": 471,
     "SOURCE_NAMED_FOOTBALL_DATA": 412,
     "SOURCE_NAMED_PITCHAPI": 358,
     "SOURCE_NAMED_OPENLIGADB": 238,
     "SOURCE_NAMED_ESPN": 7,
-    "SOURCE_NAMED_OPENFOOTBALL": 2189
+    "SOURCE_NAMED_OPENFOOTBALL": 2187
   },
   "by_source_file": {
-    "data/sigma_universal_fixtures.1092.json": 36,
+    "data/sigma_universal_fixtures.1092.json": 17,
     "data/fixtures_live.json": 591,
     "data/prediction_archive_v2.json": 1780,
     "data/sigma_bulk_predictions.json": 238,
