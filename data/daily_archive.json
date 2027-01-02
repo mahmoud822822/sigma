@@ -2401,6 +2401,790 @@
     "_source_file": "predictions.json",
     "_archived_at": "2027-01-01T08:02:52+02:00",
     "_archive_hash": "ba1bf2166bbe89da64e3402dedc9b42ae1c3b266"
+   },
+   {
+    "id": "2027-01-01-millwallfc-wolverhamptonwanderersfc",
+    "date": "2027-01-01",
+    "time": "14:30",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Millwall FC",
+    "away": "Wolverhampton Wanderers FC",
+    "homeAr": "Millwall FC",
+    "awayAr": "Wolverhampton Wanderers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+    "probs": [
+     64.9,
+     21.5,
+     13.6
+    ],
+    "over25": 47.7,
+    "btts": 43.1,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 80.3,
+    "score": "1-0",
+    "confidence": 64.9,
+    "expectedGoals": [
+     1.87,
+     0.713
+    ],
+    "elo": [
+     1529.1,
+     1509.9
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.6%)",
+    "evidenceEn": "Elo 1529.1 vs 1509.9; xG 1.87 vs 0.713; Over 2.5 47.7%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.6,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 87.7,
+     "kind": "goals"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "78c850ff6d5ca42cb1682fc9555b243e3ae9a853"
+   },
+   {
+    "id": "2027-01-01-abha-alfatehfc",
+    "date": "2027-01-01",
+    "time": "14:50",
+    "league": "Saudi Pro League",
+    "leagueAr": "الدوري السعودي",
+    "home": "Abha",
+    "away": "Al Fateh FC",
+    "homeAr": "Abha",
+    "awayAr": "Al Fateh FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+    "probs": [
+     28.9,
+     20.7,
+     50.4
+    ],
+    "over25": 72.5,
+    "btts": 70.7,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 69.0,
+    "score": "1-2",
+    "confidence": 50.4,
+    "expectedGoals": [
+     1.608,
+     2.156
+    ],
+    "elo": [
+     1404.1,
+     1471.5
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (96.9%)",
+    "evidenceEn": "Elo 1404.1 vs 1471.5; xG 1.608 vs 2.156; Over 2.5 72.5%.",
+    "status": "آمن",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 96.9,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هدف على الأقل من Al Fateh FC",
+     "prob": 86.2,
+     "kind": "team_goals"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "683e6ee95310a5f55d22f113c10599b301cc0307"
+   },
+   {
+    "id": "2027-01-01-neomsc-alahli",
+    "date": "2027-01-01",
+    "time": "16:00",
+    "league": "Saudi Pro League",
+    "leagueAr": "الدوري السعودي",
+    "home": "Neom SC",
+    "away": "Al Ahli",
+    "homeAr": "Neom SC",
+    "awayAr": "Al Ahli",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+    "probs": [
+     47.0,
+     25.2,
+     27.8
+    ],
+    "over25": 50.6,
+    "btts": 53.7,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 87.3,
+    "score": "1-1",
+    "confidence": 47.0,
+    "expectedGoals": [
+     1.56,
+     1.14
+    ],
+    "elo": [
+     1491.8,
+     1508.9
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.5%)",
+    "evidenceEn": "Elo 1491.8 vs 1508.9; xG 1.56 vs 1.14; Over 2.5 50.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 95.5,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "ركنيات أقل من 11.5",
+     "prob": 87.3,
+     "kind": "corners"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "dd6bdcf8d47b6e0e92e793e39119d1102c4c5b13"
+   },
+   {
+    "id": "2027-01-01-birminghamcityfc-portsmouthfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Birmingham City FC",
+    "away": "Portsmouth FC",
+    "homeAr": "Birmingham City FC",
+    "awayAr": "Portsmouth FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+    "probs": [
+     55.1,
+     24.7,
+     20.2
+    ],
+    "over25": 45.6,
+    "btts": 46.8,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 68.6,
+    "score": "1-0",
+    "confidence": 55.1,
+    "expectedGoals": [
+     1.625,
+     0.874
+    ],
+    "elo": [
+     1490.0,
+     1472.4
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.9%)",
+    "evidenceEn": "Elo 1490.0 vs 1472.4; xG 1.625 vs 0.874; Over 2.5 45.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.9,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Birmingham City FC +1.5",
+     "prob": 89.1,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "0a03e80b2adc0997978ee835e708bed628bb76db"
+   },
+   {
+    "id": "2027-01-01-bristolcityfc-westhamunitedfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Bristol City FC",
+    "away": "West Ham United FC",
+    "homeAr": "Bristol City FC",
+    "awayAr": "West Ham United FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+    "probs": [
+     53.1,
+     24.1,
+     22.8
+    ],
+    "over25": 51.2,
+    "btts": 52.4,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 76.7,
+    "score": "1-1",
+    "confidence": 53.1,
+    "expectedGoals": [
+     1.698,
+     1.025
+    ],
+    "elo": [
+     1446.6,
+     1520.1
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.3%)",
+    "evidenceEn": "Elo 1446.6 vs 1520.1; xG 1.698 vs 1.025; Over 2.5 51.2%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.3,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Bristol City FC +1.5",
+     "prob": 86.7,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "5807942b7241d69999593641146bb4eb5eb23b2e"
+   },
+   {
+    "id": "2027-01-01-derbycountyfc-blackburnroversfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Derby County FC",
+    "away": "Blackburn Rovers FC",
+    "homeAr": "Derby County FC",
+    "awayAr": "Blackburn Rovers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+    "probs": [
+     48.6,
+     28.8,
+     22.6
+    ],
+    "over25": 34.5,
+    "btts": 39.5,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 70.4,
+    "score": "1-0",
+    "confidence": 48.6,
+    "expectedGoals": [
+     1.297,
+     0.785
+    ],
+    "elo": [
+     1519.0,
+     1473.0
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.9%)",
+    "evidenceEn": "Elo 1519.0 vs 1473.0; xG 1.297 vs 0.785; Over 2.5 34.5%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 91.9,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Derby County FC +1.5",
+     "prob": 89.1,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "56e199f4c9dcb79607d48c7a3055df8a681b772f"
+   },
+   {
+    "id": "2027-01-01-middlesbroughfc-prestonnorthendfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Middlesbrough FC",
+    "away": "Preston North End FC",
+    "homeAr": "Middlesbrough FC",
+    "awayAr": "Preston North End FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+    "probs": [
+     59.3,
+     23.9,
+     16.8
+    ],
+    "over25": 44.6,
+    "btts": 43.8,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 78.4,
+    "score": "1-0",
+    "confidence": 59.3,
+    "expectedGoals": [
+     1.688,
+     0.77
+    ],
+    "elo": [
+     1528.0,
+     1499.1
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (91.9%)",
+    "evidenceEn": "Elo 1528.0 vs 1499.1; xG 1.688 vs 0.77; Over 2.5 44.6%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 91.9,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Middlesbrough FC +1.5",
+     "prob": 90.8,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "dfb822170cff1d8de56f709cd4af58b896546f56"
+   },
+   {
+    "id": "2027-01-01-norwichcityfc-lincolncityfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Norwich City FC",
+    "away": "Lincoln City FC",
+    "homeAr": "Norwich City FC",
+    "awayAr": "Lincoln City FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+    "probs": [
+     45.1,
+     24.9,
+     29.9
+    ],
+    "over25": 52.7,
+    "btts": 55.8,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 68.8,
+    "score": "1-1",
+    "confidence": 45.1,
+    "expectedGoals": [
+     1.561,
+     1.226
+    ],
+    "elo": [
+     1520.2,
+     1490.8
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.1%)",
+    "evidenceEn": "Elo 1520.2 vs 1490.8; xG 1.561 vs 1.226; Over 2.5 52.7%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.1,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Norwich City FC +1.5",
+     "prob": 87.3,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "9bad45abba123a46c0d7b3e7de67c52af682c767"
+   },
+   {
+    "id": "2027-01-01-southamptonfc-cardiffcityfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Southampton FC",
+    "away": "Cardiff City FC",
+    "homeAr": "Southampton FC",
+    "awayAr": "Cardiff City FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+    "probs": [
+     48.7,
+     24.4,
+     27.0
+    ],
+    "over25": 53.4,
+    "btts": 55.6,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 76.1,
+    "score": "1-1",
+    "confidence": 48.7,
+    "expectedGoals": [
+     1.65,
+     1.166
+    ],
+    "elo": [
+     1465.3,
+     1531.4
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (94.9%)",
+    "evidenceEn": "Elo 1465.3 vs 1531.4; xG 1.65 vs 1.166; Over 2.5 53.4%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 94.9,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Southampton FC +1.5",
+     "prob": 84.1,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "af11567c64bd80d28a32ac2cdfa4d4f2b0fab876"
+   },
+   {
+    "id": "2027-01-01-swanseacityafc-charltonathleticfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Swansea City AFC",
+    "away": "Charlton Athletic FC",
+    "homeAr": "Swansea City AFC",
+    "awayAr": "Charlton Athletic FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+    "probs": [
+     48.9,
+     28.7,
+     22.4
+    ],
+    "over25": 34.5,
+    "btts": 39.4,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 71.4,
+    "score": "1-0",
+    "confidence": 48.9,
+    "expectedGoals": [
+     1.301,
+     0.78
+    ],
+    "elo": [
+     1499.0,
+     1499.9
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (91.7%)",
+    "evidenceEn": "Elo 1499.0 vs 1499.9; xG 1.301 vs 0.78; Over 2.5 34.5%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 91.7,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Swansea City AFC +1.5",
+     "prob": 89.4,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "67b550c6b8dcf68a1d66b9c056108cb435d5f1da"
+   },
+   {
+    "id": "2027-01-01-watfordfc-queensparkrangersfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Watford FC",
+    "away": "Queens Park Rangers FC",
+    "homeAr": "Watford FC",
+    "awayAr": "Queens Park Rangers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+    "probs": [
+     47.9,
+     25.8,
+     26.3
+    ],
+    "over25": 46.9,
+    "btts": 50.5,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 69.5,
+    "score": "1-1",
+    "confidence": 47.9,
+    "expectedGoals": [
+     1.506,
+     1.046
+    ],
+    "elo": [
+     1491.3,
+     1481.1
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (93.2%)",
+    "evidenceEn": "Elo 1491.3 vs 1481.1; xG 1.506 vs 1.046; Over 2.5 46.9%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 93.2,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Watford FC +1.5",
+     "prob": 86.3,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "a01b68de21039b9a67e9ee4bebf12fc6d2672c3f"
+   },
+   {
+    "id": "2027-01-01-westbromwichalbionfc-stokecityfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "West Bromwich Albion FC",
+    "away": "Stoke City FC",
+    "homeAr": "West Bromwich Albion FC",
+    "awayAr": "Stoke City FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+    "probs": [
+     48.4,
+     29.2,
+     22.5
+    ],
+    "over25": 33.4,
+    "btts": 38.6,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 72.6,
+    "score": "1-0",
+    "confidence": 48.4,
+    "expectedGoals": [
+     1.272,
+     0.767
+    ],
+    "elo": [
+     1492.5,
+     1510.9
+    ],
+    "evidenceAr": "الأأمن: أقل من 4.5 هدف (92.4%)",
+    "evidenceEn": "Elo 1492.5 vs 1510.9; xG 1.272 vs 0.767; Over 2.5 33.4%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 92.4,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب West Bromwich Albion FC +1.5",
+     "prob": 89.1,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "61074c7048732c64d2e09f11040b74d33ab5273f"
+   },
+   {
+    "id": "2027-01-01-wrexhamafc-boltonwanderersfc",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Wrexham AFC",
+    "away": "Bolton Wanderers FC",
+    "homeAr": "Wrexham AFC",
+    "awayAr": "Bolton Wanderers FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+    "probs": [
+     43.1,
+     24.7,
+     32.2
+    ],
+    "over25": 54.7,
+    "btts": 57.7,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 69.3,
+    "score": "1-1",
+    "confidence": 43.1,
+    "expectedGoals": [
+     1.556,
+     1.314
+    ],
+    "elo": [
+     1508.4,
+     1517.5
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.6%)",
+    "evidenceEn": "Elo 1508.4 vs 1517.5; xG 1.556 vs 1.314; Over 2.5 54.7%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 95.6,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Wrexham AFC +1.5",
+     "prob": 83.1,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "7355919f144fe4bd6fffc3a5d4d2e256e676b1e3"
+   },
+   {
+    "id": "2027-01-01-alnassrfc-alhilal",
+    "date": "2027-01-01",
+    "time": "18:30",
+    "league": "Saudi Pro League",
+    "leagueAr": "الدوري السعودي",
+    "home": "Al Nassr FC",
+    "away": "Al Hilal",
+    "homeAr": "Al Nassr FC",
+    "awayAr": "Al Hilal",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+    "probs": [
+     71.1,
+     15.8,
+     13.1
+    ],
+    "over25": 73.3,
+    "btts": 62.5,
+    "corners": "ركنيات أكثر من 8.5",
+    "cornersProb": 75.7,
+    "score": "2-1",
+    "confidence": 71.1,
+    "expectedGoals": [
+     2.707,
+     1.107
+    ],
+    "elo": [
+     1522.1,
+     1498.2
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (95.9%)",
+    "evidenceEn": "Elo 1522.1 vs 1498.2; xG 2.707 vs 1.107; Over 2.5 73.3%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 95.9,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Al Nassr FC +1.5",
+     "prob": 87.6,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_PITCHAPI",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "1f42be6f4cf550e79baa24c9c782a241898a7a6f"
+   },
+   {
+    "id": "2027-01-01-burnleyfc-sheffieldunitedfc",
+    "date": "2027-01-01",
+    "time": "19:30",
+    "league": "English Championship",
+    "leagueAr": "التشامبيونشيب",
+    "home": "Burnley FC",
+    "away": "Sheffield United FC",
+    "homeAr": "Burnley FC",
+    "awayAr": "Sheffield United FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+    "probs": [
+     41.1,
+     29.0,
+     29.9
+    ],
+    "over25": 37.5,
+    "btts": 43.9,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 73.6,
+    "score": "1-0",
+    "confidence": 41.1,
+    "expectedGoals": [
+     1.206,
+     0.984
+    ],
+    "elo": [
+     1489.6,
+     1514.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (90.8%)",
+    "evidenceEn": "Elo 1489.6 vs 1514.6; xG 1.206 vs 0.984; Over 2.5 37.5%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 90.8,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "هانديكاب Burnley FC +1.5",
+     "prob": 85.4,
+     "kind": "handicap"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "a0544ab652d0f1cf5daa747eb802c7485350f18e"
+   },
+   {
+    "id": "2027-01-01-leedsunitedfc-evertonfc",
+    "date": "2027-01-01",
+    "time": "22:00",
+    "league": "English Premier League",
+    "leagueAr": "الدوري الإنجليزي",
+    "home": "Leeds United FC",
+    "away": "Everton FC",
+    "homeAr": "Leeds United FC",
+    "awayAr": "Everton FC",
+    "homeBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "awayBadge": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "probs": [
+     65.3,
+     21.1,
+     13.5
+    ],
+    "over25": 49.3,
+    "btts": 44.2,
+    "corners": "ركنيات أقل من 11.5",
+    "cornersProb": 71.0,
+    "score": "1-0",
+    "confidence": 65.3,
+    "expectedGoals": [
+     1.912,
+     0.732
+    ],
+    "elo": [
+     1528.2,
+     1470.6
+    ],
+    "evidenceAr": "الأأمن: أكثر من 0.5 هدف (92.7%)",
+    "evidenceEn": "Elo 1528.2 vs 1470.6; xG 1.912 vs 0.732; Over 2.5 49.3%.",
+    "status": "مراجعة",
+    "safest": {
+     "label": "أكثر من 0.5 هدف",
+     "prob": 92.7,
+     "kind": "goals"
+    },
+    "opportunity": {
+     "label": "أقل من 4.5 هدف",
+     "prob": 87.5,
+     "kind": "goals"
+    },
+    "source": "SOURCE_NAMED_FOOTBALL_DATA",
+    "_source_file": "predictions.json",
+    "_archived_at": "2027-01-02T07:33:10+02:00",
+    "_archive_hash": "136bfa9ce159494b7abef32876761a2f041337d8"
    }
   ],
   "matches.json": [
@@ -20207,7 +20991,7 @@
    }
   ]
  },
- "updated_at": "2027-01-01T23:40:43+02:00",
- "today": "2027-01-01",
- "total_rows": 605
+ "updated_at": "2027-01-02T07:33:10+02:00",
+ "today": "2027-01-02",
+ "total_rows": 621
 }

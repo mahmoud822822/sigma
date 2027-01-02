@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2027-01-01T21:42:14.984480+00:00",
+ "generated_at": "2027-01-02T05:34:40.690354+00:00",
  "owner": "🧠 Mahmoud Emad",
  "source": "data/prediction_archive_v2.json + data/cards_simple.json",
  "policy": {
@@ -11,42 +11,42 @@
   "checkpoint_preferred_over_archive_locked": true
  },
  "counts": {
-  "prediction_records": 2467,
+  "prediction_records": 2476,
   "legacy_records": 2004,
-  "locked_records": 439,
-  "locked_all_records": 463,
-  "checkpoint_records": 149,
-  "result_records": 314
+  "locked_records": 448,
+  "locked_all_records": 472,
+  "checkpoint_records": 154,
+  "result_records": 353
  },
  "legacy": {
-  "settled_records": 79,
-  "settled_matches": 79,
+  "settled_records": 92,
+  "settled_matches": 92,
   "overall": {
-   "n": 1343,
-   "matches": 79,
-   "hits": 916,
-   "void": 0,
-   "rate": 0.6821,
-   "avg_prob": 0.6729,
-   "brier": 0.1975,
+   "n": 1499,
+   "matches": 92,
+   "hits": 1037,
+   "void": 65,
+   "rate": 0.6918,
+   "avg_prob": 0.6781,
+   "brier": 0.1944,
    "wilson95": [
-    0.6567,
-    0.7064
+    0.668,
+    0.7147
    ],
    "small_sample": false
   },
   "by_kind": {
    "btts": {
-    "n": 95,
-    "matches": 79,
-    "hits": 48,
+    "n": 112,
+    "matches": 92,
+    "hits": 60,
     "void": 0,
-    "rate": 0.5053,
-    "avg_prob": 0.5469,
-    "brier": 0.2543,
+    "rate": 0.5357,
+    "avg_prob": 0.5446,
+    "brier": 0.2527,
     "wilson95": [
-     0.4065,
-     0.6036
+     0.4437,
+     0.6254
     ],
     "small_sample": false
    },
@@ -54,7 +54,7 @@
     "n": 158,
     "matches": 79,
     "hits": 83,
-    "void": 0,
+    "void": 26,
     "rate": 0.5253,
     "avg_prob": 0.4288,
     "brier": 0.2414,
@@ -82,7 +82,7 @@
     "n": 237,
     "matches": 79,
     "hits": 144,
-    "void": 0,
+    "void": 39,
     "rate": 0.6076,
     "avg_prob": 0.6259,
     "brier": 0.2196,
@@ -93,86 +93,86 @@
     "small_sample": false
    },
    "dc": {
-    "n": 104,
-    "matches": 78,
-    "hits": 79,
+    "n": 119,
+    "matches": 91,
+    "hits": 90,
     "void": 0,
-    "rate": 0.7596,
-    "avg_prob": 0.6747,
-    "brier": 0.1866,
+    "rate": 0.7563,
+    "avg_prob": 0.6769,
+    "brier": 0.1859,
     "wilson95": [
-     0.6692,
-     0.8315
+     0.6719,
+     0.8246
     ],
     "small_sample": false
    },
    "goals": {
-    "n": 345,
-    "matches": 79,
-    "hits": 266,
+    "n": 404,
+    "matches": 92,
+    "hits": 315,
     "void": 0,
-    "rate": 0.771,
-    "avg_prob": 0.794,
-    "brier": 0.1663,
+    "rate": 0.7797,
+    "avg_prob": 0.7932,
+    "brier": 0.1626,
     "wilson95": [
-     0.7238,
-     0.8122
+     0.7368,
+     0.8174
     ],
     "small_sample": false
    },
    "handicap": {
-    "n": 158,
-    "matches": 79,
-    "hits": 133,
+    "n": 184,
+    "matches": 92,
+    "hits": 153,
     "void": 0,
-    "rate": 0.8418,
-    "avg_prob": 0.8242,
-    "brier": 0.1319,
+    "rate": 0.8315,
+    "avg_prob": 0.8253,
+    "brier": 0.1351,
     "wilson95": [
-     0.7769,
-     0.8905
+     0.7708,
+     0.8787
     ],
     "small_sample": false
    },
    "parity": {
-    "n": 35,
-    "matches": 33,
-    "hits": 22,
+    "n": 43,
+    "matches": 40,
+    "hits": 25,
     "void": 0,
-    "rate": 0.6286,
-    "avg_prob": 0.5019,
-    "brier": 0.2495,
+    "rate": 0.5814,
+    "avg_prob": 0.502,
+    "brier": 0.2497,
     "wilson95": [
-     0.4634,
-     0.7683
+     0.4333,
+     0.7162
     ],
     "small_sample": false
    },
    "team_goals": {
-    "n": 171,
-    "matches": 79,
-    "hits": 123,
+    "n": 197,
+    "matches": 92,
+    "hits": 145,
     "void": 0,
-    "rate": 0.7193,
-    "avg_prob": 0.7258,
-    "brier": 0.2069,
+    "rate": 0.736,
+    "avg_prob": 0.7251,
+    "brier": 0.1981,
     "wilson95": [
-     0.6477,
-     0.7813
+     0.6704,
+     0.7927
     ],
     "small_sample": false
    },
    "win": {
-    "n": 39,
-    "matches": 39,
-    "hits": 17,
+    "n": 44,
+    "matches": 44,
+    "hits": 21,
     "void": 0,
-    "rate": 0.4359,
-    "avg_prob": 0.4887,
-    "brier": 0.2319,
+    "rate": 0.4773,
+    "avg_prob": 0.4889,
+    "brier": 0.2324,
     "wilson95": [
-     0.293,
-     0.5902
+     0.3375,
+     0.6206
     ],
     "small_sample": false
    }
@@ -210,7 +210,7 @@
     "n": 19,
     "matches": 17,
     "hits": 4,
-    "void": 0,
+    "void": 4,
     "rate": 0.2105,
     "avg_prob": 0.2573,
     "brier": 0.1689,
@@ -224,7 +224,7 @@
     "n": 50,
     "matches": 49,
     "hits": 23,
-    "void": 0,
+    "void": 7,
     "rate": 0.46,
     "avg_prob": 0.3469,
     "brier": 0.2611,
@@ -235,130 +235,130 @@
     "small_sample": false
    },
    "40": {
-    "n": 103,
-    "matches": 60,
-    "hits": 50,
-    "void": 0,
-    "rate": 0.4854,
-    "avg_prob": 0.4631,
-    "brier": 0.2463,
+    "n": 111,
+    "matches": 66,
+    "hits": 56,
+    "void": 6,
+    "rate": 0.5045,
+    "avg_prob": 0.4646,
+    "brier": 0.2467,
     "wilson95": [
-     0.3912,
-     0.5807
+     0.4129,
+     0.5958
     ],
     "small_sample": false
    },
    "50": {
-    "n": 242,
-    "matches": 78,
-    "hits": 131,
-    "void": 0,
-    "rate": 0.5413,
-    "avg_prob": 0.543,
-    "brier": 0.2482,
+    "n": 266,
+    "matches": 91,
+    "hits": 146,
+    "void": 19,
+    "rate": 0.5489,
+    "avg_prob": 0.5418,
+    "brier": 0.2471,
     "wilson95": [
-     0.4784,
-     0.603
+     0.4888,
+     0.6076
     ],
     "small_sample": false
    },
    "60": {
-    "n": 265,
-    "matches": 78,
-    "hits": 179,
-    "void": 0,
-    "rate": 0.6755,
-    "avg_prob": 0.652,
-    "brier": 0.2214,
+    "n": 293,
+    "matches": 91,
+    "hits": 198,
+    "void": 20,
+    "rate": 0.6758,
+    "avg_prob": 0.651,
+    "brier": 0.221,
     "wilson95": [
-     0.6169,
-     0.729
+     0.6202,
+     0.7268
     ],
     "small_sample": false
    },
    "70": {
-    "n": 340,
-    "matches": 79,
-    "hits": 254,
-    "void": 0,
-    "rate": 0.7471,
-    "avg_prob": 0.7466,
-    "brier": 0.1898,
+    "n": 383,
+    "matches": 92,
+    "hits": 287,
+    "void": 9,
+    "rate": 0.7493,
+    "avg_prob": 0.7464,
+    "brier": 0.1888,
     "wilson95": [
-     0.6983,
-     0.7903
+     0.7036,
+     0.7901
     ],
     "small_sample": false
    },
    "80": {
-    "n": 212,
-    "matches": 78,
-    "hits": 179,
+    "n": 248,
+    "matches": 91,
+    "hits": 211,
     "void": 0,
-    "rate": 0.8443,
-    "avg_prob": 0.8466,
-    "brier": 0.1323,
+    "rate": 0.8508,
+    "avg_prob": 0.8463,
+    "brier": 0.1276,
     "wilson95": [
-     0.7895,
-     0.887
+     0.8011,
+     0.8898
     ],
     "small_sample": false
    },
    "90": {
-    "n": 102,
-    "matches": 79,
-    "hits": 92,
+    "n": 119,
+    "matches": 92,
+    "hits": 108,
     "void": 0,
-    "rate": 0.902,
-    "avg_prob": 0.9317,
-    "brier": 0.0899,
+    "rate": 0.9076,
+    "avg_prob": 0.9308,
+    "brier": 0.0847,
     "wilson95": [
-     0.8289,
-     0.9459
+     0.842,
+     0.9476
     ],
     "small_sample": false
    }
   },
   "by_kind_prob_bucket": {
    "btts|40": {
+    "n": 19,
+    "matches": 19,
+    "hits": 11,
+    "void": 0,
+    "rate": 0.5789,
+    "avg_prob": 0.4886,
+    "brier": 0.2544,
+    "wilson95": [
+     0.3628,
+     0.7686
+    ],
+    "small_sample": true
+   },
+   "btts|50": {
+    "n": 77,
+    "matches": 76,
+    "hits": 40,
+    "void": 0,
+    "rate": 0.5195,
+    "avg_prob": 0.5405,
+    "brier": 0.2521,
+    "wilson95": [
+     0.4096,
+     0.6275
+    ],
+    "small_sample": false
+   },
+   "btts|60": {
     "n": 15,
     "matches": 15,
     "hits": 8,
     "void": 0,
     "rate": 0.5333,
-    "avg_prob": 0.487,
-    "brier": 0.2543,
+    "avg_prob": 0.6233,
+    "brier": 0.2663,
     "wilson95": [
      0.3012,
      0.7519
-    ],
-    "small_sample": true
-   },
-   "btts|50": {
-    "n": 66,
-    "matches": 65,
-    "hits": 32,
-    "void": 0,
-    "rate": 0.4848,
-    "avg_prob": 0.5419,
-    "brier": 0.2546,
-    "wilson95": [
-     0.3685,
-     0.6029
-    ],
-    "small_sample": false
-   },
-   "btts|60": {
-    "n": 13,
-    "matches": 13,
-    "hits": 7,
-    "void": 0,
-    "rate": 0.5385,
-    "avg_prob": 0.6265,
-    "brier": 0.2672,
-    "wilson95": [
-     0.2914,
-     0.7679
     ],
     "small_sample": true
    },
@@ -408,7 +408,7 @@
     "n": 17,
     "matches": 17,
     "hits": 4,
-    "void": 0,
+    "void": 4,
     "rate": 0.2353,
     "avg_prob": 0.2542,
     "brier": 0.1794,
@@ -422,7 +422,7 @@
     "n": 44,
     "matches": 44,
     "hits": 21,
-    "void": 0,
+    "void": 7,
     "rate": 0.4773,
     "avg_prob": 0.3446,
     "brier": 0.2666,
@@ -436,7 +436,7 @@
     "n": 26,
     "matches": 26,
     "hits": 14,
-    "void": 0,
+    "void": 6,
     "rate": 0.5385,
     "avg_prob": 0.4525,
     "brier": 0.2421,
@@ -450,7 +450,7 @@
     "n": 41,
     "matches": 41,
     "hits": 25,
-    "void": 0,
+    "void": 7,
     "rate": 0.6098,
     "avg_prob": 0.5377,
     "brier": 0.238,
@@ -464,7 +464,7 @@
     "n": 17,
     "matches": 17,
     "hits": 13,
-    "void": 0,
+    "void": 2,
     "rate": 0.7647,
     "avg_prob": 0.6456,
     "brier": 0.2076,
@@ -548,7 +548,7 @@
     "n": 58,
     "matches": 58,
     "hits": 27,
-    "void": 0,
+    "void": 12,
     "rate": 0.4655,
     "avg_prob": 0.5568,
     "brier": 0.2535,
@@ -562,7 +562,7 @@
     "n": 79,
     "matches": 58,
     "hits": 52,
-    "void": 0,
+    "void": 18,
     "rate": 0.6582,
     "avg_prob": 0.655,
     "brier": 0.2274,
@@ -576,7 +576,7 @@
     "n": 53,
     "matches": 53,
     "hits": 41,
-    "void": 0,
+    "void": 9,
     "rate": 0.7736,
     "avg_prob": 0.7383,
     "brier": 0.1804,
@@ -615,32 +615,32 @@
     "small_sample": true
    },
    "dc|60": {
-    "n": 70,
-    "matches": 48,
-    "hits": 52,
+    "n": 78,
+    "matches": 54,
+    "hits": 56,
     "void": 0,
-    "rate": 0.7429,
-    "avg_prob": 0.648,
-    "brier": 0.199,
+    "rate": 0.7179,
+    "avg_prob": 0.6484,
+    "brier": 0.2072,
     "wilson95": [
-     0.6297,
-     0.8307
+     0.6097,
+     0.8057
     ],
     "small_sample": false
    },
    "dc|70": {
-    "n": 26,
-    "matches": 26,
-    "hits": 20,
+    "n": 33,
+    "matches": 33,
+    "hits": 27,
     "void": 0,
-    "rate": 0.7692,
-    "avg_prob": 0.7302,
-    "brier": 0.1751,
+    "rate": 0.8182,
+    "avg_prob": 0.7317,
+    "brier": 0.1528,
     "wilson95": [
-     0.5795,
-     0.8897
+     0.6561,
+     0.9139
     ],
-    "small_sample": true
+    "small_sample": false
    },
    "dc|80": {
     "n": 3,
@@ -671,72 +671,72 @@
     "small_sample": true
    },
    "goals|50": {
-    "n": 20,
-    "matches": 20,
-    "hits": 11,
+    "n": 24,
+    "matches": 24,
+    "hits": 14,
     "void": 0,
-    "rate": 0.55,
-    "avg_prob": 0.5699,
-    "brier": 0.2471,
+    "rate": 0.5833,
+    "avg_prob": 0.5703,
+    "brier": 0.2423,
     "wilson95": [
-     0.3421,
-     0.7418
+     0.3883,
+     0.7553
     ],
     "small_sample": true
    },
    "goals|60": {
-    "n": 46,
-    "matches": 37,
-    "hits": 29,
+    "n": 56,
+    "matches": 44,
+    "hits": 37,
     "void": 0,
-    "rate": 0.6304,
-    "avg_prob": 0.6528,
-    "brier": 0.2313,
+    "rate": 0.6607,
+    "avg_prob": 0.6513,
+    "brier": 0.2217,
     "wilson95": [
-     0.486,
-     0.7548
+     0.53,
+     0.7708
     ],
     "small_sample": false
    },
    "goals|70": {
-    "n": 114,
-    "matches": 72,
-    "hits": 83,
+    "n": 128,
+    "matches": 80,
+    "hits": 93,
     "void": 0,
-    "rate": 0.7281,
-    "avg_prob": 0.7441,
-    "brier": 0.1983,
+    "rate": 0.7266,
+    "avg_prob": 0.7438,
+    "brier": 0.1998,
     "wilson95": [
-     0.64,
-     0.8013
+     0.6436,
+     0.7963
     ],
     "small_sample": false
    },
    "goals|80": {
-    "n": 80,
-    "matches": 73,
-    "hits": 68,
+    "n": 97,
+    "matches": 85,
+    "hits": 83,
     "void": 0,
-    "rate": 0.85,
-    "avg_prob": 0.854,
-    "brier": 0.1267,
+    "rate": 0.8557,
+    "avg_prob": 0.8531,
+    "brier": 0.1231,
     "wilson95": [
-     0.7559,
-     0.9121
+     0.7722,
+     0.912
     ],
     "small_sample": false
    },
    "goals|90": {
-    "n": 85,
-    "matches": 79,
-    "hits": 75,
+    "n": 99,
+    "matches": 92,
+    "hits": 88,
     "void": 0,
-    "rate": 0.8824,
-    "avg_prob": 0.9334,
-    "brier": 0.1066,
+    "rate": 0.8889,
+    "avg_prob": 0.9325,
+    "brier": 0.1005,
     "wilson95": [
-     0.7968,
-     0.9348
+     0.8119,
+     0.9368
     ],
     "small_sample": false
    },
@@ -769,72 +769,72 @@
     "small_sample": true
    },
    "handicap|70": {
-    "n": 42,
-    "matches": 41,
-    "hits": 35,
+    "n": 49,
+    "matches": 48,
+    "hits": 38,
     "void": 0,
-    "rate": 0.8333,
-    "avg_prob": 0.7673,
-    "brier": 0.1473,
+    "rate": 0.7755,
+    "avg_prob": 0.766,
+    "brier": 0.1738,
     "wilson95": [
-     0.694,
-     0.9168
+     0.6412,
+     0.8698
     ],
     "small_sample": false
    },
    "handicap|80": {
-    "n": 96,
-    "matches": 64,
-    "hits": 80,
+    "n": 112,
+    "matches": 74,
+    "hits": 94,
     "void": 0,
-    "rate": 0.8333,
-    "avg_prob": 0.8453,
-    "brier": 0.1402,
+    "rate": 0.8393,
+    "avg_prob": 0.8457,
+    "brier": 0.1351,
     "wilson95": [
-     0.7463,
-     0.8947
+     0.7602,
+     0.8959
     ],
     "small_sample": false
    },
    "handicap|90": {
-    "n": 15,
-    "matches": 15,
-    "hits": 15,
+    "n": 18,
+    "matches": 18,
+    "hits": 18,
     "void": 0,
     "rate": 1.0,
-    "avg_prob": 0.9231,
+    "avg_prob": 0.9224,
     "brier": 0.0065,
     "wilson95": [
-     0.7961,
+     0.8241,
      1.0
     ],
     "small_sample": true
    },
    "parity|40": {
-    "n": 2,
-    "matches": 2,
-    "hits": 1,
+    "n": 3,
+    "matches": 3,
+    "hits": 2,
     "void": 0,
-    "rate": 0.5,
+    "rate": 0.6667,
     "avg_prob": 0.498,
-    "brier": 0.25,
+    "brier": 0.2507,
     "wilson95": [
-     0.0945,
-     0.9055
+     0.2077,
+     0.9385
     ],
     "small_sample": true
    },
    "parity|50": {
-    "n": 33,
-    "matches": 33,
-    "hits": 21,
+    "n": 40,
+    "matches": 40,
+    "hits": 23,
     "void": 0,
-    "rate": 0.6364,
-    "avg_prob": 0.5021,
-    "brier": 0.2495,
+    "rate": 0.575,
+    "avg_prob": 0.5023,
+    "brier": 0.2496,
     "wilson95": [
-     0.4662,
-     0.7781
+     0.422,
+     0.7149
     ],
     "small_sample": false
    },
@@ -867,44 +867,44 @@
     "small_sample": true
    },
    "team_goals|60": {
-    "n": 34,
-    "matches": 31,
-    "hits": 21,
+    "n": 42,
+    "matches": 39,
+    "hits": 27,
     "void": 0,
-    "rate": 0.6176,
-    "avg_prob": 0.6657,
-    "brier": 0.2402,
+    "rate": 0.6429,
+    "avg_prob": 0.6604,
+    "brier": 0.2309,
     "wilson95": [
-     0.4504,
-     0.761
+     0.4917,
+     0.7701
     ],
     "small_sample": false
    },
    "team_goals|70": {
-    "n": 100,
-    "matches": 66,
-    "hits": 71,
+    "n": 115,
+    "matches": 77,
+    "hits": 84,
     "void": 0,
-    "rate": 0.71,
-    "avg_prob": 0.7493,
-    "brier": 0.2089,
+    "rate": 0.7304,
+    "avg_prob": 0.749,
+    "brier": 0.1991,
     "wilson95": [
-     0.6146,
-     0.7899
+     0.6429,
+     0.8031
     ],
     "small_sample": false
    },
    "team_goals|80": {
-    "n": 21,
-    "matches": 20,
-    "hits": 18,
+    "n": 24,
+    "matches": 23,
+    "hits": 21,
     "void": 0,
-    "rate": 0.8571,
-    "avg_prob": 0.8298,
-    "brier": 0.1292,
+    "rate": 0.875,
+    "avg_prob": 0.8267,
+    "brier": 0.1178,
     "wilson95": [
-     0.6536,
-     0.9502
+     0.69,
+     0.9566
     ],
     "small_sample": true
    },
@@ -923,30 +923,30 @@
     "small_sample": true
    },
    "win|40": {
-    "n": 30,
-    "matches": 30,
-    "hits": 12,
+    "n": 33,
+    "matches": 33,
+    "hits": 14,
     "void": 0,
-    "rate": 0.4,
-    "avg_prob": 0.459,
-    "brier": 0.2441,
+    "rate": 0.4242,
+    "avg_prob": 0.4595,
+    "brier": 0.2444,
     "wilson95": [
-     0.2459,
-     0.5768
+     0.2724,
+     0.5919
     ],
     "small_sample": false
    },
    "win|50": {
-    "n": 5,
-    "matches": 5,
-    "hits": 1,
+    "n": 7,
+    "matches": 7,
+    "hits": 3,
     "void": 0,
-    "rate": 0.2,
-    "avg_prob": 0.5182,
-    "brier": 0.2563,
+    "rate": 0.4286,
+    "avg_prob": 0.5217,
+    "brier": 0.246,
     "wilson95": [
-     0.0362,
-     0.6245
+     0.1582,
+     0.7495
     ],
     "small_sample": true
    },
@@ -981,34 +981,34 @@
   }
  },
  "locked": {
-  "settled_records": 105,
-  "settled_matches": 105,
+  "settled_records": 131,
+  "settled_matches": 131,
   "overall": {
-   "n": 1605,
-   "matches": 105,
-   "hits": 1108,
-   "void": 0,
-   "rate": 0.6903,
-   "avg_prob": 0.6866,
-   "brier": 0.1951,
+   "n": 1917,
+   "matches": 131,
+   "hits": 1350,
+   "void": 65,
+   "rate": 0.7042,
+   "avg_prob": 0.6925,
+   "brier": 0.1905,
    "wilson95": [
-    0.6673,
-    0.7125
+    0.6834,
+    0.7242
    ],
    "small_sample": false
   },
   "by_kind": {
    "btts": {
-    "n": 135,
-    "matches": 105,
-    "hits": 66,
+    "n": 168,
+    "matches": 131,
+    "hits": 89,
     "void": 0,
-    "rate": 0.4889,
-    "avg_prob": 0.5371,
-    "brier": 0.2559,
+    "rate": 0.5298,
+    "avg_prob": 0.5361,
+    "brier": 0.2528,
     "wilson95": [
-     0.406,
-     0.5723
+     0.4545,
+     0.6037
     ],
     "small_sample": false
    },
@@ -1016,7 +1016,7 @@
     "n": 138,
     "matches": 69,
     "hits": 70,
-    "void": 0,
+    "void": 26,
     "rate": 0.5072,
     "avg_prob": 0.4282,
     "brier": 0.2379,
@@ -1030,7 +1030,7 @@
     "n": 207,
     "matches": 69,
     "hits": 124,
-    "void": 0,
+    "void": 39,
     "rate": 0.599,
     "avg_prob": 0.6303,
     "brier": 0.22,
@@ -1041,86 +1041,86 @@
     "small_sample": false
    },
    "dc": {
-    "n": 142,
-    "matches": 104,
-    "hits": 108,
+    "n": 173,
+    "matches": 130,
+    "hits": 130,
     "void": 0,
-    "rate": 0.7606,
-    "avg_prob": 0.6668,
-    "brier": 0.1921,
+    "rate": 0.7514,
+    "avg_prob": 0.6706,
+    "brier": 0.1912,
     "wilson95": [
-     0.6841,
-     0.8233
+     0.6821,
+     0.8099
     ],
     "small_sample": false
    },
    "goals": {
-    "n": 475,
-    "matches": 105,
-    "hits": 365,
+    "n": 592,
+    "matches": 131,
+    "hits": 462,
     "void": 0,
-    "rate": 0.7684,
-    "avg_prob": 0.7864,
-    "brier": 0.1642,
+    "rate": 0.7804,
+    "avg_prob": 0.7872,
+    "brier": 0.1595,
     "wilson95": [
-     0.7284,
-     0.8041
+     0.7453,
+     0.8119
     ],
     "small_sample": false
    },
    "handicap": {
-    "n": 210,
-    "matches": 105,
-    "hits": 175,
+    "n": 262,
+    "matches": 131,
+    "hits": 215,
     "void": 0,
-    "rate": 0.8333,
-    "avg_prob": 0.8289,
-    "brier": 0.1383,
+    "rate": 0.8206,
+    "avg_prob": 0.8295,
+    "brier": 0.1416,
     "wilson95": [
-     0.777,
-     0.8777
+     0.7696,
+     0.8623
     ],
     "small_sample": false
    },
    "parity": {
-    "n": 34,
-    "matches": 32,
-    "hits": 24,
+    "n": 51,
+    "matches": 46,
+    "hits": 31,
     "void": 0,
-    "rate": 0.7059,
-    "avg_prob": 0.5022,
-    "brier": 0.2492,
+    "rate": 0.6078,
+    "avg_prob": 0.5023,
+    "brier": 0.2497,
     "wilson95": [
-     0.5383,
-     0.8317
+     0.4709,
+     0.7297
     ],
     "small_sample": false
    },
    "team_goals": {
-    "n": 222,
-    "matches": 105,
-    "hits": 157,
+    "n": 274,
+    "matches": 131,
+    "hits": 201,
     "void": 0,
-    "rate": 0.7072,
-    "avg_prob": 0.7237,
-    "brier": 0.2111,
+    "rate": 0.7336,
+    "avg_prob": 0.723,
+    "brier": 0.1974,
     "wilson95": [
-     0.6442,
-     0.7631
+     0.6783,
+     0.7824
     ],
     "small_sample": false
    },
    "win": {
-    "n": 42,
-    "matches": 42,
-    "hits": 19,
+    "n": 52,
+    "matches": 52,
+    "hits": 28,
     "void": 0,
-    "rate": 0.4524,
-    "avg_prob": 0.4758,
-    "brier": 0.2499,
+    "rate": 0.5385,
+    "avg_prob": 0.4787,
+    "brier": 0.2496,
     "wilson95": [
-     0.3122,
-     0.6005
+     0.405,
+     0.6666
     ],
     "small_sample": false
    }
@@ -1158,7 +1158,7 @@
     "n": 16,
     "matches": 15,
     "hits": 3,
-    "void": 0,
+    "void": 4,
     "rate": 0.1875,
     "avg_prob": 0.2585,
     "brier": 0.1618,
@@ -1172,7 +1172,7 @@
     "n": 46,
     "matches": 43,
     "hits": 19,
-    "void": 0,
+    "void": 7,
     "rate": 0.413,
     "avg_prob": 0.3515,
     "brier": 0.2468,
@@ -1183,130 +1183,130 @@
     "small_sample": false
    },
    "40": {
-    "n": 104,
-    "matches": 74,
-    "hits": 54,
-    "void": 0,
-    "rate": 0.5192,
-    "avg_prob": 0.4703,
-    "brier": 0.2501,
+    "n": 120,
+    "matches": 87,
+    "hits": 67,
+    "void": 6,
+    "rate": 0.5583,
+    "avg_prob": 0.4721,
+    "brier": 0.2513,
     "wilson95": [
-     0.4242,
-     0.6128
+     0.469,
+     0.644
     ],
     "small_sample": false
    },
    "50": {
-    "n": 275,
-    "matches": 104,
-    "hits": 148,
-    "void": 0,
-    "rate": 0.5382,
-    "avg_prob": 0.5425,
-    "brier": 0.2483,
+    "n": 325,
+    "matches": 130,
+    "hits": 177,
+    "void": 18,
+    "rate": 0.5446,
+    "avg_prob": 0.541,
+    "brier": 0.2474,
     "wilson95": [
-     0.4791,
-     0.5962
+     0.4903,
+     0.5979
     ],
     "small_sample": false
    },
    "60": {
-    "n": 344,
-    "matches": 105,
-    "hits": 229,
-    "void": 0,
-    "rate": 0.6657,
-    "avg_prob": 0.654,
-    "brier": 0.2235,
+    "n": 398,
+    "matches": 131,
+    "hits": 266,
+    "void": 20,
+    "rate": 0.6683,
+    "avg_prob": 0.6528,
+    "brier": 0.2227,
     "wilson95": [
-     0.6143,
-     0.7135
+     0.6207,
+     0.7128
     ],
     "small_sample": false
    },
    "70": {
-    "n": 400,
-    "matches": 104,
-    "hits": 297,
-    "void": 0,
-    "rate": 0.7425,
-    "avg_prob": 0.7489,
-    "brier": 0.1907,
+    "n": 490,
+    "matches": 130,
+    "hits": 368,
+    "void": 9,
+    "rate": 0.751,
+    "avg_prob": 0.7485,
+    "brier": 0.1869,
     "wilson95": [
-     0.6975,
-     0.7829
+     0.7109,
+     0.7873
     ],
     "small_sample": false
    },
    "80": {
-    "n": 278,
-    "matches": 103,
-    "hits": 234,
-    "void": 0,
-    "rate": 0.8417,
-    "avg_prob": 0.8471,
-    "brier": 0.1347,
+    "n": 346,
+    "matches": 129,
+    "hits": 294,
+    "void": 1,
+    "rate": 0.8497,
+    "avg_prob": 0.8472,
+    "brier": 0.1285,
     "wilson95": [
-     0.7942,
-     0.8799
+     0.8082,
+     0.8835
     ],
     "small_sample": false
    },
    "90": {
-    "n": 132,
-    "matches": 105,
-    "hits": 120,
+    "n": 166,
+    "matches": 131,
+    "hits": 152,
     "void": 0,
-    "rate": 0.9091,
-    "avg_prob": 0.9274,
-    "brier": 0.0837,
+    "rate": 0.9157,
+    "avg_prob": 0.927,
+    "brier": 0.0775,
     "wilson95": [
-     0.8478,
-     0.9472
+     0.8634,
+     0.9491
     ],
     "small_sample": false
    }
   },
   "by_kind_prob_bucket": {
    "btts|40": {
-    "n": 29,
-    "matches": 29,
-    "hits": 15,
+    "n": 36,
+    "matches": 36,
+    "hits": 20,
     "void": 0,
-    "rate": 0.5172,
-    "avg_prob": 0.4868,
-    "brier": 0.2549,
+    "rate": 0.5556,
+    "avg_prob": 0.4886,
+    "brier": 0.2546,
     "wilson95": [
-     0.3443,
-     0.6861
+     0.3958,
+     0.7046
     ],
-    "small_sample": true
+    "small_sample": false
    },
    "btts|50": {
-    "n": 90,
-    "matches": 89,
-    "hits": 42,
+    "n": 113,
+    "matches": 112,
+    "hits": 58,
     "void": 0,
-    "rate": 0.4667,
-    "avg_prob": 0.5363,
-    "brier": 0.2569,
+    "rate": 0.5133,
+    "avg_prob": 0.5357,
+    "brier": 0.2532,
     "wilson95": [
-     0.3671,
-     0.569
+     0.4222,
+     0.6035
     ],
     "small_sample": false
    },
    "btts|60": {
-    "n": 15,
-    "matches": 15,
-    "hits": 8,
+    "n": 18,
+    "matches": 18,
+    "hits": 10,
     "void": 0,
-    "rate": 0.5333,
-    "avg_prob": 0.6249,
-    "brier": 0.2646,
+    "rate": 0.5556,
+    "avg_prob": 0.6223,
+    "brier": 0.2574,
     "wilson95": [
-     0.3012,
-     0.7519
+     0.3372,
+     0.7544
     ],
     "small_sample": true
    },
@@ -1356,7 +1356,7 @@
     "n": 14,
     "matches": 14,
     "hits": 3,
-    "void": 0,
+    "void": 4,
     "rate": 0.2143,
     "avg_prob": 0.2531,
     "brier": 0.1723,
@@ -1370,7 +1370,7 @@
     "n": 41,
     "matches": 41,
     "hits": 18,
-    "void": 0,
+    "void": 7,
     "rate": 0.439,
     "avg_prob": 0.3496,
     "brier": 0.254,
@@ -1384,7 +1384,7 @@
     "n": 19,
     "matches": 19,
     "hits": 10,
-    "void": 0,
+    "void": 6,
     "rate": 0.5263,
     "avg_prob": 0.4581,
     "brier": 0.2438,
@@ -1398,7 +1398,7 @@
     "n": 37,
     "matches": 37,
     "hits": 22,
-    "void": 0,
+    "void": 6,
     "rate": 0.5946,
     "avg_prob": 0.5409,
     "brier": 0.2385,
@@ -1412,7 +1412,7 @@
     "n": 15,
     "matches": 15,
     "hits": 11,
-    "void": 0,
+    "void": 3,
     "rate": 0.7333,
     "avg_prob": 0.6486,
     "brier": 0.2162,
@@ -1482,7 +1482,7 @@
     "n": 49,
     "matches": 49,
     "hits": 22,
-    "void": 0,
+    "void": 12,
     "rate": 0.449,
     "avg_prob": 0.5551,
     "brier": 0.2555,
@@ -1496,7 +1496,7 @@
     "n": 77,
     "matches": 57,
     "hits": 49,
-    "void": 0,
+    "void": 17,
     "rate": 0.6364,
     "avg_prob": 0.6543,
     "brier": 0.2331,
@@ -1510,7 +1510,7 @@
     "n": 47,
     "matches": 47,
     "hits": 35,
-    "void": 0,
+    "void": 9,
     "rate": 0.7447,
     "avg_prob": 0.7335,
     "brier": 0.1984,
@@ -1524,7 +1524,7 @@
     "n": 9,
     "matches": 9,
     "hits": 9,
-    "void": 0,
+    "void": 1,
     "rate": 1.0,
     "avg_prob": 0.8383,
     "brier": 0.0269,
@@ -1535,44 +1535,44 @@
     "small_sample": true
    },
    "dc|50": {
-    "n": 6,
-    "matches": 6,
-    "hits": 6,
+    "n": 8,
+    "matches": 8,
+    "hits": 7,
     "void": 0,
-    "rate": 1.0,
-    "avg_prob": 0.593,
-    "brier": 0.1657,
+    "rate": 0.875,
+    "avg_prob": 0.5927,
+    "brier": 0.1884,
     "wilson95": [
-     0.6097,
-     1.0
+     0.5291,
+     0.9776
     ],
     "small_sample": true
    },
    "dc|60": {
-    "n": 102,
-    "matches": 70,
-    "hits": 77,
+    "n": 117,
+    "matches": 82,
+    "hits": 84,
     "void": 0,
-    "rate": 0.7549,
-    "avg_prob": 0.6483,
-    "brier": 0.1953,
+    "rate": 0.7179,
+    "avg_prob": 0.6493,
+    "brier": 0.207,
     "wilson95": [
-     0.6632,
-     0.8281
+     0.6305,
+     0.7916
     ],
     "small_sample": false
    },
    "dc|70": {
-    "n": 33,
-    "matches": 33,
-    "hits": 24,
+    "n": 47,
+    "matches": 47,
+    "hits": 38,
     "void": 0,
-    "rate": 0.7273,
-    "avg_prob": 0.7317,
-    "brier": 0.1921,
+    "rate": 0.8085,
+    "avg_prob": 0.7331,
+    "brier": 0.1558,
     "wilson95": [
-     0.5578,
-     0.8493
+     0.6746,
+     0.8958
     ],
     "small_sample": false
    },
@@ -1591,72 +1591,72 @@
     "small_sample": true
    },
    "goals|50": {
-    "n": 44,
-    "matches": 44,
-    "hits": 24,
+    "n": 51,
+    "matches": 51,
+    "hits": 28,
     "void": 0,
-    "rate": 0.5455,
-    "avg_prob": 0.5665,
-    "brier": 0.2456,
+    "rate": 0.549,
+    "avg_prob": 0.5677,
+    "brier": 0.246,
     "wilson95": [
-     0.4007,
-     0.6829
+     0.4138,
+     0.6773
     ],
     "small_sample": false
    },
    "goals|60": {
-    "n": 69,
-    "matches": 58,
-    "hits": 47,
+    "n": 88,
+    "matches": 71,
+    "hits": 63,
     "void": 0,
-    "rate": 0.6812,
-    "avg_prob": 0.6569,
-    "brier": 0.212,
+    "rate": 0.7159,
+    "avg_prob": 0.6538,
+    "brier": 0.2032,
     "wilson95": [
-     0.5642,
-     0.7791
+     0.6142,
+     0.7996
     ],
     "small_sample": false
    },
    "goals|70": {
-    "n": 140,
-    "matches": 93,
-    "hits": 101,
+    "n": 171,
+    "matches": 111,
+    "hits": 124,
     "void": 0,
-    "rate": 0.7214,
-    "avg_prob": 0.7486,
-    "brier": 0.1962,
+    "rate": 0.7251,
+    "avg_prob": 0.7475,
+    "brier": 0.1965,
     "wilson95": [
-     0.642,
-     0.789
+     0.6538,
+     0.7866
     ],
     "small_sample": false
    },
    "goals|80": {
-    "n": 105,
-    "matches": 93,
-    "hits": 88,
+    "n": 137,
+    "matches": 117,
+    "hits": 116,
     "void": 0,
-    "rate": 0.8381,
-    "avg_prob": 0.8547,
-    "brier": 0.135,
+    "rate": 0.8467,
+    "avg_prob": 0.8542,
+    "brier": 0.1291,
     "wilson95": [
-     0.7559,
-     0.8964
+     0.777,
+     0.8975
     ],
     "small_sample": false
    },
    "goals|90": {
-    "n": 117,
-    "matches": 105,
-    "hits": 105,
+    "n": 145,
+    "matches": 131,
+    "hits": 131,
     "void": 0,
-    "rate": 0.8974,
-    "avg_prob": 0.9293,
-    "brier": 0.0935,
+    "rate": 0.9034,
+    "avg_prob": 0.9288,
+    "brier": 0.0877,
     "wilson95": [
-     0.8293,
-     0.9404
+     0.8445,
+     0.9416
     ],
     "small_sample": false
    },
@@ -1675,72 +1675,72 @@
     "small_sample": true
    },
    "handicap|70": {
-    "n": 51,
-    "matches": 50,
-    "hits": 41,
+    "n": 67,
+    "matches": 66,
+    "hits": 49,
     "void": 0,
-    "rate": 0.8039,
-    "avg_prob": 0.7678,
-    "brier": 0.1639,
+    "rate": 0.7313,
+    "avg_prob": 0.7669,
+    "brier": 0.1957,
     "wilson95": [
-     0.6754,
-     0.8898
+     0.6148,
+     0.8228
     ],
     "small_sample": false
    },
    "handicap|80": {
-    "n": 141,
-    "matches": 89,
-    "hits": 118,
+    "n": 171,
+    "matches": 109,
+    "hits": 144,
     "void": 0,
-    "rate": 0.8369,
-    "avg_prob": 0.8455,
-    "brier": 0.139,
+    "rate": 0.8421,
+    "avg_prob": 0.8464,
+    "brier": 0.1338,
     "wilson95": [
-     0.7671,
-     0.8888
+     0.78,
+     0.8892
     ],
     "small_sample": false
    },
    "handicap|90": {
-    "n": 15,
-    "matches": 15,
-    "hits": 15,
+    "n": 21,
+    "matches": 21,
+    "hits": 21,
     "void": 0,
     "rate": 1.0,
-    "avg_prob": 0.9127,
-    "brier": 0.0078,
+    "avg_prob": 0.9144,
+    "brier": 0.0075,
     "wilson95": [
-     0.7961,
+     0.8454,
      1.0
     ],
     "small_sample": true
    },
    "parity|40": {
-    "n": 2,
-    "matches": 2,
-    "hits": 2,
+    "n": 5,
+    "matches": 5,
+    "hits": 5,
     "void": 0,
     "rate": 1.0,
     "avg_prob": 0.498,
     "brier": 0.252,
     "wilson95": [
-     0.3424,
+     0.5655,
      1.0
     ],
     "small_sample": true
    },
    "parity|50": {
-    "n": 32,
-    "matches": 32,
-    "hits": 22,
+    "n": 46,
+    "matches": 46,
+    "hits": 26,
     "void": 0,
-    "rate": 0.6875,
-    "avg_prob": 0.5025,
-    "brier": 0.249,
+    "rate": 0.5652,
+    "avg_prob": 0.5027,
+    "brier": 0.2494,
     "wilson95": [
-     0.5143,
-     0.8205
+     0.4225,
+     0.6979
     ],
     "small_sample": false
    },
@@ -1773,72 +1773,72 @@
     "small_sample": true
    },
    "team_goals|60": {
-    "n": 62,
-    "matches": 54,
-    "hits": 35,
+    "n": 79,
+    "matches": 71,
+    "hits": 47,
     "void": 0,
-    "rate": 0.5645,
-    "avg_prob": 0.6677,
-    "brier": 0.2592,
+    "rate": 0.5949,
+    "avg_prob": 0.6624,
+    "brier": 0.2484,
     "wilson95": [
-     0.4409,
-     0.6806
+     0.4847,
+     0.6963
     ],
     "small_sample": false
    },
    "team_goals|70": {
-    "n": 126,
-    "matches": 88,
-    "hits": 93,
+    "n": 155,
+    "matches": 110,
+    "hits": 119,
     "void": 0,
-    "rate": 0.7381,
-    "avg_prob": 0.7515,
-    "brier": 0.1954,
+    "rate": 0.7677,
+    "avg_prob": 0.7507,
+    "brier": 0.181,
     "wilson95": [
-     0.6551,
-     0.807
+     0.6953,
+     0.8273
     ],
     "small_sample": false
    },
    "team_goals|80": {
-    "n": 22,
-    "matches": 21,
-    "hits": 18,
+    "n": 28,
+    "matches": 27,
+    "hits": 24,
     "void": 0,
-    "rate": 0.8182,
-    "avg_prob": 0.8248,
-    "brier": 0.1543,
+    "rate": 0.8571,
+    "avg_prob": 0.8206,
+    "brier": 0.1294,
     "wilson95": [
-     0.6148,
-     0.9269
+     0.6851,
+     0.943
     ],
     "small_sample": true
    },
    "win|40": {
-    "n": 33,
-    "matches": 33,
-    "hits": 16,
+    "n": 39,
+    "matches": 39,
+    "hits": 21,
     "void": 0,
-    "rate": 0.4848,
-    "avg_prob": 0.4594,
-    "brier": 0.2524,
+    "rate": 0.5385,
+    "avg_prob": 0.4599,
+    "brier": 0.2549,
     "wilson95": [
-     0.325,
-     0.6478
+     0.3857,
+     0.6843
     ],
     "small_sample": false
    },
    "win|50": {
-    "n": 8,
-    "matches": 8,
-    "hits": 2,
+    "n": 12,
+    "matches": 12,
+    "hits": 6,
     "void": 0,
-    "rate": 0.25,
-    "avg_prob": 0.523,
-    "brier": 0.2542,
+    "rate": 0.5,
+    "avg_prob": 0.5262,
+    "brier": 0.2422,
     "wilson95": [
-     0.0715,
-     0.5907
+     0.2538,
+     0.7462
     ],
     "small_sample": true
    },
